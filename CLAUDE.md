@@ -6,6 +6,15 @@ Michaels siste konkrete bestilling bestemmer omfanget. Ingenting publiseres før
 
 ---
 
+## 0. Michaels visjon (hold helheten, også i små oppgaver)
+- Thai2Drive er en digital trafikkskole på norsk, thai og engelsk: eleven skal **forstå** trafikken, ikke pugge fasit. Thai-nisjen er brohodet, men appen skal også være best for norske elever.
+- **Michael AI er hjertet:** forstår eleven, oppdager misforståelser, gir gradvise hint, forklarer på ulike måter, sjekker forståelse og bruker godkjent materiale som allerede finnes (skilt, bilder, video, lærebok, oppgaver).
+- **Michael Trafikklab (besluttet langsiktig mål):** tre interaktive grunnkryss med korrekt norsk veigeometri. Michael AI og eleven flytter biler, plasserer skilt, endrer blinklys og tegner på samme tavle. Naturlig tale, helst Michaels egen stemme.
+- **Regler:** Ikke bygg om det som finnes. Ikke gjør V6 til en isolert flervalgscoach. Ikke stopp gode bilder på grunn av unødvendig perfeksjonisme (Michael godkjenner fortsatt bilde og spørsmål). Bruk offisielle norske trafikkilder. Ingen produksjonsendring uten GODKJENT.
+- Full tekst: [`docs/michael/MICHAEL_VISJON_OG_MASTERPLAN_V6.md`](docs/michael/MICHAEL_VISJON_OG_MASTERPLAN_V6.md) (PDF ved siden av).
+
+---
+
 ## 1. Roller og Arbeidsfordeling
 - **Michael:** Sjef, bestemmer omfang, fordeler oppgaver, godkjenner alt.
 - **Ingen fastlåste roller:** Den agenten som kan ta jobben, gjør jobben. Michael bestemmer hvem som gjør hva. Ikke anta at Anti bare er frontend, Codex bare er backend eller Claude bare er innhold. Spør Michael hvis ansvarsfordelingen er uklar.
