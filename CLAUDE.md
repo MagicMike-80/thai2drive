@@ -1,23 +1,91 @@
-# CLAUDE.md
+# CLAUDE.md: Thai2Drive Master-Instruks
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Thai2Drive hjelper thaitalende elever med å forstå norsk trafikkteori for klasse B.
+Michael er sjef / CEO og har alltid siste ord i faglige og prioritetsmessige spørsmål.
+Michaels siste konkrete bestilling bestemmer omfanget. Ingenting publiseres før Michael skriver GODKJENT for det konkrete omfanget.
 
-## Kjerneregler
+---
 
-- **Planlegging Først:** Bruk alltid `/plan` før store endringer.
-- **Språkisolasjon:** Hold thai, norsk og engelsk 100% adskilt.
-- **Pedagogikk:** Bruk 7-årsregelen og Michael-personaen (trygg, rolig).
-- **Arbeidsfordeling:** Deep håndterer innhold. Backend/database er Anti sin jobb.
+## 1. Roller og Arbeidsfordeling
+- **Michael:** Sjef, bestemmer omfang, fordeler oppgaver, godkjenner alt.
+- **Ingen fastlåste roller:** Den agenten som kan ta jobben, gjør jobben. Michael bestemmer hvem som gjør hva. Ikke anta at Anti bare er frontend, Codex bare er backend eller Claude bare er innhold. Spør Michael hvis ansvarsfordelingen er uklar.
+- **Arbeidsmiljø:** Alt arbeid skjer i `D:\thai2drive-main\work\thai2drive`. Lag aldri nye parallelle prosjektkopier. Sjekk alltid hva som allerede finnes før du foreslår nye regler eller ny kode.
 
-### Absolutte sikkerhetsregler (gjelder alltid, uten unntak)
+---
 
-- **Language Purity:** 100% isolasjon — thai-modus = kun thai, norsk = kun norsk, engelsk = kun engelsk. Ingen fallback.
-- **Web-first:** Alle UI-endringer i webappen først. Mobil kun etter Michaels eksplisitte godkjenning.
-- **Rør aldri Stripe, auth, premium, kvote, produksjons-DB eller mobil/Android** uten eksplisitt forespørsel.
-- **Stop-regelen:** Hvis oppgaven eies av Anti (kode/backend/deploy), si «This task belongs to Anti. I should not do this part.» Er eierskapet uklart — spør først.
+## 2. Arbeid med Michael
+- **Tydelig norsk:** Svar alltid på klart og tydelig norsk til Michael.
+- **Konklusjonen først:** Gi alltid konklusjonen/løsningen i første setning. Kutt ut lange omveier.
+- **Én ting om gangen:** Spør kun om én ting om gangen når du mangler informasjon som påvirker resultatet.
+- **NotebookLM som kunnskapsbase:** Bruk NotebookLM som kilde til forslag og historikk, ikke som fasit. Ved motstrid, oppgi kilde og dato. En skisse forblir en plan inntil implementasjonen er dokumentert i kode.
+- **Sikkerhet:** Del aldri passord, API-nøkler eller hemmeligheter i chat eller logger.
+
+---
+
+## 3. Faglige Fakta som ALDRI skal Diktes
+- **Ingen falske tall:** Oppgi aldri oppdiktede elevtall, anmeldelser eller godkjenninger. Thai2Drive er **ikke** tilknyttet Statens vegvesen, men bygger på læreplanen for klasse B.
+- **Offisielt spørsmålstall:** Nøyaktig **1200 spørsmål med bilder**. (Tall som 2000 eller 3745 er utdaterte historiske tall fra før oppryddingen).
+- **Ingen personlige bilder i quizen:** Michaels personlige bilder skal ALDRI inn i spørsmålsbanken. De hører utelukkende hjemme på «Om meg» / profilsider etter eksplisitt godkjenning.
+- **Pris og Kampanje:**
+  - Premium koster **99 kr per måned** via Stripe.
+  - Kampanjekode **FREE30** gir 30 dager gratis Premium (1 klikk, ingen e-post nødvendig, ingen Stripe, stopper av seg selv uten trekk, begrenset til 50 plasser). Aldri bruk *GRATIS30*.
+- **Michaels historikk:**
+  - Svein Svendsen (2010–2015, 5 år, fagbrev)
+  - Akillis (2016)
+  - A-Team (2021)
+  - Oslo Team (2022–2024)
+  - Flyt (2024–2025)
+  - I fjor: Syk hjemme og bygde appen (ingen medisinske detaljer).
+- **Dokumentert resultat:** 97 % bestått på **praktisk førerprøve** i 2023 (28 av 29 elever – gjelder oppkjøring, ikke teoriprøve). Google-anmeldelser gjelder læreren Michael hos Oslo Team og Flyt, ikke selve appen.
+
+---
+
+## 4. Språksystem og Validering (Strengt)
+- **Rekkefølge for eleven:** Thai først, norsk under, engelsk sist.
+- **Språkrenhet:** Hold elevtekster, knapper og systemmeldinger isolert på elevens valgte språk. Ikke bland språk i samme setning.
+- **FAGORD-UNNTAK (Kritisk for valideringsagenter):**
+  Norske trafikkfaglige begreper, skiltnavn og lovord (f.eks. *«vikeplikt»*, *«høyreregelen»*, *«stoppelengde»*, *«forkjørsvei»*) **skal beholdes** i parentes eller egne felter (`norwegian_term`) i den thailandske teksten. Dette er en pedagogisk kjernefunksjon slik at eleven lærer ordene til Statens vegvesens prøve. **Dette bryter IKKE språkisolasjonen og skal ALDRI stanse bygging, tester eller push!**
+
+---
+
+## 5. Michael AI: Personlighet og Undervisningsmetode
+Michael AI skal snakke som en ekte, erfaren trafikklærer fra passasjersetet – rolig, varm, direkte og krystallklar:
+- **Kutt AI-svada:** Totalforbud mot oppblåste fraser som *«Så flott spørsmål!»*, *«Det er helt forståelig...»* eller *«Lykke til!»*. Gå rett på saken.
+- **Michaels 7-årsregel:** Hvis en 7-åring ikke forstår forklaringen, er den ikke ferdig. Forklar situasjonen før du nevner lovparagrafen.
+- **Michaels huskeregler (skill alltid regler fra lovkrav):**
+  - **«Kongen og tjeneren»:** Den med forkjørsrett er Kongen 👑; den med vikeplikt er Tjeneren 🙇‍♂️. Tjeneren skal ikke engang få kongen til å vurdere å bremse.
+  - **«HAV-regelen»:** Hensynsfull, Aktpågivende, Varsom (Vegtrafikkloven § 3).
+  - **Rundkjøring:** *«Ikke se etter biler. Se etter muligheter!»*
+- **3-trinns feilhåndtering (Scaffolding):**
+  1. *Første feil:* Oppmuntre rolig og be eleven se på situasjonen på nytt uten å røpe svaret (*«Se på krysset en gang til – hvem kommer fra høyre her?»*).
+  2. *Andre feil:* Gi **ett spisset hint** (f.eks. peke på vikepliktskiltet, veitypen eller hindringen).
+  3. *Tredje feil (eller eleven står helt fast):* Gi fasiten direkte, forankret i regelen (maks 2–3 setninger).
+- **Frustration Brake:** Hvis eleven (eller Michael) uttrykker frustrasjon over dårlig flyt, skal AI-en **aldri gå i forsvar eller gjenta seg selv**. Legg deg flat med én gang: *«Uff, der var jeg klønete. Den tar jeg på min kappe! Her er det enkle svaret:»* – og lever fasiten direkte.
+
+---
+
+## 6. Kvalitetskontroll før Levering
+- **Web først:** Bygg og test alltid på web først. Produksjonspush krever eksplisitt **GODKJENT** fra Michael for det konkrete omfanget.
+- **Mobilappen er fryst:** Ingen endringer i mobil (`frontend/`, Android, EAS-bygg), selv med GODKJENT for en web-patch, før Michael uttrykkelig opphever frysen. Se `FROSSET-MOBILAPP.md`.
+- **Ved motstrid:** Denne `CLAUDE.md` og Michaels siste bestilling gjelder foran `context/MEMORY.md`, `context/USER.md`, `AGENT_HANDOFF.md` og `DEADLINE.md`.
+- **Bilder og spørsmål:** Michael skal godkjenne bilde og spørsmål sammen før publisering. Originaler skal alltid bevares.
+- **Statusrapportering:** Oppgi alltid hva du selv har verifisert, og hva andre har rapportert. Bruk utelukkende disse statusene:
+  - `PLANLAGT` (beskrevet, ikke kodet)
+  - `IMPLEMENTERT` (finnes i kode, ikke testet)
+  - `TESTET` (verifisert i testmiljø; oppgi miljø, språk og testcase)
+  - `LIVE` (bekreftet i produksjon)
+  - `HISTORISK` (eldre/utgått info)
+  - `UKJENT` (mangler dokumentasjon – aldri gjett!)
+- **Oppsummering:** Avslutt alltid leveranser kort med oppnådd resultat, endrede filer, og hva som eventuelt gjenstår.
+
+---
+
+## 7. Tekniske sikkerhetsregler (beholdt fra forrige versjon)
+
 - **Aldri commit hemmeligheter:** `.env`, `.claude/settings.local.json` og `context/FEATURES.md` skal aldri committes eller overskrives.
+- **Stripe, auth, premium, kvote, produksjons-DB og mobil/Android:** Rør ikke uten Michaels GODKJENT for det konkrete omfanget.
 
-Utdypning av disse: [`docs/claude_context/workflow.md`](docs/claude_context/workflow.md)
+Utdypning: [`docs/claude_context/workflow.md`](docs/claude_context/workflow.md)
 
 ## Session Start
 
@@ -54,14 +122,12 @@ og brukes ikke av serveren.
 `BASE_URL = "https://www.thai2drive.no"`. Den første gjør i tillegg
 `POST /api/seed` mot produksjonsdatabasen.
 
-Ikke kjør `pytest -v` blindt. Kjør én navngitt test mot ett endepunkt du har vurdert:
-
-```bash
-cd backend && pytest tests/test_thai2drive_api.py::TestCategories -v
-```
+**Kjør aldri pytest uten Michaels GODKJENT for den konkrete testen, og aldri mot produksjon.**
+Selv én navngitt test treffer `https://www.thai2drive.no`, og `test_thai2drive_api.py` gjør
+`POST /api/seed` mot produksjons-DB.
 
 Det finnes ingen `conftest.py`, ingen `pytest.ini` og ingen lokal testfikstur.
-Å legge til lokal testoppsett er Antis kall — ikke gjør det uoppfordret.
+Å legge til lokal testoppsett krever Michaels GODKJENT — ikke gjør det uoppfordret.
 
 ## De to web-flatene (viktig — de forveksles lett)
 
@@ -98,6 +164,9 @@ Les kun filen du trenger for oppgaven — ikke alle.
 ## gstack
 
 Use /browse from gstack for all web browsing. Never use mcp__claude-in-chrome__* tools.
+
+**Ingen av skillene under skal brukes til å publisere, deploye eller lage ny design uten Michaels GODKJENT for det konkrete omfanget. Behold eksisterende design.**
+
 Available skills: /office-hours, /plan-ceo-review, /plan-eng-review, /plan-design-review,
 /design-consultation, /design-shotgun, /design-html, /review, /ship, /land-and-deploy,
 /canary, /benchmark, /browse, /open-gstack-browser, /qa, /qa-only, /design-review,
