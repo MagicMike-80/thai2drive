@@ -7,7 +7,7 @@ Michaels siste konkrete bestilling bestemmer omfanget. Ingenting publiseres før
 ---
 
 ## 0. Michaels visjon (hold helheten, også i små oppgaver)
-- Thai2Drive er en digital trafikkskole på norsk, thai og engelsk: eleven skal **forstå** trafikken, ikke pugge fasit. Thai-nisjen er brohodet, men appen skal også være best for norske elever.
+- Målet er å bli **den beste appen** for norsk trafikkteori (ikke en skole), på norsk, thai og engelsk: eleven skal **forstå** trafikken, ikke pugge fasit. Thai-nisjen er brohodet, men appen skal også være best for norske elever.
 - **Michael AI er hjertet:** forstår eleven, oppdager misforståelser, gir gradvise hint, forklarer på ulike måter, sjekker forståelse og bruker godkjent materiale som allerede finnes (skilt, bilder, video, lærebok, oppgaver).
 - **Michael Trafikklab (besluttet langsiktig mål):** tre interaktive grunnkryss med korrekt norsk veigeometri. Michael AI og eleven flytter biler, plasserer skilt, endrer blinklys og tegner på samme tavle. Naturlig tale, helst Michaels egen stemme.
 - **Regler:** Ikke bygg om det som finnes. Ikke gjør V6 til en isolert flervalgscoach. Ikke stopp gode bilder på grunn av unødvendig perfeksjonisme (Michael godkjenner fortsatt bilde og spørsmål). Bruk offisielle norske trafikkilder. Ingen produksjonsendring uten GODKJENT.
@@ -33,7 +33,7 @@ Michaels siste konkrete bestilling bestemmer omfanget. Ingenting publiseres før
 
 ## 3. Faglige Fakta som ALDRI skal Diktes
 - **Ingen falske tall:** Oppgi aldri oppdiktede elevtall, anmeldelser eller godkjenninger. Thai2Drive er **ikke** tilknyttet Statens vegvesen, men bygger på læreplanen for klasse B.
-- **Offisielt spørsmålstall:** Nøyaktig **1200 spørsmål med bilder**. (Tall som 2000 eller 3745 er utdaterte historiske tall fra før oppryddingen).
+- **Spørsmålstall:** Bruk alltid det faktiske tallet fra admin-panelet (2026-11-24: 1447 totalt, 1237 med bilde). **2000 spørsmål med bilde er et MÅL, ikke et faktum.** Skriv aldri 2000 som påstand på landingssiden eller i markedsføring før admin viser det. Michael lager flere enn 2000 senere. (1200 og 3745 er historiske tall.)
 - **Ingen personlige bilder i quizen:** Michaels personlige bilder skal ALDRI inn i spørsmålsbanken. De hører utelukkende hjemme på «Om meg» / profilsider etter eksplisitt godkjenning.
 - **Pris og Kampanje:**
   - Premium koster **99 kr per måned** via Stripe.
@@ -92,7 +92,19 @@ Michael AI skal snakke som en ekte, erfaren trafikklærer fra passasjersetet –
 ## 7. Tekniske sikkerhetsregler (beholdt fra forrige versjon)
 
 - **Aldri commit hemmeligheter:** `.env`, `.claude/settings.local.json` og `context/FEATURES.md` skal aldri committes eller overskrives.
-- **Stripe, auth, premium, kvote, produksjons-DB og mobil/Android:** Rør ikke uten Michaels GODKJENT for det konkrete omfanget.
+- **Stripe, auth, premium, kvote, produksjons-DB og mobil/Android:** Rør ikke uten Michaels GODKJENT for det konkrete omfanget. **Når Michael ber om en konkret endring i chat, er det GODKJENT for akkurat det omfanget.**
+
+### Michael ber om en endring: Claude gjør den selv
+
+Når Michael ber Claude fjerne, deaktivere, rette eller laste opp noe (for eksempel spørsmål eller bilder i produksjon), **gjør Claude jobben selv**. Claude sender den ikke videre til Anti eller noen andre. Den som kan ta jobben, tar den.
+
+1. **Bruk skript, ikke håndarbeid.** Skriv eller gjenbruk et skript i `tools/` med **tørrkjøring** først, og vis tallene (funnet, mangler, berørt). Eksempel: `tools/deaktiver_fra_liste.py`.
+2. **Sikkerhetskopi før endring.** Alt som endres i databasen skal kunne angres. Lagre kopi av feltene som endres, i `output/…/KONTROLL/`.
+3. **Deaktiver før du sletter.** Sett `active=false`. Slett permanent bare når Michael uttrykkelig sier «slett permanent», og si hva som slettes og at det ikke kan angres.
+4. **Nøkler:** `MONGO_URL` og `DB_NAME` leses fra `backend/.env` (git-ignorert). Skriv aldri ut verdiene, aldri i chat, logger, commit eller filer. Slik ber Claude Michael om dem: «legg dem i `backend/.env`».
+5. **Kontroller etterpå.** Verifiser i databasen og live (API), og rapporter tall før og etter, hva som ble gjort, og hva som ikke ble gjort.
+6. **Hold deg til bestillingen.** Rør ikke andre ting som en bivirkning. «Åpne kundetilgang» i Admin, Stripe, auth, premium, kvote og mobil rører Claude bare når Michael ber om akkurat det.
+7. **Nye funn utenfor bestillingen:** Hvis Claude finner noe som tydelig er samme feil (for eksempel samme skjermbilde brukt av ett spørsmål til), kan det tas med, men skal rapporteres tydelig.
 
 Utdypning: [`docs/claude_context/workflow.md`](docs/claude_context/workflow.md)
 

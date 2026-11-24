@@ -417,6 +417,6 @@ Det er forskjellen mellom en teoriapp og den digitale trafikklæreren du ønsker
 
 ## Målet 2000 spørsmål med bilde
 
-- Admin-panelet 2026-11-24: 1447 spørsmål, 1240 med bilde, 85,7 % dekning.
-- 2000 med bilde krever minst 553 nye spørsmål, ikke bare bilder på de 207 som mangler.
+- Admin-panelet 2026-11-24: 1447 spørsmål, 1237 med bilde, 85,5 % dekning (rettet etter Michaels overlevering).
+- 2000 med bilde krever minst 553 nye spørsmål, ikke bare bilder på de 210 som mangler.
 - Bilde og spørsmål godkjennes av Michael sammen. Ingenting skrives til produksjons-DB uten GODKJENT.
