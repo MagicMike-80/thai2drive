@@ -1,0 +1,28 @@
+# Test: Michaels stemmebank i Michael AI, lokalt mot ekte modell
+
+Status: TESTET lokalt 2026-11-28 (Windows, Python 3.12). Testen brukte en falsk database i minnet og ekte LLM-kall. Det ble ikke gjort kall mot produksjons-DB eller thai2drive.no, og pytest ble ikke kjørt.
+Kode: `_MICHAEL_VOICE_BANK` i `backend/teacher_chat.py`, lagt til etter `_MICHAEL_SIGNATURE_TOUCHES` i systemprompten. Bare blokken for valgt språk sendes med.
+
+| # | Språk/nivå | Elev | Resultat |
+|---|------------|------|----------|
+| 1 | NO | nervøs før prøven | «Litt nerver er faktisk bra – det skjerper fokuset». Fikk et rolig repetisjonsråd. Litt langt. |
+| 2 | NO | «jeg gir opp» | Frisørhistorien kom i tredje person («Michael var frisør …»). |
+| 3 | NO | «JEG BESTO!!» | «Se der ja! Nå snakker vi!» Spør om det gjaldt teori eller oppkjøring. |
+| 4 | NO | grønt lys | Faglig riktig og uten skyld-påstand: «det er du bak rattet som må se dem og stoppe». |
+| 5 | NO | «du forklarer dårlig» | Brukte Michaels ord: «Det er min feil, vi tar det igjen! … en 10-åring». Forklarte enkelt. |
+| 6 | TH 1 | nervøs | Ren thai, พี่ + ครับ. «ตื่นเต้นเป็นเรื่องปกติ … ช่วยให้มีสมาธิ». |
+| 7 | TH 1 | vil gi opp | Frisørhistorien i tredje person («ไมเคิลเองก็เป็นช่างตัดผม»), «เดี๋ยวก็เป็นเอง». |
+| 8 | TH 1 | bestått | «ยินดีด้วยมากๆ ครับพี่ สุดยอดไปเลย!», men med en 🎉 |
+| 9 | TH 1 | grønt lys | Riktig, ingen påstand om at loven alltid beskytter fotgjengere. |
+| 10 | TH 2 | frustrert | Sa unnskyld, forklarte vikeplikt enkelt, med «การให้ทาง (vikeplikt)». |
+| 11 | TH 2 | «bare gi svaret» | Ga svaret direkte (høyreregelen). Michaels «ingenting kommer gratis» ble ikke brukt. |
+| 12 | EN | vil gi opp | Michaels linje og frisørhistorien i tredje person. |
+| 13 | EN | blinklys | Riktig budskap, men viste til «Trafikkreglene § 7» for feltskifte. Paragrafen er ikke kontrollert. |
+
+## Restfunn (ikke nye feil fra denne endringen)
+
+- Svar 5 og 10 ender med et kontrollspørsmål, selv om CLAUDE.md sier at frustrasjonsbremsen skal levere svaret uten spørsmål.
+- Svar 8 har emoji, selv om reglene forbyr det.
+- Svar 11: direkte forespørsler sendes til eksisterende kode for direkte svar. Derfor brukes ikke snarvei-replikken når eleven ber om fasit.
+- Svar 13: paragrafhenvisningen må sjekkes mot Lovdata.
+- Mellomrom mangler før thai-tekst etter norsk fagord i parentes («(vikeplikt)คือ»).
