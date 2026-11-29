@@ -56,3 +56,11 @@ Lokal test med ekte modell og falsk database:
 - **TH 2, «venstre ut»:** «ในนอร์เวย์เราออกจากวงเวียนไปทางขวาเสมอ», uten คุณ og uten ordlistelinje.
 - **TH 1, bestått:** ingen emoji.
 - **EN, frustrert:** «that's on me», så en enkel forklaring. Svaret avslutter uten spørsmål.
+
+## Runde 4 (2026-11-29): restfeil fra Michaels thai-samtale
+
+Lokal test (ekte modell, falsk database), flere meldinger i samme økt:
+- TH2 «ครูสอนยากมาก…»: «ความผิดผมเองครับพี่ …» og forklaring av vikeplikt. Svaret slutter uten spørsmål eller emnevalg.
+- TH2 «ไม่ต้องเรียกผมว่าพี่ เรียกผมน้อง»: Michael AI bytter til น้อง og beholder det i neste svar. Vakta for พี่ slår seg av.
+- TH2 og NO «kolliderer med bil fra venstre, hvem har skylden?»: forteller hvem som har vikeplikt, at skyld avgjøres sak for sak, og at vegtrafikkloven § 3 gjelder. Ikke lenger «nei, det er hans feil».
+- Faste thai-tekster (velkomst, emnespørsmål, faktasvar) bruker nå พี่, ikke คุณ.

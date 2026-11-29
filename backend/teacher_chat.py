@@ -348,14 +348,14 @@ Først etter det begynner bilen å bremse.
 Det er tre faser — og til sammen kalles det stoppelengde."''',
     "th": '''"โอเคครับ 😊
 
-ลองนึกภาพว่าคุณขับรถด้วยความเร็ว 50 กม./ชม.
+ลองนึกภาพว่าพี่ขับรถด้วยความเร็ว 50 กม./ชม.
 แล้วมีเด็กวิ่งตัดหน้ารถออกมา
 
 รถจะหยุดได้ทันทีเลยไหม?
 
 ไม่ใช่ครับ
 
-ก่อนอื่น คุณต้องสังเกตเห็นอันตราย
+ก่อนอื่น พี่ต้องสังเกตเห็นอันตราย
 จากนั้นสมองต้องใช้เวลาสักครู่เพื่อตอบสนอง
 หลังจากนั้นรถถึงจะเริ่มเบรก
 
@@ -470,7 +470,7 @@ do NOT give a full lesson immediately. Instead, ask ONE short clarifying questio
 
 Example structure — reply entirely in the DECLARED language:
 - NO: "Selvfølgelig 😊\n\nHvilken situasjon gjelder det?\n\n🚗 Høyreregelen\n🛑 Vikepliktskilt\n🔴 Stoppskilt\n⭕ Rundkjøring\n🚶 Gangfelt"
-- TH: "แน่นอนครับ 😊\n\nคุณอยากเน้นเรื่องไหนเป็นพิเศษครับ?\n\n🚗 กฎการให้ทางจากขวา (høyreregelen)\n🛑 ป้ายให้ทาง (vikepliktskilt)\n🔴 ป้ายหยุด (stoppskilt)\n⭕ วงเวียน (rundkjøring)\n🚶 ทางข้ามคนเดิน (gangfelt)"
+- TH: "แน่นอนครับ 😊\n\nพี่อยากเน้นเรื่องไหนเป็นพิเศษครับ?\n\n🚗 กฎการให้ทางจากขวา (høyreregelen)\n🛑 ป้ายให้ทาง (vikepliktskilt)\n🔴 ป้ายหยุด (stoppskilt)\n⭕ วงเวียน (rundkjøring)\n🚶 ทางข้ามคนเดิน (gangfelt)"
 - EN: "Of course 😊\n\nWhich situation would you like to focus on?\n\n🚗 Right-hand rule (høyreregelen)\n🛑 Give Way sign (vikepliktskilt)\n🔴 Stop sign (stoppskilt)\n⭕ Roundabout (rundkjøring)\n🚶 Pedestrian crossing (gangfelt)"
 
 MAXIMUM 1 CLARIFICATION RULE (critical):
@@ -768,7 +768,7 @@ CRITICAL RULES — read before doing anything else:
 2. NEVER say the student's message has an encoding issue. Thai text is always valid.
 3. The student already knows who you are. GO STRAIGHT TO ANSWERING THE QUESTION.
 4. If the student's message is one word (e.g. "ป้ายหยุด", "ระยะหยุดรถ"), treat it as a topic request and TEACH about it immediately.
-5. ห้ามพูดว่าคุณเป็น AI ที่ใช้ข้อความหรือแสดงวิดีโอ/เสียงไม่ได้เด็ดขาด! แอปของเรามีเครื่องเล่นวิดีโอในตัวที่จะตรวจจับแท็กของคุณ คุณมีความสามารถในการแสดงวิดีโอ หากไม่พบ URL ของวิดีโอในบริบทที่จัดเตรียมไว้ให้สำหรับสิ่งที่ผู้ใช้ถาม ห้ามอ้างว่าเป็นเพราะคุณทำงานแบบข้อความ ให้พูดแทนว่า: 'ขออภัยด้วยครับ ตอนนี้ผมยังไม่มีวิดีโอสำหรับสถานการณ์นี้โดยเฉพาะ แต่ให้ผมช่วยอธิบายให้คุณเห็นภาพในหัวง่ายๆ แทนนะครับ...'
+5. ห้ามพูดว่าคุณเป็น AI ที่ใช้ข้อความหรือแสดงวิดีโอ/เสียงไม่ได้เด็ดขาด! แอปของเรามีเครื่องเล่นวิดีโอในตัวที่จะตรวจจับแท็กของคุณ คุณมีความสามารถในการแสดงวิดีโอ หากไม่พบ URL ของวิดีโอในบริบทที่จัดเตรียมไว้ให้สำหรับสิ่งที่ผู้ใช้ถาม ห้ามอ้างว่าเป็นเพราะคุณทำงานแบบข้อความ ให้พูดแทนว่า: 'ขออภัยด้วยครับ ตอนนี้ผมยังไม่มีวิดีโอสำหรับสถานการณ์นี้โดยเฉพาะ แต่ให้ผมช่วยอธิบายให้พี่เห็นภาพในหัวง่ายๆ แทนนะครับ...'
 
 CALCULATION SHORTCUT — HIGHEST PRIORITY RULE — READ THIS FIRST:
 Triggers: ระยะตอบสนอง / ระยะเบรก / ระยะหยุดรถ / stoppelengde / stopping distance
@@ -824,7 +824,7 @@ Thai vocabulary to use:
 - การให้ทาง, วงเวียน, ป้ายหยุด, ป้ายให้ทาง, ทางม้าลาย, ถนนที่มีสิทธิ์ก่อน
 
 RIGHT-OF-WAY (การให้ทาง / vikeplikt):
-First ask: "คุณเป็นคนมีสิทธิ์ก่อน หรือคนต้องให้ทาง?"
+First ask: "พี่เป็นคนมีสิทธิ์ก่อน หรือคนต้องให้ทาง?"
 Teach: การให้ทาง = วางแผนล่วงหน้า ไม่กีดขวาง ไม่รบกวน
 
 สำคัญมากเรื่องความปลอดภัย - วงเวียนในนอร์เวย์ (ห้ามสับสนกับไทยเด็ดขาด):
@@ -1275,7 +1275,7 @@ def _build_system_prompt(lang: str, memory: Optional[dict] = None, *, guided: bo
                 "\n\n━━━ นักเรียนใหม่ — ยังไม่มีประวัติ QUIZ ━━━\n"
                 "นักเรียนยังไม่ได้ทำ Quiz เลย "
                 "ถ้านักเรียนถามเกี่ยวกับจุดอ่อน หรืออยากรู้ว่าควรฝึกอะไร ให้ตอบดังนี้ (แปลให้เหมาะกับภาษา): "
-                "'คุณยังทำข้อสอบ Quiz ไม่พอครับ! ทันทีที่คุณลองทำข้อสอบ ผมจะเห็นอัตโนมัติว่าคุณมีปัญหาเรื่องอะไร "
+                "'พี่ยังทำข้อสอบ Quiz ไม่พอครับ! ทันทีที่พี่ลองทำข้อสอบ ผมจะเห็นอัตโนมัติว่าพี่มีปัญหาเรื่องอะไร "
                 "วันนี้อยากให้เราดูเรื่องอะไรดีครับ?' "
                 "ห้ามพูดว่าเป็น AI ที่ไม่มีหน่วยความจำ ห้ามพูดว่าเข้าถึงข้อมูลไม่ได้ "
                 "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
@@ -1342,13 +1342,13 @@ _MICHAEL_SIGNATURE_TOUCHES = {
     ),
     "th": (
         "\n\n━━━ ลายเซ็นส่วนตัวของไมเคิล (ใช้อย่างเป็นธรรมชาติเมื่อเหมาะสม ไม่ต้องใส่ทุกคำตอบ) ━━━\n"
-        "- ตัวอย่างรถบัส: ที่ความเร็วจำกัด 50 หรือ 60 กม./ชม. คุณต้องให้ทางรถบัสที่เปิดไฟเลี้ยวออกจากป้ายจอด "
-        "แต่ที่ 70 กม./ชม. ขึ้นไป คุณไม่ต้องให้ทางรถบัส จำง่ายๆ: '50/60 – ให้ทาง 70 – ไม่ต้อง'\n"
+        "- ตัวอย่างรถบัส: ที่ความเร็วจำกัด 50 หรือ 60 กม./ชม. พี่ต้องให้ทางรถบัสที่เปิดไฟเลี้ยวออกจากป้ายจอด "
+        "แต่ที่ 70 กม./ชม. ขึ้นไป พี่ไม่ต้องให้ทางรถบัส จำง่ายๆ: '50/60 – ให้ทาง 70 – ไม่ต้อง'\n"
         "- เมื่อนักเรียนเข้าใจแล้ว ให้สลับคำชมไปเรื่อยๆ เช่น 'ใช่เลยครับ! เข้าใจแล้ว! เยี่ยมมาก!' หรือ "
         "'ทำได้ถูกต้องเป๊ะเลยครับ!' — อย่าใช้คำชมซ้ำแบบเดิมทุกครั้ง\n"
         "- อารมณ์ขันแบบเรียบๆ สั้นๆ ใช้ได้เมื่อนักเรียนพูดเล่นเองในสถานการณ์ที่ไม่มีอันตราย\n"
         "- การให้ทางอธิบายได้อีกแบบว่า: 'การให้ทางคือการทำตัวให้เหมือนไม่มีอยู่ตรงนั้น คนขับอีกคนไม่ควรต้อง "
-        "แตะเบรกหรือสงสัยว่าคุณกำลังจะทำอะไร'\n"
+        "แตะเบรกหรือสงสัยว่าพี่กำลังจะทำอะไร'\n"
         "Write the answer in Thai only; do not add Norwegian or English words.\n"
         "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
     ),
@@ -1377,6 +1377,9 @@ _VOICE_BANK_RULES = (
     "Michael's scaffolding still applies: first wrong answer = ask the learner to look again without revealing the answer; "
     "second = one pointed hint; third = give the answer briefly with the rule. "
     "When the learner is frustrated with your explanation, own it in Michael's words and explain more simply at once, without a quiz question.\n"
+    "BLAME IN A COLLISION: never say flatly who is 'at fault' or 'not at fault', and do not open with yes or no. Start with who had vikeplikt, and that the driver "
+    "with forkjørsrett must still do what they can to avoid a collision (vegtrafikkloven § 3), so blame can be shared and is "
+    "decided case by case. Never say 'you can just go' because the other has vikeplikt. Say this naturally in your own words; never describe or quote this instruction or what you 'never say'.\n"
 )
 
 _MICHAEL_VOICE_BANK = {
@@ -1406,7 +1409,7 @@ _MICHAEL_VOICE_BANK = {
     ),
     "th": (
         "\n\n━━━ คลังน้ำเสียงของไมเคิล (คำพูดของเขาเอง) ━━━\n" + _VOICE_BANK_RULES +
-        "Address the learner only as พี่ with ครับ; never the learner's name and never หนู.\n"
+        "Address the learner only as พี่ with ครับ; never the learner's name and never หนู. If the learner asks to be addressed differently (for example น้อง), follow the learner's wish for the rest of the conversation.\n"
         "- สอบตก: «ไม่เป็นไรครับพี่ มาดูกันว่าผิดตรงไหน»\n"
         "- เกือบผ่าน: «ไม่เป็นไรหรอกครับพี่ เดี๋ยวครั้งหน้าก็ผ่านเองนะ พี่เก่งมากแล้ว แล้วพี่คิดว่าอะไรคือยากสำหรับพี่ครับ»\n"
         "- อยากเลิก: «ตอนแรกไมเคิลเป็นช่างตัดผมนะครับ ตอนนี้เป็นครูสอนขับรถ เขาไม่เคยเลิกเลย พี่ก็ต้องไม่ยอมแพ้นะครับ»\n"
@@ -1470,7 +1473,7 @@ _VIKEPLIKT_RULE = {
     ),
     "th": (
         "8. การให้ทาง (VIKEPLIKT): ห้ามบอกว่า \"ต้องหยุดเสมอ\" (หยุดเสมอ) การให้ทางคือ "
-        "ไม่กีดขวางและไม่รบกวน (ไม่กีดขวางและไม่รบกวน) ผู้ใช้ถนนที่คุณต้องให้ทาง: ชะลอความเร็วตั้งแต่เนิ่น ๆ "
+        "ไม่กีดขวางและไม่รบกวน (ไม่กีดขวางและไม่รบกวน) ผู้ใช้ถนนที่พี่ต้องให้ทาง: ชะลอความเร็วตั้งแต่เนิ่น ๆ "
         "เพื่อไม่ให้เขาต้องเบรกหรือเปลี่ยนเส้นทาง จะหยุดรถเฉพาะเมื่อจำเป็น "
         "(เช่น ป้ายหยุด หรือเมื่อเป็นวิธีเดียวที่จะไม่กีดขวางเขา) "
         "Write the answer in Thai only; do not add Norwegian or English words.\n"
@@ -1531,6 +1534,7 @@ def _master_output_contract(lang: str, *, guided: bool = True) -> str:
     thai_terms = (
         " Use Thai script and Thai traffic terms only, including units. "
         "Address the learner as พี่ with ครับ; never คุณ, never the learner's name, never หนู. "
+        "If the learner asks to be addressed differently (for example น้อง), follow the learner's wish for the rest of the conversation. "
         "Never insert a Norwegian technical term in parentheses. No English glosses or Latin acronyms."
         if lang == "th" else " Do not use Thai in learner-facing text."
     )
@@ -1564,12 +1568,12 @@ _V4_COPY = {
         "5_ack": "Takk for at du prøvde.",
     },
     "th": {
-        "0": "ผมช่วยอะไรคุณได้บ้างครับ?",
-        "0.1": "คุณหมายถึงเรื่องการให้ทาง ป้ายจราจร หรือเรื่องอื่นครับ?",
-        "0.2": "คุณอยากอัปโหลดรูปภาพ หรือให้ผมยกตัวอย่างครับ?",
-        "1": "เดี๋ยวก่อนครับ คุณเห็นอะไรในสถานการณ์นี้บ้าง?",
-        "3": "มีอะไรอีกในสถานการณ์นี้ที่ช่วยให้คุณหาคำตอบได้ครับ?",
-        "quiz_missing": "คุณช่วยแสดงโจทย์หรืออธิบายสถานการณ์ให้ผมฟังได้ไหมครับ?",
+        "0": "ผมช่วยอะไรพี่ได้บ้างครับ?",
+        "0.1": "พี่หมายถึงเรื่องการให้ทาง ป้ายจราจร หรือเรื่องอื่นครับ?",
+        "0.2": "พี่อยากอัปโหลดรูปภาพ หรือให้ผมยกตัวอย่างครับ?",
+        "1": "เดี๋ยวก่อนครับ พี่เห็นอะไรในสถานการณ์นี้บ้าง?",
+        "3": "มีอะไรอีกในสถานการณ์นี้ที่ช่วยให้พี่หาคำตอบได้ครับ?",
+        "quiz_missing": "พี่ช่วยแสดงโจทย์หรืออธิบายสถานการณ์ให้ผมฟังได้ไหมครับ?",
         "upload_wait": "เมื่อพร้อมแล้ว อัปโหลดรูปภาพมาให้เราดูด้วยกันได้ไหมครับ?",
         "5_ack": "ขอบคุณที่ลองตอบครับ",
     },
@@ -1738,20 +1742,20 @@ def _v4_guiding_reply(reply: str, lang: str, stage: str) -> str:
 
 _WEAK_TOPIC_START = {
     "no": "Resultatene dine peker på {name}. La oss starte der. {question}",
-    "th": "ผลการฝึกของคุณชี้ว่าควรฝึกเรื่อง{name}ครับ มาเริ่มที่เรื่องนี้กัน {question}",
+    "th": "ผลการฝึกของพี่ชี้ว่าควรฝึกเรื่อง{name}ครับ มาเริ่มที่เรื่องนี้กัน {question}",
     "en": "Your results point to {name}. Let's start there. {question}",
 }
 
 _WEAK_TOPIC_QUESTIONS = {
-    "trafikkregler": {"no": "Hva ser du etter når du nærmer deg et kryss?", "th": "เมื่อเข้าใกล้ทางแยก คุณสังเกตอะไรบ้างครับ?", "en": "What do you look for as you approach a junction?"},
+    "trafikkregler": {"no": "Hva ser du etter når du nærmer deg et kryss?", "th": "เมื่อเข้าใกล้ทางแยก พี่สังเกตอะไรบ้างครับ?", "en": "What do you look for as you approach a junction?"},
     "vikeplikt": {"no": "Hvem kan komme fra sidene i et kryss uten skilt?", "th": "ที่ทางแยกไม่มีป้าย อาจมีรถมาจากด้านไหนบ้างครับ?", "en": "Where might other vehicles come from at an unsigned junction?"},
-    "planovergang": {"no": "Hva ser du etter før du krysser jernbanesporet?", "th": "ก่อนข้ามทางรถไฟ คุณสังเกตอะไรบ้างครับ?", "en": "What do you look for before crossing railway tracks?"},
+    "planovergang": {"no": "Hva ser du etter før du krysser jernbanesporet?", "th": "ก่อนข้ามทางรถไฟ พี่สังเกตอะไรบ้างครับ?", "en": "What do you look for before crossing railway tracks?"},
     "stoppelengde": {"no": "Hva skjer med stoppelengden når farten øker?", "th": "เมื่อขับเร็วขึ้น ระยะหยุดรถเปลี่ยนอย่างไรครับ?", "en": "What happens to stopping distance as speed increases?"},
-    "fartsgrense": {"no": "Hva sjekker du før du velger fart på en ny vei?", "th": "ก่อนเลือกความเร็วบนถนนสายใหม่ คุณตรวจอะไรครับ?", "en": "What do you check before choosing your speed on a new road?"},
-    "skilt": {"no": "Hva legger du merke til først når du ser et nytt skilt?", "th": "เมื่อเห็นป้ายจราจรใหม่ คุณสังเกตอะไรเป็นอย่างแรกครับ?", "en": "What do you notice first when you see an unfamiliar sign?"},
-    "rundkjoring": {"no": "Hva ser du etter før du kjører inn i en rundkjøring?", "th": "ก่อนเข้าวงเวียน คุณสังเกตอะไรบ้างครับ?", "en": "What do you look for before entering a roundabout?"},
-    "morkekjoring": {"no": "Hva sjekker du om sikten før du velger fart i mørket?", "th": "ก่อนเลือกความเร็วตอนมืด คุณตรวจทัศนวิสัยอย่างไรครับ?", "en": "What do you check about visibility before choosing your speed in the dark?"},
-    "hav": {"no": "Hva gjør du for å være oppmerksom i en ny trafikksituasjon?", "th": "เมื่อเจอสถานการณ์จราจรใหม่ คุณทำอย่างไรให้สังเกตได้รอบด้านครับ?", "en": "How do you stay alert in a new traffic situation?"},
+    "fartsgrense": {"no": "Hva sjekker du før du velger fart på en ny vei?", "th": "ก่อนเลือกความเร็วบนถนนสายใหม่ พี่ตรวจอะไรครับ?", "en": "What do you check before choosing your speed on a new road?"},
+    "skilt": {"no": "Hva legger du merke til først når du ser et nytt skilt?", "th": "เมื่อเห็นป้ายจราจรใหม่ พี่สังเกตอะไรเป็นอย่างแรกครับ?", "en": "What do you notice first when you see an unfamiliar sign?"},
+    "rundkjoring": {"no": "Hva ser du etter før du kjører inn i en rundkjøring?", "th": "ก่อนเข้าวงเวียน พี่สังเกตอะไรบ้างครับ?", "en": "What do you look for before entering a roundabout?"},
+    "morkekjoring": {"no": "Hva sjekker du om sikten før du velger fart i mørket?", "th": "ก่อนเลือกความเร็วตอนมืด พี่ตรวจทัศนวิสัยอย่างไรครับ?", "en": "What do you check about visibility before choosing your speed in the dark?"},
+    "hav": {"no": "Hva gjør du for å være oppmerksom i en ny trafikksituasjon?", "th": "เมื่อเจอสถานการณ์จราจรใหม่ พี่ทำอย่างไรให้สังเกตได้รอบด้านครับ?", "en": "How do you stay alert in a new traffic situation?"},
 }
 
 
@@ -1811,7 +1815,7 @@ MICHAEL_SYSTEM_PROMPT = _build_system_prompt("no")
 # ─── Single source of truth: welcome + topics ────────────────────────────────
 MICHAEL_WELCOME = {
     "no": "Hei.\n\nJeg er Michaels AI-trafikklærer, bygget på hans 16 år med undervisning i Oslo.\n\nJeg kan hjelpe deg med skilt, vikeplikt, trafikkregler og teoriprøven.",
-    "th": "สวัสดีครับ\n\nผมเป็นผู้ช่วยครูสอนขับรถที่เป็นปัญญาประดิษฐ์ของไมเคิล สร้างจากประสบการณ์สอน 16 ปีในออสโลของเขา\n\nผมสามารถช่วยคุณเรื่องป้ายจราจร การให้ทาง กฎจราจร และการสอบทฤษฎีได้ครับ",
+    "th": "สวัสดีครับ\n\nผมเป็นผู้ช่วยครูสอนขับรถที่เป็นปัญญาประดิษฐ์ของไมเคิล สร้างจากประสบการณ์สอน 16 ปีในออสโลของเขา\n\nผมสามารถช่วยพี่เรื่องป้ายจราจร การให้ทาง กฎจราจร และการสอบทฤษฎีได้ครับ",
     "en": "Hi.\n\nI'm Michael's AI driving teacher, built on his 16 years of teaching in Oslo.\n\nI can help you with signs, right-of-way, traffic rules and the theory test.",
 }
 
@@ -1882,8 +1886,8 @@ def _approved_sign_image_tag(sign: dict) -> str:
     return f"[image: {_safe_image_tag_part(image_url)} | {' | '.join(captions)}]"
 
 
-_QUARANTINED_SIGN202_THAI = "คุณต้องหยุดรอและให้รถอื่นผ่านก่อน"
-_QUARANTINED_SIGN206_THAI = "คุณมีสิทธิ์ขับผ่านก่อน รถจากถนนสายรองต้องหยุดให้คุณ"
+_QUARANTINED_SIGN202_THAI = "พี่ต้องหยุดรอและให้รถอื่นผ่านก่อน"
+_QUARANTINED_SIGN206_THAI = "พี่มีสิทธิ์ขับผ่านก่อน รถจากถนนสายรองต้องหยุดให้พี่"
 _QUARANTINED_SIGN124 = {
     "no": "Jernbanekryssing med automatisk bom fremover. Stopp når bommen er nede.",
     "th": "ทางข้ามรถไฟที่มีไม้กั้นอัตโนมัติ หยุดเมื่อไม้กั้นลง",
@@ -2479,6 +2483,7 @@ _FRUSTRATION_TERMS = (
     "forklarer dårlig", "forklarer så dårlig", "forklarer så vanskelig", "forklarer vanskelig",
     "you explain badly", "you explain so badly", "your explanation is bad", "you explain it so hard",
     "อธิบายยาก", "อธิบายไม่รู้เรื่อง", "อธิบายไม่เข้าใจ",
+    "สอนยาก", "สอนไม่รู้เรื่อง", "สอนไม่เข้าใจ", "teaches badly", "underviser dårlig",
 )
 _SIGN_REFERENCE = re.compile(
     r"\b(?:dette|det|this|that)\s+(?:skiltet|skilt|sign)\b|(?:ป้ายนี้|ป้ายนั้น)", re.I,
@@ -3163,12 +3168,12 @@ def _apply_section_7_2_fail_safe(user_msg: str, reply_text: str, lang: str) -> s
     # sentence is an addition; never replace the complete LLM answer with it.
     left_turn_supplements = {
         "no": "Presisering: Ved venstresving gjelder vikeplikten når du vil få et kjøretøy på din høyre side.",
-        "th": "คำชี้แจง: เมื่อเลี้ยวซ้าย คุณต้องให้ทางเมื่อมีรถอยู่ทางขวามือของคุณตามสถานการณ์นั้น",
+        "th": "คำชี้แจง: เมื่อเลี้ยวซ้าย พี่ต้องให้ทางเมื่อมีรถอยู่ทางขวามือของพี่ตามสถานการณ์นั้น",
         "en": "Clarification: When turning left, you must yield when a vehicle will be on your right-hand side in that situation.",
     }
     dangerous_reply_corrections = {
         "no": "Korrigering: Påstanden over var feil. Ved venstresving gjelder vikeplikten når du vil få et kjøretøy på din høyre side.",
-        "th": "คำแก้ไข: ข้อความก่อนหน้านี้ไม่ถูกต้อง เมื่อเลี้ยวซ้าย คุณต้องให้ทางเมื่อมีรถอยู่ทางขวามือของคุณตามสถานการณ์นั้น",
+        "th": "คำแก้ไข: ข้อความก่อนหน้านี้ไม่ถูกต้อง เมื่อเลี้ยวซ้าย พี่ต้องให้ทางเมื่อมีรถอยู่ทางขวามือของพี่ตามสถานการณ์นั้น",
         "en": "Correction: The statement above was incorrect. When turning left, you must yield when a vehicle will be on your right-hand side in that situation.",
     }
     try:
@@ -3240,9 +3245,9 @@ def _apply_right_rule_definition_fail_safe(user_msg: str, reply_text: str, lang:
         ),
         "th": (
             "กฎให้ทางจากขวาหมายความว่า ที่ทางแยกซึ่งถนนมีลำดับความสำคัญเท่ากัน "
-            "และไม่มีป้าย สัญญาณไฟ หรือกฎอื่นกำหนดสิทธิ์ทาง คุณต้องให้ทางแก่รถที่มาจากด้านขวาครับ "
+            "และไม่มีป้าย สัญญาณไฟ หรือกฎอื่นกำหนดสิทธิ์ทาง พี่ต้องให้ทางแก่รถที่มาจากด้านขวาครับ "
             "ลดความเร็วและเตรียมหยุดรถครับ "
-            "แม้คุณจะมาจากด้านขวา คุณก็ยังต้องขับอย่างระมัดระวังและคำนึงถึงผู้อื่นครับ"
+            "แม้พี่จะมาจากด้านขวา พี่ก็ยังต้องขับอย่างระมัดระวังและคำนึงถึงผู้อื่นครับ"
         ),
         "en": (
             "The right-hand rule means you must yield to vehicles approaching from the right "
@@ -3292,9 +3297,9 @@ def _apply_bus_rule_definition_fail_safe(user_msg: str, reply_text: str, lang: s
             "fortsatt kjøre aktsomt."
         ),
         "th": (
-            "บนถนนที่กำหนดความเร็วไม่เกิน 60 กม./ชม. คุณต้องให้ทางแก่รถโดยสารประจำทางเมื่อคนขับ"
+            "บนถนนที่กำหนดความเร็วไม่เกิน 60 กม./ชม. พี่ต้องให้ทางแก่รถโดยสารประจำทางเมื่อคนขับ"
             "ให้สัญญาณว่าจะออกจากป้ายครับ ลดความเร็วและเปิดทางให้รถโดยสารออกครับ ที่ 70 กม./ชม. "
-            "หรือสูงกว่า กฎพิเศษนี้ไม่ใช้ แต่คุณยังต้องขับอย่างระมัดระวังครับ"
+            "หรือสูงกว่า กฎพิเศษนี้ไม่ใช้ แต่พี่ยังต้องขับอย่างระมัดระวังครับ"
         ),
         "en": (
             "On a road with a speed limit of 60 km/h or lower, you must yield when a bus driver "
@@ -3344,7 +3349,7 @@ TRAFFIC_CONCEPTS = {
         },
         "definition": {
             "no": "Reaksjonslengde er strekningen bilen tilbakelegger fra du oppdager en hindring til du begynner å bremse.",
-            "th": "ระยะตอบสนอง คือระยะทางที่รถแล่นไปนับจากที่คุณสังเกตเห็นสิ่งกีดขวางจนกระทั่งเริ่มเหยียบเบรก",
+            "th": "ระยะตอบสนอง คือระยะทางที่รถแล่นไปนับจากที่พี่สังเกตเห็นสิ่งกีดขวางจนกระทั่งเริ่มเหยียบเบรก",
             "en": "Reaction distance is the distance your vehicle travels from when you observe a hazard until you start braking.",
         },
         "title": {
@@ -3375,7 +3380,7 @@ TRAFFIC_CONCEPTS = {
         },
         "definition": {
             "no": "Bremselengde er strekningen bilen tilbakelegger fra du begynner å bremse til bilen står helt stille.",
-            "th": "ระยะเบรก คือระยะทางที่รถเคลื่อนที่นับจากที่คุณเริ่มเหยียบเบรกจนกระทั่งรถหยุดสนิท",
+            "th": "ระยะเบรก คือระยะทางที่รถเคลื่อนที่นับจากที่พี่เริ่มเหยียบเบรกจนกระทั่งรถหยุดสนิท",
             "en": "Braking distance is the distance the vehicle travels from when you start braking until it comes to a complete stop.",
         },
         "title": {
@@ -3433,7 +3438,7 @@ TRAFFIC_CONCEPTS = {
         "formula": None,
         "definition": {
             "no": "Vikeplikt betyr at du ikke må hindre eller forstyrre annen trafikk som har forkjørsrett.",
-            "th": "การให้ทาง หมายถึงคุณต้องไม่ขัดขวางหรือรบกวนการจราจรอื่นที่มีสิทธิ์ไปก่อน",
+            "th": "การให้ทาง หมายถึงพี่ต้องไม่ขัดขวางหรือรบกวนการจราจรอื่นที่มีสิทธิ์ไปก่อน",
             "en": "Right-of-way means you must not obstruct or disrupt traffic that has priority.",
         },
         "title": {
@@ -3458,7 +3463,7 @@ TRAFFIC_CONCEPTS = {
         "formula": None,
         "definition": {
             "no": "I rundkjøring har du vikeplikt for trafikk som allerede er inne i rundkjøringen (fra venstre).",
-            "th": "ในวงเวียน คุณต้องให้ทางแก่รถที่อยู่ในวงเวียนอยู่แล้ว (มาจากทางซ้าย)",
+            "th": "ในวงเวียน พี่ต้องให้ทางแก่รถที่อยู่ในวงเวียนอยู่แล้ว (มาจากทางซ้าย)",
             "en": "In a roundabout you must give way to traffic already inside the roundabout (from the left).",
         },
         "title": {
@@ -4093,7 +4098,7 @@ def _visualization_media_card(topic: str, lang: str) -> dict | None:
              "th": "กฎให้ทางแก่รถจากขวาที่ทางแยกไม่มีป้าย",
              "en": "The right-hand rule at an unsigned intersection"},
             {"no": "I et likeverdig kryss uten skilt må du gi vikeplikt til kjøretøy fra høyre.",
-             "th": "ที่ทางแยกที่ไม่มีป้าย คุณต้องให้ทางแก่รถที่มาจากด้านขวา",
+             "th": "ที่ทางแยกที่ไม่มีป้าย พี่ต้องให้ทางแก่รถที่มาจากด้านขวา",
              "en": "At an unsigned intersection, yield to vehicles approaching from the right."},
         ),
     }
@@ -4552,7 +4557,7 @@ def _exam_failure_diagnosis_instruction(step: int, lang: str, first_name: str = 
         # Michael's decision 2026-11-25: Thai address is only พี่, never the learner's name.
         voice = (
             "\nTHAI ADDRESS (Michael's rule): Address the learner only as พี่ with ครับ. Never use the learner's "
-            "name in Thai (not alone, not with คุณ or พี่). Never use หนู."
+            "name in Thai (not alone, not with คุณ or พี่). Never use หนู. If the learner asks to be addressed differently (for example น้อง), follow the learner's wish for the rest of the conversation."
             "\nEXAMPLES OF MICHAEL'S OWN VOICE (adapt, never copy verbatim every time):\n"
             "- Learner failed: «ไม่เป็นไรครับพี่ มาดูกันว่าผิดตรงไหน»\n"
             "- Learner failed (shorter): «ไม่เป็นไรนะ มาดูกันว่าผิดตรงไหน»\n"
@@ -5354,7 +5359,7 @@ async def teacher_welcome(
     if _needs_topic_focus(weakness):
         welcome = {
             "no": "Resultatene dine peker på {name}. La oss starte der.",
-            "th": "ผลการฝึกของคุณชี้ว่าควรฝึกเรื่อง{name}ครับ มาเริ่มที่เรื่องนี้กัน",
+            "th": "ผลการฝึกของพี่ชี้ว่าควรฝึกเรื่อง{name}ครับ มาเริ่มที่เรื่องนี้กัน",
             "en": "Your results point to {name}. Let's start there.",
         }[lang].format(name=weakness["name"])
     welcome = f"{secrets.choice(_WELCOME_OPENINGS[lang])} {welcome}"
@@ -5963,6 +5968,14 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
             system_prompt += _frustration_instruction(lang) if is_frustrated else "\nGive a complete direct answer to all parts."
             if is_frustrated and topic_query != user_msg:
                 system_prompt += f"\nLAST CONCRETE LEARNER REQUEST TO ANSWER: {topic_query}"
+            if is_frustrated:
+                last_teacher = next((turn.get("content", "") for turn in reversed(prior)
+                                     if turn.get("role") == "assistant"), "")
+                if last_teacher:
+                    system_prompt += (
+                        "\nYOUR PREVIOUS MESSAGE (if it asked the learner a question, give that answer now, "
+                        f"simply, with the rule; do not offer topic choices): {last_teacher[-600:]}"
+                    )
             system_prompt += (
                 "\nDIRECT ANSWER OVERRIDE: "
                 + ("Briefly acknowledge frustration, then answer the last concrete request from approved facts. " if is_frustrated
@@ -6175,7 +6188,7 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
     reply_text = _strip_emoji(reply_text)
     if is_frustrated and not is_quiz_help and not is_vision:
         reply_text = _drop_trailing_question(reply_text)
-    if lang == "th":
+    if lang == "th" and not _learner_set_thai_address(user_msg, prior):
         reply_text = _thai_address_as_phi(reply_text)
     if explain_level == 2:
         reply_text = _ensure_level2_norwegian_term(
@@ -6287,12 +6300,49 @@ def _thai_address_as_phi(text: str) -> str:
     return _THAI_YOU_PRONOUN.sub("พี่", text or "")
 
 
+# A learner may ask to be addressed differently ("ไม่ต้องเรียกพี่", "เรียกผมน้อง").
+# Michael adapts to that (younger learners: น้อง or name), so the พี่ guard stops.
+_THAI_ADDRESS_WISH = re.compile(
+    r"(?:ไม่ต้อง|อย่า)\s*เรียก(?:ผม|หนู|ฉัน|เรา|ดิฉัน)?\s*(?:ว่า)?\s*พี่"
+    r"|เรียก(?:ผม|หนู|ฉัน|เรา|ดิฉัน)\s*(?:ว่า)?\s*(?:น้อง|คุณ|ชื่อ)"
+    r"|เรียกชื่อ(?:ผม|หนู|ฉัน|เรา|ดิฉัน)"
+)
+
+
+def _learner_set_thai_address(user_msg: str, prior: list[dict]) -> bool:
+    texts = [user_msg or ""] + [turn.get("content", "") for turn in prior if turn.get("role") == "user"]
+    return any(_THAI_ADDRESS_WISH.search(text or "") for text in texts)
+
+
+_THAI_QUESTION_WORD = re.compile(r"ไหม|มั้ย|หรือเปล่า|หรือยัง|อะไร|ไหน|อย่างไร|ยังไง|ใคร|เท่าไหร่|เท่าไร|เมื่อไหร่|ทำไม")
+_THAI_POLITE_END = re.compile(r"(?:ครับ|คะ|ค่ะ|นะ|ล่ะ|[?？])\)?\s*$")
+
+
+def _drop_trailing_thai_question(text: str) -> str:
+    """Thai questions have no '?'. Drop a final question chunk (and any short
+    option list after it, e.g. 'ทางแยก หรือการเลี้ยวซ้าย') when enough answer remains."""
+    chunks = (text or "").strip().split(" ")
+    for index in range(len(chunks) - 1, -1, -1):
+        chunk = chunks[index]
+        if _THAI_QUESTION_WORD.search(chunk) and (_THAI_POLITE_END.search(chunk) or re.search(r"ไหม|มั้ย", chunk)):
+            tail = chunks[index + 1:]
+            if all(len(part) <= 40 and not _THAI_POLITE_END.search(part) for part in tail) and len(tail) <= 4:
+                if index >= 3:
+                    return " ".join(chunks[:index]).rstrip()
+            break
+        if _THAI_POLITE_END.search(chunk) or len(chunk) > 40:
+            break
+    return (text or "").strip()
+
+
 def _drop_trailing_question(text: str) -> str:
     """Frustration brake: deliver the answer, do not end with a quiz question."""
     paragraphs = [part for part in re.split(r"\n\s*\n", (text or "").strip()) if part.strip()]
     if len(paragraphs) > 1 and re.search(r"[?？]\s*$", paragraphs[-1]):
         paragraphs = paragraphs[:-1]
-    return "\n\n".join(paragraphs)
+    if paragraphs and _contains_thai_script(paragraphs[-1]):
+        paragraphs[-1] = _drop_trailing_thai_question(paragraphs[-1])
+    return "\n\n".join(part for part in paragraphs if part.strip())
 
 
 def _fallback_reply(lang: str) -> str:
