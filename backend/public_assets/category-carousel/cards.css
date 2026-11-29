@@ -1,0 +1,70 @@
+/* Green is approved for Categories only. Existing carousel geometry is retained. */
+#screenCats .category-image-card { padding:9px 9px 13px; gap:10px; justify-content:flex-start; }
+#screenCats .category-card-image { display:block; width:100%; height:120px; flex-shrink:0; object-fit:cover; border-radius:12px; background:#0b1226; }
+#screenCats .category-image-card .carousel-3d-label { width:100%; font-size:1rem; line-height:1.25; overflow-wrap:anywhere; }
+#screenCats .category-image-card::before { opacity:0; }
+#screenCats .category-teacher-badge { position:absolute; top:13px; right:13px; width:27px; height:27px; object-fit:cover; border-radius:50%; border:1px solid #37efaf; box-shadow:0 1px 8px #071021; }
+#screenCats .carousel-3d-active-ring { background:conic-gradient(from var(--neon-angle,0deg),#00f5ff,#37efaf,#0066ff,#ff00e5,#00f5ff); }
+#screenCats .carousel-3d-item:focus-visible { outline:3px solid #37efaf; outline-offset:4px; }
+@media (prefers-reduced-motion:reduce) { #screenCats .carousel-3d-active-ring { animation:none; } }
+.category-topic-panel { width:min(420px,calc(100vw - 32px)); max-height:calc(100dvh - 48px); overflow:auto; box-sizing:border-box; padding:24px; color:#fff; background:#0b1226; border:2px solid #37efaf; border-radius:22px; box-shadow:0 0 28px #00d8ff55; }
+.category-topic-panel::backdrop { background:#030915cc; }
+.category-topic-panel h2 { margin:0 0 20px; font-size:1.3rem; overflow-wrap:anywhere; }
+.category-topic-panel button { display:block; width:100%; min-height:48px; padding:12px; margin-top:10px; border-radius:12px; color:#fff; font:inherit; cursor:pointer; }
+.category-topic-panel button[hidden] { display:none; }
+.category-topic-action { background:#133749; border:1px solid #37efaf; }
+.category-topic-secondary { background:#111c31; border:1px solid #394d6a; }
+.category-topic-panel button:focus-visible { outline:3px solid #00f5ff; outline-offset:3px; }
+
+/* Animate the border only: artwork and readable dark surfaces stay still. */
+@property --category-neon-angle {
+  syntax:'<angle>';
+  initial-value:0deg;
+  inherits:false;
+}
+@keyframes categoryNeonFlow { to { --category-neon-angle:360deg; } }
+/* Original header artwork stays untouched; only its surrounding light moves. */
+#topBar .top-logo { position:relative; }
+#topBar .top-logo::before {
+  content:''; position:absolute; left:-3px; top:50%; margin-top:-19px;
+  width:38px; height:38px; box-sizing:border-box; border-radius:12px;
+  padding:2px; pointer-events:none;
+  background:conic-gradient(from var(--category-neon-angle),#00f5ff,#0066ff,#914dff,#ff00e5,#00f5ff);
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  mask-composite:exclude;
+  animation:categoryNeonFlow 5s linear infinite;
+}
+#topBar .top-logo > img { box-shadow:0 0 8px #00f5ff77,0 0 15px #914dff55; }
+#screenCats .category-image-card,
+.category-topic-panel,
+.category-topic-panel button {
+  --category-neon:conic-gradient(from var(--category-neon-angle),#00f5ff,#0066ff,#914dff,#ff00e5,#37efaf,#00f5ff);
+  border:2px solid transparent;
+  background:linear-gradient(#0b1226,#101c34) padding-box,var(--category-neon) border-box;
+  animation:categoryNeonFlow 5s linear infinite;
+  box-shadow:0 0 12px #00f5ff55,0 0 22px #914dff33,inset 0 0 10px #0066ff22;
+}
+#screenCats .category-image-card.active {
+  box-shadow:0 0 15px #00f5ff99,0 0 32px #914dff66,0 0 44px #ff00e533,inset 0 0 16px #00f5ff22;
+}
+#screenCats .carousel-3d-active-ring {
+  background:conic-gradient(from var(--category-neon-angle),#00f5ff,#0066ff,#914dff,#ff00e5,#37efaf,#00f5ff);
+  animation:categoryNeonFlow 5s linear infinite;
+}
+#screenCats .category-teacher-badge {
+  box-shadow:0 0 7px #00f5ff99,0 0 12px #914dff88;
+}
+.category-topic-panel { box-shadow:0 0 18px #00f5ff66,0 0 38px #914dff44; }
+.category-topic-panel .category-topic-action {
+  background:linear-gradient(#133749,#102d40) padding-box,var(--category-neon) border-box;
+}
+.category-topic-panel button:hover { box-shadow:0 0 16px #00f5ff99,0 0 24px #ff00e555; }
+@media (prefers-reduced-motion:reduce) {
+  #topBar .top-logo::before,
+  #screenCats .category-image-card,
+  #screenCats .carousel-3d-active-ring,
+  .category-topic-panel,
+  .category-topic-panel button { animation:none; }
+}

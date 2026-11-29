@@ -8928,15 +8928,14 @@ function updateCarousel(activeIdx, animate, dragAngleOffset) {
   var items = document.querySelectorAll('.carousel-3d-item');
   var n = items.length;
   if (!n) return;
-  if (activeIdx < 0) activeIdx = 0;
-  if (activeIdx >= n) activeIdx = n - 1;
+  activeIdx = ((activeIdx % n) + n) % n;
   _carouselActive = activeIdx;
   var ring = document.getElementById('carouselRing');
   var dur = animate ? '0.45s' : '0s';
   var timing = 'cubic-bezier(.22,.68,0,1)';
   for (var i = 0; i < n; i++) {
     var item = items[i];
-    var delta = i - activeIdx;
+    var delta = ((i - activeIdx + Math.floor(n / 2) + n) % n) - Math.floor(n / 2);
     var angle = delta * _carouselAngleStep + (dragAngleOffset || 0);
     var visible = Math.abs(angle) <= 100;
     if (!visible) { item.style.display='none'; item.style.pointerEvents='none'; continue; }
@@ -8968,7 +8967,8 @@ function updateCarousel(activeIdx, animate, dragAngleOffset) {
   }
   var dotEls = document.querySelectorAll('.carousel-3d-dot');
   for (var j = 0; j < dotEls.length; j++) {
-    dotEls[j].className = 'carousel-3d-dot' + (j === activeIdx ? ' active' : '') + (Math.abs(j - activeIdx) === 1 ? ' adjacent' : '');
+    var distance = Math.abs(j - activeIdx);
+    dotEls[j].className = 'carousel-3d-dot' + (j === activeIdx ? ' active' : '') + (Math.min(distance, n - distance) === 1 ? ' adjacent' : '');
   }
 }
 
@@ -8992,7 +8992,6 @@ function bindCarouselDrag() {
     lastX = x;
     var steps = -dx / 85;
     var tempIdx = Math.round(startIdx + steps);
-    tempIdx = Math.max(0, Math.min(tempIdx, _carouselCats.length - 1));
     updateCarousel(tempIdx, false);
   }
   function onEnd() {
@@ -9322,7 +9321,7 @@ async function startQuiz(catId) {
   await loadQuiz(url);
 }
 
-async function loadQuiz(url) {
+async function loadQuiz(url, strictScope) {
   showScreen('screenQuiz');
   await loadAccessStatus();
   var qCard = document.getElementById('qCard');
@@ -9340,7 +9339,7 @@ async function loadQuiz(url) {
       qCard.innerHTML = '<div class="empty-state" style="grid-column:1/-1"><div class="es-icon">📭</div><p>' + t('exam_incomplete') + '</p></div>';
       return;
     }
-    if (!questions.length && currentCat) {
+    if (!questions.length && currentCat && !strictScope) {
       var r2 = await api('GET', '/api/questions/random?count=' + QUIZ_SESSION_SIZE + '&has_image=true');
       if (!Array.isArray(r2)) r2 = r2.questions || [];
       questions = r2.filter(function(q) {
@@ -15211,6 +15210,7 @@ if ('serviceWorker' in navigator) {
 
 
 def _webapp_html(default_lang: str = "th") -> str:
+    from category_cards_web import install as install_category_cards
     from home_carousels_web import install as install_home_carousels
     from stopping_distance_web import install as install_stopping_distance
     from trafikklab_web import install as install_trafikklab
@@ -15219,7 +15219,7 @@ def _webapp_html(default_lang: str = "th") -> str:
         normalize_lang, HTML_LANG, seo_meta, app_hreflang_tags, app_canonical_for,
     )
     lang = normalize_lang(default_lang)
-    html = install_home_carousels(install_studybook(install_trafikklab(install_stopping_distance(WEBAPP_HTML)))).replace('__DEPLOY_VERSION__', DEPLOY_VERSION)
+    html = install_category_cards(install_home_carousels(install_studybook(install_trafikklab(install_stopping_distance(WEBAPP_HTML))))).replace('__DEPLOY_VERSION__', DEPLOY_VERSION)
     html = html.replace("var appLang = '__APP_LANG__';", f"var appLang = '{lang}';", 1)
 
     html = html.replace('class="sp-lang-tab active"', 'class="sp-lang-tab"')

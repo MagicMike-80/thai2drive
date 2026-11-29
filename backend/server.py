@@ -1121,9 +1121,18 @@ async def _get_exam_questions(
     return all_qs
 
 
+@api_router.get("/questions/topics")
+async def get_question_topics():
+    from category_question_topics import topic_availability
+
+    return await topic_availability(db.questions, IMAGE_ONLY_FILTER)
+
+
 @api_router.get("/questions/random")
 async def get_random_questions(
     category: Optional[str] = None,
+    topic: Optional[str] = None,
+    strict_category: bool = False,
     sign_id: Optional[str] = Query(default=None, min_length=1, max_length=80),
     count: int = Query(default=10, le=200),
     has_image: Optional[bool] = None,
@@ -1131,6 +1140,13 @@ async def get_random_questions(
     x_device_id: str = Header(default="", alias="X-Device-ID"),
     user: Optional[dict] = Depends(optional_auth),
 ):
+    from category_question_topics import TOPIC_ALIASES, topic_filter
+
+    if topic is not None and topic not in TOPIC_ALIASES:
+        raise HTTPException(status_code=422, detail="Unsupported question topic")
+    if topic is not None and mode == "exam":
+        raise HTTPException(status_code=422, detail="Topic practice cannot use exam mode")
+
     # ── Usage gate ─────────────────────────────────────────────────────────
     track = x_device_id or user is not None
     if track:
@@ -1148,6 +1164,8 @@ async def get_random_questions(
     match_stage: dict = dict(AVAILABLE_QUESTION_FILTER)
     if category:
         match_stage["category"] = category
+    if topic is not None:
+        match_stage.update(topic_filter(topic))
     if sign_id:
         safe_sign_id = re.escape(sign_id.strip())
         image_alias = re.escape(sign_id.strip().replace("_", "."))
@@ -1166,7 +1184,7 @@ async def get_random_questions(
     questions = await db.questions.aggregate(pipeline).to_list(approved)
     # Category practice may fall back to a mixed image set. Sign-specific practice
     # must never silently pretend that an unrelated question belongs to the sign.
-    if not questions and category and has_image and not sign_id:
+    if not questions and category and has_image and not sign_id and topic is None and not strict_category:
         pipeline2 = [
             {"$match": IMAGE_ONLY_FILTER},
             {"$sample": {"size": approved}},
