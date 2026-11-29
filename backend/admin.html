@@ -212,6 +212,7 @@
     <button class="tab" id="tab-podcasts" onclick="switchTab('podcasts')">🎙️ Podcaster</button>
     <button class="tab" id="tab-glossary" onclick="switchTab('glossary')">📚 Ordliste</button>
     <button class="tab" id="tab-media" onclick="switchTab('media')">🖼️ Mediekatalog</button>
+    <button class="tab" id="tab-insights" onclick="switchTab('insights')">📊 Innsikt</button>
   </div>
 
   <!-- ── MEDIA CATALOG & SIGNS CMS VIEW ───────────────────── -->
@@ -236,6 +237,30 @@
     <input id="free30-days" type="number" min="1" max="365" step="1" value="60" style="width:90px;padding:12px">
     <button id="free30-manual" type="button" onclick="activateFreePeriod()" disabled style="padding:12px">Aktiver gratisperiode</button>
   </section>
+
+  <div id="insights-view" style="display:none">
+    <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap">
+      <button class="tab active" id="ins-btn-hard" onclick="insShow('hard')">❌ Spørsmål flest feiler</button>
+      <button class="tab" id="ins-btn-students" onclick="insShow('students')">👩‍🎓 Elever og fremgang</button>
+    </div>
+    <div id="ins-hard">
+      <div style="display:flex;gap:10px;align-items:center;margin-bottom:10px;flex-wrap:wrap;font-size:13px;color:var(--muted)">
+        Minst <input id="ins-min" type="number" min="1" value="5" style="width:70px;background:var(--card);color:var(--text);border:1px solid #475569;border-radius:6px;padding:6px"> svar per spørsmål
+        <button onclick="loadInsHard()" style="background:var(--accent);color:#fff;border:0;padding:8px 14px;border-radius:6px;cursor:pointer">Oppdater</button>
+        <span id="ins-hard-meta"></span>
+      </div>
+      <div id="ins-hard-list" style="overflow-x:auto"></div>
+    </div>
+    <div id="ins-students" style="display:none">
+      <div style="display:flex;gap:10px;align-items:center;margin-bottom:10px;flex-wrap:wrap;font-size:13px;color:var(--muted)">
+        Inaktiv etter <input id="ins-inactive" type="number" min="1" value="7" style="width:70px;background:var(--card);color:var(--text);border:1px solid #475569;border-radius:6px;padding:6px"> dager
+        <button onclick="loadInsStudents()" style="background:var(--accent);color:#fff;border:0;padding:8px 14px;border-radius:6px;cursor:pointer">Oppdater</button>
+        <span id="ins-students-meta"></span>
+      </div>
+      <div id="ins-students-list" style="overflow-x:auto"></div>
+      <div id="ins-memory" style="margin-top:16px"></div>
+    </div>
+  </div>
 
   <div id="media-view" style="display:none">
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:10px">
@@ -1363,6 +1388,8 @@ function switchTab(tab) {
   document.getElementById('podcasts-view').style.display   = tab === 'podcasts'   ? '' : 'none';
   document.getElementById('glossary-view').style.display   = tab === 'glossary'   ? '' : 'none';
   document.getElementById('media-view').style.display      = tab === 'media'      ? '' : 'none';
+  document.getElementById('insights-view').style.display   = tab === 'insights'   ? '' : 'none';
+  document.getElementById('tab-insights').classList.toggle('active', tab === 'insights');
   document.getElementById('tab-questions').classList.toggle('active', tab === 'questions');
   document.getElementById('tab-studiebok').classList.toggle('active', tab === 'studiebok');
   document.getElementById('tab-book').classList.toggle('active', tab === 'book');
@@ -1380,6 +1407,84 @@ function switchTab(tab) {
   if (tab === 'podcasts')  loadPodcasts();
   if (tab === 'glossary')  loadGlossary();
   if (tab === 'media')     loadAdminMedia();
+  if (tab === 'insights')  insShow('hard');
+}
+
+// ══════════════════════════════════════════════════════════
+//  INSIGHTS (read-only analytics)
+// ══════════════════════════════════════════════════════════
+function insShow(which) {
+  document.getElementById('ins-hard').style.display = which === 'hard' ? '' : 'none';
+  document.getElementById('ins-students').style.display = which === 'students' ? '' : 'none';
+  document.getElementById('ins-btn-hard').classList.toggle('active', which === 'hard');
+  document.getElementById('ins-btn-students').classList.toggle('active', which === 'students');
+  if (which === 'hard') loadInsHard(); else loadInsStudents();
+}
+
+const _insTh = 'style="text-align:left;padding:8px;border-bottom:1px solid #475569;color:var(--muted);font-size:12px"';
+const _insTd = 'style="padding:8px;border-bottom:1px solid #334155;font-size:13px;vertical-align:top"';
+
+async function loadInsHard() {
+  const box = document.getElementById('ins-hard-list');
+  box.innerHTML = '<p style="color:var(--muted)">Laster...</p>';
+  try {
+    const min = Math.max(1, parseInt(document.getElementById('ins-min').value, 10) || 5);
+    const d = await api('/admin/insights/hard-questions?min_attempts=' + min + '&limit=50');
+    document.getElementById('ins-hard-meta').textContent = d.count + ' spørsmål vist';
+    if (!d.items.length) { box.innerHTML = '<p style="color:var(--muted)">Ingen spørsmål har nok svar ennå.</p>'; return; }
+    box.innerHTML = '<table style="width:100%;border-collapse:collapse"><thead><tr>' +
+      ['Spørsmål','Tema','Svar','Feil %','Vanligste feilsvar'].map(h => '<th ' + _insTh + '>' + h + '</th>').join('') +
+      '</tr></thead><tbody>' + d.items.map(i => '<tr>' +
+        '<td ' + _insTd + '>' + escapeHtml(i.text || i.question_id) + (i.in_question_bank ? '' : ' <em style="color:var(--warn)">(ikke i spørsmålsbanken)</em>') + '<div style="color:var(--muted);font-size:11px">' + escapeHtml(i.question_id) + '</div></td>' +
+        '<td ' + _insTd + '>' + escapeHtml(i.category || '–') + '</td>' +
+        '<td ' + _insTd + '>' + i.attempts + '</td>' +
+        '<td ' + _insTd + '><strong>' + i.wrong_pct + '%</strong></td>' +
+        '<td ' + _insTd + '>' + (i.most_common_wrong_answer ? escapeHtml(String(i.most_common_wrong_answer)) + ' (' + i.most_common_wrong_count + ')' : '–') + '</td>' +
+      '</tr>').join('') + '</tbody></table>';
+  } catch (e) { box.innerHTML = '<p style="color:var(--bad)">' + escapeHtml(e.message) + '</p>'; }
+}
+
+async function loadInsStudents() {
+  const box = document.getElementById('ins-students-list');
+  box.innerHTML = '<p style="color:var(--muted)">Laster...</p>';
+  document.getElementById('ins-memory').innerHTML = '';
+  try {
+    const days = Math.max(1, parseInt(document.getElementById('ins-inactive').value, 10) || 7);
+    const d = await api('/admin/insights/students?inactive_days=' + days);
+    const inactive = d.items.filter(i => i.inactive).length;
+    document.getElementById('ins-students-meta').textContent = d.count + ' elever, ' + inactive + ' inaktive';
+    if (!d.items.length) { box.innerHTML = '<p style="color:var(--muted)">Ingen innloggede elever med svar ennå.</p>'; return; }
+    box.innerHTML = '<table style="width:100%;border-collapse:collapse"><thead><tr>' +
+      ['Elev','Treff %','Svar','Svakeste tema','Eksamen (snitt)','Sist aktiv',''].map(h => '<th ' + _insTh + '>' + h + '</th>').join('') +
+      '</tr></thead><tbody>' + d.items.map(i => '<tr>' +
+        '<td ' + _insTd + '>' + escapeHtml(i.name || i.email || i.user_id) + (i.name && i.email ? '<div style="color:var(--muted);font-size:11px">' + escapeHtml(i.email) + '</div>' : '') + '</td>' +
+        '<td ' + _insTd + '>' + (i.accuracy_pct == null ? '–' : i.accuracy_pct + '%') + '</td>' +
+        '<td ' + _insTd + '>' + i.answered + '</td>' +
+        '<td ' + _insTd + '>' + (i.weakest_category ? escapeHtml(i.weakest_category.category) + ' (' + i.weakest_category.pct + '%)' : '–') + '</td>' +
+        '<td ' + _insTd + '>' + (i.exam ? i.exam.average + '% (' + i.exam.count + ')' : '–') + '</td>' +
+        '<td ' + _insTd + '>' + (i.days_inactive == null ? '–' : (i.inactive ? '<span style="color:var(--warn)">' + i.days_inactive + ' d siden</span>' : i.days_inactive + ' d siden')) + '</td>' +
+        '<td ' + _insTd + '><button data-uid="' + escapeHtml(i.user_id) + '" onclick="loadInsMemory(this.dataset.uid)" style="background:var(--card);color:var(--text);border:1px solid #475569;padding:5px 10px;border-radius:6px;cursor:pointer">Michaels minne</button></td>' +
+      '</tr>').join('') + '</tbody></table>';
+  } catch (e) { box.innerHTML = '<p style="color:var(--bad)">' + escapeHtml(e.message) + '</p>'; }
+}
+
+async function loadInsMemory(userId) {
+  const box = document.getElementById('ins-memory');
+  box.innerHTML = '<p style="color:var(--muted)">Laster...</p>';
+  try {
+    const d = await api('/admin/insights/students/' + encodeURIComponent(userId) + '/memory');
+    const m = d.memory || {};
+    const rows = [
+      ['Svakeste tema', m.weak_topic || '–'],
+      ['Treffprosent', m.accuracy_pct == null ? '–' : m.accuracy_pct + '%'],
+      ['Svar totalt', m.total_attempts || 0],
+      ['Streak (nå / best)', (m.current_streak || 0) + ' / ' + (m.best_streak || 0)],
+      ['Sist økt', m.last_session_at || '–'],
+      ['Feil å øve på (aktive / mestret)', d.active_mistakes + ' / ' + d.mastered_mistakes],
+    ];
+    box.innerHTML = '<div style="background:var(--card);padding:14px;border-radius:10px"><h3 style="margin-bottom:8px">Michaels minne om ' + escapeHtml(d.user.name || d.user.email || d.user.id) + '</h3>' +
+      '<table style="border-collapse:collapse">' + rows.map(r => '<tr><td ' + _insTd + '><span style="color:var(--muted)">' + r[0] + '</span></td><td ' + _insTd + '>' + escapeHtml(String(r[1])) + '</td></tr>').join('') + '</table></div>';
+  } catch (e) { box.innerHTML = '<p style="color:var(--bad)">' + escapeHtml(e.message) + '</p>'; }
 }
 
 // ══════════════════════════════════════════════════════════
