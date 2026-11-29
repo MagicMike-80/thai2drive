@@ -2,6 +2,13 @@
 
 Her står det hva Michael har godkjent, når, og hvor det ligger. Nyeste øverst.
 
+## 2026-11-29 – Restfeil fra Michaels thai-samtale
+
+- **Godkjent av:** Michael skrev «GODKJENT, gå live» i chat 29.11.2026.
+- **Omfang:** Frustrasjonsbremsen fjerner thai-spørsmål uten «?» på slutten, kjenner igjen «สอนยาก» og svarer på lærerens eget forrige spørsmål. พี่-vakta følger elevens ønske (f.eks. น้อง). Faste thai-tekster bruker พี่ i stedet for คุณ. Skyld ved kollisjon sies aldri bastant (vegtrafikkloven § 3).
+- **Commit:** fbceb51 på main. **LIVE:** `/api/web/version` = 2026-11-29-fbceb51a, og `/api/teacher/chat` svarte med `build_commit` fbceb51: TH frustrert uten spørsmål på slutten, TH «kall meg น้อง» fulgt i to svar, NO skyld uten «hans feil».
+- **Angre:** `git revert fbceb51` og push til main.
+
 ## 2026-11-29 – Restfeil etter stemmebanken
 
 - **Godkjent av:** Michael skrev «GODKJENT, gå live» i chat 29.11.2026.
