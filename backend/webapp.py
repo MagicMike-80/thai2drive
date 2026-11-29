@@ -1477,13 +1477,14 @@ a { color:inherit; text-decoration:none; }
 
 /* NLOD credit under official sign images (Statens vegvesen) — small and calm */
 .sign-img-credit {
-  font-size:.68rem; line-height:1.3; color:var(--muted); opacity:.85;
-  text-align:right; margin-top:-4px;
+  font-size:.78rem; line-height:1.35; font-weight:600; color:var(--text); opacity:.82;
+  letter-spacing:.1px; text-align:right; margin-top:-4px;
 }
 .quiz-ai-img-credit { margin:0; padding:4px 12px 6px; }
 .bm-card-img-credit { margin:4px 0 0; }
 .signs-lib-credit { text-align:left; margin:0 0 12px; }
 .sp-img-credit { text-align:center; margin:-8px 0 10px; }
+.tm-sign-credit { text-align:left; margin:0; }
 
 /* Question text */
 .q-text {
@@ -13888,6 +13889,15 @@ function _teacherTextOnlyReply(text) {
   return String(text || '').replace(/\[image:[^\]]*\]/gi, '').replace(/\r\n{3,}/g, '\r\n\r\n').trim();
 }
 
+// NLOD credit for Statens vegvesen sign images shown in Michael chat cards
+function _teacherSignCreditEl(url) {
+  if (!isSignImageUrl(url || '')) return null;
+  var el = document.createElement('div');
+  el.className = 'sign-img-credit tm-sign-credit';
+  el.textContent = t('sign_image_credit');
+  return el;
+}
+
 function _teacherSignValue(sign, field) {
   return _getProp((sign && sign[field]) || {}, appLang) || '';
 }
@@ -14148,6 +14158,8 @@ function _buildTeacherMediaCard(media) {
   caption.textContent = media.caption;
   copy.appendChild(title);
   copy.appendChild(caption);
+  var mediaCredit = _teacherSignCreditEl(media.url);
+  if (mediaCredit) copy.appendChild(mediaCredit);
   card.appendChild(copy);
   return card;
 }
@@ -14260,6 +14272,8 @@ function _buildTeacherSignCard(sign) {
   explanation.className = 'tm-sign-text';
   explanation.textContent = _teacherSignValue(sign, 'driver_action') || _teacherSignValue(sign, 'explanation') || t('sign_fallback_meaning');
   copy.appendChild(explanation);
+  var signCredit = _teacherSignCreditEl(sign.image_url || sign.file || '');
+  if (signCredit) copy.appendChild(signCredit);
   card.appendChild(copy);
   return card;
 }
