@@ -40,7 +40,7 @@ Michaels siste konkrete bestilling bestemmer omfanget. Ingenting publiseres før
   - Kampanjekode **FREE30** gir 30 dager gratis Premium (1 klikk, ingen e-post nødvendig, ingen Stripe, stopper av seg selv uten trekk, begrenset til 50 plasser). Aldri bruk *GRATIS30*.
 - **Michaels historikk:**
   - Svein Svendsen (2010–2015, 5 år, fagbrev)
-  - Akillis (2016)
+  - Akilles Trafikkskole (2016, Michaels egen skole; de andre jobbet han for)
   - A-Team (2021)
   - Oslo Team (2022–2024)
   - Flyt (2024–2025)
