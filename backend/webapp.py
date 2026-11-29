@@ -1475,6 +1475,17 @@ a { color:inherit; text-decoration:none; }
 }
 .q-img { width:100%; height:100%; object-fit:cover; display:block; }
 
+/* NLOD credit under official sign images (Statens vegvesen) — small and calm */
+.sign-img-credit {
+  font-size:.78rem; line-height:1.35; font-weight:600; color:var(--text); opacity:.82;
+  letter-spacing:.1px; text-align:right; margin-top:-4px;
+}
+.quiz-ai-img-credit { margin:0; padding:4px 12px 6px; }
+.bm-card-img-credit { margin:4px 0 0; }
+.signs-lib-credit { text-align:left; margin:0 0 12px; }
+.sp-img-credit { text-align:center; margin:-8px 0 10px; }
+.tm-sign-credit { text-align:left; margin:0; }
+
 /* Question text */
 .q-text {
   font-size:.95rem; font-weight:700; line-height:1.68;
@@ -1802,7 +1813,8 @@ a { color:inherit; text-decoration:none; }
   }
 
   /* On desktop, image lives in the right panel — hide it in the left */
-  .quiz-left-col .q-img-wrap { display:none; }
+  .quiz-left-col .q-img-wrap,
+  .quiz-left-col .q-img-credit { display:none; }
 
   /* Right col: flex, takes remaining space */
   .quiz-right-col {
@@ -5207,6 +5219,7 @@ a { color:inherit; text-decoration:none; }
         <!-- Large traffic image -->
         <div class="quiz-ai-imgbox">
           <img id="quizAiImg" class="quiz-ai-img" src="" alt="">
+          <div class="sign-img-credit quiz-ai-img-credit" id="quizAiImgCredit" style="display:none;"></div>
           <div class="quiz-ai-img-overlay" id="quizAiOverlay"></div>
           <!-- Image label overlay -->
           <div class="quiz-ai-img-badge" id="quizAiImgBadge" data-key="traffic_situation_badge"></div>
@@ -5793,6 +5806,7 @@ a { color:inherit; text-decoration:none; }
     <div class="sp-img-wrap">
       <img class="sp-img" id="spImg" src="" alt="">
     </div>
+    <div class="sign-img-credit sp-img-credit" id="spImgCredit" style="display:none;"></div>
     <div class="sp-name" id="spName">–</div>
     <div class="sp-group-label" id="spGroupLabel"></div>
   </div>
@@ -6237,6 +6251,7 @@ var UI = {
   time_is_up:  {th:'หมดเวลาแล้ว! ⏰',      no:'Tid er ute! ⏰',    en:'Time is up! ⏰'},
   ai_waiting:  {th:'รอคำตอบ…',             no:'Venter på svar…',  en:'Waiting for answer…'},
   traffic_situation:{th:'📸 สถานการณ์จราจร', no:'📸 Trafikksituasjon', en:'📸 Traffic situation'},
+  sign_image_credit:{th:'ภาพป้ายจราจร: Statens vegvesen (NLOD)', no:'Skiltbilde: Statens vegvesen (NLOD)', en:'Sign image: Statens vegvesen (NLOD)'},
   ai_teacher:  {th:'ครูสอนขับรถ AI',        no:'AI Kjørelærer',    en:'AI Driving Teacher'},
   traffic_understanding:{th:'ความเข้าใจจราจร', no:'Trafikkforståelse', en:'Traffic understanding'},
   ai_idle:     {th:'ค่อย ๆ ดูสถานการณ์ คุณคิดว่าข้อไหนถูก? เลือกคำตอบ แล้วครูจะอธิบาย', no:'Ta deg tid — hva tror du er riktig? Velg et svar, så forklarer jeg.', en:'Take your time. What do you think is right? Choose an answer, and I will explain.'},
@@ -9430,6 +9445,16 @@ function playMichaelCorrectSound(q) {
   audio.play().catch(function() { playSound('correct'); });
 }
 
+// Official traffic-sign images (Statens vegvesen skiltarkiv) are used under NLOD,
+// which requires attribution. Only these URLs get the credit line.
+function isSignImageUrl(u) {
+  return typeof u === 'string' && /^(https?:\/\/[^\/]+)?\/api\/sign-images\//.test(u);
+}
+function signImageCreditHtml(u, extraClass) {
+  if (!isSignImageUrl(u)) return '';
+  return '<div class="sign-img-credit ' + (extraClass || '') + '">' + escH(t('sign_image_credit')) + '</div>';
+}
+
 function renderQuestion() {
   if (qIdx >= questions.length) { showEnd(); return; }
   if (_aiPanelTimer) { clearTimeout(_aiPanelTimer); _aiPanelTimer = null; } // cancel delayed panel from prev Q
@@ -9543,6 +9568,7 @@ function renderQuestion() {
       + '<div class="q-img-wrap" id="qImgWrap">'
         + '<img class="q-img" src="' + escH(imgUrl) + '" alt="' + escH(qText) + '" onerror="this.parentElement.style.display=\'none\'" loading="lazy">'
       + '</div>'
+      + signImageCreditHtml(imgUrl, 'q-img-credit')
       + '<div class="q-text" id="qTextEl">' + escH(qText) + '</div>'
       + '<div class="q-terms-wrap" id="qTermsWrap" style="display:none;"></div>'
       + '<div style="flex-shrink:0;"><button class="tts-play" id="qTtsBtn" title="' + escH(t('read_aloud')) + '" onclick="speakQ()">▶</button></div>'
@@ -9580,6 +9606,12 @@ function renderQuestion() {
   if (aiImgbox) aiImgbox.className = 'quiz-ai-imgbox'; // clear glow
   var aiImg = document.getElementById('quizAiImg');
   if (aiImg) { aiImg.src = imgUrl; aiImg.alt = qText; aiImg.className = 'quiz-ai-img'; } // clear flash
+  var aiImgCredit = document.getElementById('quizAiImgCredit');
+  if (aiImgCredit) {
+    var showCredit = isSignImageUrl(imgUrl);
+    aiImgCredit.textContent = showCredit ? t('sign_image_credit') : '';
+    aiImgCredit.style.display = showCredit ? '' : 'none';
+  }
   var aiOverlay = document.getElementById('quizAiOverlay');
   if (aiOverlay) aiOverlay.className = 'quiz-ai-img-overlay';
   var aiStatus = document.getElementById('quizAiStatus');
@@ -11268,7 +11300,7 @@ async function loadBookmarks() {
       if (!ansText) {
         ansText = pickField(q, 'answer_' + correct.toLowerCase()) || '';
       }
-      var imgHtml = imgUrl ? '<div class="bm-card-img-wrap"><img class="bm-card-img" src="' + escH(imgUrl) + '" alt="' + escH(qText) + '" onerror="this.parentElement.style.display=\'none\'"></div>' : '';
+      var imgHtml = imgUrl ? '<div class="bm-card-img-wrap"><img class="bm-card-img" src="' + escH(imgUrl) + '" alt="' + escH(qText) + '" onerror="this.parentElement.style.display=\'none\'"></div>' + signImageCreditHtml(imgUrl, 'bm-card-img-credit') : '';
       var ansHtml = ansText ? '<div class="bm-card-ans">✓ ' + escH(ansText) + '</div>' : '';
       return '<div class="bm-card">'
         + '<button class="bm-card-remove" onclick="removeBookmark(\'' + qId + '\',this.closest(\'.bm-card\'))" title="Fjern">✕</button>'
@@ -11354,6 +11386,11 @@ async function loadSigns() {
 
     // Calm intro line — tells the learner what the section is for
     scroll.innerHTML = '<div class="signs-intro">' + escH(t('signs_intro')) + '</div>';
+    // NLOD attribution for the Statens vegvesen sign images shown in the library
+    var hasOfficialSign = groups.some(function(g) {
+      return (g.signs || []).some(function(s) { return isSignImageUrl(s.image_url || ''); });
+    });
+    if (hasOfficialSign) scroll.innerHTML += signImageCreditHtml('/api/sign-images/', 'signs-lib-credit');
 
     groups.forEach(function(group) {
       if (!group.signs || !group.signs.length) return;
@@ -13851,6 +13888,15 @@ function _teacherTextOnlyReply(text) {
   return String(text || '').replace(/\[image:[^\]]*\]/gi, '').replace(/\r\n{3,}/g, '\r\n\r\n').trim();
 }
 
+// NLOD credit for Statens vegvesen sign images shown in Michael chat cards
+function _teacherSignCreditEl(url) {
+  if (!isSignImageUrl(url || '')) return null;
+  var el = document.createElement('div');
+  el.className = 'sign-img-credit tm-sign-credit';
+  el.textContent = t('sign_image_credit');
+  return el;
+}
+
 function _teacherSignValue(sign, field) {
   return _getProp((sign && sign[field]) || {}, appLang) || '';
 }
@@ -14111,6 +14157,8 @@ function _buildTeacherMediaCard(media) {
   caption.textContent = media.caption;
   copy.appendChild(title);
   copy.appendChild(caption);
+  var mediaCredit = _teacherSignCreditEl(media.url);
+  if (mediaCredit) copy.appendChild(mediaCredit);
   card.appendChild(copy);
   return card;
 }
@@ -14223,6 +14271,8 @@ function _buildTeacherSignCard(sign) {
   explanation.className = 'tm-sign-text';
   explanation.textContent = _teacherSignValue(sign, 'driver_action') || _teacherSignValue(sign, 'explanation') || t('sign_fallback_meaning');
   copy.appendChild(explanation);
+  var signCredit = _teacherSignCreditEl(sign.image_url || sign.file || '');
+  if (signCredit) copy.appendChild(signCredit);
   card.appendChild(copy);
   return card;
 }
@@ -14937,6 +14987,13 @@ function _renderSignPanel() {
   // Image
   var imgEl = document.getElementById('spImg');
   if (imgEl) { imgEl.src = sign.image_url || ''; imgEl.alt = _getProp(sign.name, lang) || ''; }
+  // NLOD credit follows the panel's own language tab (strict, no fallback)
+  var spCredit = document.getElementById('spImgCredit');
+  if (spCredit) {
+    var spShow = isSignImageUrl(sign.image_url || '');
+    spCredit.textContent = spShow ? _tIn('sign_image_credit', lang) : '';
+    spCredit.style.display = spShow ? '' : 'none';
+  }
 
   // Name
   var nameEl = document.getElementById('spName');

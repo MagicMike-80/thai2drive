@@ -4936,6 +4936,43 @@ async def admin_stats(_: dict = Depends(require_admin)):
     }
 
 
+@api_router.get("/admin/insights/hard-questions")
+async def admin_insights_hard_questions(
+    min_attempts: int = Query(default=5, ge=1, le=1000),
+    limit: int = Query(default=50, ge=1, le=200),
+    category: Optional[str] = None,
+    include_unknown: bool = False,
+    _: dict = Depends(require_admin),
+):
+    """Admin: questions students answer wrong most often (read-only)."""
+    import admin_insights
+    return await admin_insights.hard_questions(
+        db, min_attempts=min_attempts, limit=limit, category=category,
+        include_unknown=include_unknown,
+    )
+
+
+@api_router.get("/admin/insights/students")
+async def admin_insights_students(
+    limit: int = Query(default=100, ge=1, le=500),
+    inactive_days: int = Query(default=7, ge=1, le=365),
+    _: dict = Depends(require_admin),
+):
+    """Admin: per-student progress, weakest category and inactivity (read-only)."""
+    import admin_insights
+    return await admin_insights.students_overview(db, limit=limit, inactive_days=inactive_days)
+
+
+@api_router.get("/admin/insights/students/{user_id}/memory")
+async def admin_insights_student_memory(user_id: str, _: dict = Depends(require_admin)):
+    """Admin: what Michael AI remembers about one student (read-only)."""
+    import admin_insights
+    result = await admin_insights.student_memory(db, user_id)
+    if result is None:
+        raise HTTPException(status_code=404, detail="Student not found")
+    return result
+
+
 @api_router.delete("/admin/questions/{question_id}")
 async def admin_delete_question(question_id: str, _: dict = Depends(require_admin)):
     """Admin: soft-delete a question (set active=false)."""
