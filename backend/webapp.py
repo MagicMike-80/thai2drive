@@ -1482,6 +1482,8 @@ a { color:inherit; text-decoration:none; }
 }
 .quiz-ai-img-credit { margin:0; padding:4px 12px 6px; }
 .bm-card-img-credit { margin:4px 0 0; }
+.signs-lib-credit { text-align:left; margin:0 0 12px; }
+.sp-img-credit { text-align:center; margin:-8px 0 10px; }
 
 /* Question text */
 .q-text {
@@ -5803,6 +5805,7 @@ a { color:inherit; text-decoration:none; }
     <div class="sp-img-wrap">
       <img class="sp-img" id="spImg" src="" alt="">
     </div>
+    <div class="sign-img-credit sp-img-credit" id="spImgCredit" style="display:none;"></div>
     <div class="sp-name" id="spName">–</div>
     <div class="sp-group-label" id="spGroupLabel"></div>
   </div>
@@ -11383,6 +11386,11 @@ async function loadSigns() {
 
     // Calm intro line — tells the learner what the section is for
     scroll.innerHTML = '<div class="signs-intro">' + escH(t('signs_intro')) + '</div>';
+    // NLOD attribution for the Statens vegvesen sign images shown in the library
+    var hasOfficialSign = groups.some(function(g) {
+      return (g.signs || []).some(function(s) { return isSignImageUrl(s.image_url || ''); });
+    });
+    if (hasOfficialSign) scroll.innerHTML += signImageCreditHtml('/api/sign-images/', 'signs-lib-credit');
 
     groups.forEach(function(group) {
       if (!group.signs || !group.signs.length) return;
@@ -14966,6 +14974,13 @@ function _renderSignPanel() {
   // Image
   var imgEl = document.getElementById('spImg');
   if (imgEl) { imgEl.src = sign.image_url || ''; imgEl.alt = _getProp(sign.name, lang) || ''; }
+  // NLOD credit follows the panel's own language tab (strict, no fallback)
+  var spCredit = document.getElementById('spImgCredit');
+  if (spCredit) {
+    var spShow = isSignImageUrl(sign.image_url || '');
+    spCredit.textContent = spShow ? _tIn('sign_image_credit', lang) : '';
+    spCredit.style.display = spShow ? '' : 'none';
+  }
 
   // Name
   var nameEl = document.getElementById('spName');
