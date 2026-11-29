@@ -60,7 +60,7 @@ class HardQuestionsTest(unittest.TestCase):
         ])
         db.questions = _Coll(docs=[{"id": "q1", "category": "vikeplikt", "difficulty": "hard",
                                     "question": {"no": "Hvem har vikeplikt?"}}])
-        out = asyncio.run(admin_insights.hard_questions(db, min_attempts=5, limit=10))
+        out = asyncio.run(admin_insights.hard_questions(db, min_attempts=5, limit=10, include_unknown=True))
         self.assertEqual(out["count"], 2)
         first, second = out["items"]
         self.assertEqual(first["question_id"], "q1")
@@ -70,6 +70,20 @@ class HardQuestionsTest(unittest.TestCase):
         self.assertEqual(first["most_common_wrong_count"], 7)
         self.assertTrue(first["in_question_bank"])
         self.assertFalse(second["in_question_bank"])  # deleted/unknown question is flagged
+
+    def test_unknown_questions_hidden_by_default_and_counted(self):
+        db = _Db()
+        db.quiz_attempts = _Coll(canned=[
+            ("wrong_pct", [{"_id": "gone", "attempts": 9, "wrong": 9, "wrong_pct": 100.0},
+                           {"_id": "q1", "attempts": 10, "wrong": 5, "wrong_pct": 50.0}]),
+        ])
+        db.questions = _Coll(docs=[{"id": "q1", "category": "skilt", "question": {"no": "A"}}])
+        out = asyncio.run(admin_insights.hard_questions(db))
+        self.assertEqual([i["question_id"] for i in out["items"]], ["q1"])
+        self.assertEqual(out["hidden_unknown"], 1)
+        shown = asyncio.run(admin_insights.hard_questions(db, include_unknown=True))
+        self.assertEqual(shown["count"], 2)
+        self.assertEqual(shown["hidden_unknown"], 0)
 
     def test_category_filter(self):
         db = _Db()

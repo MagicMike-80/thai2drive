@@ -247,6 +247,7 @@
       <div style="display:flex;gap:10px;align-items:center;margin-bottom:10px;flex-wrap:wrap;font-size:13px;color:var(--muted)">
         Minst <input id="ins-min" type="number" min="1" value="5" style="width:70px;background:var(--card);color:var(--text);border:1px solid #475569;border-radius:6px;padding:6px"> svar per spørsmål
         <button onclick="loadInsHard()" style="background:var(--accent);color:#fff;border:0;padding:8px 14px;border-radius:6px;cursor:pointer">Oppdater</button>
+        <label style="display:flex;gap:6px;align-items:center;cursor:pointer"><input id="ins-unknown" type="checkbox" onchange="loadInsHard()"> Vis også spørsmål som er slettet fra banken</label>
         <span id="ins-hard-meta"></span>
       </div>
       <div id="ins-hard-list" style="overflow-x:auto"></div>
@@ -1429,8 +1430,9 @@ async function loadInsHard() {
   box.innerHTML = '<p style="color:var(--muted)">Laster...</p>';
   try {
     const min = Math.max(1, parseInt(document.getElementById('ins-min').value, 10) || 5);
-    const d = await api('/admin/insights/hard-questions?min_attempts=' + min + '&limit=50');
-    document.getElementById('ins-hard-meta').textContent = d.count + ' spørsmål vist';
+    const unk = document.getElementById('ins-unknown').checked;
+    const d = await api('/admin/insights/hard-questions?min_attempts=' + min + '&limit=50&include_unknown=' + unk);
+    document.getElementById('ins-hard-meta').textContent = d.count + ' spørsmål vist' + (d.hidden_unknown ? ' · ' + d.hidden_unknown + ' skjult (finnes ikke lenger i banken)' : '');
     if (!d.items.length) { box.innerHTML = '<p style="color:var(--muted)">Ingen spørsmål har nok svar ennå.</p>'; return; }
     box.innerHTML = '<table style="width:100%;border-collapse:collapse"><thead><tr>' +
       ['Spørsmål','Tema','Svar','Feil %','Vanligste feilsvar'].map(h => '<th ' + _insTh + '>' + h + '</th>').join('') +

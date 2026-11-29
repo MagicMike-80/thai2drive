@@ -4923,12 +4923,14 @@ async def admin_insights_hard_questions(
     min_attempts: int = Query(default=5, ge=1, le=1000),
     limit: int = Query(default=50, ge=1, le=200),
     category: Optional[str] = None,
+    include_unknown: bool = False,
     _: dict = Depends(require_admin),
 ):
     """Admin: questions students answer wrong most often (read-only)."""
     import admin_insights
     return await admin_insights.hard_questions(
-        db, min_attempts=min_attempts, limit=limit, category=category
+        db, min_attempts=min_attempts, limit=limit, category=category,
+        include_unknown=include_unknown,
     )
 
 

@@ -34,7 +34,8 @@ def _days_since(value: Any, now: Optional[datetime] = None) -> Optional[int]:
 
 
 async def hard_questions(db, *, min_attempts: int = 5, limit: int = 50,
-                         category: Optional[str] = None) -> dict:
+                         category: Optional[str] = None,
+                         include_unknown: bool = False) -> dict:
     """Questions with the highest share of wrong answers (min_attempts filters noise)."""
     min_attempts = max(1, int(min_attempts))
     limit = max(1, min(int(limit), 200))
@@ -52,9 +53,9 @@ async def hard_questions(db, *, min_attempts: int = 5, limit: int = 50,
         {"$match": {"attempts": {"$gte": min_attempts}}},
         {"$addFields": {"wrong_pct": {"$multiply": [{"$divide": ["$wrong", "$attempts"]}, 100]}}},
         {"$sort": {"wrong_pct": -1, "attempts": -1}},
-        {"$limit": limit * 4 if category else limit},
+        {"$limit": 500},
     ]
-    rows = await db.quiz_attempts.aggregate(pipeline).to_list(limit * 4 if category else limit)
+    rows = await db.quiz_attempts.aggregate(pipeline).to_list(500)
     ids = [r["_id"] for r in rows]
 
     qdocs = {}
@@ -82,10 +83,15 @@ async def hard_questions(db, *, min_attempts: int = 5, limit: int = 50,
             common_wrong.setdefault(w["_id"]["q"], (w["_id"]["a"], w["n"]))
 
     items = []
+    hidden_unknown = 0
     for r in rows:
         q = qdocs.get(r["_id"], {})
         if category and q.get("category") != category:
             continue
+        if r["_id"] not in qdocs:
+            hidden_unknown += 1
+            if not include_unknown:
+                continue
         text = (q.get("question") or {})
         text = text.get("no") if isinstance(text, dict) else str(text)
         top = common_wrong.get(r["_id"])
@@ -103,7 +109,8 @@ async def hard_questions(db, *, min_attempts: int = 5, limit: int = 50,
         })
         if len(items) >= limit:
             break
-    return {"min_attempts": min_attempts, "count": len(items), "items": items}
+    return {"min_attempts": min_attempts, "count": len(items), "items": items,
+            "include_unknown": include_unknown, "hidden_unknown": 0 if include_unknown else hidden_unknown}
 
 
 async def students_overview(db, *, limit: int = 100, inactive_days: int = 7) -> dict:
