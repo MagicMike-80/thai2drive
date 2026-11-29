@@ -71,6 +71,8 @@ async function run() {
   assert.ok(w.document.querySelectorAll('.carousel-3d-dot')[7].classList.contains('adjacent'));
   for (const language of ['no','th','en']) {
     w.appLang = language;
+    w.applyUILang();
+    assert.equal(w.document.querySelector('#screenCats [data-key="cats"]').textContent,w.UI.cats[language],'category heading follows language after server rendering');
     w.renderCarousel(originals);
     assert.equal(w._carouselCats.length,8);
     assert.equal(w.document.querySelectorAll('.category-image-card').length,8);

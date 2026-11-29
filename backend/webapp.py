@@ -6733,9 +6733,9 @@ function applyUILang() {
   // cats header — update title text without disturbing the count span
   var catsTitleEl = document.querySelector('#screenCats .screen-title');
   if (catsTitleEl) {
-    var catsCountEl = document.getElementById('catCount');
-    var catsCountText = catsCountEl ? catsCountEl.textContent : '';
-    catsTitleEl.innerHTML = '📚 <span data-key="cats">' + t('cats') + '</span> <span id="catCount">' + catsCountText + '</span>';
+    // Update the existing node: SSR must not freeze a JS HTML template in its initial language.
+    var catsLabelEl = catsTitleEl.querySelector('[data-key="cats"]');
+    if (catsLabelEl) catsLabelEl.textContent = t('cats');
   }
   // home buttons
   document.querySelectorAll('.home-cta:not(.home-cta-exam) [data-key="home_primary_action"]').forEach(function(label){ label.textContent = t('home_primary_action'); });
