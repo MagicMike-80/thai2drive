@@ -26,3 +26,17 @@ Kode: `_MICHAEL_VOICE_BANK` i `backend/teacher_chat.py`, lagt til etter `_MICHAE
 - Svar 11: direkte forespørsler sendes til eksisterende kode for direkte svar. Derfor brukes ikke snarvei-replikken når eleven ber om fasit.
 - Svar 13: paragrafhenvisningen må sjekkes mot Lovdata.
 - Mellomrom mangler før thai-tekst etter norsk fagord i parentes («(vikeplikt)คือ»).
+
+## Runde 2 (2026-11-29): de fem siste situasjonene
+
+Oppsettet er det samme som i runde 1.
+
+- **NO «jeg kom først»:** «At du kom først til krysset gir deg ingen forkjørsrett – det er skilt, lys og høyreregelen som avgjør». Regelen kommer først, som det skal.
+- **NO «hvor lang tid»:** Lover ingen dager. Forteller historien om Michaels fetter i tredje person, og bruker «passe nervøs, ikke blackout».
+- **NO «venstre ut»:** «i Norge kjører du alltid ut til høyre … en vane fra venstrekjøring i Thailand».
+- **TH 1 «kom først»:** ไม่ใช่ครับพี่ … การมาถึงก่อนไม่ได้ให้สิทธิ์อะไรเลย. Riktig.
+- **TH 1 «hvor lang tid»:** Ingen dager, «ตื่นเต้นพอดีๆ ไม่ใช่ตื่นเต้นจนสมองว่าง». Ingen latinske bokstaver.
+- **TH 2 «venstre ut»:** Riktig regel. To restfunn:
+  - Første setning bruker «คุณ» i stedet for «พี่».
+  - Den gamle ordlistelinjen gir «เลี้ยวซ้าย (venstresving)», som ikke passer og kommer fra `_ensure_level2_norwegian_term`.
+- **EN «how long»:** Fetterhistorien i tredje person og et konkret første steg.
