@@ -1530,6 +1530,7 @@ def _master_output_contract(lang: str, *, guided: bool = True) -> str:
     language = {"no": "Norwegian", "th": "Thai", "en": "English"}[lang]
     thai_terms = (
         " Use Thai script and Thai traffic terms only, including units. "
+        "Address the learner as พี่ with ครับ; never คุณ, never the learner's name, never หนู. "
         "Never insert a Norwegian technical term in parentheses. No English glosses or Latin acronyms."
         if lang == "th" else " Do not use Thai in learner-facing text."
     )
@@ -2474,6 +2475,10 @@ _FRUSTRATION_TERMS = (
     "lyden virker ikke", "du forstår ikke", "not answering", "you don't answer",
     "sound does not work", "audio doesn't work", "ไม่ตอบคำถาม", "เสียงไม่ทำงาน",
     "ไม่เข้าใจคำถาม",
+    # Complaints about the explanation itself (Michael's stemmebank #7).
+    "forklarer dårlig", "forklarer så dårlig", "forklarer så vanskelig", "forklarer vanskelig",
+    "you explain badly", "you explain so badly", "your explanation is bad", "you explain it so hard",
+    "อธิบายยาก", "อธิบายไม่รู้เรื่อง", "อธิบายไม่เข้าใจ",
 )
 _SIGN_REFERENCE = re.compile(
     r"\b(?:dette|det|this|that)\s+(?:skiltet|skilt|sign)\b|(?:ป้ายนี้|ป้ายนั้น)", re.I,
@@ -6167,6 +6172,11 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
         reply_text = await _guard_selected_language(
             reply_text, messages, reply_lang, allow_parenthetical_latin=(explain_level == 2)
         )
+    reply_text = _strip_emoji(reply_text)
+    if is_frustrated and not is_quiz_help and not is_vision:
+        reply_text = _drop_trailing_question(reply_text)
+    if lang == "th":
+        reply_text = _thai_address_as_phi(reply_text)
     if explain_level == 2:
         reply_text = _ensure_level2_norwegian_term(
             reply_text, user_msg, allow_glossary_line=not exam_diagnosis_step,
@@ -6248,6 +6258,43 @@ def _sanitize_gender_particles(text: str) -> str:
     return text
 
 
+_EMOJI = re.compile(
+    "[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D\u20E3]+"
+)
+
+
+def _strip_emoji(text: str) -> str:
+    """The output contract forbids emoji; remove any the model still adds."""
+    if not text or not _EMOJI.search(text):
+        return text
+    text = _EMOJI.sub("", text)
+    text = re.sub(r"[ \t]+([.!?,])", r"\1", text)
+    text = re.sub(r"[ \t]{2,}", " ", text)
+    return "\n".join(line.rstrip() for line in text.split("\n")).strip()
+
+
+# Michael's rule: address a Thai learner as พี่ (with ครับ), never คุณ. Only the
+# pronoun is replaced: คุณ directly followed by a verb/particle or a space, and
+# never inside ขอบคุณ, คุณภาพ, คุณสมบัติ, คุณค่า, คุณแม่ etc.
+_THAI_YOU_PRONOUN = re.compile(
+    r"(?<!ขอบ)คุณ(?=\s|ต้อง|ไม่|จะ|ควร|ก็|สามารถ|อยาก|อยู่|ขับ|กำลัง|เป็น|มี|ได้|ลอง|คิด|เห็น|รู้|ทำ|"
+    r"เลี้ยว|ออก|ชะลอ|หยุด|เข้า|ช่วย|หมายถึง|ยัง|เคย|ชอบ|ตอบ|เลือก|มา|ไป|ถาม|บอก|ใช้|อ่าน|ฝึก|สอบ|"
+    r"เอง|นะ|ครับ|[?!.,])"
+)
+
+
+def _thai_address_as_phi(text: str) -> str:
+    return _THAI_YOU_PRONOUN.sub("พี่", text or "")
+
+
+def _drop_trailing_question(text: str) -> str:
+    """Frustration brake: deliver the answer, do not end with a quiz question."""
+    paragraphs = [part for part in re.split(r"\n\s*\n", (text or "").strip()) if part.strip()]
+    if len(paragraphs) > 1 and re.search(r"[?？]\s*$", paragraphs[-1]):
+        paragraphs = paragraphs[:-1]
+    return "\n\n".join(paragraphs)
+
+
 def _fallback_reply(lang: str) -> str:
     if lang == "th":
         return "ขออภัยครับ ขณะนี้ครูไมเคิลไม่สามารถให้บริการได้ชั่วคราว กรุณาลองใหม่อีกครั้งในภายหลังครับผม"
@@ -6279,11 +6326,16 @@ def _ensure_level2_norwegian_term(reply: str, user_msg: str, *, allow_glossary_l
         return reply
     for thai, norwegian in terms:
         if thai in reply:
-            return reply.replace(thai, f"{thai} ({norwegian})", 1)
+            index = reply.index(thai) + len(thai)
+            after = reply[index:index + 1]
+            gap = " " if after and _contains_thai_script(after) else ""
+            return f"{reply[:index]} ({norwegian}){gap}{reply[index:]}"
     if not allow_glossary_line:
         return reply
     for thai, norwegian in terms:
-        if thai in user_msg:
+        # A learner writing เลี้ยวซ้าย is often the roundabout misconception
+        # (exit left); a "venstresving" glossary line would then mislead.
+        if thai in user_msg and thai != "เลี้ยวซ้าย":
             return f"{reply.rstrip()}\n\nคำศัพท์นอร์เวย์: {thai} ({norwegian})"
     return reply
 

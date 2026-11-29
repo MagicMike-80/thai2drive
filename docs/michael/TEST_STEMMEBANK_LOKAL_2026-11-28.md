@@ -40,3 +40,19 @@ Oppsettet er det samme som i runde 1.
   - Første setning bruker «คุณ» i stedet for «พี่».
   - Den gamle ordlistelinjen gir «เลี้ยวซ้าย (venstresving)», som ikke passer og kommer fra `_ensure_level2_norwegian_term`.
 - **EN «how long»:** Fetterhistorien i tredje person og et konkret første steg.
+
+## Runde 3 (2026-11-29): restfeilene rettet
+
+Kode i `backend/teacher_chat.py`:
+- `_FRUSTRATION_TERMS` kjenner nå igjen klager på forklaringen, som «forklarer dårlig», «you explain badly» og «อธิบายยาก».
+- `_drop_trailing_question` fjerner et avsluttende spørsmål når eleven er frustrert.
+- `_strip_emoji` fjerner emoji fra alle svar.
+- `_thai_address_as_phi` bytter pronomenet «คุณ» til «พี่». Ord som ขอบคุณ, คุณภาพ og คุณแม่ blir ikke rørt.
+- `_ensure_level2_norwegian_term` setter mellomrom etter et innsatt fagord, og legger ikke til ordlistelinjen «venstresving».
+
+Lokal test med ekte modell og falsk database:
+- **NO, frustrert:** «Det er min feil, vi tar det igjen!», så en enkel forklaring. Svaret avslutter uten spørsmål.
+- **TH 2, frustrert:** sier unnskyld og bruker พี่ hele veien. Fagordet kommer med mellomrom: «การให้ทาง (vikeplikt) แปลง่ายๆ». Svaret avslutter uten spørsmål.
+- **TH 2, «venstre ut»:** «ในนอร์เวย์เราออกจากวงเวียนไปทางขวาเสมอ», uten คุณ og uten ordlistelinje.
+- **TH 1, bestått:** ingen emoji.
+- **EN, frustrert:** «that's on me», så en enkel forklaring. Svaret avslutter uten spørsmål.
