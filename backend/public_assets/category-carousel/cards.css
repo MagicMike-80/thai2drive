@@ -37,6 +37,19 @@
   animation:categoryNeonFlow 5s linear infinite;
 }
 #topBar .top-logo > img { box-shadow:0 0 8px #00f5ff77,0 0 15px #914dff55; }
+/* Hover changes light only, preserving button colours, labels and dimensions. */
+@media (hover:hover) and (pointer:fine) {
+  #app button:not(:disabled):not([aria-disabled="true"]):hover,
+  #app [role="button"]:not([aria-disabled="true"]):hover,
+  .category-topic-panel button:not(:disabled):hover {
+    box-shadow:0 0 9px #00f5ffbb,0 0 20px #914dff88,0 0 30px #ff00e555 !important;
+  }
+}
+#app button:not(:disabled):focus-visible,
+#app [role="button"]:focus-visible {
+  outline:2px solid #00f5ff; outline-offset:3px;
+  box-shadow:0 0 9px #00f5ffbb,0 0 20px #914dff88 !important;
+}
 #screenCats .category-image-card,
 .category-topic-panel,
 .category-topic-panel button {
