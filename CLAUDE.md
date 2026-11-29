@@ -93,6 +93,7 @@ Michael AI skal snakke som en ekte, erfaren trafikklærer fra passasjersetet –
 
 - **Aldri commit hemmeligheter:** `.env`, `.claude/settings.local.json` og `context/FEATURES.md` skal aldri committes eller overskrives.
 - **Stripe, auth, premium, kvote, produksjons-DB og mobil/Android:** Rør ikke uten Michaels GODKJENT for det konkrete omfanget. **Når Michael ber om en konkret endring i chat, er det GODKJENT for akkurat det omfanget.**
+- **Utseende og farger er låst (fast regel fra Michael, 26.11.2026):** Appens nåværende utseende og neonfarger skal ikke endres. Det gjelder hele webappen og Trafikklab-panelene. Bare selve trafikktavla har ekte trafikkfarger (skilt, lys, oppmerking). **Enhver endring av utseende eller farger krever Michaels godkjenning først.** Det omfatter farger, skrifter, avstander, layout, knapper og ikoner. Spør før du endrer, også når endringen virker liten.
 
 ### Michael ber om en endring: Claude gjør den selv
 
