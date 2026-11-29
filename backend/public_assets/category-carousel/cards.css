@@ -1,4 +1,5 @@
 /* Green is approved for Categories only. Existing carousel geometry is retained. */
+#screenCats .carousel-3d-scroll { overflow:hidden; overflow:clip; } /* Focus must not scroll the 3D stage sideways. */
 #screenCats .category-image-card { padding:9px 9px 13px; gap:10px; justify-content:flex-start; }
 #screenCats .category-card-image { display:block; width:100%; height:120px; flex-shrink:0; object-fit:cover; border-radius:12px; background:#0b1226; }
 #screenCats .category-image-card .carousel-3d-label { width:100%; font-size:1rem; line-height:1.25; overflow-wrap:anywhere; }
