@@ -80,3 +80,21 @@ def test_student_key_prefers_user_over_device():
     assert sj.student_key("u1", "d1") == "user:u1"
     assert sj.student_key(None, "d1") == "device:d1"
     assert sj.student_key(None, None) is None
+
+
+def test_current_giving_up_message_triggers_return_agreement_even_for_new_student():
+    block = sj.render_journey_block(None, NOW, "no", user_msg="Jeg skjønner ikke vikeplikt, og jeg orker ikke mer")
+    assert "NÅ" in block
+    assert "avtal" in block.lower()
+
+
+def test_current_failed_exam_message_triggers_failed_rule_for_new_student():
+    block = sj.render_journey_block(None, NOW, "no", user_msg="Jeg strøk i dag")
+    assert "NÅ" in block
+    th = sj.render_journey_block(None, NOW, "th", user_msg="สอบตก")
+    assert "ตอนนี้" in th
+
+
+def test_neutral_message_adds_no_current_alert():
+    block = sj.render_journey_block(None, NOW, "no", user_msg="Hva er vikeplikt?")
+    assert "NÅ" not in block

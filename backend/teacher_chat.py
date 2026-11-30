@@ -5989,7 +5989,7 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
             )
         if not guided_chat:
             system_prompt += _complete_request_contract(study_plan, student_memory, user_msg)
-            system_prompt += _sj.render_journey_block(student_journey_doc, datetime.now(timezone.utc), lang)
+            system_prompt += _sj.render_journey_block(student_journey_doc, datetime.now(timezone.utc), lang, user_msg)
             system_prompt += _approved_rule_context(user_msg, lang)
             system_prompt += _recent_sign_recall_context(user_msg, recall_sign_ids)
             system_prompt += (

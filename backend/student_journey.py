@@ -118,7 +118,33 @@ _LABELS = {
 }
 
 
-def render_journey_block(journey: Optional[dict], now: datetime, lang: str) -> str:
+_NOW_ALERT = {
+    "no": {
+        "fail": "NÅ: Eleven sier i denne meldingen at de strøk. Ikke gå rett på teori. Vær rolig, spør hva de husker, og avtal konkret hva dere gjør neste gang.",
+        "give_up": "NÅ: Eleven sier i denne meldingen at de vil gi opp. Svar kort (maks tre setninger), gi én liten oppgave under to minutter eller la dem stoppe, og avtal når dere tar det neste. Ikke forklar regler først.",
+    },
+    "th": {
+        "fail": "ตอนนี้: ผู้เรียนบอกในข้อความนี้ว่าสอบตก อย่าเริ่มสอนทฤษฎีทันที ใจเย็น ถามว่าจำอะไรได้ แล้วนัดชัดเจนว่าครั้งหน้าทำอะไร",
+        "give_up": "ตอนนี้: ผู้เรียนบอกในข้อความนี้ว่าอยากเลิก ตอบสั้นๆ ไม่เกินสามประโยค ให้แบบฝึกเล็กๆ ไม่เกินสองนาทีหรือให้พักได้ และนัดว่าจะคุยกันอีกเมื่อไร อย่าอธิบายกฎก่อน",
+    },
+    "en": {
+        "fail": "NOW: In this message the student says they failed. Do not jump into theory. Stay calm, ask what they remember, and agree on a concrete next step.",
+        "give_up": "NOW: In this message the student wants to give up. Answer in at most three sentences, offer one task under two minutes or let them stop, and agree when you talk next. Do not explain rules first.",
+    },
+}
+
+
+def _current_alert(user_msg: str, lang: str) -> str:
+    low = (user_msg or "").lower()
+    texts = _NOW_ALERT.get(lang, _NOW_ALERT["no"])
+    if any(re.search(p, low) for p in _GIVE_UP_PATTERNS):
+        return texts["give_up"]
+    if any(re.search(p, low) for p in _FAIL_PATTERNS):
+        return texts["fail"]
+    return ""
+
+
+def render_journey_block(journey: Optional[dict], now: datetime, lang: str, user_msg: str = "") -> str:
     l = lang if lang in _RULES else "no"
     lines = [_HEAD[l]]
     if journey and journey.get("last_seen"):
@@ -133,6 +159,9 @@ def render_journey_block(journey: Optional[dict], now: datetime, lang: str) -> s
         if journey.get("gave_up"):
             lines.append(f"- {gave_up}")
     lines.append(_RULES[l])
+    alert = _current_alert(user_msg, l)
+    if alert:
+        lines.append(alert)
     lines.append("━" * 40)
     return "\n" + "\n".join(lines)
 
