@@ -30,6 +30,10 @@ def _load_teacher_chat():
     fastapi = types.ModuleType("fastapi")
     fastapi.APIRouter = lambda *args, **kwargs: _Router()
     fastapi.Query = lambda default=None, **kwargs: default
+    fastapi.Request = object
+    fastapi_responses = types.ModuleType("fastapi.responses")
+    fastapi_responses.JSONResponse = object
+    fastapi.responses = fastapi_responses
 
     class _HTTPException(Exception):
         def __init__(self, status_code=None, detail=None):
@@ -56,6 +60,7 @@ def _load_teacher_chat():
 
     stubs = {
         "fastapi": fastapi,
+        "fastapi.responses": fastapi_responses,
         "pydantic": pydantic,
         "motor": motor,
         "motor.motor_asyncio": motor_asyncio,

@@ -65,6 +65,8 @@ if not _mongo_url:
 _mongo = AsyncIOMotorClient(_mongo_url)
 _db = _mongo[os.environ.get("DB_NAME") or "thai2drive"]
 _chat_col = _db["teacher_chats"]
+_journey_col = _db["student_journeys"]
+import student_journey as _sj
 
 def send_admin_alert_email(subject: str, body: str) -> tuple[bool, str]:
     import smtplib
@@ -5620,6 +5622,8 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
             mode=req.mode, reply=reply_text, suggestions=[], sign_ids=[], media=[],
         )
     student_memory = await fetch_student_learning_memory(req.device_id, req.user_id, lang)
+    journey_key = _sj.student_key(req.user_id, req.device_id)
+    student_journey_doc = await _sj.load_journey(_journey_col, journey_key)
     weak_topic = student_memory.get("weak_topic") if student_memory else None
     weak_result = _needs_topic_focus(weak_topic)
     # A plain greeting after a failed exam can start on the verified weak topic.
@@ -5985,6 +5989,7 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
             )
         if not guided_chat:
             system_prompt += _complete_request_contract(study_plan, student_memory, user_msg)
+            system_prompt += _sj.render_journey_block(student_journey_doc, datetime.now(timezone.utc), lang)
             system_prompt += _approved_rule_context(user_msg, lang)
             system_prompt += _recent_sign_recall_context(user_msg, recall_sign_ids)
             system_prompt += (
@@ -6228,6 +6233,11 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
             ])
     except Exception as history_ex:
         logger.error("Failed to persist teacher chat history: %s", history_ex)
+    if not error_str:
+        await _sj.save_journey(
+            _journey_col, journey_key,
+            _sj.update_journey(student_journey_doc, user_msg, reply_text, lang, now),
+        )
 
     duration = time.time() - start_time
     try:
