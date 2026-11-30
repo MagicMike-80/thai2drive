@@ -98,3 +98,9 @@ def test_current_failed_exam_message_triggers_failed_rule_for_new_student():
 def test_neutral_message_adds_no_current_alert():
     block = sj.render_journey_block(None, NOW, "no", user_msg="Hva er vikeplikt?")
     assert "NÅ" not in block
+
+
+def test_failed_alert_forbids_result_sheet_and_gives_exact_question():
+    block = sj.render_journey_block(None, NOW, "no", user_msg="Jeg strøk på teoriprøven i dag")
+    assert "Hva husker du at du bommet på?" in block
+    assert "Aldri nevn resultatark" in block

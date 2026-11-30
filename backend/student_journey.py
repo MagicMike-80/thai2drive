@@ -120,7 +120,7 @@ _LABELS = {
 
 _NOW_ALERT = {
     "no": {
-        "fail": "NÅ: Eleven sier i denne meldingen at de strøk. Ikke gå rett på teori. Vær rolig, spør hva de husker, og avtal konkret hva dere gjør neste gang.",
+        "fail": "NÅ: Eleven sier i denne meldingen at de strøk. Aldri nevn resultatark. Svar kort: vær rolig, still nøyaktig dette ene spørsmålet: «Hva husker du at du bommet på?», og foreslå at dere tar det temaet først i morgen. Ikke forklar regler ennå.",
         "give_up": "NÅ: Eleven sier i denne meldingen at de vil gi opp. Svar kort (maks tre setninger), gi én liten oppgave under to minutter eller la dem stoppe, og avtal når dere tar det neste. Ikke forklar regler først.",
     },
     "th": {
