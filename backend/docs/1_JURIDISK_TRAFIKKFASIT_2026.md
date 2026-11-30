@@ -41,14 +41,14 @@ Norsk fagord i parentes: ต้องหยุดให้ทาง (vikeplikt)
 
 ---
 
-## §7 nr. 4 Trafikkreglene — Bussregelen
+## §7 nr. 5 Trafikkreglene — Bussregelen
 
 Ved fartsgrense 60 km/t eller lavere: kjørende skal gi buss som forlater holdeplass mulighet til å kjøre ut.
 
 Formål: Ikke skape fare for bussen. Ikke hindre passasjertransport.
 
 Thai: ที่ป้ายรถเมล์ ถ้าความเร็วไม่เกิน 60 กม./ชม. ต้องให้รถเมล์ออกก่อน (bussregelen)
-Norsk fagord: bussregel (§7 nr. 4), holdeplass (ป้ายรถประจำทาง)
+Norsk fagord: bussregel (§7 nr. 5), holdeplass (ป้ายรถประจำทาง)
 
 ---
 
@@ -70,8 +70,8 @@ Michael-huskeregel: "Vikepliktskilt = du bestemmer. Stoppskilt = loven bestemmer
 ## Forkjørsvei vs Forkjørsrett
 
 - **Forkjørsrett** (สิทธิ์ผ่านก่อน): Du har prioritet i ett bestemt kryss.
-- **Forkjørsvei** (ถนนหลัก): Du har prioritet i ALLE kryss langs hele denne veien (skilt 208).
-- **Slutt på forkjørsvei** (skilt 210): Prioriteten opphører — vær forberedt på vikeplikt i neste kryss.
+- **Forkjørsvei** (ถนนหลัก): Du har prioritet i ALLE kryss langs hele denne veien (skilt 206).
+- **Slutt på forkjørsvei** (skilt 208): Prioriteten opphører — vær forberedt på vikeplikt i neste kryss.
 
 ---
 
