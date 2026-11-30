@@ -7871,6 +7871,14 @@ async def text_to_speech(request: Request, text: Optional[str] = None, lang: Opt
     voice_id = _elevenlabs_voice_id(lang)
     model_id = _elevenlabs_model_id()
     voice_settings = _ELEVENLABS_VOICE_SETTINGS[lang]
+    if lang == "nb-NO":
+        # Jevnere norsk stemme: stabilitet kan justeres fra Railway uten kodeendring.
+        _no_stab = (os.environ.get("ELEVENLABS_NO_STABILITY") or "").strip()
+        if _no_stab:
+            try:
+                voice_settings = {**voice_settings, "stability": min(1.0, max(0.0, float(_no_stab)))}
+            except ValueError:
+                logger.error("Ugyldig ELEVENLABS_NO_STABILITY ignorert")
     # Modellen er en del av leverandør-nøkkelen: bytter vi modell for å fikse
     # thai-uttale, får vi nye filer i stedet for gammel, feiluttalt cache.
     # Bare thai får endret stil. Skill den cachen fra eldre thai-opptak,
@@ -7992,6 +8000,13 @@ async def text_to_speech(request: Request, text: Optional[str] = None, lang: Opt
                 "KLONET STEMME FEILET: ElevenLabs-kall kastet %s for voice_id=%s (%s)",
                 e, voice_id, lang,
             )
+
+    # Norsk skal aldri leses av en fremmed stemme (Michael vil heller ha stillhet enn Google-stemmen).
+    if lang == "nb-NO":
+        raise HTTPException(
+            status_code=503,
+            detail="Michaels norske stemme er midlertidig utilgjengelig; prøv igjen om litt.",
+        )
 
     # ── Nødfallback: Google Cloud TTS, i egen cache-nøkkel ────────────────
     # Ferdige MP3-filer kan fortsatt serveres selv om provider eller nøkkel er nede.

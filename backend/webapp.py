@@ -8134,6 +8134,10 @@ function _consumeTtsFallback() {
   if (!pending || !pending.text || !('speechSynthesis' in window) || !window.SpeechSynthesisUtterance) {
     return false;
   }
+  // Norsk skal aldri leses av enhetens egen stemme; Michaels stemme eller stillhet.
+  if (pending.lang === 'no' || pending.lang === 'nb-NO' || pending.lang === 'nb') {
+    return false;
+  }
   try {
     window.speechSynthesis.cancel();
     var utterance = new SpeechSynthesisUtterance(pending.text);
