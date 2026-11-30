@@ -104,3 +104,27 @@ def test_failed_alert_forbids_result_sheet_and_gives_exact_question():
     block = sj.render_journey_block(None, NOW, "no", user_msg="Jeg strøk på teoriprøven i dag")
     assert "Hva husker du at du bommet på?" in block
     assert "Aldri nevn resultatark" in block
+
+
+def test_phase_and_exam_date_are_remembered_and_rendered():
+    j = sj.update_journey(None, "Jeg har oppkjøring 12. desember", "ok", "no", NOW)
+    assert j["phase"] == "oppkjøring"
+    assert "12. desember" in j["exam_hint"]
+    block = sj.render_journey_block(j, NOW + timedelta(hours=2), "no")
+    assert "oppkjøring" in block and "12. desember" in block
+
+
+def test_phase_is_kept_when_later_message_has_none():
+    j = sj.update_journey(None, "Jeg øver på øvelseskjøring", "ok", "no", NOW)
+    j = sj.update_journey(j, "Hva er vikeplikt?", "ok", "no", NOW)
+    assert j["phase"] == "øvelseskjøring"
+
+
+def test_no_exam_hint_without_date():
+    j = sj.update_journey(None, "Jeg har oppkjøring snart", "ok", "no", NOW)
+    assert "exam_hint" not in j
+
+
+def test_failed_alert_proposes_return_time():
+    block = sj.render_journey_block(None, NOW, "no", user_msg="Jeg strøk")
+    assert "Vi tar det først i morgen" in block

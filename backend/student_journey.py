@@ -18,6 +18,10 @@ _TOPIC_WORDS = (
 _FAIL_PATTERNS = (r"\bstrøk\b", r"\bstryk\b", r"\bfailed\b", r"\bfailed my\b", r"สอบตก", r"สอบไม่ผ่าน")
 _GIVE_UP_PATTERNS = (r"orker ikke", r"gi opp", r"giver opp", r"i give up", r"can't be bothered",
                      r"อยากเลิก", r"ไม่ไหว", r"เลิกเรียน")
+_PHASES = ("teoriprøve", "grunnkurs", "øvelseskjøring", "sikkerhetskurs", "oppkjøring", "førerprøve")
+_PHASE_LABEL = {"førerprøve": "oppkjøring", "teoriprøve": "teoriprøve"}
+_MONTHS = "januar|februar|mars|april|mai|juni|juli|august|september|oktober|november|desember"
+_DATE_RE = re.compile(rf"(?<!\d)(\d{{1,2}}\.?\s?(?:{_MONTHS})|\d{{1,2}}\.\d{{1,2}}(?:\.\d{{2,4}})?)", re.I)
 _MAX_TOPICS = 5
 _MAX_FIELD = 160
 
@@ -68,6 +72,12 @@ def update_journey(journey: Optional[dict], user_msg: str, reply: str, lang: str
         j["failed_exam"] = True
     if any(re.search(p, low) for p in _GIVE_UP_PATTERNS):
         j["gave_up"] = True
+    for ph in _PHASES:
+        if ph in low:
+            j["phase"] = _PHASE_LABEL.get(ph, ph)
+    m = _DATE_RE.search(user_msg or "")
+    if m and any(w in low for w in ("prøve", "oppkjøring", "eksamen", "førerprøve")):
+        j["exam_hint"] = m.group(1)[:40]
     question = _last_question(reply)
     if question:
         j["open_question"] = question
@@ -120,7 +130,7 @@ _LABELS = {
 
 _NOW_ALERT = {
     "no": {
-        "fail": "NÅ: Eleven sier i denne meldingen at de strøk. Aldri nevn resultatark. Svar kort: vær rolig, still nøyaktig dette ene spørsmålet: «Hva husker du at du bommet på?», og foreslå at dere tar det temaet først i morgen. Ikke forklar regler ennå.",
+        "fail": "NÅ: Eleven sier i denne meldingen at de strøk. Aldri nevn resultatark. Svar kort: vær rolig, still nøyaktig dette ene spørsmålet: «Hva husker du at du bommet på?», og avslutt med: «Vi tar det først i morgen.» Ikke forklar regler ennå.",
         "give_up": "NÅ: Eleven sier i denne meldingen at de vil gi opp. Svar kort (maks tre setninger), gi én liten oppgave under to minutter eller la dem stoppe, og avtal når dere tar det neste. Ikke forklar regler først.",
     },
     "th": {
@@ -144,6 +154,13 @@ def _current_alert(user_msg: str, lang: str) -> str:
     return ""
 
 
+_PH_LABELS = {
+    "no": ("Fase (sagt av eleven)", "Prøvedato (sagt av eleven)"),
+    "th": ("ขั้นตอน (ผู้เรียนบอก)", "วันสอบ (ผู้เรียนบอก)"),
+    "en": ("Phase (said by the student)", "Exam date (said by the student)"),
+}
+
+
 def render_journey_block(journey: Optional[dict], now: datetime, lang: str, user_msg: str = "") -> str:
     l = lang if lang in _RULES else "no"
     lines = [_HEAD[l]]
@@ -152,6 +169,10 @@ def render_journey_block(journey: Optional[dict], now: datetime, lang: str, user
         lines.append(f"- {last}: {time_since_phrase(journey['last_seen'], now, l)}")
         if journey.get("topics"):
             lines.append(f"- {topics_l}: {', '.join(journey['topics'])}")
+        if journey.get("phase"):
+            lines.append(f"- {_PH_LABELS[l][0]}: {journey['phase']}")
+        if journey.get("exam_hint"):
+            lines.append(f"- {_PH_LABELS[l][1]}: {journey['exam_hint']}")
         if journey.get("open_question"):
             lines.append(f"- {open_l}: {journey['open_question']}")
         if journey.get("failed_exam"):
