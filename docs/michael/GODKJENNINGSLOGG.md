@@ -2,6 +2,86 @@
 
 Her står det hva Michael har godkjent, når, og hvor det ligger. Nyeste øverst.
 
+## 2026-11-30 – NLOD-kreditlinjen er live også i Michael-chatten
+
+- **Godkjent av:** Michael skrev «Ja, deploy NLOD» og «få det live da» i chat.
+- **Omfang:** PR #62 (kreditering under skiltbilder) og PR #63 (kreditlinje i Michael-chatten, tydeligere linje).
+- **LIVE:** `/api/web/version` = 2026-11-29-45a85cdf, som inneholder b80c161 (PR #63). «Skiltbilde: Statens vegvesen (NLOD)» står i live HTML på /app.
+
+## 29.11.2026 kveld: Ny tekst til røde spørsmål der teksten ikke passet til bildet
+- **Oppdrag fra Michael:** «av de røde som var feil med tekst til bilde, lager du tekst til dem, så tar du med dem til kontrollør Gemini … så tar jeg stikkprøver»
+- **Skrevet:** 8 nye spørsmål (NO/TH/EN) som passer til bildet. 3 hoppet over fordi bildet var for uklart (#15, #50, #152); 5 «bilder» var bare tekstkort.
+- **Kontroll:** begge Gemini-kontrollørene (NotebookLM «Prøvespørsmål» og «SSOT»). 7 OK i begge. Q196 MÅ RETTES i begge: skiltet med rød pil for feltet som slutter er ikke norsk standard (trolig svensk).
+- **Rettet etter kontroll:** «Du kjører bil» og bedre feilalternativer (Q23), jeg-form på alternativ D (Q13), utvidet forklaring (Q160). Skiltnummer fjernet der kontrollørene var uenige.
+- **Følge:** #273/#274 (samme type skilt med rød pil) flyttet ut av den grønne listen.
+- **Lagt inn:** 7 i `godkjent-michael-16/` som egen oransje gruppe «Ny tekst – kontrollert av Gemini», klar for Michaels stikkprøver. Listen har nå 120 (17 + 96 + 7).
+- **Ikke gjort:** ingenting endret i databasen.
+- **Rettet samme kveld:** Michael viste et Street View-bilde fra Norge med hvitt kjørefeltskilt med to svarte piler og en rød pil for feltet som slutter (lagret som `nytekst/michael-bevis-roed-pil-norsk-skilt.png`). Begge Gemini-kontrollørene tok altså feil. #273 er lagt tilbake i den grønne listen, og ny tekst Q196 er lagt inn (merket at Gemini sa MÅ RETTES). Listen har nå 122 (17 + 97 + 8).
+
+## 29.11.2026 ca. kl. 17: Claude fagkontrollerte de resterende røde (T2D-bilder) på Michaels oppdrag
+- **Oppdrag fra Michael:** «kan du gjøre som jeg gjorde med alle røde, de som er riktig, kopier og legg i den listen du lagde med grønn»
+- **Kontrollert:** 275 skjulte spørsmål med T2D_-bilde (minus de 17 Michael allerede hadde godkjent). De fleste finnes i par (samme spørsmål, stokkede alternativer).
+- **Kriterier:** riktig fasit, hel tekst på NO/TH/EN uten rare tegn, ikke avkuttet, og teksten passer til bildet (kontaktark med alle bildene).
+- **Resultat:** 97 unike spørsmål lagt i `godkjent-michael-16/` (merket «godkjent av Claude», med tvilling-ID). Listen har nå 114 (17 Michael + 97 Claude).
+- **Avvist:** 85 (inkl. tvillinger), med grunn i `roede-avvist.csv`: ødelagt tekst, avkuttet spørsmål, tvilsom fasit, eller bilde som ikke passer.
+- **Ikke gjort:** ingenting aktivert eller endret i databasen. Alle har private T2D-bilder og trenger nye lovlige bilder.
+
+## 29.11.2026 ca. kl. 16:10: 16 (+1 = 17) spørsmål markert RIKTIG av Michael (lagret i liste, ikke aktivert)
+- **Godkjent av:** Michael i chat, etter å ha sett `alle-skjulte.html`: «Disse er riktig, kan du lagre dem i en liste med bilde og tekst, det er to av hver, så det er ok»
+- **Omfang:** 16 spørsmål (12 master_quiz_catalog, 4 uten kilde). Alle har T2D_-bilde (privat skjermbilde fra annen app) og er skjult (active=false) fra i dag kl. 15:46.
+- **Lagret:** `godkjent-michael-16/` (HTML, CSV, JSON + lokale kopier av bildene i `bilder/`)
+- **Ikke gjort:** ingen aktivering. Teksten er godkjent, men bildene er private og kan ikke brukes live. Trenger nye, lovlige bilder før aktivering.
+- **Tillegg:** a7ad8f91-83de-5246-885a-5bf72e2fea44 (tunge kjøretøy) lagt til etter Michaels «denne også». Listen har nå 17.
+
+## 29.11.2026 kl. 15:55: 105 spørsmål SLETTET (samme bilde brukt mer enn 2 ganger)
+- **Godkjent av:** Michael i chat («behold bare 2 som er lik, slett resten … teksten til dem som er igjen er riktig i lag med bildet», og deretter «Ja, fjern de 105» etter å ha sett siden `like-bilder-behold-2.html`)
+- **Omfang:** 26 bilder ble brukt av 3–33 aktive spørsmål. For hvert bilde ble de 2 med tekst som passer best til bildet beholdt (52), og resten (105) ble fjernet. Plan: `duplikatbilder-plan.json`.
+- **Handling:** skjult først (1266 → 1161 aktive), backup kontrollert, deretter slettet (totalt 2244 → 2139). Kundetilgang bare lest.
+- **Backup (fullt innhold):** `backup-duplikatbilder-20261129-155410.json`
+- **Gjenopprett:** `python -X utf8 fjern_duplikatbilder.py gjenopprett --backup backup-duplikatbilder-20261129-155410.json --apply` (datoer kommer tilbake som tekst)
+
+## 29.11.2026 kl. 15:46: 276 spørsmål SKJULT (private T2D_-bilder)
+- **Godkjent av:** Michael i chat («ja, skjul de 275 med private bilder»)
+- **Omfang:** 275 aktive spørsmål med T2D_-skjermbilder fra en annen app (231 master_quiz_catalog, 31 uten kilde, 7 image_agent, 4 PDF-tema, 2 pptx_agent) + 1 sperret utkast d2d13cfa-637e-584f-8e09-dd36b72b9a43
+- **Handling:** active=false med `hidden_by`/`hidden_at`/`hidden_reason`. Ingenting er slettet.
+- **Resultat:** aktive spørsmål 1542 → 1266. Kundetilgang bare lest (active=False).
+- **Backup:** `backup-skjult-t2d-20261129-154614.json` (fullt innhold)
+- **Angre:** `python -X utf8 skjul_t2d.py --angre skjult-t2d-20261129-154614.json --apply`
+- **Venter:** Michael nevnte å «beholde to med riktig tekst og slette resten». Det er ikke utført; må avklares før noe slettes.
+
+## 29.11.2026 kl. 14:21 — 23 skiltspørsmål aktivert (NLOD-kreditering live)
+- **Godkjent av:** Michael i chat («Ja, aktiver»), etter at PR #62 (NLOD-kreditering) var merget og live som 5438f078.
+- **Omfang:** 23 skiltspørsmål med `bildeUrl` /api/sign-images/... (16 fra `gjenopprettet-20261127`, 7 fra `varianter-470-20261129`). Kopier (`duplikat_av`) er ikke tatt med.
+- **Kommando:** `steg4_importer_og_aktiver.py aktiver --grupper skilt --apply`
+- **Kontroll før aktivering:** alle 23 bilder svarer 200 image/* i produksjon; NO/TH/EN finnes i spørsmål og alternativer; ingen var aktive fra før.
+- **Resultat:** aktive spørsmål 1519 → 1542. Kundetilgang ble bare lest (active=False), ikke endret.
+- **Backup:** `backup-skilt-for-aktivering-20261129-142043.json`
+- **Angre:** `python -X utf8 steg4_importer_og_aktiver.py aktiver-angre --fil aktivert-20261129-142103.json --apply`
+
+## 2026-11-29 13:47 – Gjenopprettede spørsmål (de 92 + 48 av de 470), situasjon og AI AKTIVERT
+
+- **Godkjent av:** Michael skrev «dem 734 … godkjent og legg in live» (27.11), «kan du få di 470 kontrollert og legge sammen med dine 92 … live så rask du kan» og «få allt liv» / «live» i chat 29.11.2026.
+- **Omfang:** 86 spørsmål er satt til `active=true` (situasjon 79, AI 7):
+  - 45 av de 92 (`source=gjenopprettet-20261127`)
+  - 41 av de 48 nye (`source=varianter-470-20261129`)
+- **Effekt:** Banken gikk fra 1434 til 1520 aktive. Kundetilgangen er fortsatt pauset og er ikke rørt.
+- **De 48 nye:**
+  - Fagkontrollert av Claude 29.11 (bildekontroll-agent per pakke, stikkprøver, Lovdata).
+  - 27 godkjent som de var. 21 godkjent med én tekstretting (NO/TH/EN), som står i `qc_note`.
+  - Resultat: `output/claude-fagkontroll-20261121/resultat-470-varianter.csv`.
+- **Ikke lagt inn eller ikke aktivert:**
+  - 260 av de 470 er kopier av eksisterende spørsmål (`kopier-260.csv`).
+  - 31 av de 92 er kopier. De har fått `duplikat_av`, er skjult og kan slettes i Admin.
+  - 162 av de 470 ble AVVIST, KAN IKKE VURDERES eller MÅ RETTES (bilde eller faglig) og er ikke lagt inn.
+- **ID-liste:** `output/gjennomgang-734/aktivert-20261129-134750.json`.
+- **Angre:**
+  - Aktiveringen: `python steg4_importer_og_aktiver.py aktiver-angre --fil aktivert-20261129-134750.json --apply`
+  - De 48 utkastene: `import-angre --apply`
+- **Venter:**
+  - 23 skiltspørsmål (16 + 7) er skjult til NLOD-krediteringen er live (branch `feat/nlod-sign-credit`, commit e4c5e64).
+  - Argus-pakke etter VERIFY.md.
+- **Filer:** Alle skript, planer, backuper og angrefiler for denne serien ligger lokalt i `D:/thai2drive-main/arkiv/gjennomgang-734-20261129/` (ikke i git, fordi noen av mappene har private T2D-bilder).
+
 ## 2026-11-29 – Restfeil fra Michaels thai-samtale
 
 - **Godkjent av:** Michael skrev «GODKJENT, gå live» i chat 29.11.2026.
