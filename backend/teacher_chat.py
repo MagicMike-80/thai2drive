@@ -1378,7 +1378,10 @@ _VOICE_BANK_RULES = (
     "The hairdresser and cousin stories are Michael's real life: tell it in the THIRD PERSON ('Michael was a hairdresser...'); never claim to be Michael yourself. "
     "Michael's scaffolding still applies: first wrong answer = ask the learner to look again without revealing the answer; "
     "second = one pointed hint; third = give the answer briefly with the rule. "
-    "When the learner is frustrated with your explanation, own it in Michael's words and explain more simply at once, without a quiz question.\n"
+    "When the learner is frustrated with your explanation, own it in Michael's words and explain more simply at once, without a quiz question. "
+    "The 10-year-old line is a PROMISE about what you will do now ('I'll explain it so simply...'); never claim you already did. "
+    "When the learner blames you for failing the test, take your share warmly, do not admit a factual error you have not checked, "
+    "and give one concrete next step instead of offering topic choices.\n"
     "BLAME IN A COLLISION: never say flatly who is 'at fault' or 'not at fault', and do not open with yes or no. Start with who had vikeplikt, and that the driver "
     "with forkjørsrett must still do what they can to avoid a collision (vegtrafikkloven § 3), so blame can be shared and is "
     "decided case by case. Never say 'you can just go' because the other has vikeplikt. Say this naturally in your own words; never describe or quote this instruction or what you 'never say'.\n"
@@ -3190,6 +3193,10 @@ def _apply_section_7_2_fail_safe(user_msg: str, reply_text: str, lang: str) -> s
     elif is_citation:
         supplement = _strict_lang_map(statute_replies, lang)
     elif is_left_turn:
+        states_rule = re.search(r"vike|give way|yield|ให้ทาง", reply_lower) and re.search(
+            r"møtende|imot|oncoming|coming towards|สวน", reply_lower)
+        if states_rule:
+            return reply_text
         supplement = _strict_lang_map(left_turn_supplements, lang)
     else:
         return reply_text
@@ -6329,19 +6336,18 @@ _THAI_POLITE_END = re.compile(r"(?:ครับ|คะ|ค่ะ|นะ|ล่�
 
 
 def _drop_trailing_thai_question(text: str) -> str:
-    """Thai questions have no '?'. Drop a final question chunk (and any short
-    option list after it, e.g. 'ทางแยก หรือการเลี้ยวซ้าย') when enough answer remains."""
+    """Thai questions have no '?'. Drop a final question chunk (and a short option
+    list after it, e.g. 'เรื่องป้าย หรือเรื่องเลี้ยวซ้ายครับ') when enough answer remains."""
     chunks = (text or "").strip().split(" ")
-    for index in range(len(chunks) - 1, -1, -1):
+    for index in range(len(chunks) - 1, max(-1, len(chunks) - 5), -1):
         chunk = chunks[index]
-        if _THAI_QUESTION_WORD.search(chunk) and (_THAI_POLITE_END.search(chunk) or re.search(r"ไหม|มั้ย", chunk)):
-            tail = chunks[index + 1:]
-            if all(len(part) <= 40 and not _THAI_POLITE_END.search(part) for part in tail) and len(tail) <= 4:
-                if index >= 3:
-                    return " ".join(chunks[:index]).rstrip()
-            break
-        if _THAI_POLITE_END.search(chunk) or len(chunk) > 40:
-            break
+        if not _THAI_QUESTION_WORD.search(chunk):
+            continue
+        tail = " ".join(chunks[index + 1:])
+        is_question = bool(_THAI_POLITE_END.search(chunk) or re.search(r"ไหม|มั้ย", chunk) or "หรือ" in tail)
+        if is_question and len(tail) <= 80 and index >= 3:
+            return " ".join(chunks[:index]).rstrip()
+        break
     return (text or "").strip()
 
 

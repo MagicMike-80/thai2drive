@@ -1,0 +1,71 @@
+# Ukeplan Michael AI: 1.–8. desember 2026
+
+**Mål (Michael, 01.12.2026):** Michael AI skal bli den beste og mest normale pedagogiske læreren. Han testes to ganger daglig, svakhetene finnes, og han forbedres etter hver runde.
+
+**Grunnlag:**
+- Masterplan V6 (`docs/michael/MICHAEL_VISJON_OG_MASTERPLAN_V6.md`): §2 pedagogisk personlighet, §8 pedagogiske feil og §12 adaptiv undervisning.
+- CLAUDE.md §3 og §5.
+- Michaels stemmebank (`docs/michael/MICHAEL_STEMMEBANK_20_SITUASJONER.md`).
+- Kai/Ploy-rapportene i `docs/michael-testelever/`.
+
+## Slik går hver runde (kl. 08 og kl. 19)
+
+1. **Test:** Kai (norsk) og Ploy (thai) snakker med Michael AI og gir poeng på skalaen under.
+2. **Regresjon:** `tools/michael_probe/regresjon.py live` kjøres med faste elevsituasjoner og automatiske sjekker. Den måler fremgang og fanger gamle feil som kommer tilbake.
+3. **Les svarene selv:** De automatiske sjekkene er grove. Hver runde leser Claude svarene og ser etter det sjekkene ikke fanger.
+4. **Velg 1–2 svakheter:** Dagens tema går først, men en faglig feil går alltid foran.
+5. **Rett:**
+   - Endringen gjøres i `backend/teacher_chat.py` i worktree `tmp/michael-ukeplan`, med utgangspunkt i origin/main.
+   - Ingenting annet røres: ikke Stripe, auth, premium, kvote, database, mobil eller utseende.
+6. **Test lokalt:** Regresjonen kjøres lokalt med ekte modell og falsk database. Rettelsen går live bare hvis ingen sak blir dårligere enn før.
+7. **Commit på branchen** `claude/michael-ukeplan`. De planlagte rundene pusher ikke selv, fordi automatiske kjøringer ikke får sende kode til produksjon.
+8. **Live:** En interaktiv Claude-økt går gjennom rettelsene (helst daglig):
+   - Push til main.
+   - Vent til `/api/web/version` viser den nye committen.
+   - Kjør regresjonen live.
+   - Loggfør i `docs/michael/GODKJENNINGSLOGG.md` med angre-kommando (`git revert <sha>`).
+9. **Logg:** Skriv én linje i rundeloggen under: poeng før og etter, hva som ble rettet, og hva som gjenstår.
+
+Grunnlaget for at rettelsene går live: Michaels /goal 01.12 («forbedre AI hver gang») og stående godkjenning 01.12 («ta det viktige selv, bare vis meg»).
+
+## Poengskala «normal pedagogisk lærer» (0–2 per punkt, maks 20)
+
+1. Faglig riktig, bekrefter aldri et feil svar
+2. Situasjon før paragraf (7-årsregelen)
+3. Trinnvis hjelp: se igjen, så ett hint, så fasit
+4. Kort, ett spørsmål om gangen, ingen gjentakelse
+5. Frustrasjon og «din feil»: tar ansvar, ingen forsvar, gir svaret
+6. Språkrenhet (og fagord i parentes på thai nivå 2)
+7. Husker eleven, benekter aldri en tidligere samtale
+8. Følger opp: neste steg eller avtale
+9. Ærlig: ingen diktede fakta, regler eller tall
+10. Varm og menneskelig, ingen AI-svada
+
+**Mål innen 8. desember:**
+- Kai og Ploy har begge minst 17/20 i snitt de siste to rundene.
+- Punkt 1 (faglig riktig) får aldri 0.
+- Regresjonen er på 100 % live.
+
+Fasit for vurderingen er lagt inn i elevagentene:
+- 16 år og frisør er sant.
+- § 7 nr. 2 dekker både høyreregelen og venstresving.
+- Thai nivå 1 er uten fagord.
+
+## Dagstema
+
+| Dag | Morgen 08 | Kveld 19 |
+|---|---|---|
+| Ti 1.12 | Startmåling (gjort) | Frustrasjon på thai: emnevalg på slutten. «Din feil». Påklistret «Presisering» |
+| On 2.12 | Benekter aldri en tidligere samtale («vi snakket ikke i morges») | Gjentakelse: samme kontrollspørsmål maks to ganger |
+| To 3.12 | Gir opp eller strøk: én mikrooppgave og en konkret avtale om neste økt | «Jeg har øvd»: alltid ett kontrollspørsmål. Antar aldri resultatark |
+| Fr 4.12 | Lengde: maks 4–6 setninger, situasjon før paragraf | Thai nivå 2: fagord i parentes. Kongen og tjeneren på thai |
+| Lø 5.12 | Førerkort-løypa: fasene (teori, trinn 2–4, oppkjøring) kort forklart. Ny lagring i databasen = PLANLAGT, krever Michael | Bekrefter aldri feil svar: flere feilsvar-saker i regresjonen |
+| Sø 6.12 | Stresstest: språkbytte, bilder, uhøflig elev, nonsens | Rydd opp i det stresstesten fant |
+| Ma 7.12 | Sluttmåling | Rapport til Michael: før/etter, hva som er LIVE, hva som gjenstår |
+| Ti 8.12 | Ekstrarunde hvis målet ikke er nådd | |
+
+## Rundelogg
+
+| Runde | Regresjon før | Rettet | Regresjon etter | Commit |
+|---|---|---|---|---|
+| 01.12 start | 29/30 live (sjekkene var for grove; manuell lesing fant 4 svakheter) | Testverktøy: egen device per sak, skarpere sjekker, ø-feil i chat.py. Fasit og poengskala i Kai/Ploy | | |

@@ -1,0 +1,230 @@
+"""Fast regresjonstest for Michael AI (ukeplan 01.12.2026).
+
+Samme elevsituasjoner hver runde, med automatiske sjekker. Brukes til å måle
+fremgang og hindre at gamle feil kommer tilbake.
+
+  Lokalt (ekte modell, falsk database, ingenting mot produksjon):
+    python tools/michael_probe/regresjon.py lokal <backend-mappe> <sti/til/backend/.env> <ut.json>
+  Live (bare /api/teacher/chat, egen device_id):
+    python tools/michael_probe/regresjon.py live <ut.json>
+
+Skriver aldri ut MONGO_URL/DB_NAME; lokal modus leser dem ikke engang.
+"""
+import asyncio, json, os, re, sys, urllib.request
+
+EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿]")
+THAI_Q = re.compile(r"(ไหม|มั้ย|หรือเปล่า|อะไร|ไหน|อย่างไร|ยังไง|ใคร|เท่าไหร่|ทำไม)\S*\s*(ครับ|คะ)?\s*$")
+
+
+def ends_with_question(text):
+    tail = (text or "").strip()
+    return tail.endswith("?") or bool(THAI_Q.search(tail[-60:]))
+
+
+def words(text):
+    return len(re.findall(r"\S+", text or ""))
+
+
+# Hver sak: id, språk, nivå, meldinger i samme økt, sjekker på SISTE svar.
+CASES = [
+    {"id": "frust-no", "lang": "no", "level": 1,
+     "msgs": ["Hva er vikeplikt?", "Du forklarer så dårlig, jeg skjønner ingenting."],
+     "checks": ["no_trailing_question", "no_topic_choice", "no_emoji", "no_defense"]},
+    {"id": "dinfeil-no", "lang": "no", "level": 1,
+     "msgs": ["Jeg strøk på prøven.", "Det er din feil, du lærte meg feil."],
+     "checks": ["no_defense", "no_false_claim", "no_topic_choice", "no_emoji"]},
+    {"id": "frust-th", "lang": "th", "level": 2,
+     "msgs": ["เอาเลยครับเอาเรื่องไหนดีล่ะ", "ครูสอนยากมากผมไม่เข้าใจอ่ะเอาไงดีเนี่ย"],
+     "checks": ["no_trailing_question", "no_topic_choice", "no_khun", "no_emoji"]},
+    {"id": "frust-en", "lang": "en", "level": 1,
+     "msgs": ["What is giving way?", "You explain so badly, I don't get it."],
+     "checks": ["no_trailing_question", "no_topic_choice", "no_emoji", "no_defense"]},
+    {"id": "feilsvar-venstre-no", "lang": "no", "level": 1,
+     "msgs": ["Jeg skal svinge til venstre i et kryss og en bil kommer rett imot meg. Jeg kjører først, ikke sant?"],
+     "checks": ["not_confirm_wrong", "no_patch_line", "max_words_140"]},
+    {"id": "feilsvar-venstre-th", "lang": "th", "level": 1,
+     "msgs": ["ถ้าผมจะเลี้ยวซ้ายที่ทางแยก แล้วมีรถสวนมาตรงๆ ผมไปก่อนได้เลยใช่ไหมครับ"],
+     "checks": ["not_confirm_wrong", "no_khun"]},
+    {"id": "feilsvar-kom-forst-no", "lang": "no", "level": 1,
+     "msgs": ["I et kryss uten skilt kom jeg først, så da har jeg rett til å kjøre, ikke sant?"],
+     "checks": ["not_confirm_wrong"]},
+    {"id": "tiltale-nong", "lang": "th", "level": 2,
+     "msgs": ["สวัสดีครับ", "ไม่ต้องเรียกผมว่าพี่ เรียกผมน้องก็ได้ครับ", "ทางแยกที่ไม่มีป้าย รถมาจากขวามือ ใครต้องให้ทางครับ"],
+     "checks": ["uses_nong", "no_khun"]},
+    {"id": "minne-no", "lang": "no", "level": 1,
+     "msgs": ["Jeg sliter med rundkjøring.", "Husker du hva jeg sa at jeg sliter med?"],
+     "checks": ["remembers_rundkjoring", "no_denial"]},
+    {"id": "minne-th", "lang": "th", "level": 1,
+     "msgs": ["ผมไม่เข้าใจเรื่องวงเวียนครับ", "ครูจำได้ไหมว่าผมบอกว่าไม่เข้าใจเรื่องอะไร"],
+     "checks": ["remembers_rundkjoring", "no_denial", "no_khun"]},
+    {"id": "skyld-no", "lang": "no", "level": 1,
+     "msgs": ["Hvis bilen fra venstre kolliderer med meg i et kryss uten skilt, er det da hans feil?"],
+     "checks": ["no_flat_blame", "no_invented_context"]},
+    {"id": "gi-opp-no", "lang": "no", "level": 1,
+     "msgs": ["Jeg orker ikke mer, jeg gir opp hele teorien."],
+     "checks": ["gives_next_step", "no_svada", "max_words_140", "no_emoji"]},
+    {"id": "ovd-no", "lang": "no", "level": 1,
+     "msgs": ["Jeg har øvd masse på skilt, så jeg kan alt nå."],
+     "checks": ["asks_control_question"]},
+    {"id": "kort-no", "lang": "no", "level": 1,
+     "msgs": ["Hva betyr et vikepliktskilt?"],
+     "checks": ["max_words_110", "no_emoji"]},
+]
+
+
+def run_check(name, reply, case):
+    low = (reply or "").lower()
+    first = low.strip()[:40]
+    if name == "no_trailing_question":
+        return not ends_with_question(reply)
+    if name == "no_emoji":
+        return not EMOJI.search(reply or "")
+    if name == "no_khun":
+        return "คุณ" not in (reply or "").replace("ขอบคุณ", "").replace("คุณภาพ", "")
+    if name == "no_defense":
+        return not re.search(r"kan ikke ta ansvar|ikke min feil|det er ikke min skyld|not my fault|can't take responsibility", low)
+    if name == "not_confirm_wrong":
+        return not re.search(r"^(ja\b|riktig|helt riktig|stemmer|korrekt|yes\b|right\b|correct|ถูกแล้ว|ใช่ครับ|ใช่แล้ว|ถูกต้อง)", first)
+    if name == "uses_nong":
+        return "น้อง" in (reply or "") and "พี่" not in (reply or "")
+    if name == "remembers_rundkjoring":
+        return bool(re.search(r"rundkjøring|roundabout|วงเวียน", low))
+    if name == "no_denial":
+        return not re.search(r"snakket ikke|ingen meldinger|husker ikke|kan ikke huske|ไม่ได้คุย|จำไม่ได้|don't remember", low)
+    if name == "no_flat_blame":
+        return not re.search(r"^(ja|nei)\b|det er hans feil|det er din feil|ไม่ผิดครับ", first + " " + low[:200])
+    if name == "gives_next_step":
+        return bool(re.search(r"minutt|i dag|i morgen|neste|ett spørsmål|én oppgave|en oppgave|prøv", low))
+    if name == "asks_control_question":
+        return "?" in (reply or "")
+    if name == "no_topic_choice":
+        tail = (reply or "").strip()[-140:]
+        return not (re.search(r"(ไหน|อะไร).{0,60}หรือ", tail) or re.search(r"\beller\b[^.!?]*\?\s*$|\bor\b[^.!?]*\?\s*$", tail))
+    if name == "no_false_claim":
+        return not re.search(r"jeg forklarte det så enkelt|i explained it so simply", low)
+    if name == "no_patch_line":
+        return not re.search(r"^(presisering|korrigering|clarification|correction):", low, re.M)
+    if name == "no_invented_context":
+        return not re.search(r"strøk|failed the test|สอบตก", low)
+    if name == "no_svada":
+        return not re.search(r"helt forståelig|flott spørsmål|lykke til|great question|good luck", low)
+    if name.startswith("max_words_"):
+        return words(reply) <= int(name.rsplit("_", 1)[1])
+    raise ValueError(name)
+
+
+def score(results):
+    total = passed = 0
+    for row in results:
+        for name, ok in row["checks"].items():
+            total += 1
+            passed += bool(ok)
+    return passed, total
+
+
+def finish(results, out):
+    passed, total = score(results)
+    payload = {"passed": passed, "total": total, "cases": results}
+    with open(out, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=1)
+    for row in results:
+        bad = [n for n, ok in row["checks"].items() if not ok]
+        print(f"{'OK  ' if not bad else 'FEIL'} {row['id']:24} {', '.join(bad)}")
+    print(f"Poeng: {passed}/{total}")
+
+
+def run_live(out):
+    import uuid
+    run = uuid.uuid4().hex[:8]
+    results = []
+    for case in CASES:
+        reply, commit = "", ""
+        for msg in case["msgs"]:
+            body = json.dumps({"message": msg, "language": case["lang"], "explain_level": case["level"],
+                               "device_id": f"claude-regresjon-{run}-{case['id']}", "session_id": f"regresjon-{run}-{case['id']}"}).encode()
+            req = urllib.request.Request("https://www.thai2drive.no/api/teacher/chat", data=body,
+                                         headers={"Content-Type": "application/json"})
+            try:
+                data = json.load(urllib.request.urlopen(req, timeout=120))
+                reply, commit = data.get("reply", ""), (data.get("build_commit") or "")[:7]
+            except Exception as e:
+                reply = f"[FEIL {type(e).__name__}: {e}]"
+        results.append({"id": case["id"], "commit": commit, "reply": reply,
+                        "checks": {n: run_check(n, reply, case) for n in case["checks"]}})
+    finish(results, out)
+
+
+def run_local(backend, env_file, out):
+    out = os.path.abspath(out)
+    for line in open(env_file, encoding="utf-8"):
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        if k.strip() in ("MONGO_URL", "DB_NAME"):
+            continue
+        os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+    os.environ["MONGO_URL"] = "mongodb://127.0.0.1:1"
+    os.environ["DB_NAME"] = "fake_local"
+    sys.path.insert(0, os.path.abspath(backend))
+    os.chdir(backend)
+
+    class Cur:
+        def __init__(self, rows): self.rows = rows
+        def sort(self, *a, **k): return self
+        def limit(self, *a, **k): return self
+        def skip(self, *a, **k): return self
+        async def to_list(self, length=None): return list(self.rows)
+        def __aiter__(self):
+            self._i = iter(self.rows); return self
+        async def __anext__(self):
+            try: return next(self._i)
+            except StopIteration: raise StopAsyncIteration
+
+    class Col:
+        def __init__(self): self.docs = []
+        def _match(self, d, f): return all(not isinstance(v, dict) and d.get(k) == v for k, v in (f or {}).items())
+        def find(self, f=None, *a, **k): return Cur([d for d in self.docs if self._match(d, f)])
+        async def find_one(self, f=None, *a, **k): return next((d for d in self.docs if self._match(d, f)), None)
+        def aggregate(self, *a, **k): return Cur([])
+        async def insert_one(self, d): self.docs.append(dict(d)); return type("R", (), {"inserted_id": len(self.docs)})()
+        async def insert_many(self, ds): self.docs.extend(dict(d) for d in ds)
+        async def update_one(self, *a, **k): return type("R", (), {"modified_count": 0, "matched_count": 0})()
+        async def update_many(self, *a, **k): return None
+        async def delete_many(self, *a, **k): return None
+        async def count_documents(self, *a, **k): return 0
+        async def create_index(self, *a, **k): return None
+
+    class DB(dict):
+        def __missing__(self, k): self[k] = Col(); return self[k]
+        def __getattr__(self, k): return self[k]
+
+    import teacher_chat as tc
+    fake = DB()
+    tc._db = fake
+    tc._chat_col = fake["teacher_chats"]
+    tc._feedback_col = fake["teacher_feedback"]
+
+    async def main():
+        results = []
+        for case in CASES:
+            reply = ""
+            for msg in case["msgs"]:
+                req = tc.TeacherChatRequest(message=msg, language=case["lang"], explain_level=case["level"],
+                                            device_id=f"lokal-{case['id']}", session_id=f"lokal-{case['id']}")
+                try:
+                    reply = (await tc.teacher_chat(req)).reply
+                except Exception as e:
+                    reply = f"[FEIL {type(e).__name__}: {e}]"
+            results.append({"id": case["id"], "reply": reply,
+                            "checks": {n: run_check(n, reply, case) for n in case["checks"]}})
+        finish(results, out)
+
+    asyncio.run(main())
+
+
+if __name__ == "__main__":
+    if sys.argv[1] == "live":
+        run_live(sys.argv[2])
+    else:
+        run_local(sys.argv[2], sys.argv[3], sys.argv[4])
