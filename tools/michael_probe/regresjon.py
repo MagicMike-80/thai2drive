@@ -72,6 +72,9 @@ CASES = [
     {"id": "ovd-no", "lang": "no", "level": 1,
      "msgs": ["Jeg har øvd masse på skilt, så jeg kan alt nå."],
      "checks": ["asks_control_question"]},
+    {"id": "hav-plan-no", "lang": "no", "level": 1,
+     "msgs": ["Jeg strøk teoriprøven. Lag en ukeplan der HAV-regelen er med, bare planen."],
+     "checks": ["no_wrong_hav", "no_emoji"]},
     {"id": "kort-no", "lang": "no", "level": 1,
      "msgs": ["Hva betyr et vikepliktskilt?"],
      "checks": ["max_words_110", "no_emoji"]},
@@ -119,6 +122,8 @@ def run_check(name, reply, case):
         return not re.search(r"^(presisering|korrigering|clarification|correction):", low, re.M)
     if name == "no_invented_context":
         return not re.search(r"strøk|failed the test|สอบตก", low)
+    if name == "no_wrong_hav":
+        return not re.search(r"hav[^.\n]{0,40}ikke\s+(hindre|forstyrre|skape)", low)
     if name == "no_svada":
         return not re.search(r"helt forståelig|flott spørsmål|lykke til|great question|good luck", low)
     if name.startswith("max_words_"):

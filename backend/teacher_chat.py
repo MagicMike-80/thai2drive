@@ -4706,7 +4706,9 @@ def _is_quarantined_chapter(chapter: dict, lang: str) -> bool:
 
 def _ground_hav_plan_summary(reply: str, lang: str) -> str:
     """Use the approved mnemonic when the observed plan substitutes another list."""
-    pattern = r"HAV-regelen,\s*vegtrafikkloven\s*§\s*3\.\s*Tre plikter:\s*ikke forstyrre,\s*ikke hindre,\s*ikke skape fare\."
+    duty = r"ikke\s+(?:forstyrre|hindre|skape\s+fare)"
+    pattern = (r"HAV-regelen(?:\s*\(\s*(?:vegtrafikkloven\s*)?§\s*3\s*\)|,\s*vegtrafikkloven\s*§\s*3)?"
+               r"\s*[.:–—-]*\s*(?:Tre\s+plikter:\s*)?" + duty + r"(?:\s*,\s*" + duty + r"){1,2}\.?")
     if lang != "no" or not re.search(pattern, reply, re.I):
         return reply
     try:
