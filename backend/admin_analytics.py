@@ -57,9 +57,9 @@ TAG_METADATA: Dict[str, Dict[str, str]] = {
         "name_en": "Speed limits and stopping distance"
     },
     "#7_4": {
-        "name_no": "Bussregelen (§ 7 nr. 4)",
+        "name_no": "Bussregelen (§ 7 nr. 5)",
         "name_th": "กฎการให้ทางรถเมล์ (มาตรา 7 ข้อ 4)",
-        "name_en": "Bus yield rule (§ 7(4))"
+        "name_en": "Bus yield rule (§ 7(5))"
     }
 }
 
