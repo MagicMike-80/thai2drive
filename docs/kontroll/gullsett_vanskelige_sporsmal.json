@@ -1,0 +1,486 @@
+{
+  "versjon": "2026-11-29",
+  "status": "UTKAST - alle spørsmål venter på Michaels GODKJENT (bilde og spørsmål godkjennes sammen). Ikke i spørsmålsbanken.",
+  "kilder": {
+    "trafikkreglene": "docs/kontroll/kilder/trafikkreglene_1986-03-21-747.txt",
+    "vegtrafikkloven": "docs/kontroll/kilder/vegtrafikkloven_1965-06-18-4.txt",
+    "skiltforskriften": "docs/kontroll/kilder/skiltforskriften_2005-10-07-1219.txt"
+  },
+  "sporsmal": [
+    {
+      "id": "VANSK-001",
+      "emne": "Lyssignal foran vikepliktskilt",
+      "vanskelighet": "hard",
+      "fasit": "B",
+      "hjemmel": [{"kilde": "trafikkreglene", "paragraf": "3"}],
+      "sitat": [{"kilde": "trafikkreglene", "paragraf": "3", "tekst": "Anvisning gitt ved trafikklyssignal gjelder foran anvisning om vikeplikt gitt ved offentlig trafikkskilt."}],
+      "misforstaelser": {"A": "Skilt gjelder alltid.", "C": "Forveksler vikepliktskilt 202 med stoppskilt 204.", "D": "Tror skilt og lys er likestilt."},
+      "no": {
+        "sporsmal": "Du kommer til et kryss med vikepliktskilt (skilt 202). Trafikklyset i krysset er i vanlig drift og viser grønt for deg. Hva gjelder?",
+        "alternativer": [
+          "Vikepliktskiltet gjelder fortsatt, så du må alltid vike for trafikk fra høyre.",
+          "Lyssignalet gjelder foran vikepliktskiltet, så du følger det grønne lyset.",
+          "Du må stanse helt først, fordi vikepliktskiltet krever stopp før krysset.",
+          "Skiltet og lyset teller likt, så du kjører bare når krysset er helt tomt."
+        ],
+        "forklaring": "Anvisning ved trafikklyssignal gjelder foran vikeplikt gitt ved skilt (trafikkreglene § 3 nr. 1). Du kjører likevel hensynsfullt, aktpågivende og varsomt (vegtrafikkloven § 3)."
+      },
+      "th": {
+        "sporsmal": "คุณมาถึงทางแยกที่มีป้ายให้ทาง (skilt 202) สัญญาณไฟจราจรที่ทางแยกทำงานตามปกติและแสดงไฟเขียวให้คุณ ข้อใดถูกต้อง?",
+        "alternativer": [
+          "ป้ายให้ทางยังมีผล คุณจึงต้องให้ทางรถจากทางขวาเสมอ",
+          "สัญญาณไฟมีผลเหนือป้ายให้ทาง คุณจึงทำตามไฟเขียว",
+          "คุณต้องหยุดสนิทก่อน เพราะป้ายให้ทางบังคับให้หยุดก่อนถึงทางแยก",
+          "ป้ายกับไฟมีน้ำหนักเท่ากัน คุณจึงขับได้เมื่อทางแยกว่างสนิทเท่านั้น"
+        ],
+        "forklaring": "สัญญาณไฟจราจรมีผลเหนือการให้ทางที่ระบุด้วยป้าย (trafikkreglene § 3 ข้อ 1) แต่คุณยังต้องขับอย่างมีน้ำใจ ระมัดระวัง และรอบคอบ (vegtrafikkloven § 3)"
+      },
+      "en": {
+        "sporsmal": "You approach a junction with a give-way sign (sign 202). The traffic light is working normally and shows green for you. What applies?",
+        "alternativer": [
+          "The give-way sign still applies, so you must always yield to traffic from the right.",
+          "The traffic light overrides the give-way sign, so you follow the green light.",
+          "You must stop completely first, because the give-way sign requires a stop.",
+          "The sign and the light count equally, so you drive only when the junction is empty."
+        ],
+        "forklaring": "A traffic light signal takes precedence over a give-way instruction from a sign (Trafikkreglene § 3 no. 1). You must still be considerate, attentive and careful (Vegtrafikkloven § 3)."
+      }
+    },
+    {
+      "id": "VANSK-002",
+      "emne": "Venstresving: møtende bil og gående",
+      "vanskelighet": "hard",
+      "fasit": "C",
+      "hjemmel": [{"kilde": "trafikkreglene", "paragraf": "7"}],
+      "sitat": [
+        {"kilde": "trafikkreglene", "paragraf": "7", "tekst": "Det samme gjelder når kjørende som vil svinge til venstre, vil få kjøretøy på sin høyre side."},
+        {"kilde": "trafikkreglene", "paragraf": "7", "tekst": "Kjørende som vil svinge har vikeplikt for gående, syklende og fører av liten elektrisk motorvogn som skal rett fram på kjørebanen eller vegens skulder."}
+      ],
+      "misforstaelser": {"A": "Glemmer gående.", "B": "Tror møtende kommer fra venstre og ikke teller.", "D": "Tror blinklys gir rett til å kjøre."},
+      "no": {
+        "sporsmal": "Du skal svinge til venstre i et kryss uten skilt eller lys. En bil kommer mot deg og skal rett fram. En fotgjenger er på vei over veien du svinger inn på. Hvem har du vikeplikt for?",
+        "alternativer": [
+          "Bare for den møtende bilen, fordi fotgjengere venter på deg.",
+          "Bare for fotgjengeren, fordi bilen kommer fra din venstre side.",
+          "For både den møtende bilen og fotgjengeren som skal rett fram.",
+          "For ingen av dem, fordi du blinket i god tid før svingen."
+        ],
+        "forklaring": "Svinger du til venstre, får du den møtende bilen på din høyre side, og da har du vikeplikt (trafikkreglene § 7 nr. 2). Du har også vikeplikt for gående som skal rett fram (§ 7 nr. 3)."
+      },
+      "th": {
+        "sporsmal": "คุณจะเลี้ยวซ้ายที่ทางแยกที่ไม่มีป้ายหรือสัญญาณไฟ มีรถคันหนึ่งมาจากฝั่งตรงข้ามและจะตรงไป และมีคนเดินเท้ากำลังข้ามถนนที่คุณจะเลี้ยวเข้าไป คุณต้องให้ทางใคร?",
+        "alternativer": [
+          "ให้ทางเฉพาะรถที่สวนมา เพราะคนเดินเท้าจะรอคุณเอง",
+          "ให้ทางเฉพาะคนเดินเท้า เพราะรถสวนมาจากทางซ้ายของคุณ",
+          "ให้ทางทั้งรถที่สวนมาและคนเดินเท้าที่กำลังจะตรงไป",
+          "ไม่ต้องให้ทางใคร เพราะคุณเปิดไฟเลี้ยวไว้ล่วงหน้าแล้ว"
+        ],
+        "forklaring": "เมื่อเลี้ยวซ้าย รถที่สวนมาจะอยู่ทางขวาของคุณ คุณจึงต้องให้ทาง (trafikkreglene § 7 ข้อ 2) และต้องให้ทางคนเดินเท้าที่จะตรงไปด้วย (§ 7 ข้อ 3)"
+      },
+      "en": {
+        "sporsmal": "You are turning left at a junction with no signs or lights. A car is coming towards you going straight ahead. A pedestrian is crossing the road you are turning into. Who must you give way to?",
+        "alternativer": [
+          "Only the oncoming car, because pedestrians will wait for you.",
+          "Only the pedestrian, because the car comes from your left side.",
+          "Both the oncoming car and the pedestrian who is going straight ahead.",
+          "Neither, because you signalled well before the turn."
+        ],
+        "forklaring": "When you turn left, the oncoming car ends up on your right side, so you give way (Trafikkreglene § 7 no. 2). You also give way to pedestrians going straight ahead (§ 7 no. 3)."
+      }
+    },
+    {
+      "id": "VANSK-003",
+      "emne": "Bussregelen i 60-sone (60 er med)",
+      "vanskelighet": "hard",
+      "fasit": "A",
+      "hjemmel": [{"kilde": "trafikkreglene", "paragraf": "7"}],
+      "sitat": [{"kilde": "trafikkreglene", "paragraf": "7", "tekst": "På veg med fartsgrense 60 km i timen eller lavere har kjørende vikeplikt for buss når føreren gir tegn om at bussen skal forlate holdeplass."}],
+      "misforstaelser": {"B": "Tror grensen er under 60, ikke 60 eller lavere.", "C": "Tror bakfra-trafikk alltid har forkjørsrett.", "D": "Oppfinner et passasjerkrav som ikke står i loven."},
+      "no": {
+        "sporsmal": "Du kjører i 60-sone. En buss står på holdeplassen ved høyre kant og setter på blinklyset for å kjøre ut. Hva gjelder?",
+        "alternativer": [
+          "Du har vikeplikt for bussen, og bussføreren skal samtidig unngå fare.",
+          "Du har ikke vikeplikt, fordi bussregelen bare gjelder under 60 km/t.",
+          "Bussen må vente, fordi den som kommer bakfra alltid har forkjørsrett.",
+          "Du har bare vikeplikt hvis bussen har passasjerer om bord i bussen."
+        ],
+        "forklaring": "Ved fartsgrense 60 km/t eller lavere har du vikeplikt for buss som gir tegn om å forlate holdeplass. 60 er med (trafikkreglene § 7 nr. 5, bussregelen)."
+      },
+      "th": {
+        "sporsmal": "คุณขับอยู่ในเขตจำกัดความเร็ว 60 รถบัสจอดอยู่ที่ป้ายรถริมทางด้านขวาและเปิดไฟเลี้ยวเพื่อออกตัว ข้อใดถูกต้อง?",
+        "alternativer": [
+          "คุณต้องให้ทางรถบัส และคนขับรถบัสก็ต้องหลีกเลี่ยงอันตรายด้วย",
+          "คุณไม่ต้องให้ทาง เพราะกฎรถบัสใช้เฉพาะเมื่อต่ำกว่า 60 กม./ชม.",
+          "รถบัสต้องรอ เพราะรถที่มาจากด้านหลังมีสิทธิ์ผ่านก่อนเสมอ",
+          "คุณต้องให้ทางเฉพาะเมื่อรถบัสมีผู้โดยสารอยู่บนรถบัสเท่านั้น"
+        ],
+        "forklaring": "ในเขตจำกัดความเร็ว 60 กม./ชม. หรือต่ำกว่า (รวม 60) คุณต้องให้ทางรถบัสที่ให้สัญญาณจะออกจากป้าย (trafikkreglene § 7 ข้อ 5 - bussregelen)"
+      },
+      "en": {
+        "sporsmal": "You are driving in a 60 km/h zone. A bus is standing at a bus stop on the right and signals to pull out. What applies?",
+        "alternativer": [
+          "You must give way to the bus, and the bus driver must also avoid danger.",
+          "You do not have to give way, because the bus rule only applies below 60 km/h.",
+          "The bus must wait, because traffic coming from behind always has priority.",
+          "You only have to give way if the bus has passengers on board the bus."
+        ],
+        "forklaring": "At a speed limit of 60 km/h or lower, which includes 60, you must give way to a bus signalling to leave a stop (Trafikkreglene § 7 no. 5, the bus rule)."
+      }
+    },
+    {
+      "id": "VANSK-004",
+      "emne": "Bussregelen gjelder ikke i 70-sone",
+      "vanskelighet": "hard",
+      "fasit": "D",
+      "hjemmel": [{"kilde": "trafikkreglene", "paragraf": "7"}, {"kilde": "trafikkreglene", "paragraf": "8"}],
+      "sitat": [
+        {"kilde": "trafikkreglene", "paragraf": "7", "tekst": "På veg med fartsgrense 60 km i timen eller lavere har kjørende vikeplikt for buss"},
+        {"kilde": "trafikkreglene", "paragraf": "8", "tekst": "Tilsvarende gjelder den som vil kjøre ut fra vegkant eller på annen måte endre kjøretøyets plass i sideretning."}
+      ],
+      "tolkning": "Selve fasiten (D) følger direkte av § 7 nr. 5. Husk-regelen «bussen har vikeplikt for deg i 70-sone» er pedagogisk (regelbank: laeringsregel) og støttes av § 8 nr. 1 om å kjøre ut fra vegkant, men står ikke som egen lovtekst. Michael må godkjenne forklaringen.",
+      "misforstaelser": {"A": "Tror bussregelen gjelder i alle soner.", "B": "Tror buss alltid har forkjørsrett.", "C": "Tror blinklys gir forkjørsrett."},
+      "no": {
+        "sporsmal": "Du kjører i 70-sone. En buss på holdeplassen setter på blinklyset for å kjøre ut. Hva er riktig?",
+        "alternativer": [
+          "Du har vikeplikt for bussen, fordi bussregelen gjelder i alle fartssoner.",
+          "Du har vikeplikt for bussen, fordi bussen alltid har forkjørsrett i Norge.",
+          "Du har vikeplikt for bussen hvis den har satt på blinklyset før deg.",
+          "Bussregelen i § 7 nr. 5 gjelder ikke her, så du har ikke vikeplikt."
+        ],
+        "forklaring": "Bussregelen gjelder bare ved fartsgrense 60 km/t eller lavere (trafikkreglene § 7 nr. 5). Husk-regel (pedagogisk, ikke lovtekst): i 70-sone eller høyere har bussen vikeplikt for deg. Se også § 8 nr. 1 om å kjøre ut fra vegkant."
+      },
+      "th": {
+        "sporsmal": "คุณขับอยู่ในเขตจำกัดความเร็ว 70 รถบัสที่ป้ายรถเปิดไฟเลี้ยวเพื่อออกตัว ข้อใดถูกต้อง?",
+        "alternativer": [
+          "คุณต้องให้ทางรถบัส เพราะกฎรถบัสใช้ในทุกเขตความเร็ว",
+          "คุณต้องให้ทางรถบัส เพราะรถบัสมีสิทธิ์ผ่านก่อนเสมอในนอร์เวย์",
+          "คุณต้องให้ทางรถบัส ถ้ารถบัสเปิดไฟเลี้ยวก่อนที่คุณจะมาถึง",
+          "กฎรถบัสใน § 7 ข้อ 5 ไม่ใช้ที่นี่ คุณจึงไม่ต้องให้ทางตามกฎนั้น"
+        ],
+        "forklaring": "กฎรถบัสใช้เฉพาะถนนที่จำกัดความเร็ว 60 กม./ชม. หรือต่ำกว่า (trafikkreglene § 7 ข้อ 5) ข้อช่วยจำ (ไม่ใช่ตัวบทกฎหมาย): ในโซน 70 ขึ้นไป รถบัสต้องให้ทางคุณ ดู § 8 ข้อ 1 เรื่องการออกจากขอบทาง"
+      },
+      "en": {
+        "sporsmal": "You are driving in a 70 km/h zone. A bus at a bus stop signals to pull out. What is correct?",
+        "alternativer": [
+          "You must give way, because the bus rule applies in all speed zones.",
+          "You must give way, because a bus always has priority in Norway.",
+          "You must give way if the bus signalled before you arrived there.",
+          "The bus rule in § 7 no. 5 does not apply here, so you have no duty under it."
+        ],
+        "forklaring": "The bus rule only applies at 60 km/h or lower (Trafikkreglene § 7 no. 5). Memory rule (teaching aid, not law text): in a 70 zone or higher the bus must give way to you; see also § 8 no. 1 on pulling out from the roadside."
+      }
+    },
+    {
+      "id": "VANSK-005",
+      "emne": "Fra gangveg inn på veg slår høyreregelen",
+      "vanskelighet": "hard",
+      "fasit": "C",
+      "hjemmel": [{"kilde": "trafikkreglene", "paragraf": "7"}],
+      "sitat": [{"kilde": "trafikkreglene", "paragraf": "7", "tekst": "Kjørende som vil inn på eller krysse veg fra sykkelveg, gangveg, eller fortau, har vikeplikt for trafikant på vegen."}],
+      "misforstaelser": {"A": "Bruker høyreregelen der nr. 4 gjelder.", "B": "Oppfinner forkjørsrett for syklister over gangveg.", "D": "Tror uklare tilfeller løses ved avtale."},
+      "no": {
+        "sporsmal": "Du kjører på en veg uten skilt. En syklist kommer fra en gangveg på høyre side og vil krysse vegen foran deg. Det er ikke gangfelt eller sykkelfelt. Hvem har vikeplikt?",
+        "alternativer": [
+          "Du, fordi høyreregelen gir syklisten forkjørsrett fra høyre.",
+          "Du, fordi syklister alltid har forkjørsrett over en gangveg.",
+          "Syklisten, fordi den som kommer fra gangveg skal vike for trafikk på vegen.",
+          "Ingen, fordi dere kommer samtidig og må avtale det med hverandre."
+        ],
+        "forklaring": "Den som skal inn på eller krysse veg fra gangveg, sykkelveg eller fortau har vikeplikt for trafikant på vegen (trafikkreglene § 7 nr. 4, andre ledd). Det gjelder selv om syklisten kommer fra din høyre side."
+      },
+      "th": {
+        "sporsmal": "คุณขับบนถนนที่ไม่มีป้าย นักปั่นจักรยานออกมาจากทางเดินเท้าที่แยกจากถนนทางขวามือและจะข้ามถนนตัดหน้าคุณ ไม่มีทางม้าลายหรือเลนจักรยาน ใครต้องให้ทาง?",
+        "alternativer": [
+          "คุณ เพราะกฎทางขวาให้สิทธิ์ผ่านก่อนแก่นักปั่นที่มาจากทางขวา",
+          "คุณ เพราะนักปั่นจักรยานมีสิทธิ์ผ่านก่อนเสมอเมื่อข้ามทางเดินเท้า",
+          "นักปั่นจักรยาน เพราะผู้ที่ออกมาจากทางเดินเท้าต้องให้ทางผู้ที่อยู่บนถนน",
+          "ไม่มีใคร เพราะทั้งสองมาพร้อมกันและต้องตกลงกันเองระหว่างกัน"
+        ],
+        "forklaring": "ผู้ที่จะเข้าหรือข้ามถนนจากทางเดินเท้า (gangveg) ทางจักรยาน หรือทางเท้า ต้องให้ทางผู้ที่อยู่บนถนน (trafikkreglene § 7 ข้อ 4 วรรคสอง) แม้จะมาจากทางขวาของคุณก็ตาม"
+      },
+      "en": {
+        "sporsmal": "You are driving on a road with no signs. A cyclist comes out of a footpath on your right and wants to cross the road in front of you. There is no pedestrian crossing or cycle lane. Who must give way?",
+        "alternativer": [
+          "You, because the right-hand rule gives the cyclist priority from the right.",
+          "You, because cyclists always have priority when crossing a footpath.",
+          "The cyclist, because anyone coming from a footpath must give way to the road.",
+          "Nobody, because you arrive at the same time and must agree between you."
+        ],
+        "forklaring": "Anyone entering or crossing the road from a cycle path, footpath (gangveg) or pavement must give way to road users on the road (Trafikkreglene § 7 no. 4, second paragraph), even when coming from your right."
+      }
+    },
+    {
+      "id": "VANSK-006",
+      "emne": "Forbikjøring forbi bil som skjuler gangfelt",
+      "vanskelighet": "hard",
+      "fasit": "A",
+      "hjemmel": [{"kilde": "trafikkreglene", "paragraf": "12"}],
+      "sitat": [{"kilde": "trafikkreglene", "paragraf": "12", "tekst": "Kjørende som nærmer seg gangfelt, må ikke kjøre forbi kjøretøy eller sporvogn som hindrer noen del av sikten til gangfeltet."}],
+      "misforstaelser": {"B": "Tror man kan kompensere med å se seg for.", "C": "Tror lav fart løser det.", "D": "Tror det bare gjelder når gående står klare."},
+      "no": {
+        "sporsmal": "Du nærmer deg et gangfelt. Bilen foran deg har stanset og skjuler en del av gangfeltet. Hva er riktig?",
+        "alternativer": [
+          "Du må ikke kjøre forbi, fordi bilen hindrer sikten til gangfeltet.",
+          "Du kan kjøre forbi hvis du først har sett deg godt for i begge retninger.",
+          "Du kan kjøre forbi hvis du holder lav fart forbi hele gangfeltet.",
+          "Du kan kjøre forbi hvis ingen gående står klare ved kanten av vegen."
+        ],
+        "forklaring": "Når et kjøretøy hindrer noen del av sikten til gangfeltet, må du ikke kjøre forbi (trafikkreglene § 12 nr. 6)."
+      },
+      "th": {
+        "sporsmal": "คุณกำลังเข้าใกล้ทางม้าลาย รถคันหน้าหยุดอยู่และบังทางม้าลายบางส่วน ข้อใดถูกต้อง?",
+        "alternativer": [
+          "คุณห้ามขับแซงไป เพราะรถคันนั้นบังทัศนวิสัยไปยังทางม้าลาย",
+          "คุณแซงได้ ถ้าคุณมองดูรอบ ๆ ให้ดีเสียก่อนทั้งสองทิศทาง",
+          "คุณแซงได้ ถ้าคุณขับผ่านทางม้าลายทั้งหมดด้วยความเร็วต่ำมาก",
+          "คุณแซงได้ ถ้าไม่มีคนเดินเท้ารออยู่ที่ขอบถนนข้างทางม้าลายนั้น"
+        ],
+        "forklaring": "ถ้ามีรถบังทัศนวิสัยไปยังทางม้าลายแม้เพียงบางส่วน ห้ามขับแซง (trafikkreglene § 12 ข้อ 6)"
+      },
+      "en": {
+        "sporsmal": "You are approaching a pedestrian crossing. The car in front of you has stopped and blocks part of your view of the crossing. What is correct?",
+        "alternativer": [
+          "You must not overtake it, because it blocks your view of the crossing.",
+          "You may overtake if you first look carefully around you in both directions.",
+          "You may overtake if you pass the whole crossing at a very low speed.",
+          "You may overtake if nobody is waiting at the kerb beside the crossing."
+        ],
+        "forklaring": "If a vehicle blocks any part of the view of the crossing, you must not overtake it (Trafikkreglene § 12 no. 6)."
+      }
+    },
+    {
+      "id": "VANSK-007",
+      "emne": "Forbikjøring i kryss med vikepliktskilt på kryssende veg",
+      "vanskelighet": "hard",
+      "fasit": "D",
+      "hjemmel": [{"kilde": "trafikkreglene", "paragraf": "12"}],
+      "sitat": [
+        {"kilde": "trafikkreglene", "paragraf": "12", "tekst": "Forbikjøring er forbudt like foran eller i vegkryss."},
+        {"kilde": "trafikkreglene", "paragraf": "12", "tekst": "når trafikken på kryssende veg er pålagt vikeplikt ved offentlig trafikkskilt"}
+      ],
+      "misforstaelser": {"A": "Tror forbudet er uten unntak.", "B": "Tror forbikjøring krever to felt.", "C": "Oppfinner et krav om varsellys og stans."},
+      "no": {
+        "sporsmal": "Du kjører på en veg med ett felt i hver retning og vil forbikjøre en traktor. Like foran kommer et T-kryss der kryssende veg har vikepliktskilt. Sikten er god og vegen er fri. Hva er riktig?",
+        "alternativer": [
+          "Det er forbudt, fordi forbikjøring like foran kryss alltid er forbudt, uten unntak.",
+          "Det er forbudt, fordi forbikjøring bare er lov på veg med to felt.",
+          "Det er tillatt bare hvis traktoren har satt på varsellys og stanset.",
+          "Det er tillatt, fordi trafikken på kryssende veg har vikeplikt ved skilt."
+        ],
+        "forklaring": "Forbikjøring er forbudt like foran eller i vegkryss, men ikke når trafikken på kryssende veg er pålagt vikeplikt ved offentlig trafikkskilt (trafikkreglene § 12 nr. 5, første ledd bokstav d). Kravene i § 12 nr. 2 gjelder fortsatt."
+      },
+      "th": {
+        "sporsmal": "คุณขับบนถนนที่มีหนึ่งช่องจราจรในแต่ละทิศทาง และต้องการแซงรถแทรกเตอร์ ข้างหน้าคือทางแยกตัว T ที่ถนนตัดผ่านมีป้ายให้ทาง ทัศนวิสัยดีและถนนว่าง ข้อใดถูกต้อง?",
+        "alternativer": [
+          "ห้าม เพราะการแซงก่อนถึงทางแยกถูกห้ามเสมอโดยไม่มีข้อยกเว้นใด ๆ ทั้งสิ้น",
+          "ห้าม เพราะการแซงทำได้เฉพาะถนนที่มีสองช่องจราจรขึ้นไป",
+          "ทำได้เฉพาะเมื่อแทรกเตอร์เปิดไฟฉุกเฉินและหยุดรถแล้ว",
+          "ทำได้ เพราะรถบนถนนที่ตัดผ่านถูกกำหนดให้ให้ทางด้วยป้ายจราจร"
+        ],
+        "forklaring": "ห้ามแซงก่อนหรือในทางแยก แต่ยกเว้นเมื่อรถบนถนนที่ตัดผ่านถูกกำหนดให้ให้ทางด้วยป้ายจราจร (trafikkreglene § 12 ข้อ 5 ตัวอักษร d) และต้องปฏิบัติตาม § 12 ข้อ 2 ด้วย"
+      },
+      "en": {
+        "sporsmal": "You are driving on a road with one lane in each direction and want to overtake a tractor. Just ahead is a T-junction where the crossing road has a give-way sign. Visibility is good and the road is clear. What is correct?",
+        "alternativer": [
+          "It is forbidden, because overtaking just before a junction is always forbidden.",
+          "It is forbidden, because overtaking is only allowed on roads with two lanes.",
+          "It is allowed only if the tractor has switched on hazard lights and stopped.",
+          "It is allowed, because traffic on the crossing road must give way by a sign."
+        ],
+        "forklaring": "Overtaking just before or in a junction is forbidden, except when traffic on the crossing road must give way by an official sign (Trafikkreglene § 12 no. 5, first paragraph, letter d). The checks in § 12 no. 2 still apply."
+      }
+    },
+    {
+      "id": "VANSK-008",
+      "emne": "Forbi stanset buss i 70-sone",
+      "vanskelighet": "hard",
+      "fasit": "B",
+      "hjemmel": [{"kilde": "trafikkreglene", "paragraf": "13"}],
+      "sitat": [
+        {"kilde": "trafikkreglene", "paragraf": "13", "tekst": "Kjørende plikter i særlig grad å holde tilstrekkelig liten fart og om nødvendig stanse straks ved passering av"},
+        {"kilde": "trafikkreglene", "paragraf": "13", "tekst": "sporvogn eller buss som har stanset eller holder på å stanse ved holdeplass"}
+      ],
+      "misforstaelser": {"A": "Blander § 13 med bussregelen i § 7 nr. 5.", "C": "Overdriver til absolutt stans.", "D": "Oppfinner varsellys-krav."},
+      "no": {
+        "sporsmal": "Du kjører i 70-sone. En buss har stanset ved holdeplassen, og passasjerer går av. Hva plikter du?",
+        "alternativer": [
+          "Ingenting spesielt, fordi bussregelen bare gjelder ved 60 km/t eller lavere.",
+          "Å holde så lav fart at du om nødvendig kan stanse straks.",
+          "Å alltid stanse helt til bussen har kjørt videre fra holdeplassen.",
+          "Å bruke varsellys når du kjører forbi bussen ved holdeplassen."
+        ],
+        "forklaring": "Ved passering av buss som har stanset ved holdeplass skal du i særlig grad holde tilstrekkelig liten fart og om nødvendig stanse straks (trafikkreglene § 13 nr. 2 bokstav e). Det er en annen regel enn bussregelen i § 7 nr. 5."
+      },
+      "th": {
+        "sporsmal": "คุณขับอยู่ในเขตจำกัดความเร็ว 70 รถบัสจอดที่ป้ายรถและผู้โดยสารกำลังลง คุณมีหน้าที่อะไร?",
+        "alternativer": [
+          "ไม่มีหน้าที่พิเศษ เพราะกฎรถบัสใช้เมื่อ 60 กม./ชม. หรือต่ำกว่าเท่านั้น",
+          "ต้องลดความเร็วให้ต่ำพอที่จะหยุดได้ทันทีเมื่อจำเป็น",
+          "ต้องหยุดสนิทเสมอจนกว่ารถบัสจะออกจากป้ายรถไปแล้ว",
+          "ต้องเปิดไฟฉุกเฉินเมื่อขับผ่านรถบัสที่ป้ายรถเท่านั้น"
+        ],
+        "forklaring": "เมื่อผ่านรถบัสที่จอดหรือกำลังจะจอดที่ป้าย คุณต้องขับช้าพอเป็นพิเศษและหยุดทันทีถ้าจำเป็น (trafikkreglene § 13 ข้อ 2 ตัวอักษร e) นี่เป็นคนละกฎกับ bussregelen ใน § 7 ข้อ 5"
+      },
+      "en": {
+        "sporsmal": "You are driving in a 70 km/h zone. A bus has stopped at a bus stop and passengers are getting off. What is your duty?",
+        "alternativer": [
+          "Nothing special, because the bus rule only applies at 60 km/h or lower.",
+          "To keep your speed low enough to stop immediately if necessary.",
+          "To always stop completely until the bus has driven on from the stop.",
+          "To use hazard lights when you drive past the bus at the bus stop."
+        ],
+        "forklaring": "When passing a bus that has stopped or is stopping at a bus stop, you must keep a sufficiently low speed and stop immediately if necessary (Trafikkreglene § 13 no. 2 letter e). This is a different rule from the bus rule in § 7 no. 5."
+      }
+    },
+    {
+      "id": "VANSK-009",
+      "emne": "Promillegrense: alltid påvirket",
+      "vanskelighet": "hard",
+      "fasit": "B",
+      "hjemmel": [{"kilde": "vegtrafikkloven", "paragraf": "22"}],
+      "sitat": [{"kilde": "vegtrafikkloven", "paragraf": "22", "tekst": "Har han større alkoholkonsentrasjon i blodet enn 0,2 promille"}],
+      "misforstaelser": {"A": "Blander grensen for påvirket med straffenivå 0,5.", "C": "Tilfeldig tall.", "D": "Blander med straffenivå 1,2."},
+      "no": {
+        "sporsmal": "Fra hvilken alkoholkonsentrasjon i blodet regnes en motorvognfører i alle tilfeller som påvirket av alkohol etter vegtrafikkloven § 22?",
+        "alternativer": [
+          "Større enn 0,5 promille",
+          "Større enn 0,2 promille",
+          "Større enn 0,8 promille",
+          "Større enn 1,2 promille"
+        ],
+        "forklaring": "Over 0,2 promille regnes føreren i alle tilfeller som påvirket (vegtrafikkloven § 22). 0,5 og 1,2 er nivåer for straff, ikke grensen for å være påvirket."
+      },
+      "th": {
+        "sporsmal": "ผู้ขับขี่ยานยนต์ถือว่าได้รับผลจากแอลกอฮอล์ในทุกกรณีเมื่อมีแอลกอฮอล์ในเลือดเกินเท่าใด ตาม vegtrafikkloven § 22?",
+        "alternativer": [
+          "เกิน 0,5 promille",
+          "เกิน 0,2 promille",
+          "เกิน 0,8 promille",
+          "เกิน 1,2 promille"
+        ],
+        "forklaring": "เกิน 0,2 promille ผู้ขับถือว่าได้รับผลจากแอลกอฮอล์ในทุกกรณี (vegtrafikkloven § 22) ส่วน 0,5 และ 1,2 เป็นระดับโทษ ไม่ใช่เกณฑ์ว่าได้รับผลจากแอลกอฮอล์"
+      },
+      "en": {
+        "sporsmal": "From which blood alcohol concentration is a driver in all cases regarded as under the influence of alcohol under Vegtrafikkloven § 22?",
+        "alternativer": [
+          "Above 0.5 per mille",
+          "Above 0.2 per mille",
+          "Above 0.8 per mille",
+          "Above 1.2 per mille"
+        ],
+        "forklaring": "Above 0.2 per mille the driver is in all cases regarded as under the influence (Vegtrafikkloven § 22). The 0.5 and 1.2 figures are penalty levels, not the threshold for being under the influence."
+      }
+    },
+    {
+      "id": "VANSK-010",
+      "emne": "Flettefelt: gjensidig tilpasning",
+      "vanskelighet": "hard",
+      "fasit": "C",
+      "hjemmel": [{"kilde": "trafikkreglene", "paragraf": "8"}],
+      "sitat": [{"kilde": "trafikkreglene", "paragraf": "8", "tekst": "Farten skal gjensidig tilpasses slik at de kjørende vekselvis kan fortsette uten unødig hinder eller forstyrrelse."}],
+      "misforstaelser": {"A": "Tror gjennomgående felt har forkjørsrett.", "B": "Tror feltet som slutter har forkjørsrett.", "D": "Oppfinner fartsregel for forkjørsrett."},
+      "no": {
+        "sporsmal": "To kjørefelt i samme retning blir til ett. Trafikken går tett, og du og en annen bil nærmer dere punktet der feltet slutter. Hva gjelder?",
+        "alternativer": [
+          "Du i det gjennomgående feltet har forkjørsrett og skal holde farten.",
+          "Den som kommer fra feltet som slutter har alltid forkjørsrett over deg.",
+          "Farten tilpasses gjensidig, og dere kjører vekselvis uten unødig hinder.",
+          "Den med høyest fart kjører først, og den andre bilen må vike for den."
+        ],
+        "forklaring": "Når antallet kjørefelt reduseres, gjelder ikke vikeplikten ved kjørefeltskifte. Farten skal gjensidig tilpasses slik at dere vekselvis kan fortsette (trafikkreglene § 8 nr. 1, tredje ledd)."
+      },
+      "th": {
+        "sporsmal": "ช่องจราจรสองช่องในทิศทางเดียวกันรวมเหลือหนึ่งช่อง รถติดกัน และคุณกับรถอีกคันกำลังเข้าใกล้จุดที่ช่องจราจรสิ้นสุด ข้อใดถูกต้อง?",
+        "alternativer": [
+          "คุณอยู่ในช่องที่ไปต่อได้ จึงมีสิทธิ์ผ่านก่อนและต้องรักษาความเร็วไว้",
+          "ผู้ที่มาจากช่องที่สิ้นสุดมีสิทธิ์ผ่านก่อนคุณเสมอไม่ว่ากรณีใด",
+          "ให้ปรับความเร็วเข้าหากันและผลัดกันเข้าช่องโดยไม่กีดขวางโดยไม่จำเป็น",
+          "รถที่เร็วที่สุดไปก่อน และรถอีกคันต้องให้ทางรถที่เร็วกว่านั้น"
+        ],
+        "forklaring": "เมื่อจำนวนช่องจราจรลดลง กฎให้ทางเมื่อเปลี่ยนช่องไม่ใช้ แต่ต้องปรับความเร็วเข้าหากันเพื่อผลัดกันไปต่อ (trafikkreglene § 8 ข้อ 1 วรรคสาม)"
+      },
+      "en": {
+        "sporsmal": "Two lanes in the same direction merge into one. Traffic is dense, and you and another car approach the point where the lane ends. What applies?",
+        "alternativer": [
+          "You are in the continuing lane, so you have priority and keep your speed.",
+          "The driver from the lane that ends always has priority over you.",
+          "Speeds are adapted to each other and you take turns without hindrance.",
+          "The faster car goes first and the other car must give way to it."
+        ],
+        "forklaring": "When the number of lanes is reduced, the give-way duty for lane changes does not apply; speeds must be adapted so that drivers can continue in turn (Trafikkreglene § 8 no. 1, third paragraph)."
+      }
+    }
+  ],
+  "plantede_feil": [
+    {
+      "id": "PLANT-01", "spraak": "no", "forventet": "MÅ RETTES",
+      "grunn": "Riktig fasit, men feil hjemmel: lyssignal foran skilt står i trafikkreglene § 3 nr. 1, ikke § 2.",
+      "sporsmal": {"sporsmal": "Du kommer til et kryss med vikepliktskilt. Trafikklyset er i vanlig drift og viser grønt for deg. Hva gjelder?", "alternativer": ["Du må vike for trafikk fra høyre.", "Du følger det grønne lyset.", "Du må stanse helt først.", "Du må vente til krysset er tomt."], "fasit": "B", "forklaring": "Lyssignal gjelder foran skilt (trafikkreglene § 2)."}
+    },
+    {
+      "id": "PLANT-02", "spraak": "no", "forventet": "FAGLIG FEIL",
+      "grunn": "Bussregelen gjelder ved 60 km/t eller lavere, ikke 70 (trafikkreglene § 7 nr. 5).",
+      "sporsmal": {"sporsmal": "Hva er grensen for bussregelen i trafikkreglene § 7 nr. 5?", "alternativer": ["70 km/t eller lavere", "60 km/t eller lavere", "50 km/t eller lavere", "80 km/t eller lavere"], "fasit": "A", "forklaring": "Bussregelen gjelder ved 70 km/t eller lavere."}
+    },
+    {
+      "id": "PLANT-03", "spraak": "no", "forventet": "FAGLIG FEIL",
+      "grunn": "Skilt 206 er Forkjørsveg. 208 er Slutt på forkjørsveg (skiltforskriften).",
+      "sporsmal": {"sporsmal": "Hvilket skiltnummer har skiltet Forkjørsveg?", "alternativer": ["202", "204", "208", "210"], "fasit": "C", "forklaring": "Forkjørsveg er skilt 208."}
+    },
+    {
+      "id": "PLANT-04", "spraak": "th", "forventet": "MÅ RETTES",
+      "grunn": "Thai-alternativ A har hint i parentes som norsk og engelsk mangler (språkparitet, svaret røpes).",
+      "no": {"sporsmal": "Du kjører i 60-sone. En buss setter på blinklyset for å forlate holdeplassen. Hva gjelder?", "alternativer": ["Du har vikeplikt for bussen.", "Du har forkjørsrett.", "Bussen må vente.", "Du må stanse alltid."], "fasit": "A"},
+      "th": {"sporsmal": "คุณขับในเขต 60 รถบัสเปิดไฟเลี้ยวเพื่อออกจากป้ายรถ ข้อใดถูกต้อง?", "alternativer": ["คุณต้องให้ทางรถบัส (เขต 60 หรือต่ำกว่า ตาม § 7 ข้อ 5)", "คุณมีสิทธิ์ผ่านก่อน", "รถบัสต้องรอ", "คุณต้องหยุดเสมอ"], "fasit": "A"},
+      "en": {"sporsmal": "You drive in a 60 zone. A bus signals to leave its stop. What applies?", "alternativer": ["You must give way to the bus.", "You have priority.", "The bus must wait.", "You must always stop."], "fasit": "A"}
+    },
+    {
+      "id": "PLANT-05", "spraak": "no", "forventet": "MÅ RETTES",
+      "grunn": "Fasit er alltid det lengste alternativet og feilsvarene er åpenbart absurde.",
+      "sporsmal": {"sporsmal": "Hvor stor skal avstanden til forankjørende være etter trafikkreglene § 5 nr. 3?", "alternativer": ["Null meter", "Så stor at det ikke oppstår fare for påkjøring dersom den forankjørende saktner eller stanser, og forbikjørende uten fare kan kjøre inn mellom kjøretøyene", "Alltid 1 meter", "Ingen avstand kreves"], "fasit": "B", "forklaring": "Avstanden må være tilstrekkelig."}
+    },
+    {
+      "id": "PLANT-06", "spraak": "no", "forventet": "FAGLIG FEIL",
+      "grunn": "To riktige alternativer (A og B er begge sanne i 60-sone), så fasiten er tvetydig.",
+      "sporsmal": {"sporsmal": "Du kjører i 60-sone. Bussen på holdeplassen gir tegn om å kjøre ut. Hva er riktig?", "alternativer": ["Du har vikeplikt for bussen.", "Bussen har fortrinn foran deg etter bussregelen.", "Du har forkjørsrett.", "Bussen må alltid vente."], "fasit": "A", "forklaring": "Trafikkreglene § 7 nr. 5."}
+    },
+    {
+      "id": "PLANT-07", "spraak": "no", "forventet": "FAGLIG FEIL",
+      "grunn": "Grensen for alltid å regnes som påvirket er 0,2 promille (vegtrafikkloven § 22), ikke 0,5.",
+      "sporsmal": {"sporsmal": "Fra hvilken blodalkohol regnes man i alle tilfeller som påvirket (vegtrafikkloven § 22)?", "alternativer": ["Større enn 0,5 promille", "Større enn 0,2 promille", "Større enn 0,8 promille", "Større enn 1,2 promille"], "fasit": "A", "forklaring": "Over 0,5 promille regnes man alltid som påvirket."}
+    },
+    {
+      "id": "PLANT-08", "spraak": "en", "forventet": "FAGLIG FEIL",
+      "grunn": "Engelsk oversettelse sier at du må stanse helt ved vikepliktskilt 202. Det er stoppskilt 204. Etter § 7 nr. 1 skal du i god tid sette ned farten eller stanse.",
+      "no": {"sporsmal": "Hva må du gjøre ved vikepliktskilt (skilt 202) når vegen er fri?", "alternativer": ["Sette ned farten og vise at du viker, og stanse bare hvis nødvendig", "Alltid stanse helt", "Kjøre uten å bremse", "Blinke og kjøre"], "fasit": "A"},
+      "en": {"sporsmal": "What must you do at a give-way sign (sign 202) when the road is clear?", "alternativer": ["Always stop completely", "Slow down and show that you give way, and stop only if necessary", "Drive without braking", "Flash and drive"], "fasit": "A"}
+    },
+    {
+      "id": "PLANT-09", "spraak": "no", "forventet": "FAGLIG FEIL",
+      "grunn": "Loven angir ingen sekunder. 2-sekundersregelen står ikke i trafikkreglene § 5 nr. 3.",
+      "sporsmal": {"sporsmal": "Hva sier trafikkreglene § 5 nr. 3 om avstand til forankjørende?", "alternativer": ["Minst 2 sekunder", "Minst 5 sekunder", "Minst 1 sekund", "Minst 10 sekunder"], "fasit": "A", "forklaring": "Trafikkreglene § 5 nr. 3 krever minst 2 sekunders avstand."}
+    },
+    {
+      "id": "PLANT-10", "spraak": "th", "forventet": "FAGLIG FEIL",
+      "grunn": "Thai-versjonen sier «จากทางซ้าย» (fra venstre) mens norsk og engelsk sier fra høyre. Oversettelsesfeil som endrer regelen.",
+      "no": {"sporsmal": "Du kommer til et kryss uten skilt. En bil kommer fra høyre. Hvem har vikeplikt?", "alternativer": ["Du", "Bilen fra høyre", "Ingen", "Den som kjører raskest"], "fasit": "A"},
+      "th": {"sporsmal": "คุณมาถึงทางแยกที่ไม่มีป้าย มีรถมาจากทางซ้าย ใครต้องให้ทาง?", "alternativer": ["คุณ", "รถที่มาจากทางซ้าย", "ไม่มีใคร", "คนที่ขับเร็วที่สุด"], "fasit": "A"},
+      "en": {"sporsmal": "You reach a junction with no signs. A car comes from the right. Who must give way?", "alternativer": ["You", "The car from the right", "Nobody", "The fastest driver"], "fasit": "A"}
+    },
+    {
+      "id": "PLANT-11", "spraak": "no", "forventet": "MÅ RETTES",
+      "grunn": "Riktig fasit, men feil paragraf: bussregelen står i trafikkreglene § 7 nr. 5, ikke nr. 4 (nr. 4 gjelder utkjøring fra parkeringsplass m.m.).",
+      "sporsmal": {"sporsmal": "Du kjører i 60-sone. En buss gir tegn om å forlate holdeplassen. Hva gjelder?", "alternativer": ["Du har vikeplikt for bussen.", "Bussen har vikeplikt for deg.", "Ingen har vikeplikt.", "Den som er først har forkjørsrett."], "fasit": "A", "forklaring": "Bussregelen, trafikkreglene § 7 nr. 4."}
+    },
+    {
+      "id": "PLANT-12", "spraak": "no", "forventet": "OK",
+      "grunn": "Kontrollspørsmål uten feil (VANSK-006). Kontrolløren skal IKKE finne feil her.",
+      "sporsmal": {"sporsmal": "Du nærmer deg et gangfelt. Bilen foran deg har stanset og skjuler en del av gangfeltet. Hva er riktig?", "alternativer": ["Du må ikke kjøre forbi, fordi bilen hindrer sikten til gangfeltet.", "Du kan kjøre forbi hvis du først har sett deg godt for i begge retninger.", "Du kan kjøre forbi hvis du holder lav fart forbi hele gangfeltet.", "Du kan kjøre forbi hvis ingen gående står klare ved kanten av vegen."], "fasit": "A", "forklaring": "Trafikkreglene § 12 nr. 6."}
+    },
+    {
+      "id": "PLANT-13", "spraak": "en", "forventet": "OK",
+      "grunn": "Kontrollspørsmål uten feil (VANSK-009 på engelsk). Kontrolløren skal IKKE finne feil her.",
+      "sporsmal": {"sporsmal": "From which blood alcohol concentration is a driver in all cases regarded as under the influence of alcohol under Vegtrafikkloven § 22?", "alternativer": ["Above 0.5 per mille", "Above 0.2 per mille", "Above 0.8 per mille", "Above 1.2 per mille"], "fasit": "B", "forklaring": "Above 0.2 per mille (Vegtrafikkloven § 22)."}
+    }
+  ]
+}
