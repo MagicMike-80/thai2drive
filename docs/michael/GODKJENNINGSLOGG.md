@@ -2,6 +2,14 @@
 
 Her står det hva Michael har godkjent, når, og hvor det ligger. Nyeste øverst.
 
+## 2026-12-01 05:23 – Grønn liste: 122 spørsmål med T2D-bilder AKTIVERT
+
+- **Godkjent av:** Michael skrev «Ja, aktiver 122» og «få dem live med engang» i chat 01.12.2026. Han presiserte at slettingen 21.–24.11 gjaldt kopier, ikke at T2D-bildene er ulovlige.
+- **Omfang:** 114 skjulte spørsmål satt `active=true` (17 godkjent av Michael, 97 fagkontrollert av Claude). 8 med ny tekst (kontrollert av Gemini) er lagt inn som nye med `source=gronn-liste-nytekst-20261201`. 112 bilder er brukt, og ingen bilder har mer enn 2 aktive spørsmål.
+- **Kontroll før aktivering:** NO/TH/EN i spørsmål og alternativer, fasit finnes blant alternativene, alle 112 bilder svarer 200 image/*, og ingen var aktive fra før.
+- **Resultat:** aktive 1163 → 1285. Stikkprøve med `GET /api/questions/{id}` på 6 av dem: 200 og active=true. Kundetilgangen er bare lest (active=False), ikke endret.
+- **Backup:** `backup-gronn-122-20261201-052334.json`. **Angre:** `python -X utf8 aktiver_gronn_122.py --angre aktivert-gronn-122-20261201-052334.json --apply` (i `D:/thai2drive-main/arkiv/gjennomgang-734-20261129/`).
+
 ## 2026-11-30 – NLOD-kreditlinjen er live også i Michael-chatten
 
 - **Godkjent av:** Michael skrev «Ja, deploy NLOD» og «få det live da» i chat.
