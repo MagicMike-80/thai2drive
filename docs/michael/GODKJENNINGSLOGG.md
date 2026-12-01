@@ -2,6 +2,14 @@
 
 Her står det hva Michael har godkjent, når, og hvor det ligger. Nyeste øverst.
 
+## 2026-12-01 – Michael AI ukeplan runde 1–3
+
+- **Godkjent av:** Michael skrev «godkjent gå live» i chat 01.12.2026.
+- **Omfang:** Frustrasjon på thai uten emnevalg på slutten. 10-åring-replikken er et løfte, ikke en påstand. «Din feil»: ta din del og sjekk fakta. Ingen påklistret «Presisering» når svaret allerede sier regelen. «Gir opp»: avtale om neste økt og én mikrooppgave. Tidslinje for økta i prompten, så han aldri benekter tidligere meldinger. Stryk-diagnosen antar ikke resultatark og stiller ikke to spørsmål med «eller». Fast regresjonstest `tools/michael_probe/regresjon.py`.
+- **Commit:** 6f855c1, 3762cad, 9f776a9, ae8796b på main. **LIVE:** `/api/web/version` = 2026-12-01-ae8796ba. Regresjon live: 45/46 (før: 33/38). Eneste feil: skyld-no åpner med «Nei», ustabil sak, faglig innhold riktig. Resultat: `docs/michael/ukeplan/regresjon-2026-12-01-live-etter-r3.json`.
+- **Ikke med:** HAV-vakten fra kveldsrunden (e803556) venter på egen GODKJENT.
+- **Angre:** `git revert ae8796b 9f776a9 6f855c1` og push til main.
+
 ## 2026-12-01 05:23 – Grønn liste: 122 spørsmål med T2D-bilder AKTIVERT
 
 - **Godkjent av:** Michael skrev «Ja, aktiver 122» og «få dem live med engang» i chat 01.12.2026. Han presiserte at slettingen 21.–24.11 gjaldt kopier, ikke at T2D-bildene er ulovlige.
