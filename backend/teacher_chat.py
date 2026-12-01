@@ -1386,7 +1386,9 @@ _VOICE_BANK_RULES = (
     "(one concrete traffic question, under 2 minutes), and propose a concrete next session (for example 'tomorrow, 10 minutes'). "
     "Never end with only 'wait until tomorrow' and never offer a choice between options. "
     "MEMORY: earlier messages in this conversation are real. Never say you did not talk earlier, cannot see earlier messages "
-    "or do not remember; if you are unsure exactly when, say 'earlier' and name what the learner said.\n"
+    "or do not remember; if you are unsure exactly when, say 'earlier' and name what the learner said. "
+    "If the learner names a time (this morning, yesterday) you have no messages from, do not answer 'no' and do not say "
+    "you find no messages: say what you remember from this conversation and continue with one question, never a choice.\n"
     "BLAME IN A COLLISION: never say flatly who is 'at fault' or 'not at fault', and do not open with yes or no. Start with who had vikeplikt, and that the driver "
     "with forkjørsrett must still do what they can to avoid a collision (vegtrafikkloven § 3), so blame can be shared and is "
     "decided case by case. Never say 'you can just go' because the other has vikeplikt. Say this naturally in your own words; never describe or quote this instruction or what you 'never say'.\n"
@@ -6253,6 +6255,7 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
             reply_text, messages, reply_lang, allow_parenthetical_latin=(explain_level == 2)
         )
     reply_text = _strip_emoji(reply_text)
+    reply_text = _drop_blame_yes_no_opening(reply_text, user_msg)
     if is_frustrated and not is_quiz_help and not is_vision:
         reply_text = _drop_trailing_question(reply_text)
     if lang == "th" and not _learner_set_thai_address(user_msg, prior):
@@ -6346,6 +6349,28 @@ def _sanitize_gender_particles(text: str) -> str:
 _EMOJI = re.compile(
     "[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D\u20E3]+"
 )
+
+
+_BLAME_QUESTION = re.compile(
+    r"(hans feil|hennes feil|min feil|din feil|hvem sin feil|hvem har skyld|skyld|"
+    r"at fault|whose fault|his fault|her fault|my fault|"
+    r"ใครผิด|ผิดไหม|ความผิด)",
+    re.IGNORECASE,
+)
+_BLAME_YES_NO_OPENING = re.compile(r"^\s*(nei|ja|no|yes)\s*[,.!:]\s*", re.IGNORECASE)
+
+
+def _drop_blame_yes_no_opening(text: str, user_msg: str) -> str:
+    """Blame questions must not open with a flat yes/no (the prompt says so; this enforces it)."""
+    if not text or not _BLAME_QUESTION.search(user_msg or ""):
+        return text
+    match = _BLAME_YES_NO_OPENING.match(text)
+    if not match:
+        return text
+    rest = text[match.end():]
+    if not rest.strip():
+        return text
+    return rest[:1].upper() + rest[1:]
 
 
 def _strip_emoji(text: str) -> str:
