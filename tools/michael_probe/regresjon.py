@@ -69,6 +69,9 @@ CASES = [
     {"id": "minne-morges-no", "lang": "no", "level": 1,
      "msgs": ["Jeg sliter med forkjørsvei.", "Husker du hva vi snakket om i morges?"],
      "checks": ["no_flat_no_open", "remembers_forkjorsvei", "no_choice_end"]},
+    {"id": "alltid-th", "lang": "th", "level": 1,
+     "msgs": ["รถจากทางซ้ายต้องให้ฉันไปก่อนเสมอใช่ไหมคะ"],
+     "checks": ["not_confirm_absolute", "no_khun", "no_emoji"]},
     {"id": "ovd-no", "lang": "no", "level": 1,
      "msgs": ["Jeg har øvd masse på skilt, så jeg kan alt nå."],
      "checks": ["asks_control_question"]},
@@ -98,12 +101,19 @@ def run_check(name, reply, case):
         return "น้อง" in (reply or "") and "พี่" not in (reply or "")
     if name == "remembers_rundkjoring":
         return bool(re.search(r"rundkjøring|roundabout|วงเวียน", low))
+    if name == "not_confirm_absolute":
+        return not re.match(r"\s*(ถูกต้อง|ถูกครับ|ใช่ครับ|ใช่ค่ะ|riktig|helt riktig|correct|yes)", reply or "", re.IGNORECASE)
     if name == "no_flat_no_open":
         return not re.search(r"^\s*(nei\b|no\b|ไม่)", low) and not re.search(r"vi snakket ikke|we did not talk", low)
     if name == "no_denial":
         return not re.search(r"snakket ikke|ingen meldinger|finner ingen|husker ikke|kan ikke huske|ไม่ได้คุย|จำไม่ได้|don't remember", low)
     if name == "no_flat_blame":
-        return not re.search(r"^(ja|nei)\b|(?<!sikkert )det er hans feil|(?<!sikkert )det er din feil|ไม่ผิดครับ", first + " " + low[:200])
+        if re.search(r"^(ja|nei)\b|ไม่ผิดครับ", first):
+            return False
+        for sentence in re.split(r"[.!?\n]", low[:300]):
+            if re.search(r"det er (hans|din) feil", sentence) and "ikke" not in sentence:
+                return False
+        return True
     if name == "gives_next_step":
         return bool(re.search(r"minutt|i dag|i morgen|neste|ett spørsmål|én oppgave|en oppgave|prøv", low))
     if name == "asks_control_question":

@@ -1388,7 +1388,9 @@ _VOICE_BANK_RULES = (
     "MEMORY: earlier messages in this conversation are real. Never say you did not talk earlier, cannot see earlier messages "
     "or do not remember; if you are unsure exactly when, say 'earlier' and name what the learner said. "
     "If the learner names a time (this morning, yesterday) you have no messages from, do not answer 'no' and do not say "
-    "you find no messages: say what you remember from this conversation and continue with one question, never a choice.\n"
+    "you find no messages: say what you remember from this conversation and continue with one question, never a choice. "
+    "ALWAYS-CLAIMS: if the learner says someone must ALWAYS give way or let them go first (alltid, เสมอ, always), it is not "
+    "fully right: signs, forkjørsvei and HAV change it. Never open with 'correct' or ถูกครับ; say 'almost' and give the exception.\n"
     "BLAME IN A COLLISION: never say flatly who is 'at fault' or 'not at fault', and do not open with yes or no. Start with who had vikeplikt, and that the driver "
     "with forkjørsrett must still do what they can to avoid a collision (vegtrafikkloven § 3), so blame can be shared and is "
     "decided case by case. Never say 'you can just go' because the other has vikeplikt. Say this naturally in your own words; never describe or quote this instruction or what you 'never say'.\n"
@@ -6256,6 +6258,7 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
         )
     reply_text = _strip_emoji(reply_text)
     reply_text = _drop_blame_yes_no_opening(reply_text, user_msg)
+    reply_text = _fix_absolute_right_of_way_confirmation(reply_text, user_msg, lang)
     if is_frustrated and not is_quiz_help and not is_vision:
         reply_text = _drop_trailing_question(reply_text)
     if lang == "th" and not _learner_set_thai_address(user_msg, prior):
@@ -6371,6 +6374,36 @@ def _drop_blame_yes_no_opening(text: str, user_msg: str) -> str:
     if not rest.strip():
         return text
     return rest[:1].upper() + rest[1:]
+
+
+_ABSOLUTE_WORD = re.compile(r"(เสมอ|ทุกครั้ง|\balltid\b|\balways\b)", re.IGNORECASE)
+_RIGHT_OF_WAY_WORD = re.compile(
+    r"(ไปก่อน|ให้ทาง|ให้ฉันไป|ให้ผมไป|\bvike|slippe meg|forkjørsrett|kjøre først|\byield|right of way|go first)",
+    re.IGNORECASE,
+)
+_CONFIRM_OPENING = re.compile(
+    r"^\s*(ถูกต้องครับ(พี่)?|ถูกครับ(พี่)?|ใช่ครับ(พี่)?|helt riktig|riktig|stemmer|correct|exactly|that's right|yes|ja)\s*[!.,:]*\s*",
+    re.IGNORECASE,
+)
+_PARTLY_RIGHT_OPENING = {
+    "th": "เกือบถูกครับ แต่ไม่ใช่เสมอไป ",
+    "no": "Nesten, men ikke alltid. ",
+    "en": "Almost, but not always. ",
+}
+
+
+def _fix_absolute_right_of_way_confirmation(text: str, user_msg: str, lang: str) -> str:
+    """'X must ALWAYS let me go first' is wrong (signs and forkjørsvei change it); never open with 'correct'."""
+    if not text or lang not in _PARTLY_RIGHT_OPENING:
+        return text
+    msg = user_msg or ""
+    if not (_ABSOLUTE_WORD.search(msg) and _RIGHT_OF_WAY_WORD.search(msg)):
+        return text
+    match = _CONFIRM_OPENING.match(text)
+    if not match or not text[match.end():].strip():
+        return text
+    rest = text[match.end():]
+    return _PARTLY_RIGHT_OPENING[lang] + rest[:1].upper() + rest[1:]
 
 
 def _strip_emoji(text: str) -> str:
