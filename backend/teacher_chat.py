@@ -4600,7 +4600,7 @@ def _exam_failure_diagnosis_instruction(step: int, lang: str, first_name: str = 
         bor_rule = "Never say ควร is optional or ทำหรือไม่ทำก็ได้. Never use a legal requirement (speed limit, stop sign, red light) as the example for 'bør'; a good example is keeping a longer following distance on a slippery road."
     step_rule = {
         1: "CURRENT STEP 1: React briefly and kindly, then ask ONLY how many mistakes the learner had and which "
-           "topics they failed (for example on the result sheet from Statens vegvesen). Do this even if the learner "
+           "topics they remember failing. Do not assume they have the result sheet; mention it at most as a help, never as a second question with 'or'. Do this even if the learner "
            "asks for a plan; the plan comes after the diagnosis.",
         2: "CURRENT STEP 2: If the learner has given the number of mistakes and topics, give one short, genuine "
            "encouragement (for example that it was almost good and they are capable), then ask ONE open question: "
