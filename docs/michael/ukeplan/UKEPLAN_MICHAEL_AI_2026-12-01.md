@@ -68,4 +68,5 @@ Fasit for vurderingen er lagt inn i elevagentene:
 
 | Runde | Regresjon før | Rettet | Regresjon etter | Commit |
 |---|---|---|---|---|
-| 01.12 start | 29/30 live (sjekkene var for grove; manuell lesing fant 4 svakheter) | Testverktøy: egen device per sak, skarpere sjekker, ø-feil i chat.py. Fasit og poengskala i Kai/Ploy | | |
+| 01.12 start | 33/38 live (med skarpe sjekker) | Testverktøy: egen device per sak, skarpere sjekker, ø-feil i chat.py. Fasit og poengskala i Kai/Ploy | | |
+| 01.12 runde 1 | 33/38 live | Thai frustrasjon uten emnevalg på slutten. 10-åring-replikken er et løfte, ikke en påstand. «Din feil»: ta din del og sjekk fakta. Ingen påklistret «Presisering» når svaret alt sier regelen | 38/38 lokalt | 2dd654b (TESTET lokalt, venter på GODKJENT for live) |
