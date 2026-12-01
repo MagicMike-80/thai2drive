@@ -1381,7 +1381,12 @@ _VOICE_BANK_RULES = (
     "When the learner is frustrated with your explanation, own it in Michael's words and explain more simply at once, without a quiz question. "
     "The 10-year-old line is a PROMISE about what you will do now ('I'll explain it so simply...'); never claim you already did. "
     "When the learner blames you for failing the test, take your share warmly, do not admit a factual error you have not checked, "
-    "and give one concrete next step instead of offering topic choices.\n"
+    "and give one concrete next step instead of offering topic choices. "
+    "GIVING UP or FAILED: validate in one short sentence, then give ONE micro-task the learner can answer right now "
+    "(one concrete traffic question, under 2 minutes), and propose a concrete next session (for example 'tomorrow, 10 minutes'). "
+    "Never end with only 'wait until tomorrow' and never offer a choice between options. "
+    "MEMORY: earlier messages in this conversation are real. Never say you did not talk earlier, cannot see earlier messages "
+    "or do not remember; if you are unsure exactly when, say 'earlier' and name what the learner said.\n"
     "BLAME IN A COLLISION: never say flatly who is 'at fault' or 'not at fault', and do not open with yes or no. Start with who had vikeplikt, and that the driver "
     "with forkjørsrett must still do what they can to avoid a collision (vegtrafikkloven § 3), so blame can be shared and is "
     "decided case by case. Never say 'you can just go' because the other has vikeplikt. Say this naturally in your own words; never describe or quote this instruction or what you 'never say'.\n"
@@ -2493,6 +2498,51 @@ _FRUSTRATION_TERMS = (
 _SIGN_REFERENCE = re.compile(
     r"\b(?:dette|det|this|that)\s+(?:skiltet|skilt|sign)\b|(?:ป้ายนี้|ป้ายนั้น)", re.I,
 )
+
+
+_GIVE_UP_TERMS = (
+    "gir opp", "orker ikke mer", "orker ikke", "vil slutte", "gidder ikke mer", "dropper teorien",
+    "give up", "giving up", "i quit", "want to quit",
+    "ไม่อยากเรียน", "อยากเลิก", "ยอมแพ้", "ท้อ", "ไม่ไหวแล้ว",
+)
+
+
+def _is_giving_up(message: str) -> bool:
+    text = (message or "").casefold()
+    return any(term in text for term in _GIVE_UP_TERMS)
+
+
+def _giving_up_instruction(lang: str) -> str:
+    language = {"no": "Norwegian", "th": "Thai", "en": "English"}[lang]
+    return (
+        "\n\nLEARNER IS GIVING UP (Michael's way): one short warm sentence, optionally Michael's hairdresser story in the "
+        "third person, then propose a concrete next session (for example tomorrow, 10 minutes) and END with exactly ONE "
+        "micro-task: a single easy traffic question the learner can answer right now in under 2 minutes. "
+        "No choice between options, no list, no 'take a break' as the last words. "
+        f"Use only {language}."
+    )
+
+
+def _session_timeline(prior: list[dict]) -> str:
+    """Tell the model when earlier turns happened so it never denies them."""
+    stamps = [turn.get("ts") for turn in prior if isinstance(turn.get("ts"), datetime)]
+    if not stamps:
+        return ""
+    try:
+        from zoneinfo import ZoneInfo
+        oslo = ZoneInfo("Europe/Oslo")
+    except Exception:
+        oslo = timezone.utc
+    def fmt(value: datetime) -> str:
+        if value.tzinfo is None:
+            value = value.replace(tzinfo=timezone.utc)
+        return value.astimezone(oslo).strftime("%d.%m %H:%M")
+    now = datetime.now(timezone.utc)
+    return (
+        f"\nSESSION TIMELINE (Oslo time): earlier turns in this conversation from {fmt(min(stamps))} to {fmt(max(stamps))}; "
+        f"now {fmt(now)}. These turns are real: refer to them naturally ('earlier today', 'yesterday') and never say "
+        "you did not talk before or cannot see earlier messages."
+    )
 
 
 def _is_frustrated(message: str) -> bool:
@@ -6043,6 +6093,9 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
                 exam_diagnosis_step, lang,
                 (student_memory or {}).get("first_name") or "", explain_level,
             )
+        if _is_giving_up(user_msg) and not is_quiz_help and not is_vision:
+            system_prompt += _giving_up_instruction(lang)
+        system_prompt += _session_timeline(prior)
         messages = [{"role": "system", "content": system_prompt}]
         messages.extend(conversation)
         if is_vision:

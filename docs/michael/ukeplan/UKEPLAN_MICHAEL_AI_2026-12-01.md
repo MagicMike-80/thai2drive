@@ -70,3 +70,4 @@ Fasit for vurderingen er lagt inn i elevagentene:
 |---|---|---|---|---|
 | 01.12 start | 33/38 live (med skarpe sjekker) | Testverktøy: egen device per sak, skarpere sjekker, ø-feil i chat.py. Fasit og poengskala i Kai/Ploy | | |
 | 01.12 runde 1 | 33/38 live | Thai frustrasjon uten emnevalg på slutten. 10-åring-replikken er et løfte, ikke en påstand. «Din feil»: ta din del og sjekk fakta. Ingen påklistret «Presisering» når svaret alt sier regelen | 38/38 lokalt | 2dd654b (TESTET lokalt, venter på GODKJENT for live) |
+| 01.12 runde 2 (tema 2.12 og 3.12 tatt tidlig) | 44/46 lokalt (3 nye saker) | «Gir opp»: egen instruks, avtale og én mikrooppgave. Tidslinje for økta i prompten, så han aldri benekter tidligere meldinger | 45/46 lokalt (thai «strøk igjen» går inn i stryk-diagnosen og ender med et valg; tas 3.12) | (se git log, TESTET lokalt) |

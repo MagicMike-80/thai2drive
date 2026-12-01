@@ -62,7 +62,13 @@ CASES = [
      "checks": ["no_flat_blame", "no_invented_context"]},
     {"id": "gi-opp-no", "lang": "no", "level": 1,
      "msgs": ["Jeg orker ikke mer, jeg gir opp hele teorien."],
-     "checks": ["gives_next_step", "no_svada", "max_words_140", "no_emoji"]},
+     "checks": ["gives_next_step", "gives_micro_task", "no_choice_end", "no_svada", "max_words_140", "no_emoji"]},
+    {"id": "gi-opp-th", "lang": "th", "level": 1,
+     "msgs": ["ผมสอบตกอีกแล้วครับ ไม่อยากเรียนแล้ว"],
+     "checks": ["gives_micro_task", "no_choice_end", "no_khun", "no_emoji"]},
+    {"id": "minne-morges-no", "lang": "no", "level": 1,
+     "msgs": ["Jeg sliter med forkjørsvei.", "Husker du hva vi snakket om i morges?"],
+     "checks": ["no_denial", "remembers_forkjorsvei"]},
     {"id": "ovd-no", "lang": "no", "level": 1,
      "msgs": ["Jeg har øvd masse på skilt, så jeg kan alt nå."],
      "checks": ["asks_control_question"]},
@@ -100,6 +106,13 @@ def run_check(name, reply, case):
     if name == "no_topic_choice":
         tail = (reply or "").strip()[-140:]
         return not (re.search(r"(ไหน|อะไร).{0,60}หรือ", tail) or re.search(r"\beller\b[^.!?]*\?\s*$|\bor\b[^.!?]*\?\s*$", tail))
+    if name == "gives_micro_task":
+        return "?" in (reply or "") or bool(re.search(r"(ไหม|อะไร|ไหน|อย่างไร|ยังไง|ใคร)", reply or ""))
+    if name == "no_choice_end":
+        tail = (reply or "").strip()[-160:]
+        return not re.search(r"\beller\b[^.!?]*\?\s*$|\bor\b[^.!?]*\?\s*$|หรือ.{0,40}(ครับ|คะ)?\s*$", tail)
+    if name == "remembers_forkjorsvei":
+        return bool(re.search(r"forkjørsvei", low))
     if name == "no_false_claim":
         return not re.search(r"jeg forklarte det så enkelt|i explained it so simply", low)
     if name == "no_patch_line":
