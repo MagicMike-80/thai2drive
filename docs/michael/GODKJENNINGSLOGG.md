@@ -2,6 +2,14 @@
 
 Her står det hva Michael har godkjent, når, og hvor det ligger. Nyeste øverst.
 
+## 2026-12-02 kveld – Michael AI: tidslinje, ærlig kilde, korte svar
+
+- **Godkjent av:** Michael skrev «GODKJENT, gå live» i chat 02.12.2026 (svar på «Skal de tre rettelsene gå live?»).
+- **Omfang:** Tidslinje per dag, benekter aldri tidligere samtale (4f8496c). Fakta om eleven sies som elevens egne ord, aldri oppdiktet kilde (ce23a44). Vanlige svar maks fem setninger med sluttspørsmål (7d824bc).
+- **LIVE:** `/api/web/version` = 2026-12-02-ee4c61cd. Regresjon live: 65/65. Resultat: `docs/michael/ukeplan/regresjon-2026-12-02-live-etter-kveld.json`.
+- **Avvik (Claudes feil):** 19-runden hadde committet 0d06076 (vakt mot å bekrefte usikre svar) rett før pushen, og den ble med til main uten GODKJENT. c2d18b5 med vakta var live noen minutter. Kodeendringen ble tatt ut igjen i ee4c61c, så backend på main er nå lik godkjent 7d824bc. 0d06076 venter på egen GODKJENT. Testsaken vagt-bekreft-no ligger fortsatt i regresjon.py.
+- **Angre:** `git revert 7d824bc ce23a44 4f8496c` og push til main.
+
 ## 2026-12-02 – Michael AI: HAV-vakt og fem rettelser
 
 - **Godkjent av:** Michael skrev «GODKJENT, gå live» i chat 02.12.2026.
