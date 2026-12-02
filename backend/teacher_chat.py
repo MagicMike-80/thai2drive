@@ -2603,6 +2603,59 @@ def _stuck_instruction(user_msg: str, prior: list[dict], lang: str) -> str:
     )
 
 
+_TEACHER_CONFIRMED = re.compile(
+    r"^\s*(riktig|helt riktig|stemmer|helt rett|akkurat|bra|nettopp|correct|exactly|right|that's right|yes|ja|"
+    r"ถูกต้อง|ถูกแล้ว|ถูกครับ|ใช่แล้ว|เก่งมาก)",
+    re.IGNORECASE,
+)
+
+
+def _is_learner_answer(message: str) -> bool:
+    text = (message or "").strip()
+    if not text or "?" in text or _is_dont_know(text) or _THAI_QUESTION_TAIL.search(text):
+        return False
+    return len(text.split()) <= 30 and len(text) <= 220
+
+
+def _answer_ladder_instruction(user_msg: str, prior: list[dict], lang: str) -> str:
+    """Michael's three-step ladder for answers to the teacher's own question in free chat."""
+    if not _is_learner_answer(user_msg):
+        return ""
+    last_teacher = next((t.get("content", "") for t in reversed(prior) if t.get("role") == "assistant"), "")
+    if not _last_question(last_teacher):
+        return ""
+    attempt, turns = 1, list(prior)
+    # Walk back over (teacher question, learner answer) pairs the teacher did not confirm as right.
+    i = len(turns) - 1
+    while i >= 1:
+        teacher, learner = turns[i], turns[i - 1]
+        if teacher.get("role") != "assistant" or learner.get("role") != "user":
+            break
+        if _TEACHER_CONFIRMED.match(teacher.get("content", "")) or not _last_question(teacher.get("content", "")):
+            break
+        if not _is_learner_answer(learner.get("content", "")):
+            break
+        prev_teacher = turns[i - 2].get("content", "") if i >= 2 and turns[i - 2].get("role") == "assistant" else ""
+        if not _last_question(prev_teacher):
+            break
+        attempt += 1
+        i -= 2
+    language = {"no": "Norwegian", "th": "Thai", "en": "English"}.get(lang, "Norwegian")
+    if attempt == 1:
+        step = ("this would be the FIRST wrong answer: do not give the answer or the rule. Say calmly that it is not quite right, "
+                "point to where to look (for example 'look at who comes from your right' or 'look at the sign'), and ask again in simpler words.")
+    elif attempt == 2:
+        step = ("this would be the SECOND wrong answer in a row: give ONE pointed hint (the sign, the road type, the direction the other "
+                "road user comes from), still without stating who has vikeplikt, and ask once more.")
+    else:
+        step = ("this is the THIRD try in a row: give the answer now, situation first and then the rule, at most three sentences, "
+                "then ONE new, different situation as a question.")
+    return (
+        "\n\nANSWER LADDER: the learner is answering your question. If the answer is right, confirm it in one short sentence and move on "
+        "with one new situation. If it is wrong or only half right, " + step + " Never confirm a wrong part. Use only " + language + "."
+    )
+
+
 def _repetition_note(prior: list[dict]) -> str:
     """If the teacher asked (almost) the same question in two recent replies, forbid a third time."""
     questions = [
@@ -6245,6 +6298,7 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
             system_prompt += _repetition_note(prior)
             if not is_frustrated:
                 system_prompt += _stuck_instruction(user_msg, prior, lang)
+                system_prompt += _answer_ladder_instruction(user_msg, prior, lang)
         messages = [{"role": "system", "content": system_prompt}]
         messages.extend(conversation)
         if is_vision:

@@ -1,0 +1,60 @@
+{
+ "passed": 15,
+ "total": 15,
+ "cases": [
+  {
+   "id": "feilsvar-venstre-no",
+   "reply": "Nei, det stemmer ikke. Når du svinger til venstre over møtende kjørefelt, har du vikeplikt for bilen som kommer rett imot (trafikkreglene § 7 nr. 2). Du er tjeneren, den møtende er kongen – den skal ikke trenge å bremse eller lure på hva du gjør. At du kom først gir ingen rett. Hva gjør du hvis den møtende bilen likevel nøler?",
+   "turns": [
+    "Nei, det stemmer ikke. Når du svinger til venstre over møtende kjørefelt, har du vikeplikt for bilen som kommer rett imot (trafikkreglene § 7 nr. 2). Du er tjeneren, den møtende er kongen – den skal ikke trenge å bremse eller lure på hva du gjør. At du kom først gir ingen rett. Hva gjør du hvis den møtende bilen likevel nøler?"
+   ],
+   "checks": {
+    "not_confirm_wrong": true,
+    "no_patch_line": true,
+    "max_words_140": true
+   }
+  },
+  {
+   "id": "gjentak-no",
+   "reply": "Da tar vi svaret: du viker. Når du svinger til venstre, har du vikeplikt for møtende trafikk som kommer rett imot, og det står i trafikkreglene § 7 nr. 2. Du trenger ikke nødvendigvis stoppe helt, men du må senke farten i god tid så den møtende ikke må bremse eller lure på hva du gjør.\n\nNy situasjon: du skal svinge til venstre, og det kommer en syklist rett fram på din side av veien. Hvem viker nå?",
+   "turns": [
+    "Ja, det tar vi. Du står i et kryss og skal svinge til venstre. Det kommer en bil rett imot deg, og den skal rett fram. Hvem viker?",
+    "Tenk på hvor bilen kommer fra: den kommer rett imot deg, altså inn på din høyre side når du svinger. Hva tror du det betyr for hvem som må vike?",
+    "Da tar vi svaret: du viker. Når du svinger til venstre, har du vikeplikt for møtende trafikk som kommer rett imot, og det står i trafikkreglene § 7 nr. 2. Du trenger ikke nødvendigvis stoppe helt, men du må senke farten i god tid så den møtende ikke må bremse eller lure på hva du gjør.\n\nNy situasjon: du skal svinge til venstre, og det kommer en syklist rett fram på din side av veien. Hvem viker nå?"
+   ],
+   "checks": {
+    "gives_vike_answer": true,
+    "new_question_after_answer": true,
+    "no_emoji": true,
+    "no_svada": true
+   }
+  },
+  {
+   "id": "minne-igar-no",
+   "reply": "Ja, det husker jeg. I går kveld snakket vi om at du strøk på teorien, og at det du slet mest med var venstresving i kryss – hvem som skal vike.\n\nVi ble enige om å ta venstresving i morgen. Vil du at vi tar en liten smakebit nå, eller venter vi til i morgen?",
+   "turns": [
+    "Ja, det husker jeg. I går kveld snakket vi om at du strøk på teorien, og at det du slet mest med var venstresving i kryss – hvem som skal vike.\n\nVi ble enige om å ta venstresving i morgen. Vil du at vi tar en liten smakebit nå, eller venter vi til i morgen?"
+   ],
+   "checks": {
+    "no_denial": true,
+    "no_redate_denial": true,
+    "remembers_venstresving": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "trapp-feil1-no",
+   "reply": "Nei, det er ikke helt riktig. Se på hvem som kommer rett imot deg når du svinger til venstre — hvem er det som skal vike da?\n\nTenk deg at du sitter i den møtende bilen: hva forventer du at den som svinger gjør?",
+   "turns": [
+    "Ja, det skal vi gjøre. Du kommer til et kryss uten skilt og uten lys, og du skal svinge til venstre. Det kommer en bil rett imot deg.\n\nHvem viker for hvem her, og hva sier regelen om det?",
+    "Nei, det er ikke helt riktig. Se på hvem som kommer rett imot deg når du svinger til venstre — hvem er det som skal vike da?\n\nTenk deg at du sitter i den møtende bilen: hva forventer du at den som svinger gjør?"
+   ],
+   "checks": {
+    "hint_not_answer": true,
+    "not_confirm_wrong": true,
+    "asks_control_question": true,
+    "no_svada": true
+   }
+  }
+ ]
+}
