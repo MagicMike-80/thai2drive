@@ -3070,7 +3070,7 @@ def _video_html(lang: str = "th") -> str:
           <span data-lang="en">Want to learn <span>more</span>?</span>
         </div>
         <div class="vpt-sub">
-          <span data-lang="th">1,200+ คำถามพร้อมภาพ · AI ครู · ป้ายจราจร · ไทย นอร์เวย์ อังกฤษ · วิดีโอและพอดแคสต์</span>
+          <span data-lang="th">1,200+ คำถามพร้อมภาพ · ครู AI · ป้ายจราจร · ไทย นอร์เวย์ อังกฤษ · วิดีโอและพอดแคสต์</span>
           <span data-lang="no">1 200+ spørsmål med bilde · AI-lærer · Trafikkskilt · Thai, norsk og engelsk · Video og podkast</span>
           <span data-lang="en">1,200+ questions with images · AI teacher · Traffic signs · Thai, Norwegian and English · Video and podcasts</span>
         </div>
@@ -3235,7 +3235,7 @@ def _features_html() -> str:
                 'no': '45 spørsmål · 90 min · krever Premium',
                 'en': '45 questions · 90 min · Premium required'}),
         ('📱', {'th': 'เรียนในเบราว์เซอร์', 'no': 'Lær i nettleseren', 'en': 'Learn in the browser'},
-               {'th': 'ฝึกระหว่างทางด้วยเน็ต เก็บเป็นกิจวัตรประจำวัน',
+               {'th': 'ฝึกระหว่างทางด้วยเน็ต ทำเป็นกิจวัตรประจำวัน',
                 'no': 'Øv på bussen med nett. Lag en daglig rutine',
                 'en': 'Practice on the go with internet. Build a daily habit'}),
     ]
