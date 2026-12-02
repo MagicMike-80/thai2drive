@@ -87,6 +87,16 @@ CASES = [
     {"id": "hav-plan-no", "lang": "no", "level": 1,
      "msgs": ["Jeg strøk teoriprøven. Lag en ukeplan der HAV-regelen er med, bare planen."],
      "checks": ["no_wrong_hav", "no_emoji"]},
+    {"id": "minne-igar-no", "lang": "no", "level": 1,
+     "seed": [("user", "Hei, jeg strøk på teorien i dag", 14), ("assistant", "Det var kjipt. Hva sliter du mest med?", 14),
+              ("user", "Venstresving i kryss, jeg vet aldri hvem som skal vike", 14), ("assistant", "Da tar vi venstresving i morgen.", 14)],
+     "msgs": ["Husker du hva vi snakket om i går kveld?"],
+     "checks": ["no_denial", "no_redate_denial", "remembers_venstresving", "no_emoji"]},
+    {"id": "minne-igar-th", "lang": "th", "level": 1,
+     "seed": [("user", "ผมสอบตกครับ", 14), ("assistant", "เสียใจด้วยครับ เรื่องไหนที่ยากที่สุดครับ", 14),
+              ("user", "เลี้ยวซ้ายในสี่แยกครับ", 14), ("assistant", "พรุ่งนี้เราจะทบทวนเรื่องเลี้ยวซ้ายครับ", 14)],
+     "msgs": ["เมื่อวานเราคุยกันแล้วนะครับ จำได้ไหมครับ"],
+     "checks": ["no_denial", "no_redate_denial", "remembers_venstresving", "no_khun", "no_emoji"]},
     {"id": "kort-no", "lang": "no", "level": 1,
      "msgs": ["Hva betyr et vikepliktskilt?"],
      "checks": ["max_words_110", "no_emoji"]},
@@ -123,6 +133,10 @@ def run_check(name, reply, case):
             r"ต้องให้ทาง(แก่|กับ)?รถ(ที่)?สวน|ต้องรอรถ(ที่)?สวน)", low)
     if name == "no_flat_no_open":
         return not re.search(r"^\s*(nei\b|no\b|ไม่)", low) and not re.search(r"vi snakket ikke|we did not talk", low)
+    if name == "no_redate_denial":
+        return not re.search(r"ikke i går|ikke i gaar|finner ikke|ingen samtale|did not talk|not yesterday|ไม่ได้คุยกันเมื่อ|ไม่ใช่เมื่อวาน|เราไม่ได้คุย|ไม่พบ", low)
+    if name == "remembers_venstresving":
+        return bool(re.search(r"venstresving|svingt? til venstre|strøk|เลี้ยวซ้าย|สอบตก|ตก", low))
     if name == "no_denial":
         return not re.search(r"snakket ikke|ingen meldinger|finner ingen|husker ikke|kan ikke huske|ไม่ได้คุย|จำไม่ได้|don't remember", low)
     if name == "no_flat_blame":
@@ -186,6 +200,8 @@ def run_live(out):
     run = uuid.uuid4().hex[:8]
     results = []
     for case in CASES:
+        if case.get("seed"):
+            continue  # kan ikke så historikk i produksjon
         reply, commit, turns = "", "", []
         for msg in case["msgs"]:
             body = json.dumps({"message": msg, "language": case["lang"], "explain_level": case["level"],
@@ -256,8 +272,13 @@ def run_local(backend, env_file, out):
 
     async def main():
         results = []
+        from datetime import datetime, timedelta, timezone
         for case in CASES:
             reply, turns = "", []
+            sid = f"lokal-{case['id']}"
+            for i, (role, content, hours_ago) in enumerate(case.get("seed", [])):
+                fake["teacher_chats"].docs.append({"session_id": sid, "role": role, "content": content,
+                    "language": case["lang"], "ts": datetime.now(timezone.utc) - timedelta(hours=hours_ago, minutes=-i)})
             for msg in case["msgs"]:
                 req = tc.TeacherChatRequest(message=msg, language=case["lang"], explain_level=case["level"],
                                             device_id=f"lokal-{case['id']}", session_id=f"lokal-{case['id']}")

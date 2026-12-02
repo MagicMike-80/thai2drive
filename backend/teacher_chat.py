@@ -2617,24 +2617,47 @@ def _repetition_note(prior: list[dict]) -> str:
 
 
 def _session_timeline(prior: list[dict]) -> str:
-    """Tell the model when earlier turns happened so it never denies them."""
-    stamps = [turn.get("ts") for turn in prior if isinstance(turn.get("ts"), datetime)]
-    if not stamps:
+    """Tell the model what was said on which day so it never denies or re-dates earlier turns."""
+    rows = [turn for turn in prior if isinstance(turn.get("ts"), datetime)]
+    if not rows:
         return ""
     try:
         from zoneinfo import ZoneInfo
         oslo = ZoneInfo("Europe/Oslo")
     except Exception:
         oslo = timezone.utc
-    def fmt(value: datetime) -> str:
+
+    def local(value: datetime) -> datetime:
         if value.tzinfo is None:
             value = value.replace(tzinfo=timezone.utc)
-        return value.astimezone(oslo).strftime("%d.%m %H:%M")
+        return value.astimezone(oslo)
+
     now = datetime.now(timezone.utc)
+    today = local(now).date()
+    days: dict = {}
+    for turn in rows:
+        stamp = local(turn["ts"])
+        days.setdefault(stamp.date(), []).append((stamp, turn))
+    lines = []
+    for day in sorted(days)[-4:]:
+        entries = days[day]
+        delta = (today - day).days
+        label = "today" if delta == 0 else "yesterday" if delta == 1 else day.strftime("%d.%m")
+        learner = [" ".join(str(t.get("content", ""))[:90].split()) for _, t in entries if t.get("role") == "user"]
+        said = "; ".join("«" + m + "»" for m in learner[:3])
+        lines.append(
+            "- " + label + " (" + day.strftime("%d.%m") + ") "
+            + entries[0][0].strftime("%H:%M") + "-" + entries[-1][0].strftime("%H:%M") + ": "
+            + str(len(learner)) + " learner messages" + (", e.g. " + said if said else "")
+        )
     return (
-        f"\nSESSION TIMELINE (Oslo time): earlier turns in this conversation from {fmt(min(stamps))} to {fmt(max(stamps))}; "
-        f"now {fmt(now)}. These turns are real: refer to them naturally ('earlier today', 'yesterday') and never say "
-        "you did not talk before or cannot see earlier messages."
+        "\nSESSION TIMELINE (Oslo time, now " + local(now).strftime("%d.%m %H:%M") + "). Earlier turns in this conversation:\n"
+        + "\n".join(lines)
+        + "\nThese turns are real. When the learner mentions an earlier time ('this morning', 'yesterday', 'last night', "
+        "i morges, i går, เมื่อเช้า, เมื่อวาน), NEVER deny it, never say you did not talk, never say you cannot find it, "
+        "and never correct their wording of the time ('that was today, not yesterday'). Accept it and say what you remember "
+        "from the timeline above (topics the learner mentioned), then ask ONE question. If you do not remember details, say so "
+        "and ask them to tell you again; that is not a denial."
     )
 
 
