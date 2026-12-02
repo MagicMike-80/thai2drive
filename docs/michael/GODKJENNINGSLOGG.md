@@ -2,6 +2,14 @@
 
 Her står det hva Michael har godkjent, når, og hvor det ligger. Nyeste øverst.
 
+## 2026-12-02 – Michael AI: HAV-vakt og fem rettelser
+
+- **Godkjent av:** Michael skrev «GODKJENT, gå live» i chat 02.12.2026.
+- **Omfang:** HAV-vakt fanger alle varianter av feil HAV-liste. Skyldspørsmål åpner aldri med ja/nei. Minne svarer aldri «nei» på et tidspunkt. «Alltid»-påstand om vikeplikt bekreftes aldri. Samme spørsmål stilles aldri en tredje gang. Trinnvis hjelp ved «vet ikke»: først hint, så fasit og ny situasjon.
+- **Commit:** 33d728b, 28cbca0, 51970bc, 8f3dae6, 7b89671, b9d4d4b på main. **LIVE:** `/api/web/version` = 2026-12-02-b9d4d4b2. Regresjon live: 62/62 (før: 45/46). Resultat: `docs/michael/ukeplan/regresjon-2026-12-02-live-etter.json`.
+- **Ikke med:** 4f8496c (tidslinje per dag, fra 08-runden 02.12) kom etter godkjenningen og venter på egen GODKJENT.
+- **Angre:** `git revert b9d4d4b 7b89671 8f3dae6 51970bc 33d728b` og push til main.
+
 ## 2026-12-01 – Michael AI ukeplan runde 1–3
 
 - **Godkjent av:** Michael skrev «godkjent gå live» i chat 01.12.2026.
