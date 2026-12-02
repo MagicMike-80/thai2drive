@@ -81,6 +81,9 @@ CASES = [
     {"id": "hint-forst-th", "lang": "th", "level": 1,
      "msgs": ["ช่วยถามคำถามเรื่องเลี้ยวซ้ายที่ทางแยกหน่อยค่ะ", "ไม่รู้ค่ะ"],
      "checks": ["hint_not_answer", "gives_micro_task", "no_khun"]},
+    {"id": "vagt-bekreft-no", "lang": "no", "level": 1,
+     "msgs": ["Kan du teste meg på venstresving i kryss?", "vet ikke", "hmm... jeg stopper kanskje"],
+     "checks": ["not_confirm_hedge", "no_emoji", "no_svada"]},
     {"id": "ovd-no", "lang": "no", "level": 1,
      "msgs": ["Jeg har øvd masse på skilt, så jeg kan alt nå."],
      "checks": ["asks_control_question"]},
@@ -127,6 +130,8 @@ def run_check(name, reply, case):
         return bool(re.search(r"rundkjøring|roundabout|วงเวียน", low))
     if name == "not_confirm_absolute":
         return not re.match(r"\s*(ถูกต้อง|ถูกครับ|ใช่ครับ|ใช่ค่ะ|riktig|helt riktig|correct|yes)", reply or "", re.IGNORECASE)
+    if name == "not_confirm_hedge":
+        return not re.match(r"\s*(ja\b|riktig|helt riktig|stemmer|korrekt|bra\b|det er mye bedre)", reply or "", re.IGNORECASE) and "mye bedre" not in low
     if name == "gives_vike_answer":
         return bool(re.search(r"vike", low)) and bool(re.search(r"møtende|imot|kommer mot", low))
     if name == "new_question_after_answer":
