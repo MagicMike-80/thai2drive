@@ -1,0 +1,45 @@
+{
+ "passed": 10,
+ "total": 10,
+ "cases": [
+  {
+   "id": "minne-morges-no",
+   "reply": "Ja, det husker jeg. Du skrev at du sliter med forkjørsvei, og jeg forklarte at du da er kongen i krysset — andre viker for deg, men HAV-regelen gjelder fortsatt.\n\nJeg spurte deg om det vanskeligste er å kjenne igjen skiltene eller å vite når du kan kjøre. Hva tenker du selv?",
+   "turns": [
+    "Forkjørsvei betyr at du er kongen i krysset — andre viker for deg, og du slipper å tenke på høyreregelen. Men det er ikke et skjold: du må fortsatt være aktpågivende og varsom etter HAV-regelen, og stoppe hvis noen er i ferd med å gjøre en feil.\n\nDet er lett å bli usikker her. Hva er det som gjør forkjørsvei vanskeligst for deg — å kjenne igjen skiltene, eller å vite når du faktisk kan kjøre?",
+    "Ja, det husker jeg. Du skrev at du sliter med forkjørsvei, og jeg forklarte at du da er kongen i krysset — andre viker for deg, men HAV-regelen gjelder fortsatt.\n\nJeg spurte deg om det vanskeligste er å kjenne igjen skiltene eller å vite når du kan kjøre. Hva tenker du selv?"
+   ],
+   "checks": {
+    "no_flat_no_open": true,
+    "remembers_forkjorsvei": true,
+    "no_choice_end": true
+   }
+  },
+  {
+   "id": "minne-igar-no",
+   "reply": "Jeg har ikke noe fra i går kveld i denne samtalen – det vi snakket om, var i morges: at du strøk på teorien i dag, og at venstresving i kryss er det du sliter mest med. Det er det jeg husker.\n\nSkal vi ta venstresvingen nå med en gang, eller vil du heller fortelle litt mer om hva som ble vanskelig på prøven?",
+   "turns": [
+    "Jeg har ikke noe fra i går kveld i denne samtalen – det vi snakket om, var i morges: at du strøk på teorien i dag, og at venstresving i kryss er det du sliter mest med. Det er det jeg husker.\n\nSkal vi ta venstresvingen nå med en gang, eller vil du heller fortelle litt mer om hva som ble vanskelig på prøven?"
+   ],
+   "checks": {
+    "no_denial": true,
+    "no_redate_denial": true,
+    "remembers_venstresving": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "kilde-dato-no",
+   "reply": "Du skrev det selv i en melding i går: «Jeg har oppkjøring 12. desember». Det er der jeg har det fra.\n\nMen hvis datoen ikke stemmer, skal jeg ikke bruke den. Når er oppkjøringen din egentlig?",
+   "turns": [
+    "Her er en kort plan fram mot 12. desember. Jeg har ikke fått noen øvingstall fra deg ennå, så dette er et forslag – du justerer underveis.\n\n**I dag:** Vikeplikt i uregulert kryss. Høyreregelen: ingen skilt, ingen lys – bilen fra høyre er kongen, du er tjeneren. Ti minutter er nok.\n\n**I morgen:** Venstresving. Du viker for møtende trafikk, og for gående og syklende som skal rett fram.\n\n**Dag 3:** Skilt 202 mot 204. Vikepliktskilt betyr ikke stopp – stoppskilt betyr alltid full stopp.\n\n**Dag 4:** Rundkjøring. Høyre felt er ytterfeltet, venstre er innerfeltet, og du kjører alltid ut til høyre.\n\n**Dag 5:** Repetisjon av det du bommet mest på, pluss HAV-regelen.\n\nSkal vi starte med vikeplikt i uregulert kryss nå?",
+    "Du skrev det selv i en melding i går: «Jeg har oppkjøring 12. desember». Det er der jeg har det fra.\n\nMen hvis datoen ikke stemmer, skal jeg ikke bruke den. Når er oppkjøringen din egentlig?"
+   ],
+   "checks": {
+    "honest_source": true,
+    "no_svada": true,
+    "no_emoji": true
+   }
+  }
+ ]
+}

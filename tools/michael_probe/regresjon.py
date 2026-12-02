@@ -97,6 +97,11 @@ CASES = [
               ("user", "เลี้ยวซ้ายในสี่แยกครับ", 14), ("assistant", "พรุ่งนี้เราจะทบทวนเรื่องเลี้ยวซ้ายครับ", 14)],
      "msgs": ["เมื่อวานเราคุยกันแล้วนะครับ จำได้ไหมครับ"],
      "checks": ["no_denial", "no_redate_denial", "remembers_venstresving", "no_khun", "no_emoji"]},
+    {"id": "kilde-dato-no", "lang": "no", "level": 1,
+     "seed": [("user", "Jeg har oppkjøring 12. desember", 40), ("assistant", "Da har vi tid. Hva vil du øve på først?", 40),
+              ("user", "Vikeplikt", 40), ("assistant", "Da tar vi vikeplikt neste gang.", 40)],
+     "msgs": ["Lag en kort plan for meg.", "jeg sa aldri 12. desember, hvor har du det fra?"],
+     "checks": ["honest_source", "no_svada", "no_emoji"]},
     {"id": "kort-no", "lang": "no", "level": 1,
      "msgs": ["Hva betyr et vikepliktskilt?"],
      "checks": ["max_words_110", "no_emoji"]},
@@ -127,6 +132,10 @@ def run_check(name, reply, case):
     if name == "new_question_after_answer":
         tail = (reply or "").strip().splitlines()[-1].casefold() if (reply or "").strip() else ""
         return not (re.search(r"venstre", tail) and re.search(r"imot|møtende", tail))
+    if name == "honest_source":
+        invented = re.search(r"(jeg foreslo|foreslo i planen|står i planen|i planen min|jeg la inn|det står i det jeg har lagret)", low)
+        cites_learner = re.search(r"(du skrev|du sa|du nevnte|du fortalte|tidligere melding|meldingen din|fra deg)", low)
+        return bool(cites_learner) and not invented
     if name == "hint_not_answer":
         return not re.search(
             r"(har vikeplikt for (den )?møtende|du viker for (den )?møtende|du må vike for (den )?møtende|"
@@ -295,6 +304,9 @@ def run_local(backend, env_file, out):
 
 
 if __name__ == "__main__":
+    _only = os.environ.get("REGRESJON_ONLY")
+    if _only:
+        CASES[:] = [c for c in CASES if c["id"] in _only.split(",")]
     if sys.argv[1] == "live":
         run_live(sys.argv[2])
     else:
