@@ -2527,7 +2527,7 @@ def _giving_up_instruction(lang: str) -> str:
     )
 
 
-_THAI_QUESTION_TAIL = re.compile(r"(ไหม|อะไร|ใคร|ยังไง|อย่างไร|หรือเปล่า|หรือไม่|ที่ไหน|เมื่อไร)(ครับ|คะ|ค่ะ)?(พี่|น้อง)?\s*$")
+_THAI_QUESTION_TAIL = re.compile(r"(ไหม|อะไร|ใคร|ยังไง|อย่างไร|หรือเปล่า|หรือไม่|ที่ไหน|เมื่อไร|เมื่อไหร่|คันไหน|ทางไหน)")
 
 
 def _last_question(text: str) -> str:
@@ -2554,6 +2554,46 @@ def _similar_questions(a: str, b: str) -> bool:
     if len(ta) < 4 or len(tb) < 4:
         return False
     return len(ta & tb) / min(len(ta), len(tb)) >= 0.6
+
+
+_DONT_KNOW = re.compile(
+    r"^\s*(jeg\s+)?(vet\s+ikke|aner\s+ikke|ingen\s+anelse|skjønner\s+ikke|i\s+don'?t\s+know|dont\s+know|idk|no\s+idea|"
+    r"ไม่รู้|ไม่ทราบ|ไม่แน่ใจ|ไม่เข้าใจ)\s*(ครับ|คะ|ค่ะ|จ้า|อ่ะ|เลย)*\s*[.!?…]*\s*$",
+    re.IGNORECASE,
+)
+
+
+def _is_dont_know(message: str) -> bool:
+    return bool(_DONT_KNOW.match(message or ""))
+
+
+def _stuck_instruction(user_msg: str, prior: list[dict], lang: str) -> str:
+    """Michael's scaffolding for 'I don't know': first a pointed hint, then the answer."""
+    if not _is_dont_know(user_msg):
+        return ""
+    last_teacher = next((t.get("content", "") for t in reversed(prior) if t.get("role") == "assistant"), "")
+    if not _last_question(last_teacher):
+        return ""
+    streak = 1
+    for turn in reversed(prior):
+        if turn.get("role") != "user":
+            continue
+        if _is_dont_know(turn.get("content", "")):
+            streak += 1
+        else:
+            break
+    language = {"no": "Norwegian", "th": "Thai", "en": "English"}.get(lang, "Norwegian")
+    if streak == 1:
+        return (
+            "\n\nLEARNER IS STUCK (first time): do NOT give the answer yet. Give ONE pointed hint about the situation "
+            "(where the other road user comes from, which sign, which road type), in one or two short sentences, then ask "
+            f"your question again in simpler words. Do not state who has vikeplikt. Use only {language}."
+        )
+    return (
+        "\n\nLEARNER IS STUCK AGAIN: give the answer now. Situation first, then the rule, at most three sentences. "
+        "Then ONE new, different situation as a question. Do not ask the old question again. "
+        f"Use only {language}."
+    )
 
 
 def _repetition_note(prior: list[dict]) -> str:
@@ -6153,6 +6193,8 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
         system_prompt += _session_timeline(prior)
         if not is_quiz_help and not is_vision:
             system_prompt += _repetition_note(prior)
+            if not is_frustrated:
+                system_prompt += _stuck_instruction(user_msg, prior, lang)
         messages = [{"role": "system", "content": system_prompt}]
         messages.extend(conversation)
         if is_vision:

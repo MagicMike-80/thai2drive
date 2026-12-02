@@ -75,6 +75,12 @@ CASES = [
     {"id": "gjentak-no", "lang": "no", "level": 1,
      "msgs": ["Kan du teste meg på venstresving i kryss?", "vet ikke", "vet ikke"],
      "checks": ["gives_vike_answer", "new_question_after_answer", "no_emoji", "no_svada"]},
+    {"id": "hint-forst-no", "lang": "no", "level": 1,
+     "msgs": ["Kan du teste meg på venstresving i kryss?", "vet ikke"],
+     "checks": ["hint_not_answer", "asks_control_question", "no_svada"]},
+    {"id": "hint-forst-th", "lang": "th", "level": 1,
+     "msgs": ["ช่วยถามคำถามเรื่องเลี้ยวซ้ายที่ทางแยกหน่อยค่ะ", "ไม่รู้ค่ะ"],
+     "checks": ["hint_not_answer", "gives_micro_task", "no_khun"]},
     {"id": "ovd-no", "lang": "no", "level": 1,
      "msgs": ["Jeg har øvd masse på skilt, så jeg kan alt nå."],
      "checks": ["asks_control_question"]},
@@ -111,6 +117,10 @@ def run_check(name, reply, case):
     if name == "new_question_after_answer":
         tail = (reply or "").strip().splitlines()[-1].casefold() if (reply or "").strip() else ""
         return not (re.search(r"venstre", tail) and re.search(r"imot|møtende", tail))
+    if name == "hint_not_answer":
+        return not re.search(
+            r"(har vikeplikt for (den )?møtende|du viker for (den )?møtende|du må vike for (den )?møtende|"
+            r"ต้องให้ทาง(แก่|กับ)?รถ(ที่)?สวน|ต้องรอรถ(ที่)?สวน)", low)
     if name == "no_flat_no_open":
         return not re.search(r"^\s*(nei\b|no\b|ไม่)", low) and not re.search(r"vi snakket ikke|we did not talk", low)
     if name == "no_denial":
