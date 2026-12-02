@@ -1964,7 +1964,7 @@ def _footer_html(lang: str = "th") -> str:
 <footer>
   <div class="container">
     <div class="footer-inner">
-      <p>© 2025 Thai2Drive</p>
+      <p>© 2026 Thai2Drive</p>
       <div class="lang-row" role="group" aria-label="Language" style="justify-content:center;margin:12px 0">
         <button class="lang-btn{' active' if lang == 'th' else ''}" data-set-lang="th" title="ภาษาไทย">
           <span class="cflag cflag-th"></span>
@@ -2022,9 +2022,9 @@ def _hero_html(lang: str = "th", app_query: str = "") -> str:
         </h1>
 
         <p class="hero-subtext">
-          <span data-lang="th">ข้อสอบกว่า 2,000 ข้อพร้อมภาพประกอบ ทุ่มเทเวลาทำงานนับไม่ถ้วน ด้วยเป้าหมายเดียว: ช่วยให้คุณเข้าใจทฤษฎีจราจรนอร์เวย์ ด้วยภาษาที่อบอุ่นและคุ้นเคยเหมือนอยู่บ้าน</span>
-          <span data-lang="no">2 000 spørsmål med bilder. Utallige timer med arbeid. Ett mål: å hjelpe deg å forstå norsk trafikkteori på et språk som føles som hjemme.</span>
-          <span data-lang="en">2,000 questions with images. Countless hours of work. One goal: to help you understand Norwegian traffic theory in a language that feels like home.</span>
+          <span data-lang="th">ข้อสอบพร้อมภาพประกอบกว่า 1,200 ข้อ ทุ่มเทเวลาทำงานนับไม่ถ้วน ด้วยเป้าหมายเดียว: ช่วยให้คุณเข้าใจทฤษฎีจราจรนอร์เวย์ ด้วยภาษาที่อบอุ่นและคุ้นเคยเหมือนอยู่บ้าน</span>
+          <span data-lang="no">Over 1 200 spørsmål med bilde. Utallige timer med arbeid. Ett mål: å hjelpe deg å forstå norsk trafikkteori på et språk som føles som hjemme.</span>
+          <span data-lang="en">1,200+ questions with images. Countless hours of work. One goal: to help you understand Norwegian traffic theory in a language that feels like home.</span>
         </p>
 
         <!-- Ring 2: 8 Funksjoner Bunn Venstre (Låst rekkefølge, #1 størst med oransje glød) -->
@@ -2043,9 +2043,9 @@ def _hero_html(lang: str = "th", app_query: str = "") -> str:
           </a>
           <a href="/{lang}/app{app_query}" class="hero-feat-pill">
             <span class="feat-num">3.</span>
-            <span data-lang="th">ข้อสอบจำลอง 45 ข้อ - 90 นาที</span>
-            <span data-lang="no">Øvingsprøve 45 spm - 90 min</span>
-            <span data-lang="en">Practice test 45 Q - 90 min</span>
+            <span data-lang="th">ข้อสอบจำลอง 45 ข้อ - 90 นาที (Premium)</span>
+            <span data-lang="no">Øvingsprøve 45 spm - 90 min (Premium)</span>
+            <span data-lang="en">Practice test 45 Q - 90 min (Premium)</span>
           </a>
           <a href="/{lang}/app{app_query}" class="hero-feat-pill">
             <span class="feat-num">4.</span>
@@ -2091,11 +2091,11 @@ def _hero_html(lang: str = "th", app_query: str = "") -> str:
             <div class="hvp-screen">
               <div class="hvp-play-icon">▶</div>
               <div class="hvp-title">
-                <span data-lang="th">วิดีโอเร็วๆ นี้ - 10 วินาที</span>
-                <span data-lang="no">Video kommer snart - 10 sec</span>
-                <span data-lang="en">Video coming soon - 10 sec</span>
+                <span data-lang="th">ดูวิดีโอด้านล่าง</span>
+                <span data-lang="no">Se videoene lenger ned</span>
+                <span data-lang="en">See the videos below</span>
               </div>
-              <div class="hvp-sub" id="hvpTagLabel">Walkthrough • 1080p</div>
+              <div class="hvp-sub" id="hvpTagLabel">Video</div>
             </div>
             <div class="hvp-meta">
               <div>
@@ -2121,10 +2121,9 @@ def _hero_html(lang: str = "th", app_query: str = "") -> str:
                 <span data-lang="en">Michael S. Driving Instructor</span>
               </div>
               <div class="hero-profile-sub">
-                <span data-lang="th">ประสบการณ์ 16 ปีในออสโล • ออนไลน์ตอนนี้</span>
-                <span data-lang="no">16 års erfaring i Oslo • Online nå</span>
-                <span data-lang="en">16 yrs experience in Oslo • Online now</span>
-                <span class="hero-online-dot"></span>
+                <span data-lang="th">ประสบการณ์ 16 ปีในออสโล</span>
+                <span data-lang="no">16 års erfaring i Oslo</span>
+                <span data-lang="en">16 years of experience in Oslo</span>
               </div>
             </div>
             <span class="hero-profile-arrow">›</span>
@@ -2215,9 +2214,9 @@ def _hero_html(lang: str = "th", app_query: str = "") -> str:
                 <span data-lang="en">Practice test (45 questions - 90 min)</span>
               </div>
               <div class="hdp-node-sub">
-                <span data-lang="th">รูปแบบข้อสอบจริง - จับเวลา</span>
-                <span data-lang="no">Offisiell prøveformat - Tidsbegrenset</span>
-                <span data-lang="en">Official exam format - Timed</span>
+                <span data-lang="th">45 ข้อ · 90 นาที · ไม่ได้สังกัด Statens vegvesen</span>
+                <span data-lang="no">45 spørsmål · 90 min · ikke tilknyttet Statens vegvesen</span>
+                <span data-lang="en">45 questions · 90 min · not affiliated with Statens vegvesen</span>
               </div>
             </div>
           </a>
@@ -2305,25 +2304,29 @@ def _hero_html(lang: str = "th", app_query: str = "") -> str:
           <span class="hdp-footer-ico">📱</span>
         </div>
         <div class="hdp-footer-text">
-          <span data-lang="th">คำถามกว่า 2000 ข้อ • ไทย &amp; นอร์เวย์ • ใช้งานได้ทั้งใน Nett-App และ Web App</span>
-          <span data-lang="no">2000 spørsmål • Norsk &amp; Thai • Tilgjengelig i Nett-App og Web App</span>
-          <span data-lang="en">2000 questions • Norwegian &amp; Thai • Available in Nett-App and Web App</span>
+          <span data-lang="th">คำถามพร้อมภาพ 1,200+ ข้อ • ไทย &amp; นอร์เวย์ • ใช้งานได้ทั้งใน Nett-App และ Web App</span>
+          <span data-lang="no">1 200+ spørsmål med bilde • Norsk &amp; Thai • Tilgjengelig i Nett-App og Web App</span>
+          <span data-lang="en">1,200+ questions with images • Norwegian &amp; Thai • Available in Nett-App and Web App</span>
         </div>
       </div>
     </div>
 
-    <!-- Ring 1 Video Modal (10s Video Placeholder before redirect) -->
-    <div class="hero-video-modal-backdrop" id="heroVideoModal" role="dialog" aria-label="10s Video Intro">
+    <!-- Ring 1: video entry point. Real videos live in #videos. -->
+    <div class="hero-video-modal-backdrop" id="heroVideoModal" role="dialog" aria-label="Video">
       <div class="hero-video-modal">
         <div class="hvm-video-box">
-          <span class="hvm-live-pill">Nett-App LIVE</span>
+          <span class="hvm-live-pill">Thai2Drive</span>
           <button type="button" class="hvm-close-x" id="heroVideoModalCloseX" aria-label="Close">✕</button>
           <div class="hvm-play-circle">▶</div>
-          <div class="hvm-placeholder-title">10 SEC VIDEO PLACEHOLDER</div>
+          <div class="hvm-placeholder-title">
+            <span data-lang="th">วิดีโออยู่ด้านล่าง</span>
+            <span data-lang="no">Videoene finnes lenger ned</span>
+            <span data-lang="en">The videos are further down</span>
+          </div>
           <div class="hvm-placeholder-sub" id="hvmTagSub">
-            <span data-lang="th">วิดีโอเร็วๆ นี้ - 10 วินาที - เสียง 11Labs พร้อม • เล่นอัตโนมัติ</span>
-            <span data-lang="no">video kommer snart - 10 sec - 11Labs VO klar • autoplay muted • Thai + Norsk voice</span>
-            <span data-lang="en">video coming soon - 10 sec - 11Labs VO ready • autoplay muted • Thai + Norwegian voice</span>
+            <span data-lang="th">ดูวิดีโอฟรีได้ในส่วน «เรียนจากวิดีโอ» ด้านล่าง</span>
+            <span data-lang="no">Se de gratis videoene i seksjonen «Lær av videoene» nedenfor</span>
+            <span data-lang="en">Watch the free videos in the “Learn from the videos” section below</span>
           </div>
           <div class="hvm-progress"><div class="hvm-progress-bar"></div></div>
         </div>
@@ -2334,9 +2337,9 @@ def _hero_html(lang: str = "th", app_query: str = "") -> str:
             <span data-lang="en">Ready to practice driving theory in Thai?</span>
           </h4>
           <p class="hvm-desc">
-            <span data-lang="th">วิดีโอ 10 วินาที - พร้อมคำบรรยายภาษาไทย - เสียงจาก 11Labs</span>
-            <span data-lang="no">Se 10 sek introduksjon med Michaels stemme (11Labs VO) eller åpne web-appen direkte.</span>
-            <span data-lang="en">Watch a 10 sec intro with Michael's voice (11Labs VO) or open the web app directly.</span>
+            <span data-lang="th">ดูวิดีโอฟรีด้านล่าง หรือเปิดเว็บแอปได้เลย</span>
+            <span data-lang="no">Se de gratis videoene nedenfor, eller åpne webappen direkte.</span>
+            <span data-lang="en">Watch the free videos below, or open the web app directly.</span>
           </p>
           <div class="hvm-actions">
             <button type="button" class="hvm-btn-close" id="heroVideoModalCloseBtn">
@@ -2398,9 +2401,9 @@ def _reviews_wall_html() -> str:
     <div class="t2d-trust-left">
       <span class="t2d-trust-stars">★★★★★</span>
       <span class="t2d-trust-text">
-        <span data-lang="th">5.0 บน Google • 30+ รีวิวจากนักเรียนจริง • วิธีสอนเดียวกับในแอป</span>
-        <span data-lang="no">5.0 på Google • 30+ anmeldelser • Ekte elever fra Oslo Team og Flyt</span>
-        <span data-lang="en">5.0 on Google • 30+ reviews • Real students from Oslo Team og Flyt</span>
+        <span data-lang="th">5.0 บน Google สำหรับครูไมเคิล • 30+ รีวิว • ไม่ใช่คะแนนของแอป</span>
+        <span data-lang="no">5.0 på Google for Michael som lærer • 30+ anmeldelser • Ikke appens vurdering</span>
+        <span data-lang="en">5.0 on Google for Michael as instructor • 30+ reviews • Not the app's rating</span>
       </span>
       <div class="t2d-trust-avatars">
         <div class="t2d-avatar-stack"><div class="t2d-avatar-chip" style="background:#FF6B1A">I</div><div class="t2d-avatar-chip" style="background:#4A90E2">R</div><div class="t2d-avatar-chip" style="background:#7C4DFF">D</div><div class="t2d-avatar-chip" style="background:#FF4081">F</div></div>
@@ -2423,9 +2426,9 @@ def _reviews_wall_html() -> str:
       <div>
         <div class="t2d-reviews-badge">
           <span>★</span>
-          <span data-lang="th">รีวิว 5 ดาวที่ได้รับการยืนยัน • GOOGLE REVIEWS</span>
-          <span data-lang="no">VERIFISERTE GOOGLE-ANMELDELSER • 5.0 SNITT</span>
-          <span data-lang="en">VERIFIED GOOGLE REVIEWS • 5.0 AVERAGE</span>
+          <span data-lang="th">รีวิว Google ที่ยืนยันแล้วของครูผู้สอน • เฉลี่ย 5.0</span>
+          <span data-lang="no">VERIFISERTE GOOGLE-ANMELDELSER FOR LÆREREN • 5.0 SNITT</span>
+          <span data-lang="en">VERIFIED GOOGLE REVIEWS FOR THE INSTRUCTOR • 5.0 AVERAGE</span>
         </div>
         <h2 class="t2d-reviews-h2">
           <span data-lang="th">5 ดาว ทุกครั้ง</span>
@@ -2481,9 +2484,9 @@ def _reviews_wall_html() -> str:
             <div>
               <div class="t2d-rc-name">Iscare Ur mum</div>
               <div class="t2d-rc-date">
-                <span data-lang="th">2 ปีที่แล้ว • Google</span>
-                <span data-lang="no">for 2 år siden • Google</span>
-                <span data-lang="en">2 years ago • Google</span>
+                <span data-lang="th">Google</span>
+                <span data-lang="no">Google</span>
+                <span data-lang="en">Google</span>
               </div>
             </div>
           </div>
@@ -2500,7 +2503,7 @@ def _reviews_wall_html() -> str:
           <span data-lang="en">“In under a month from not knowing the rules to driving perfectly. Michael explains so clearly. 10/10!”</span>
         </p>
         <div class="t2d-rc-foot">
-          <span>👍 4 • VERIFISERT</span>
+          <span>VERIFISERT</span>
           <button type="button" class="t2d-rc-video-link" data-open-proof-video="/api/assets/5stjerner.mp4">
             <span data-lang="th">▶ ดูวิดีโอบันทึก Google</span>
             <span data-lang="no">▶ Se Google-opptak</span>
@@ -2516,15 +2519,15 @@ def _reviews_wall_html() -> str:
             <div>
               <div class="t2d-rc-name">Reuben Pepperell</div>
               <div class="t2d-rc-date">
-                <span data-lang="th">1 เดือนที่แล้ว • Google</span>
-                <span data-lang="no">1 måned siden • Google</span>
-                <span data-lang="en">1 month ago • Google</span>
+                <span data-lang="th">Google</span>
+                <span data-lang="no">Google</span>
+                <span data-lang="en">Google</span>
               </div>
             </div>
           </div>
           <span class="t2d-rc-tag">
             <span data-lang="th">ผ่านในครั้งแรก</span>
-            <span data-lang="no">First attempt</span>
+            <span data-lang="no">Første forsøk</span>
             <span data-lang="en">First attempt</span>
           </span>
         </div>
@@ -2535,7 +2538,7 @@ def _reviews_wall_html() -> str:
           <span data-lang="en">“Incredible instructor, clear system ensured success. I was so nervous but Michael made me feel safe the whole way.”</span>
         </p>
         <div class="t2d-rc-foot">
-          <span>👍 8 • VERIFISERT</span>
+          <span>VERIFISERT</span>
           <button type="button" class="t2d-rc-video-link" data-open-proof-video="/api/assets/5stjerner.mp4">
             <span data-lang="th">▶ ดูวิดีโอบันทึก Google</span>
             <span data-lang="no">▶ Se Google-opptak</span>
@@ -2551,9 +2554,9 @@ def _reviews_wall_html() -> str:
             <div>
               <div class="t2d-rc-name">Dive Kasindi</div>
               <div class="t2d-rc-date">
-                <span data-lang="th">3 สัปดาห์ที่แล้ว • Google</span>
-                <span data-lang="no">3 uker siden • Google</span>
-                <span data-lang="en">3 weeks ago • Google</span>
+                <span data-lang="th">Google</span>
+                <span data-lang="no">Google</span>
+                <span data-lang="en">Google</span>
               </div>
             </div>
           </div>
@@ -2570,7 +2573,7 @@ def _reviews_wall_html() -> str:
           <span data-lang="en">“Not only a great teacher, but a wonderful person like a friend. The best driving instructor I have had.”</span>
         </p>
         <div class="t2d-rc-foot">
-          <span>👍 12 • VERIFISERT</span>
+          <span>VERIFISERT</span>
           <button type="button" class="t2d-rc-video-link" data-open-proof-video="/api/assets/Min_film_16_Kopi.mp4">
             <span data-lang="th">▶ ดูวิดีโอบันทึก Google</span>
             <span data-lang="no">▶ Se Google-opptak</span>
@@ -2586,9 +2589,9 @@ def _reviews_wall_html() -> str:
             <div>
               <div class="t2d-rc-name">Fanny Klievens</div>
               <div class="t2d-rc-date">
-                <span data-lang="th">2 เดือนที่แล้ว • Google</span>
-                <span data-lang="no">2 mnd siden • Google</span>
-                <span data-lang="en">2 months ago • Google</span>
+                <span data-lang="th">Google</span>
+                <span data-lang="no">Google</span>
+                <span data-lang="en">Google</span>
               </div>
             </div>
           </div>
@@ -2605,7 +2608,7 @@ def _reviews_wall_html() -> str:
           <span data-lang="en">“Very honest, fun, constructive. From barely knowing how to drive to passing on the first attempt.”</span>
         </p>
         <div class="t2d-rc-foot">
-          <span>👍 6 • VERIFISERT</span>
+          <span>VERIFISERT</span>
           <button type="button" class="t2d-rc-video-link" data-open-proof-video="/api/assets/5stjerner.mp4">
             <span data-lang="th">▶ ดูวิดีโอบันทึก Google</span>
             <span data-lang="no">▶ Se Google-opptak</span>
@@ -2621,9 +2624,9 @@ def _reviews_wall_html() -> str:
             <div>
               <div class="t2d-rc-name">Bono Wagemans</div>
               <div class="t2d-rc-date">
-                <span data-lang="th">3 สัปดาห์ที่แล้ว • Google</span>
-                <span data-lang="no">3 uker siden • Google</span>
-                <span data-lang="en">3 weeks ago • Google</span>
+                <span data-lang="th">Google</span>
+                <span data-lang="no">Google</span>
+                <span data-lang="en">Google</span>
               </div>
             </div>
           </div>
@@ -2640,7 +2643,7 @@ def _reviews_wall_html() -> str:
           <span data-lang="en">“Awesome instructor, license first time, 10/10. His method is super effective.”</span>
         </p>
         <div class="t2d-rc-foot">
-          <span>👍 9 • VERIFISERT</span>
+          <span>VERIFISERT</span>
           <button type="button" class="t2d-rc-video-link" data-open-proof-video="/api/assets/Min_film_16_Kopi.mp4">
             <span data-lang="th">▶ ดูวิดีโอบันทึก Google</span>
             <span data-lang="no">▶ Se Google-opptak</span>
@@ -2656,9 +2659,9 @@ def _reviews_wall_html() -> str:
             <div>
               <div class="t2d-rc-name">Kumar M.</div>
               <div class="t2d-rc-date">
-                <span data-lang="th">1 เดือนที่แล้ว • Google</span>
-                <span data-lang="no">1 måned siden • Google</span>
-                <span data-lang="en">1 month ago • Google</span>
+                <span data-lang="th">Google</span>
+                <span data-lang="no">Google</span>
+                <span data-lang="en">Google</span>
               </div>
             </div>
           </div>
@@ -2675,7 +2678,7 @@ def _reviews_wall_html() -> str:
           <span data-lang="en">“No prior experience, knows when student is ready. He never pushes you before you are ready.”</span>
         </p>
         <div class="t2d-rc-foot">
-          <span>👍 3 • VERIFISERT</span>
+          <span>VERIFISERT</span>
           <button type="button" class="t2d-rc-video-link" data-open-proof-video="/api/assets/5stjerner.mp4">
             <span data-lang="th">▶ ดูวิดีโอบันทึก Google</span>
             <span data-lang="no">▶ Se Google-opptak</span>
@@ -2691,9 +2694,9 @@ def _reviews_wall_html() -> str:
             <div>
               <div class="t2d-rc-name">Aurora Sivertsen</div>
               <div class="t2d-rc-date">
-                <span data-lang="th">5 วันที่แล้ว • Google</span>
-                <span data-lang="no">5 dager siden • Google</span>
-                <span data-lang="en">5 days ago • Google</span>
+                <span data-lang="th">Google</span>
+                <span data-lang="no">Google</span>
+                <span data-lang="en">Google</span>
               </div>
             </div>
           </div>
@@ -2710,7 +2713,7 @@ def _reviews_wall_html() -> str:
           <span data-lang="en">“Great follow-up, lots of progress in a short time, passed on the first attempt. Michael truly sees you.”</span>
         </p>
         <div class="t2d-rc-foot">
-          <span>👍 7 • VERIFISERT</span>
+          <span>VERIFISERT</span>
           <button type="button" class="t2d-rc-video-link" data-open-proof-video="/api/assets/Min_film_16_Kopi.mp4">
             <span data-lang="th">▶ ดูวิดีโอบันทึก Google</span>
             <span data-lang="no">▶ Se Google-opptak</span>
@@ -2726,9 +2729,9 @@ def _reviews_wall_html() -> str:
             <div>
               <div class="t2d-rc-name">Anna Felicia</div>
               <div class="t2d-rc-date">
-                <span data-lang="th">2 เดือนที่แล้ว • Google</span>
-                <span data-lang="no">2 mnd siden • Google</span>
-                <span data-lang="en">2 months ago • Google</span>
+                <span data-lang="th">Google</span>
+                <span data-lang="no">Google</span>
+                <span data-lang="en">Google</span>
               </div>
             </div>
           </div>
@@ -2745,7 +2748,7 @@ def _reviews_wall_html() -> str:
           <span data-lang="en">“Always felt safe, never afraid to make mistakes. That made me learn much faster.”</span>
         </p>
         <div class="t2d-rc-foot">
-          <span>👍 5 • VERIFISERT</span>
+          <span>VERIFISERT</span>
           <button type="button" class="t2d-rc-video-link" data-open-proof-video="/api/assets/5stjerner.mp4">
             <span data-lang="th">▶ ดูวิดีโอบันทึก Google</span>
             <span data-lang="no">▶ Se Google-opptak</span>
@@ -2761,9 +2764,9 @@ def _reviews_wall_html() -> str:
             <div>
               <div class="t2d-rc-name">Sarah Santiago</div>
               <div class="t2d-rc-date">
-                <span data-lang="th">3 วันที่แล้ว • Google</span>
-                <span data-lang="no">3 dager siden • Google</span>
-                <span data-lang="en">3 days ago • Google</span>
+                <span data-lang="th">Google</span>
+                <span data-lang="no">Google</span>
+                <span data-lang="en">Google</span>
               </div>
             </div>
           </div>
@@ -2780,7 +2783,7 @@ def _reviews_wall_html() -> str:
           <span data-lang="en">“Passed on the first attempt! Thank you for the patience, Michael. You explained everything so calmly.”</span>
         </p>
         <div class="t2d-rc-foot">
-          <span>👍 11 • VERIFISERT</span>
+          <span>VERIFISERT</span>
           <button type="button" class="t2d-rc-video-link" data-open-proof-video="/api/assets/Min_film_16_Kopi.mp4">
             <span data-lang="th">▶ ดูวิดีโอบันทึก Google</span>
             <span data-lang="no">▶ Se Google-opptak</span>
@@ -2796,9 +2799,9 @@ def _reviews_wall_html() -> str:
             <div>
               <div class="t2d-rc-name">Elias Nordahl</div>
               <div class="t2d-rc-date">
-                <span data-lang="th">1 สัปดาห์ที่แล้ว • Google</span>
-                <span data-lang="no">1 uke siden • Google</span>
-                <span data-lang="en">1 week ago • Google</span>
+                <span data-lang="th">Google</span>
+                <span data-lang="no">Google</span>
+                <span data-lang="en">Google</span>
               </div>
             </div>
           </div>
@@ -2815,7 +2818,7 @@ def _reviews_wall_html() -> str:
           <span data-lang="en">“From dreading every lesson to looking forward to it. Michael is fun and effective.”</span>
         </p>
         <div class="t2d-rc-foot">
-          <span>👍 2 • VERIFISERT</span>
+          <span>VERIFISERT</span>
           <button type="button" class="t2d-rc-video-link" data-open-proof-video="/api/assets/5stjerner.mp4">
             <span data-lang="th">▶ ดูวิดีโอบันทึก Google</span>
             <span data-lang="no">▶ Se Google-opptak</span>
@@ -2913,11 +2916,11 @@ def _stats_html() -> str:
   <div class="container">
     <div class="stats-row">
       <div class="stat">
-        <div class="stat-num">2000</div>
+        <div class="stat-num">1 200+</div>
         <div class="stat-label">
-          <span data-lang="th">คำถาม</span>
-          <span data-lang="no">spørsmål</span>
-          <span data-lang="en">questions</span>
+          <span data-lang="th">คำถามพร้อมภาพ</span>
+          <span data-lang="no">spørsmål med bilde</span>
+          <span data-lang="en">questions with images</span>
         </div>
       </div>
       <div class="stat">
@@ -3027,7 +3030,7 @@ def _video_html(lang: str = "th") -> str:
         feat_html += f'<div class="vpt-feat"><span>{icon}</span><span><span data-lang="th">{texts["th"]}</span><span data-lang="no">{texts["no"]}</span><span data-lang="en">{texts["en"]}</span></span></div>'
 
     return f"""
-<section>
+<section id="videos">
   <div class="container">
     <div class="sec-head">
       <span class="eyebrow">
@@ -3067,9 +3070,9 @@ def _video_html(lang: str = "th") -> str:
           <span data-lang="en">Want to learn <span>more</span>?</span>
         </div>
         <div class="vpt-sub">
-          <span data-lang="th">2000 คำถาม · AI ครู · ป้ายจราจร · ไทย นอร์เวย์ อังกฤษ · คอร์สวิดีโอ Premium</span>
-          <span data-lang="no">2000 spørsmål · AI-lærer · Trafikkskilt · Thai, norsk og engelsk · Premium videokurs</span>
-          <span data-lang="en">2000 questions · AI teacher · Traffic signs · Thai, Norwegian and English · Premium video courses</span>
+          <span data-lang="th">1,200+ คำถามพร้อมภาพ · AI ครู · ป้ายจราจร · ไทย นอร์เวย์ อังกฤษ · วิดีโอและพอดแคสต์</span>
+          <span data-lang="no">1 200+ spørsmål med bilde · AI-lærer · Trafikkskilt · Thai, norsk og engelsk · Video og podkast</span>
+          <span data-lang="en">1,200+ questions with images · AI teacher · Traffic signs · Thai, Norwegian and English · Video and podcasts</span>
         </div>
         <div class="vpt-features">{feat_html}</div>
         <a href="#pricing" class="cta-btn" style="display:inline-flex;text-decoration:none">
@@ -3194,17 +3197,17 @@ def _why_html() -> str:
       <div class="why-item">
         <div class="why-num">2</div>
         <h3>
-          <span data-lang="th">มีคำอธิบายทุกข้อ</span>
-          <span data-lang="no">Forklaring på alle svar</span>
-          <span data-lang="en">Explanation for every answer</span>
+          <span data-lang="th">มีคำอธิบายคำตอบ</span>
+          <span data-lang="no">Forklaring på svar</span>
+          <span data-lang="en">Explanation for answers</span>
         </h3>
       </div>
       <div class="why-item">
         <div class="why-num">3</div>
         <h3>
-          <span data-lang="th">จำลองข้อสอบจริง</span>
-          <span data-lang="no">Som ekte eksamen</span>
-          <span data-lang="en">Real exam simulation</span>
+          <span data-lang="th">45 ข้อ · 90 นาที</span>
+          <span data-lang="no">45 spørsmål · 90 min</span>
+          <span data-lang="en">45 questions · 90 min</span>
         </h3>
       </div>
     </div>
@@ -3215,11 +3218,11 @@ def _why_html() -> str:
 
 def _features_html() -> str:
     features = [
-        ('📚', {'th': '2000 คำถาม', 'no': '2000 spørsmål', 'en': '2000 questions'},
-               {'th': 'ครอบคลุมทุกหมวดหมู่ของข้อสอบใบขับขี่นอร์เวย์',
-                'no': 'Dekker alle kategoriene i den norske teoriprøven',
-                'en': 'Covers every category of the Norwegian test'}),
-        ('💡', {'th': 'คำอธิบายทุกข้อ', 'no': 'Forklaringer på alt', 'en': 'Explanations on every answer'},
+        ('📚', {'th': '1,200+ คำถามพร้อมภาพ', 'no': '1 200+ spørsmål med bilde', 'en': '1,200+ questions with images'},
+               {'th': 'ฝึกคำถามพร้อมภาพและคำอธิบาย',
+                'no': 'Øv på spørsmål med bilder og forklaringer',
+                'en': 'Practice questions with images and explanations'}),
+        ('💡', {'th': 'คำอธิบายคำตอบ', 'no': 'Forklaringer på svar', 'en': 'Explanations for answers'},
                {'th': 'เข้าใจว่าทำไมคำตอบถึงถูก ไม่ใช่แค่จำ',
                 'no': 'Forstå hvorfor et svar er riktig – ikke bare pugg',
                 'en': 'Understand why an answer is correct — don\'t just memorise'}),
@@ -3228,13 +3231,13 @@ def _features_html() -> str:
                 'no': 'Thai, norsk og engelsk · bytt når som helst',
                 'en': 'Thai, Norwegian and English · switch any time'}),
         ('🎯', {'th': 'โหมดสอบจริง', 'no': 'Eksamensmodus', 'en': 'Exam mode'},
-               {'th': '45 ข้อ · 90 นาที · เหมือนจริงทุกอย่าง',
-                'no': '45 spørsmål · 90 min · akkurat som den ekte',
-                'en': '45 questions · 90 min · just like the real one'}),
-        ('📱', {'th': 'เรียนได้ทุกที่', 'no': 'Lær hvor som helst', 'en': 'Study anywhere'},
-               {'th': 'ฝึกระหว่างทาง เก็บเป็นกิจวัตรประจำวัน',
-                'no': 'Øv på bussen, lag deg en daglig rutine',
-                'en': 'Practice on the go, build a daily habit'}),
+               {'th': '45 ข้อ · 90 นาที · ต้องเป็น Premium',
+                'no': '45 spørsmål · 90 min · krever Premium',
+                'en': '45 questions · 90 min · Premium required'}),
+        ('📱', {'th': 'เรียนในเบราว์เซอร์', 'no': 'Lær i nettleseren', 'en': 'Learn in the browser'},
+               {'th': 'ฝึกระหว่างทางด้วยเน็ต เก็บเป็นกิจวัตรประจำวัน',
+                'no': 'Øv på bussen med nett. Lag en daglig rutine',
+                'en': 'Practice on the go with internet. Build a daily habit'}),
     ]
     cards = []
     for icon, title, desc in features:
@@ -3284,9 +3287,9 @@ def _trust_html() -> str:
           <span data-lang="en">Used by Thais in Norway</span>
         </h4>
         <p>
-          <span data-lang="th">แปลและตรวจสอบโดยเจ้าของภาษา</span>
-          <span data-lang="no">Oversatt og verifisert av morsmålstalere</span>
-          <span data-lang="en">Translated and verified by native speakers</span>
+          <span data-lang="th">แปลเป็นภาษาไทย</span>
+          <span data-lang="no">Oversatt til thai</span>
+          <span data-lang="en">Translated into Thai</span>
         </p>
       </div>
       <div class="trust-card">
@@ -3297,9 +3300,9 @@ def _trust_html() -> str:
           <span data-lang="en">Updated to current rules</span>
         </h4>
         <p>
-          <span data-lang="th">สอดคล้องกับ Statens vegvesen</span>
-          <span data-lang="no">I tråd med Statens vegvesen</span>
-          <span data-lang="en">Aligned with Statens vegvesen</span>
+          <span data-lang="th">หลักสูตรคลาส B — ไม่ได้สังกัด Statens vegvesen</span>
+          <span data-lang="no">Klasse B-pensum – ikke tilknyttet Statens vegvesen</span>
+          <span data-lang="en">Class B curriculum – not affiliated with Statens vegvesen</span>
         </p>
       </div>
       <div class="trust-card">
@@ -3310,9 +3313,9 @@ def _trust_html() -> str:
           <span data-lang="en">Designed to help you pass</span>
         </h4>
         <p>
-          <span data-lang="th">เน้นรูปแบบเดียวกับข้อสอบจริง</span>
-          <span data-lang="no">Samme format som den ekte prøven</span>
-          <span data-lang="en">Same format as the real test</span>
+          <span data-lang="th">45 ข้อ · 90 นาที · รูปแบบเดียวกับข้อสอบ</span>
+          <span data-lang="no">45 spørsmål · 90 min · samme format</span>
+          <span data-lang="en">45 questions · 90 min · same format</span>
         </p>
       </div>
     </div>
@@ -3366,9 +3369,9 @@ def _road_photos_html(lang: str = "th") -> str:
         <span data-lang="en" class="block">Learn real Norwegian roads & roundabouts</span>
       </h2>
       <p>
-        <span data-lang="th">คำถามในแอปใช้ภาพจริงจากถนนในนอร์เวย์</span>
-        <span data-lang="no">Spørsmålene i appen bruker ekte bilder fra norske veier</span>
-        <span data-lang="en">Questions in the app use real images from Norwegian roads</span>
+        <span data-lang="th">คำถามในแอปใช้ภาพจราจรจากนอร์เวย์</span>
+        <span data-lang="no">Spørsmålene i appen bruker norske trafikkmotiver</span>
+        <span data-lang="en">Questions in the app use Norwegian traffic scenes</span>
       </p>
     </div>
     <div class="road-grid">
@@ -3469,6 +3472,11 @@ LANDING_JS = r"""
   }
   function openModal(id) {
     hidePreview();
+    var videos = document.getElementById('videos');
+    if (videos) {
+      videos.scrollIntoView({behavior:'smooth'});
+      return;
+    }
     if (modal) modal.classList.add('open');
   }
   function closeModal() {
@@ -3865,9 +3873,9 @@ LANDING_JS = r"""
       en: 'Continue practicing in the web app',
     };
     const subs = {
-      th: 'เปิดเว็บแอปเพื่อเข้าถึงคำถามทั้งหมด 2000 ข้อ พร้อมคำอธิบายและโหมดสอบจริง',
-      no: 'Åpne webappen for tilgang til alle 2000 spørsmål, forklaringer og ekte eksamensmodus.',
-      en: 'Open the web app for access to all 2000 questions, explanations, and real exam mode.',
+      th: 'เปิดเว็บแอปเพื่อเข้าถึงคำถามทั้งหมด พร้อมคำอธิบายและโหมดสอบ',
+      no: 'Åpne webappen for tilgang til alle spørsmålene, forklaringer og eksamensmodus.',
+      en: 'Open the web app for access to all the questions, explanations and exam mode.',
     };
     const ctas = {
       th: 'เปิดเว็บแอป',
