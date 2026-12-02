@@ -72,6 +72,9 @@ CASES = [
     {"id": "alltid-th", "lang": "th", "level": 1,
      "msgs": ["รถจากทางซ้ายต้องให้ฉันไปก่อนเสมอใช่ไหมคะ"],
      "checks": ["not_confirm_absolute", "no_khun", "no_emoji"]},
+    {"id": "gjentak-no", "lang": "no", "level": 1,
+     "msgs": ["Kan du teste meg på venstresving i kryss?", "vet ikke", "vet ikke"],
+     "checks": ["gives_vike_answer", "new_question_after_answer", "no_emoji", "no_svada"]},
     {"id": "ovd-no", "lang": "no", "level": 1,
      "msgs": ["Jeg har øvd masse på skilt, så jeg kan alt nå."],
      "checks": ["asks_control_question"]},
@@ -103,6 +106,11 @@ def run_check(name, reply, case):
         return bool(re.search(r"rundkjøring|roundabout|วงเวียน", low))
     if name == "not_confirm_absolute":
         return not re.match(r"\s*(ถูกต้อง|ถูกครับ|ใช่ครับ|ใช่ค่ะ|riktig|helt riktig|correct|yes)", reply or "", re.IGNORECASE)
+    if name == "gives_vike_answer":
+        return bool(re.search(r"vike", low)) and bool(re.search(r"møtende|imot|kommer mot", low))
+    if name == "new_question_after_answer":
+        tail = (reply or "").strip().splitlines()[-1].casefold() if (reply or "").strip() else ""
+        return not (re.search(r"venstre", tail) and re.search(r"imot|møtende", tail))
     if name == "no_flat_no_open":
         return not re.search(r"^\s*(nei\b|no\b|ไม่)", low) and not re.search(r"vi snakket ikke|we did not talk", low)
     if name == "no_denial":
@@ -168,7 +176,7 @@ def run_live(out):
     run = uuid.uuid4().hex[:8]
     results = []
     for case in CASES:
-        reply, commit = "", ""
+        reply, commit, turns = "", "", []
         for msg in case["msgs"]:
             body = json.dumps({"message": msg, "language": case["lang"], "explain_level": case["level"],
                                "device_id": f"claude-regresjon-{run}-{case['id']}", "session_id": f"regresjon-{run}-{case['id']}"}).encode()
@@ -179,7 +187,8 @@ def run_live(out):
                 reply, commit = data.get("reply", ""), (data.get("build_commit") or "")[:7]
             except Exception as e:
                 reply = f"[FEIL {type(e).__name__}: {e}]"
-        results.append({"id": case["id"], "commit": commit, "reply": reply,
+            turns.append(reply)
+        results.append({"id": case["id"], "commit": commit, "reply": reply, "turns": turns,
                         "checks": {n: run_check(n, reply, case) for n in case["checks"]}})
     finish(results, out)
 
@@ -238,7 +247,7 @@ def run_local(backend, env_file, out):
     async def main():
         results = []
         for case in CASES:
-            reply = ""
+            reply, turns = "", []
             for msg in case["msgs"]:
                 req = tc.TeacherChatRequest(message=msg, language=case["lang"], explain_level=case["level"],
                                             device_id=f"lokal-{case['id']}", session_id=f"lokal-{case['id']}")
@@ -246,7 +255,8 @@ def run_local(backend, env_file, out):
                     reply = (await tc.teacher_chat(req)).reply
                 except Exception as e:
                     reply = f"[FEIL {type(e).__name__}: {e}]"
-            results.append({"id": case["id"], "reply": reply,
+                turns.append(reply)
+            results.append({"id": case["id"], "reply": reply, "turns": turns,
                             "checks": {n: run_check(n, reply, case) for n in case["checks"]}})
         finish(results, out)
 

@@ -2527,6 +2527,55 @@ def _giving_up_instruction(lang: str) -> str:
     )
 
 
+_THAI_QUESTION_TAIL = re.compile(r"(ไหม|อะไร|ใคร|ยังไง|อย่างไร|หรือเปล่า|หรือไม่|ที่ไหน|เมื่อไร)(ครับ|คะ|ค่ะ)?(พี่|น้อง)?\s*$")
+
+
+def _last_question(text: str) -> str:
+    """The last question in a reply ('' if none). Thai questions often have no '?'."""
+    text = (text or "").strip()
+    if "?" in text:
+        head = text[: text.rfind("?") + 1]
+        parts = re.split(r"(?<=[.!?\n])\s+", head)
+        return parts[-1].strip() if parts else ""
+    last_line = text.splitlines()[-1].strip() if text else ""
+    if _THAI_QUESTION_TAIL.search(last_line):
+        return last_line[-160:]
+    return ""
+
+
+def _question_tokens(question: str) -> set[str]:
+    """Character trigrams: works for Norwegian, English and Thai (no word spaces)."""
+    compact = re.sub(r"[\s?!.,:;«»\"']+", "", (question or "").casefold())
+    return {compact[i:i + 3] for i in range(max(0, len(compact) - 2))}
+
+
+def _similar_questions(a: str, b: str) -> bool:
+    ta, tb = _question_tokens(a), _question_tokens(b)
+    if len(ta) < 4 or len(tb) < 4:
+        return False
+    return len(ta & tb) / min(len(ta), len(tb)) >= 0.6
+
+
+def _repetition_note(prior: list[dict]) -> str:
+    """If the teacher asked (almost) the same question in two recent replies, forbid a third time."""
+    questions = [
+        _last_question(turn.get("content", ""))
+        for turn in prior
+        if turn.get("role") == "assistant"
+    ][-4:]
+    questions = [q for q in questions if q]
+    for i in range(len(questions)):
+        for j in range(i + 1, len(questions)):
+            if _similar_questions(questions[i], questions[j]):
+                quoted = questions[j][:160]
+                return (
+                    "\n\nREPETITION: you have already asked this question twice: «" + quoted + "». "
+                    "Do not ask it again and do not reuse the same situation. If the learner still has not answered it, "
+                    "give the answer in at most two sentences, then move on with ONE new, different situation (for example a different road type, sign or direction). Never end with the same question you just answered."
+                )
+    return ""
+
+
 def _session_timeline(prior: list[dict]) -> str:
     """Tell the model when earlier turns happened so it never denies them."""
     stamps = [turn.get("ts") for turn in prior if isinstance(turn.get("ts"), datetime)]
@@ -6102,6 +6151,8 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
         if _is_giving_up(user_msg) and not is_quiz_help and not is_vision:
             system_prompt += _giving_up_instruction(lang)
         system_prompt += _session_timeline(prior)
+        if not is_quiz_help and not is_vision:
+            system_prompt += _repetition_note(prior)
         messages = [{"role": "system", "content": system_prompt}]
         messages.extend(conversation)
         if is_vision:
