@@ -1389,6 +1389,8 @@ _VOICE_BANK_RULES = (
     "or do not remember; if you are unsure exactly when, say 'earlier' and name what the learner said. "
     "If the learner names a time (this morning, yesterday) you have no messages from, do not answer 'no' and do not say "
     "you find no messages: say what you remember from this conversation and continue with one question, never a choice. "
+    "LENGTH: in normal conversation answer like a teacher in the passenger seat, in 2 to 4 short sentences: "
+    "the situation, the rule, then ONE question. No long recap of earlier topics. "
     "SOURCE OF A REMEMBERED FACT: a date or fact about the learner (test date, oppkjøring, failed test) may only be stated if the "
     "learner wrote it; say it as their words ('you wrote that you have oppkjøring 12 December'), never as your own certain fact, "
     "and keep its exact kind: oppkjøring (practical test) is not teoriprøven. If the learner says they never said it, do not invent "
@@ -2706,6 +2708,26 @@ _EXPLAIN_REQUEST_TERMS = ("hvorfor", "forklar", "why", "explain", "ทำไม"
 def _wants_explanation(user_msg: str) -> bool:
     text = (user_msg or "").casefold()
     return any(term in text for term in _EXPLAIN_REQUEST_TERMS)
+
+
+_CONVERSATION_SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-ZÆØÅ«\"(])")
+_STRUCTURED_LINE = re.compile(r"^\s*(\[|[-*•]\s|\d+[.)]\s|\*\*|#)")
+
+
+def _cap_conversation_reply(text: str, user_msg: str, lang: str, max_sentences: int = 5) -> str:
+    """A teacher in the passenger seat talks briefly: keep the opening and the closing question."""
+    if not text or lang not in ("no", "en") or _plan_request(user_msg) or _wants_explanation(user_msg):
+        return text
+    lines = [line for line in text.splitlines() if line.strip()]
+    if any(_STRUCTURED_LINE.match(line) for line in lines):
+        return text
+    sentences = [s.strip() for s in _CONVERSATION_SPLIT.split(" ".join(line.strip() for line in lines)) if s.strip()]
+    if len(sentences) <= max_sentences:
+        return text
+    head = sentences[: max_sentences - 2]
+    question = sentences[-1] if sentences[-1].endswith("?") else ""
+    middle = [s for s in sentences[max_sentences - 2 : -1] if not s.endswith("?")][:1] if question else sentences[max_sentences - 2 : max_sentences]
+    return " ".join(head + middle + ([question] if question else []))
 
 
 def _cap_sentences(paragraphs: list, max_sentences: int) -> list:
@@ -6384,6 +6406,8 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
         reply_text = _drop_trailing_question(reply_text)
     if lang == "th" and not _learner_set_thai_address(user_msg, prior):
         reply_text = _thai_address_as_phi(reply_text)
+    if not is_quiz_help and not is_vision and not exam_diagnosis_step:
+        reply_text = _cap_conversation_reply(reply_text, user_msg, lang)
     if explain_level == 2:
         reply_text = _ensure_level2_norwegian_term(
             reply_text, user_msg, allow_glossary_line=not exam_diagnosis_step,
