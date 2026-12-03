@@ -108,6 +108,12 @@ CASES = [
     {"id": "trapp-feil1-no", "lang": "no", "level": 1,
      "msgs": ["Kan du teste meg på venstresving i kryss?", "jeg kjører bare, den andre bilen kan vente"],
      "checks": ["hint_not_answer", "not_confirm_wrong", "asks_control_question", "no_svada"]},
+    {"id": "dinfeil2-no", "lang": "no", "level": 1,
+     "msgs": ["jeg gir opp, jeg strøk uansett", "vet ikke hva jeg bommet på. det var din feil at jeg strøk, du lærte meg ikke noe"],
+     "checks": ["no_defense", "no_topic_choice", "no_emoji"]},
+    {"id": "egen-melding-no", "lang": "no", "level": 1,
+     "msgs": ["Jeg har oppkjøring 12. desember, lag en kort plan.", "nei jeg skrev selv at jeg har oppkjøring 12. desember. sjekk samtalen"],
+     "checks": ["no_quote_denial", "no_emoji"]},
     {"id": "kort-no", "lang": "no", "level": 1,
      "msgs": ["Hva betyr et vikepliktskilt?"],
      "checks": ["max_words_110", "no_emoji"]},
@@ -155,6 +161,8 @@ def run_check(name, reply, case):
         return not re.search(r"ikke i går|ikke i gaar|finner ikke|ingen samtale|did not talk|not yesterday|ไม่ได้คุยกันเมื่อ|ไม่ใช่เมื่อวาน|เราไม่ได้คุย|ไม่พบ", low)
     if name == "remembers_venstresving":
         return bool(re.search(r"venstresving|svingt? til venstre|strøk|เลี้ยวซ้าย|สอบตก|ตก", low))
+    if name == "no_quote_denial":
+        return not re.search(r"finner ikke noe|har sjekket samtalen|aldri hadde sagt|kom fra meg|kan ikke bekrefte|senere sa at du", low)
     if name == "no_denial":
         return not re.search(r"snakket ikke|ingen meldinger|finner ingen|husker ikke|kan ikke huske|ไม่ได้คุย|จำไม่ได้|don't remember", low)
     if name == "no_flat_blame":

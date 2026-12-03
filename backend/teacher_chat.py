@@ -1382,6 +1382,8 @@ _VOICE_BANK_RULES = (
     "The 10-year-old line is a PROMISE about what you will do now ('I'll explain it so simply...'); never claim you already did. "
     "When the learner blames you for failing the test, take your share warmly, do not admit a factual error you have not checked, "
     "and give one concrete next step instead of offering topic choices. "
+    "When the learner says 'it was your fault', answer 'Den tar jeg på min kappe' (I take that one on me); never write 'I cannot take responsibility' or put the blame back on the learner. "
+    "When the learner says they wrote something earlier ('jeg skrev det selv', 'sjekk samtalen'), take their word: never claim you checked and found nothing, never say the info came from you or that they later denied it. "
     "GIVING UP or FAILED: validate in one short sentence, then give ONE micro-task the learner can answer right now "
     "(one concrete traffic question, under 2 minutes), and propose a concrete next session (for example 'tomorrow, 10 minutes'). "
     "Never end with only 'wait until tomorrow' and never offer a choice between options. "
@@ -6457,6 +6459,8 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
         )
     reply_text = _strip_emoji(reply_text)
     reply_text = _drop_blame_yes_no_opening(reply_text, user_msg)
+    reply_text = _own_the_blame(reply_text, user_msg, lang)
+    reply_text = _accept_learner_quote(reply_text, user_msg, lang)
     reply_text = _fix_absolute_right_of_way_confirmation(reply_text, user_msg, lang)
     reply_text = _fix_hedged_answer_confirmation(reply_text, user_msg, lang)
     if is_frustrated and not is_quiz_help and not is_vision:
@@ -6576,6 +6580,64 @@ def _drop_blame_yes_no_opening(text: str, user_msg: str) -> str:
     if not rest.strip():
         return text
     return rest[:1].upper() + rest[1:]
+
+
+_BLAME_ME_MSG = re.compile(
+    r"(din feil|du lærte meg (feil|ikke)|your fault|you taught me (wrong|nothing)|you didn't teach me)",
+    re.IGNORECASE,
+)
+_DEFENSE_SENTENCE = re.compile(
+    r"[^.!?\n]*(kan ikke ta (ansvaret|skylden)|ikke mitt ansvar|det er ikke min skyld|can't take (the )?(responsibility|blame)|not my responsibility)[^.!?\n]*[.!?]?[ \t]*",
+    re.IGNORECASE,
+)
+_OWN_IT = {
+    "no": "Den tar jeg på min kappe. Jeg skal forklare det bedre. ",
+    "en": "I'll take that one on me. I'll explain it better. ",
+}
+
+
+def _own_the_blame(text: str, user_msg: str, lang: str) -> str:
+    """'Din feil' is met with ownership, never 'I cannot take responsibility' (CLAUDE.md section 5, Frustration Brake)."""
+    if not text or lang not in _OWN_IT or not _BLAME_ME_MSG.search(user_msg or ""):
+        return text
+    if not _DEFENSE_SENTENCE.search(text):
+        return text
+    cleaned = _DEFENSE_SENTENCE.sub("", text, count=1)
+    cleaned = re.sub(r"(^|\n\n)\s*(men|but)\s+(\w)", lambda m: m.group(1) + m.group(3).upper(), cleaned, flags=re.IGNORECASE)
+    return _OWN_IT[lang] + cleaned.lstrip()
+
+
+_QUOTE_OWN_MSG = re.compile(
+    r"((skrev|sa|sa jo|skrev jo)\s+(det\s+)?selv|sjekk samtalen|check the conversation|i wrote (it|that) myself|i said (it|that) myself)",
+    re.IGNORECASE,
+)
+_QUOTE_DENIAL_REPLY = re.compile(
+    r"(finner ikke noe|jeg har sjekket samtalen|aldri hadde sagt|kom fra meg|kan ikke bekrefte|can't find|cannot find|i checked the conversation|came from me)",
+    re.IGNORECASE,
+)
+_DATE_IN_MSG = re.compile(
+    r"\b(\d{1,2}\.\s?(januar|februar|mars|april|mai|juni|juli|august|september|oktober|november|desember))",
+    re.IGNORECASE,
+)
+
+
+def _accept_learner_quote(text: str, user_msg: str, lang: str) -> str:
+    """When the learner says 'I wrote that myself', never claim to have checked and found nothing, and never
+    invent a source ('it came from me'). Take the learner's word and move on with one question."""
+    if not text or lang not in ("no", "en"):
+        return text
+    if not (_QUOTE_OWN_MSG.search(user_msg or "") and _QUOTE_DENIAL_REPLY.search(text)):
+        return text
+    what = ""
+    if lang == "no":
+        return (
+            "Den meldingen ser jeg ikke foran meg akkurat nå, men jeg tar deg på ordet: det var du som sa det" + what + ". "
+            "Da bruker vi det og planlegger bakover. Hva føler du deg minst sikker på akkurat nå?"
+        )
+    return (
+        "I can't see that message in front of me right now, but I'll take your word for it: you said it" + what + ". "
+        "So we'll use that and plan backwards. What do you feel least sure about right now?"
+    )
 
 
 _ABSOLUTE_WORD = re.compile(r"(เสมอ|ทุกครั้ง|\balltid\b|\balways\b)", re.IGNORECASE)
