@@ -65,7 +65,20 @@ if not _db_name:
 client = AsyncIOMotorClient(mongo_url)
 db = client[_db_name]
 
-JWT_SECRET = os.environ.get('JWT_SECRET', 'fallback-secret-change-me')
+JWT_SECRET = os.environ.get('JWT_SECRET', '')
+if not JWT_SECRET:
+    _is_production = bool(
+        os.environ.get('RAILWAY_ENVIRONMENT')
+        or os.environ.get('RAILWAY_ENVIRONMENT_NAME')
+        or os.environ.get('RAILWAY_PROJECT_ID')
+        or os.environ.get('ENV', '').lower() in ('prod', 'production')
+    )
+    if _is_production:
+        raise RuntimeError(
+            "JWT_SECRET is required in production. Refusing to start with a "
+            "public fallback secret."
+        )
+    JWT_SECRET = 'dev-only-insecure-secret'
 JWT_ALGORITHM = "HS256"
 JWT_EXPIRE_HOURS = 168  # 7 days
 
@@ -220,6 +233,17 @@ if SEGMENT_WRITE_KEY:
     logger.info("Segment analytics initialized (write_key set)")
 else:
     logger.warning("SEGMENT_WRITE_KEY not set — analytics disabled")
+
+
+def track_event(user_id: str, event: str, properties: dict | None = None) -> None:
+    """Best-effort Segment event. Analytics must never break a user flow."""
+    if not SEGMENT_WRITE_KEY:
+        return
+    try:
+        segment_analytics.track(user_id or "anonymous", event, properties or {})
+    except Exception as exc:
+        logger.warning("Segment track failed for %s: %s", event, exc)
+
 
 PUBLIC_PRICING_FALLBACK = {
     "monthly": {
@@ -997,16 +1021,16 @@ IMAGE_ONLY_FILTER = {
     "bildeUrl": {"$exists": True, "$nin": [None, ""]},
 }
 
-@api_router.get("/questions/debug")
-async def debug_questions():
+@api_router.get("/questions/stats")
+async def public_question_stats():
+    """Public, non-sensitive counts used by the website so marketing numbers
+    can never drift away from the question bank again."""
     try:
-        count = await db.questions.count_documents({})
-        count_with_image = await db.questions.count_documents(IMAGE_ONLY_FILTER)
-        sample = await db.questions.find({}, {"_id": 0}).limit(1).to_list(1)
-        keys = list(sample[0].keys()) if sample else []
-        return {"total": count, "with_image": count_with_image, "sample_keys": keys}
-    except Exception as e:
-        return {"error": str(e)}
+        total = await db.questions.count_documents(dict(AVAILABLE_QUESTION_FILTER))
+        with_image = await db.questions.count_documents(dict(IMAGE_ONLY_FILTER))
+        return {"total": total, "with_image": with_image}
+    except Exception:
+        return {"total": 0, "with_image": 0}
 
 @api_router.get("/questions")
 async def get_questions(category: Optional[str] = None, difficulty: Optional[str] = None, limit: int = Query(default=50, le=200)):
@@ -1157,6 +1181,11 @@ async def get_random_questions(
     # ── Exam mode: hard-weighted, wrong-question-prioritised ───────────────
     if mode == "exam" and not category:
         questions = await _get_exam_questions(approved, x_device_id, user)
+        track_event(
+            (user or {}).get("sub") or x_device_id or "anonymous",
+            "Exam Started",
+            {"requested": count, "served": len(questions)},
+        )
         return [normalize_question(q) for q in questions]
 
     # ── Normal / category practice: existing random behaviour ─────────────
@@ -2280,6 +2309,7 @@ async def _activate_from_checkout_session(session: dict) -> bool:
         lifetime=(plan_id == "lifetime"),
         expires_at=expires_at,
     )
+    track_event(user_id, "Purchase Completed", {"plan_id": plan_id, "mode": mode})
     return True
 
 
@@ -2338,6 +2368,7 @@ async def create_checkout_session(data: CheckoutSessionRequest, current_user: di
     session = stripe.checkout.Session.create(**session_kwargs)
     if getattr(session, "livemode", False) is not True:
         raise HTTPException(status_code=500, detail="Stripe returned a non-live checkout session")
+    track_event(user["id"], "Checkout Started", {"plan_id": data.plan_id, "mode": mode})
 
     now = datetime.now(timezone.utc).isoformat()
     await db.checkout_sessions.update_one(
@@ -7359,6 +7390,95 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+class SecurityHeadersMiddleware(BaseHTTPMiddleware):
+    """Baseline browser hardening without changing app behaviour.
+
+    CSP is report-only for now: the webapp still relies on inline scripts and
+    styles, so enforcing a policy before the inline code is split would break
+    the product. HSTS/XCTO/frame-ancestors are enforced.
+    """
+
+    async def dispatch(self, request, call_next):
+        response = await call_next(request)
+        response.headers.setdefault(
+            "Strict-Transport-Security", "max-age=31536000; includeSubDomains"
+        )
+        response.headers.setdefault("X-Content-Type-Options", "nosniff")
+        response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+        response.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
+        response.headers.setdefault(
+            "Permissions-Policy", "geolocation=(), microphone=(self), camera=()"
+        )
+        response.headers.setdefault(
+            "Content-Security-Policy-Report-Only",
+            "default-src 'self' https: data: blob: 'unsafe-inline' 'unsafe-eval'; "
+            "img-src 'self' https: data: blob:; media-src 'self' https: data: blob:; "
+            "frame-ancestors 'self'",
+        )
+        return response
+
+
+app.add_middleware(SecurityHeadersMiddleware)
+
+
+class RateLimitMiddleware(BaseHTTPMiddleware):
+    """Small in-process guard for the expensive/abusable endpoints.
+
+    This is intentionally conservative and per-instance. It is not a
+    replacement for an edge/WAF limit, but it stops trivial brute force and
+    runaway AI/TTS costs.
+    """
+
+    _LIMITS = {
+        "/api/auth/login": 30,
+        "/api/auth/signup": 20,
+        "/api/auth/forgot-password": 10,
+        "/api/auth/reset-password": 10,
+        "/api/campaign/register": 10,
+        "/api/teacher/chat": 60,
+        "/api/tts": 120,
+        "/api/tts/stream": 120,
+    }
+    _WINDOW_SECONDS = 60
+
+    def __init__(self, app):
+        super().__init__(app)
+        self._hits = {}
+
+    @staticmethod
+    def _client_ip(request) -> str:
+        forwarded = request.headers.get("x-forwarded-for", "")
+        if forwarded:
+            return forwarded.split(",")[0].strip()
+        return request.client.host if request.client else "unknown"
+
+    async def dispatch(self, request, call_next):
+        path = request.url.path
+        limit = self._LIMITS.get(path)
+        if limit:
+            now = _time.time()
+            key = (self._client_ip(request), path)
+            started, count = self._hits.get(key, (now, 0))
+            if now - started > self._WINDOW_SECONDS:
+                started, count = now, 0
+            count += 1
+            self._hits[key] = (started, count)
+            if count > limit:
+                retry = max(1, int(self._WINDOW_SECONDS - (now - started)))
+                return JSONResponse(
+                    status_code=429,
+                    content={"detail": "rate_limited", "retry_after_seconds": retry},
+                    headers={"Retry-After": str(retry)},
+                )
+            if len(self._hits) > 5000:
+                cutoff = now - (self._WINDOW_SECONDS * 5)
+                self._hits = {k: v for k, v in self._hits.items() if v[0] >= cutoff}
+        return await call_next(request)
+
+
+app.add_middleware(RateLimitMiddleware)
 
 @app.on_event("startup")
 async def seed_studiebok():

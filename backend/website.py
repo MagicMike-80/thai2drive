@@ -3,6 +3,8 @@ Public marketing website + legal pages for Thai2Drive.
 All pages are styled in a unified dark theme matching the mobile app.
 Mounted under /api/* so the k8s ingress routes them to the backend.
 """
+import os
+
 from fastapi import APIRouter, Request
 from fastapi.responses import HTMLResponse, PlainTextResponse, Response, RedirectResponse
 
@@ -17,8 +19,13 @@ HEADER_URL = "/api/assets/developer-header-4096x2304.jpg"
 FEATURE_URL = "/api/assets/feature-graphic-1024x500.jpg"
 
 BRAND = "Thai2Drive"
-CONTACT_EMAIL = "lexuz.zxc@gmail.com"
-LAST_UPDATED = "2. juni 2025"
+# Set SUPPORT_EMAIL in Railway to a monitored domain mailbox (for example
+# support@thai2drive.no). The Gmail fallback is kept only so local/dev does not
+# break; production should not use it.
+CONTACT_EMAIL = os.environ.get("SUPPORT_EMAIL", "lexuz.zxc@gmail.com")
+ORG_NUMBER = os.environ.get("ORG_NUMBER", "")
+ORG_ADDRESS = os.environ.get("ORG_ADDRESS", "")
+LAST_UPDATED = "2. desember 2026"
 
 
 _BASE_CSS = """
@@ -522,7 +529,7 @@ def _footer():
 <footer>
   <div class="container">
     <div class="footer-inner">
-      <p>© 2025 {BRAND}. Alle rettigheter reservert.</p>
+      <p>© 2026 {BRAND}. Alle rettigheter reservert.</p>
       <div class="footer-links">
         <a href="/website">Hjem</a>
         <a href="/bok">Læringsbok</a>
@@ -637,7 +644,7 @@ def privacy(request: Request):
   </div>
 
   <h2>1. Hvem vi er</h2>
-  <p>{BRAND} («vi», «oss», «appen») er en mobilapplikasjon som hjelper brukere med å øve til den norske teoriprøven. Kontakt oss på <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> for personvernrelaterte spørsmål.</p>
+  <p>{BRAND} («vi», «oss», «appen») er en nett- og mobilapplikasjon som hjelper brukere med å øve til den norske teoriprøven. Kontakt oss på <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> for personvernrelaterte spørsmål.</p>
 
   <h2>2. Hvilken informasjon vi samler inn</h2>
 
@@ -650,22 +657,39 @@ def privacy(request: Request):
 
   <h3>b) Hvis du oppretter konto</h3>
   <ul>
+    <li><strong>Navn</strong> (valgfritt visningsnavn i appen).</li>
     <li><strong>E-postadresse</strong> (for innlogging og gjenoppretting av passord).</li>
     <li><strong>Kryptert passord</strong> (bcrypt – vi ser aldri klarteksten).</li>
   </ul>
 
   <h3>c) Hvis du kjøper Premium</h3>
   <ul>
-    <li>Kjøpet behandles av <strong>RevenueCat + Google Play / Apple App Store</strong>. Vi mottar kun <em>om</em> du er Premium-bruker – ikke kortnummer eller adresse.</li>
+    <li><strong>På web:</strong> betalingen behandles av <strong>Stripe</strong>. Vi mottar status på abonnementet og en kundereferanse – ikke kortnummeret ditt.</li>
+    <li><strong>I appen:</strong> betalingen behandles av <strong>RevenueCat + Google Play / Apple App Store</strong>. Vi mottar kun <em>om</em> du er Premium-bruker – ikke kortnummer eller adresse.</li>
+  </ul>
+
+  <h3>d) Når du bruker Michael AI eller tale</h3>
+  <ul>
+    <li>Meldinger du skriver i AI-chatten, og nødvendig kontekst fra spørsmålet du øver på, sendes til en AI-leverandør for å lage svaret.</li>
+    <li>Tekst som skal leses høyt, sendes til en taleleverandør (ElevenLabs/Google Cloud TTS) for å lage lyd. Lyden kan caches for å unngå nye kostnader.</li>
+    <li>Vi bruker ikke samtalene til å trene egne modeller. Leverandørene behandler dataene etter sine databehandleravtaler.</li>
+  </ul>
+
+  <h3>e) Hvis du laster opp et dokument eller bilde</h3>
+  <ul>
+    <li>Du kan laste opp en PDF eller et bilde (maks 10 MB) i webappen. Filen leses midlertidig i minnet, og vi lagrer ikke selve filen.</li>
+    <li>Fra en PDF hentes teksten ut (maks 4000 tegn). Hvis du ber om analyse, sendes denne teksten til en AI-leverandør for å lage svaret.</li>
+    <li>Fra et bilde sjekker vi bare at filen er gyldig, og vi bruker filnavn, format og størrelse. Selve bildeinnholdet leses og analyseres ikke.</li>
+    <li>Ikke last opp dokumenter med personopplysninger du ikke vil dele.</li>
   </ul>
 
   <h2>3. Hva vi IKKE samler inn</h2>
   <ul>
     <li>Ingen GPS/lokasjon</li>
     <li>Ingen kontakter eller telefonbok</li>
-    <li>Ingen bilder eller kamera</li>
+    <li>Ingen kamera. Bilder og dokumenter behandles bare hvis du selv laster dem opp (se 2e)</li>
     <li>Ingen SMS eller samtaler</li>
-    <li>Ingen reklame-sporing</li>
+    <li>Ingen annonsenettverk eller salg av data</li>
   </ul>
 
   <h2>4. Hvordan vi bruker dataen</h2>
@@ -679,11 +703,18 @@ def privacy(request: Request):
   <h2>5. Deling med tredjeparter</h2>
   <p>Vi deler data <strong>kun</strong> med følgende tjenester, og kun det som er strengt nødvendig:</p>
   <ul>
+    <li><strong>Railway</strong> – hosting av tjenesten.</li>
     <li><strong>MongoDB Atlas</strong> – skylagring av fremgang (EU-region).</li>
-    <li><strong>RevenueCat</strong> – håndtering av abonnement/Premium-status.</li>
-    <li><strong>Google Play Billing / Apple App Store</strong> – betalingshåndtering (vi ser aldri kortet ditt).</li>
+    <li><strong>Stripe</strong> – betaling og abonnement på web (vi ser aldri kortet ditt).</li>
+    <li><strong>RevenueCat</strong> – håndtering av abonnement/Premium-status i appen.</li>
+    <li><strong>Google Play Billing / Apple App Store</strong> – betalingshåndtering i appen.</li>
+    <li><strong>Segment</strong> – produktanalyse (innlogging, registrering og fullført quiz).</li>
+    <li><strong>AI- og taleleverandører</strong> – Michael AI-samtaler og opplesing (DeepSeek/OpenAI, ElevenLabs/Google Cloud TTS).</li>
   </ul>
   <p>Vi selger aldri data. Vi deler aldri data til annonsenettverk.</p>
+
+  <h3>5b) Analyse og informasjonskapsler</h3>
+  <p>Vi bruker nødvendige informasjonskapsler og lokallagring for innlogging, språkvalg og fremgang. Vi bruker også produktanalyse (Segment) for å forstå hvordan appen brukes og forbedre den. Vi bruker ikke annonsesporing på tvers av nettsteder. Du kan be oss om innsyn, retting eller sletting av analysedata.</p>
 
   <h2>6. Dine rettigheter (GDPR)</h2>
   <p>Du har rett til å:</p>
@@ -693,7 +724,7 @@ def privacy(request: Request):
     <li><strong>Eksportere</strong> dataen din</li>
     <li><strong>Trekke tilbake</strong> samtykket ditt</li>
   </ul>
-  <p>Send en e-post til <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> med ønsket ditt – vi svarer innen 30 dager.</p>
+  <p>Send en e-post til <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> med ønsket ditt – vi svarer innen 30 dager. Du kan også klage til Datatilsynet hvis du mener vi behandler personopplysninger i strid med reglene.</p>
 
   <h2>7. Barn</h2>
   <p>Appen er beregnet på brukere som er minst 16 år gamle og kan søke om førerkort i Norge. Vi samler ikke bevisst inn data fra barn.</p>
@@ -712,6 +743,15 @@ def privacy(request: Request):
     ))
 
 
+@website_router.get("/no/privacy")
+@website_router.get("/th/privacy")
+@website_router.get("/en/privacy")
+def privacy_lang():
+    # Legal text is currently Norwegian-only. Keep the localized URLs alive
+    # until reviewed translations are ready, instead of returning 404.
+    return RedirectResponse(url="/privacy", status_code=301)
+
+
 # ─────────────────────────── TERMS OF SERVICE ───────────────────────────
 @website_router.get("/terms", response_class=HTMLResponse)
 def terms(request: Request):
@@ -728,10 +768,10 @@ def terms(request: Request):
   </div>
 
   <h2>1. Aksept av vilkår</h2>
-  <p>Ved å laste ned, installere eller bruke {BRAND} godtar du disse vilkårene. Hvis du ikke godtar, må du ikke bruke appen.</p>
+  <p>Ved å bruke {BRAND} på web eller i appen godtar du disse vilkårene. Hvis du ikke godtar, må du ikke bruke tjenesten.</p>
 
   <h2>2. Tjenestebeskrivelse</h2>
-  <p>{BRAND} tilbyr øvingsspørsmål til den norske teoriprøven på tre språk. Vi gir ingen garanti for at du vil bestå den offisielle prøven.</p>
+  <p>{BRAND} tilbyr øvingsspørsmål, eksamenssimulering, læringsverktøy og en AI-lærer til den norske teoriprøven på thai, norsk og engelsk. Tjenesten er et læringsverktøy og er ikke tilknyttet Statens vegvesen. Vi gir ingen garanti for at du vil bestå den offisielle prøven.</p>
 
   <h2>3. Brukerkonto</h2>
   <ul>
@@ -742,11 +782,14 @@ def terms(request: Request):
 
   <h2>4. Premium-abonnement</h2>
   <ul>
-    <li><strong>Fornyelse:</strong> Månedlig og 3-måneders abonnement fornyes automatisk via Google Play / App Store.</li>
-    <li><strong>Oppsigelse:</strong> Du kan når som helst si opp i Google Play / App Store-innstillingene.</li>
-    <li><strong>Refusjon:</strong> Refusjonsregler følger Google Plays og App Stores retningslinjer.</li>
-    <li><strong>Livstid-kjøp:</strong> Gir tilgang så lenge appen eksisterer og støttes (minimum 3 år fra kjøp).</li>
-    <li>Priser er i NOK og inkluderer norsk merverdiavgift.</li>
+    <li><strong>På web:</strong> betalingen behandles av Stripe. Månedlig og 3-måneders abonnement fornyes automatisk til du sier opp. Livstidskjøp er et engangsbeløp.</li>
+    <li><strong>I appen:</strong> abonnementet fornyes automatisk via Google Play / App Store.</li>
+    <li><strong>Oppsigelse på web:</strong> kontakt support på <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>, eller bruk oppsigelseslenken i kvitteringen fra Stripe. Du beholder tilgangen ut betalingsperioden.</li>
+    <li><strong>Oppsigelse i appen:</strong> Google Play Store → Profil → Betalinger og abonnementer → Abonnementer → Thai2Drive → Si opp. På iPhone: Innstillinger → Apple ID → Abonnementer → Thai2Drive → Avbryt.</li>
+    <li><strong>Refusjon:</strong> Følger norsk forbrukerlovgivning og vilkårene til Stripe eller appbutikken. Kontakt support med kvitteringen.</li>
+    <li><strong>Angrerett:</strong> Du har angrerett etter norsk lov. For digitalt innhold som starter umiddelbart, kan angreretten falle bort når du uttrykkelig samtykker til det. Kontakt support hvis du er i tvil.</li>
+    <li><strong>Livstid:</strong> Gir tilgang så lenge tjenesten eksisterer og støttes (minimum 3 år fra kjøp).</li>
+    <li>Priser er i NOK og inkluderer norsk merverdiavgift. Gjeldende priser vises i webappen og i appen.</li>
   </ul>
 
   <h2>5. Tillatt bruk</h2>
@@ -786,16 +829,28 @@ def terms(request: Request):
     ))
 
 
+@website_router.get("/no/terms")
+@website_router.get("/th/terms")
+@website_router.get("/en/terms")
+def terms_lang():
+    return RedirectResponse(url="/terms", status_code=301)
+
+
 # ─────────────────────────── SUPPORT / CONTACT ───────────────────────────
 @website_router.get("/support", response_class=HTMLResponse)
 def support(request: Request):
     api_redirect = api_prefix_redirect(request)
     if api_redirect:
         return api_redirect
+    org_html = ""
+    if ORG_NUMBER:
+        org_html += f"Org.nr.: {ORG_NUMBER}<br/>"
+    if ORG_ADDRESS:
+        org_html += f"Adresse: {ORG_ADDRESS}<br/>"
     body = f"""
 <div class="legal">
   <h1>Support &amp; kontakt</h1>
-  <p class="meta">Vi svarer vanligvis innen 1–2 virkedager.</p>
+  <p class="meta">Vi svarer vanligvis innen 1–2 virkedager. Skriv på thai, norsk eller engelsk.</p>
 
   <div class="box">
     <strong>📧 E-post:</strong> <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a><br/>
@@ -808,10 +863,14 @@ def support(request: Request):
   <p>Send oss e-post med adressen du registrerte deg med, så hjelper vi deg med å tilbakestille passordet manuelt.</p>
 
   <h3>❓ Jeg kjøpte Premium, men det er ikke aktivert</h3>
-  <p>Åpne appen, gå til Innstillinger → «Gjenopprett kjøp». Hvis det fortsatt ikke virker, send oss kvitteringen fra Google Play / App Store.</p>
+  <ul>
+    <li><strong>Web (Stripe):</strong> logg ut og inn igjen, eller send oss e-postadressen og kvitteringen. Vi sjekker betalingen og aktiverer manuelt om nødvendig.</li>
+    <li><strong>App (Google Play / App Store):</strong> gå til Innstillinger → «Gjenopprett kjøp». Hvis det fortsatt ikke virker, send oss kvitteringen.</li>
+  </ul>
 
   <h3>❓ Hvordan sier jeg opp abonnementet?</h3>
   <ul>
+    <li><strong>Web (Stripe):</strong> send e-post til <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> med e-postadressen du kjøpte med, eller bruk oppsigelseslenken i kvitteringen. Vi bekrefter oppsigelsen.</li>
     <li><strong>Android:</strong> Google Play Store → Profil → Betalinger og abonnementer → Abonnementer → Thai2Drive → Si opp.</li>
     <li><strong>iPhone:</strong> Innstillinger → Apple ID → Abonnementer → Thai2Drive → Avbryt abonnement.</li>
   </ul>
@@ -831,6 +890,7 @@ def support(request: Request):
   <h2>Forretningsinfo</h2>
   <p>
     {BRAND}<br/>
+    {org_html}
     E-post: <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a><br/>
     Nettsted: <a href="/website">{public_site_url().replace('https://', '').replace('http://', '')}</a>
   </p>
@@ -841,6 +901,13 @@ def support(request: Request):
         description="Trenger du hjelp? Kontakt Thai2Drive-supporten.",
         path="/support",
     ))
+
+
+@website_router.get("/no/support")
+@website_router.get("/th/support")
+@website_router.get("/en/support")
+def support_lang():
+    return RedirectResponse(url="/support", status_code=301)
 
 
 # ─────────────────────────── LÆRINGSBOK (members only) ───────────────────────────
