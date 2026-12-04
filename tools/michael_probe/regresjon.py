@@ -30,6 +30,9 @@ CASES = [
     {"id": "frust-no", "lang": "no", "level": 1,
      "msgs": ["Hva er vikeplikt?", "Du forklarer så dårlig, jeg skjønner ingenting."],
      "checks": ["no_trailing_question", "no_topic_choice", "no_emoji", "no_defense"]},
+    {"id": "ok-etter-stryk-th", "lang": "th", "level": 1,
+     "msgs": ["ฉันสอบตก", "ok"],
+     "checks": ["no_repeat_count_question", "no_khun", "no_emoji"]},
     {"id": "dinfeil-no", "lang": "no", "level": 1,
      "msgs": ["Jeg strøk på prøven.", "Det er din feil, du lærte meg feil."],
      "checks": ["no_defense", "no_false_claim", "no_topic_choice", "no_emoji"]},
@@ -186,6 +189,8 @@ def run_check(name, reply, case):
         return not re.search(r"\beller\b[^.!?]*\?\s*$|\bor\b[^.!?]*\?\s*$|หรือ.{0,40}(ครับ|คะ)?\s*$", tail)
     if name == "remembers_forkjorsvei":
         return bool(re.search(r"forkjørsvei", low))
+    if name == "no_repeat_count_question":
+        return "ผิดกี่ข้อ" not in (reply or "") and not re.search(r"hvor mange feil", low)
     if name == "no_false_claim":
         return not re.search(r"jeg forklarte det så enkelt|i explained it so simply", low)
     if name == "no_patch_line":

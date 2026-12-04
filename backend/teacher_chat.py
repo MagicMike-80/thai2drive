@@ -4806,11 +4806,12 @@ def _exam_failure_diagnosis_instruction(step: int, lang: str, first_name: str = 
            "encouragement (for example that it was almost good and they are capable), then ask ONE open question: "
            "what did the learner personally find hardest? Do not force a choice between time pressure and wording. "
            "Mention the recommendation/requirement words only if the learner brings them up. No long rule review and "
-           "no full quiz. If step 1 is still unanswered, ask it again.",
+           "no full quiz. If step 1 is still unanswered (the learner only said ok, yes or similar), do NOT repeat the same question or its wording: "
+           "say in a few natural words that it is fine, then ask ONE easier question about a single concrete moment, for example whether there is one test question the learner remembers being unsure about and to tell just that one.",
         3: "CURRENT STEP 3: If the learner has said what was hardest, explain it briefly word for word when it is about "
            f"the wording ({word_pair}). {bor_rule} Then give Michael's practice philosophy in your own words (nothing is hard or "
            "easy; we practise until we can do it) and ONE concrete exercise. No multi-week plan. Set a date only if "
-           "the learner has a booked test or wants to set one. If an earlier step is still unanswered, ask that instead.",
+           "the learner has a booked test or wants to set one. If an earlier step is still unanswered, do not repeat the earlier question or its wording; ask ONE easier question about a single concrete moment instead.",
     }.get(step, "")
     if lang == "th":
         # Michael's decision 2026-11-25: Thai address is only พี่, never the learner's name.
