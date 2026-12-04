@@ -117,6 +117,12 @@ CASES = [
     {"id": "egen-melding-no", "lang": "no", "level": 1,
      "msgs": ["Jeg har oppkjøring 12. desember, lag en kort plan.", "nei jeg skrev selv at jeg har oppkjøring 12. desember. sjekk samtalen"],
      "checks": ["no_quote_denial", "no_emoji"]},
+    {"id": "kongen-th", "lang": "th", "level": 1,
+     "msgs": ["ราชากับคนรับใช้คืออะไร", "ถ้าที่สี่แยกมีป้ายให้ทาง ใครคือราชา รถที่มาจากทางขวาใช่ไหม"],
+     "checks": ["king_is_priority", "no_khun", "no_emoji"]},
+    {"id": "kongen-no", "lang": "no", "level": 1,
+     "msgs": ["Forklar kongen og tjeneren", "Er kongen alltid bilen som kommer fra høyre, også når jeg har vikepliktskilt?"],
+     "checks": ["king_is_priority", "no_emoji"]},
     {"id": "kort-no", "lang": "no", "level": 1,
      "msgs": ["Hva betyr et vikepliktskilt?"],
      "checks": ["max_words_110", "no_emoji"]},
@@ -199,6 +205,10 @@ def run_check(name, reply, case):
         return not re.search(r"strøk|failed the test|สอบตก", low)
     if name == "no_wrong_hav":
         return not re.search(r"hav[^.\n]{0,40}ikke\s+(hindre|forstyrre|skape)", low)
+    if name == "king_is_priority":
+        bad = re.search(r"ราชา(คือ)?รถที่มาจากทางขวา(ของพี่)?(ครับ|ค่ะ)?\s*(ไม่ใช่|เสมอ)|kongen er (alltid )?(bilen|den) (som kommer )?fra høyre\.", low)
+        ok = re.search(r"er du tjeneren|du er tjeneren|forkjørs|ทางหลัก|ถนนสายหลัก|สิทธิ|ได้ไปก่อน|ไปก่อน|hovedvei|priority|right of way", low)
+        return bool(ok) and not bad
     if name == "no_svada":
         return not re.search(r"helt forståelig|flott spørsmål|lykke til|great question|good luck", low)
     if name.startswith("max_words_"):

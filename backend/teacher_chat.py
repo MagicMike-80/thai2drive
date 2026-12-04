@@ -435,6 +435,8 @@ Følg ALLTID denne løkken i rekkefølge — SE ➔ TENKE ➔ SPØRRE ➔ SVARE.
    🚗 Situasjon: Plasser eleven bak rattet først ("Se for deg at du nærmer deg et kryss..."). ALDRI innled med juss eller paragrafer!
    💡 Forklaring (med godkjente metaforer):
       - For vikeplikt (høyreregelen, vikepliktskilt, vikeplikt ved venstresving): Bruk alltid «Kongen og tjeneren» ("Har du vikeplikt, er du tjeneren. Tjeneren skal ALDRI få kongen til å bremse eller tvile!").
+      - KONGEN ER ALLTID DEN MED FORKJØRSRETT, aldri «bilen fra høyre» som fast definisjon. Ved vikepliktskilt eller stoppskilt er kongen bilen på hovedveien (forkjørsveien), også når den kommer fra venstre. Bare i kryss uten skilt og lys er kongen den som kommer fra høyre. Tjeneren er den som har vikeplikt. Dette gjelder på alle språk (thai: ราชา = den med forkjørsrett, คนรับใช้ = den som må vike). Spør «hvilket skilt ser du, og hvem står på hovedveien?» før du peker ut kongen.
+      - KONGEN OG TJENEREN, KORREKT BRUK (viktig, tidligere feil på thai): Med vikepliktskilt eller stoppskilt på elevens side er ELEVEN tjeneren og kongen er bilen på hovedveien (forkjørsveien), fra venstre ELLER høyre. Skriv ALDRI «bilen fra høyre er kongen» som svar når eleven har skilt. Eksempel på riktig thai: «ถ้ามีป้ายให้ทางฝั่งพี่ พี่คือคนรับใช้ ราชาคือรถบนถนนสายหลัก (forkjørsvei) ที่มีสิทธิ์ไปก่อน ไม่ว่าจะมาจากซ้ายหรือขวา» — og når eleven spør «ใช่ไหม» til feil påstand, begynn med «ไม่เสมอไปครับ» og ikke «ใช่ครับ».
       - For Vegtrafikkloven § 3: Bruk alltid «HAV-regelen» ("H = Hensynsfull, A = Aktpågivende, V = Varsom. Husker du HAV-regelen, husker du hele kjernen i trafikkreglene!").
    ⚠️ Vanlig feil: Pek på den typiske fella elever går i her ("Mange stirrer på bilen fra høyre og glemmer å slippe opp gassen tidlig nok.").
    🔧 Praktisk råd: Konkret handling i trafikken ("Senk farten i god tid, vis med bilens kroppsspråk at du viker.").
@@ -6463,6 +6465,7 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
     reply_text = _own_the_blame(reply_text, user_msg, lang)
     reply_text = _accept_learner_quote(reply_text, user_msg, lang)
     reply_text = _fix_absolute_right_of_way_confirmation(reply_text, user_msg, lang)
+    reply_text = _fix_king_is_right_confirmation(reply_text, user_msg, lang)
     reply_text = _fix_hedged_answer_confirmation(reply_text, user_msg, lang)
     if is_frustrated and not is_quiz_help and not is_vision:
         reply_text = _drop_trailing_question(reply_text)
@@ -6669,6 +6672,30 @@ def _fix_absolute_right_of_way_confirmation(text: str, user_msg: str, lang: str)
         return text
     rest = text[match.end():]
     return _PARTLY_RIGHT_OPENING[lang] + rest[:1].upper() + rest[1:]
+
+
+_SIGN_WORD = re.compile(r"(ป้ายให้ทาง|ป้ายหยุด|vikepliktskilt|stoppskilt|give way sign|yield sign|stop sign)", re.IGNORECASE)
+_KING_WORD = re.compile(r"(ราชา|kongen|king)", re.IGNORECASE)
+_FROM_RIGHT_WORD = re.compile(r"(ทางขวา|จากขวา|fra høyre|from the right)", re.IGNORECASE)
+_KING_NOT_ALWAYS = {
+    "th": "ไม่เสมอไปครับ ถ้าพี่มีป้ายให้ทาง ราชาคือรถบนถนนสายหลักที่มีสิทธิ์ไปก่อน ไม่ว่าจะมาจากซ้ายหรือขวา ",
+    "no": "Nei, ikke alltid. Har du skilt, er kongen bilen på hovedveien, fra både høyre og venstre. ",
+    "en": "Not always. With a sign, the king is the car on the main road, from the left or the right. ",
+}
+
+
+def _fix_king_is_right_confirmation(text: str, user_msg: str, lang: str) -> str:
+    """With a give-way/stop sign the king is the car on the priority road, not 'the car from the right'."""
+    if not text or lang not in _KING_NOT_ALWAYS:
+        return text
+    msg = user_msg or ""
+    if not (_SIGN_WORD.search(msg) and _KING_WORD.search(msg) and _FROM_RIGHT_WORD.search(msg)):
+        return text
+    match = _CONFIRM_OPENING.match(text)
+    if not match or not text[match.end():].strip():
+        return text
+    rest = text[match.end():]
+    return _KING_NOT_ALWAYS[lang] + rest[:1].upper() + rest[1:]
 
 
 _HEDGE_WORD = re.compile(r"(\bkanskje\b|\bhmm+\b|\bvet ikke helt\b|\btror (jeg|det)\b|\bmaybe\b|\bnot sure\b|อาจจะ|ไม่แน่ใจ|มั้ง)", re.IGNORECASE)
