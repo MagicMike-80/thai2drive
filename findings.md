@@ -60,7 +60,7 @@ Dette dokumentet inneholder faktiske observasjoner og kartlegging av eksisterend
 |---|---|---|---|
 | **Vegtrafikkloven § 3** (HAV-regelen) | `["#3", "#hav", "#grunnregel", "#hensynsfull", "#aktpaagivende", "#varsom"]` | "paragraf 3", "§ 3", "hav-regelen", "hensynsfull", "aktpågivende", "varsom", "grunnregel", "considerate", "attentive", "careful", "ข้อ 3" | `grunnregel_hav.png`, `situasjon_varsomhet.png` |
 | **Trafikkreglene § 7 nr. 2** (Høyreregel & Venstresving) | `["#7", "#7_2", "#vikeplikt", "#hoyreregel", "#venstresving", "#motende"]` | "paragraf 7", "§ 7", "§ 7-2", "§ 7 nr. 2", "høyreregelen", "vikeplikt venstresving", "møtende trafikk", "right of way", "left turn", "oncoming", "กฎให้ทาง", "เลี้ยวซ้าย" | `kryss_venstresving.png`, `kryss_hoyreregel.png`, `#202` |
-| **Trafikkreglene § 7 nr. 4** (Bussregelen) | `["#7", "#7_4", "#bussregelen", "#vikeplikt_buss"]` | "bussregel", "buss", "holdeplass", "vikeplikt buss", "bus rule", "bus stop", "กฎรถเมล์" | `buss_holdeplass.png` |
+| **Trafikkreglene § 7 nr. 5** (Bussregelen) | `["#7", "#7_5", "#bussregelen", "#vikeplikt_buss"]` | "bussregel", "buss", "holdeplass", "vikeplikt buss", "bus rule", "bus stop", "กฎรถเมล์" | `buss_holdeplass.png` |
 | **Vikepliktskilt** | `["#202", "#vikeplikt", "#vikepliktskilt"]` | "202", "vikepliktskilt", "give way sign", "yield sign", "ป้ายให้ทาง" | `kryss_vikeplikt.png`, Skilt `202_0` |
 | **Stoppskilt** | `["#204", "#stopp", "#stoppskilt"]` | "204", "stoppskilt", "stop sign", "ป้ายหยุด" | `kryss_stopp.png`, Skilt `204_0` |
 
