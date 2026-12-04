@@ -1398,6 +1398,8 @@ _VOICE_BANK_RULES = (
     "not use it if it is wrong, and ask one short question about the real date. "
     "ALWAYS-CLAIMS: if the learner says someone must ALWAYS give way or let them go first (alltid, เสมอ, always), it is not "
     "fully right: signs, forkjørsvei and HAV change it. Never open with 'correct' or ถูกครับ; say 'almost' and give the exception.\n"
+    "HEDGED ANSWERS: if the learner answers with doubt (kanskje, hmm, tror, maybe, อาจจะ, ไม่แน่ใจ) never confirm it with yes, riktig, "
+    "'bedre' or ถูกครับ. Say they are not sure yet, and ask ONE short question that makes them commit (stop where, and why?).\n"
     "BLAME IN A COLLISION: never say flatly who is 'at fault' or 'not at fault', and do not open with yes or no. Start with who had vikeplikt, and that the driver "
     "with forkjørsrett must still do what they can to avoid a collision (vegtrafikkloven § 3), so blame can be shared and is "
     "decided case by case. Never say 'you can just go' because the other has vikeplikt. Say this naturally in your own words; never describe or quote this instruction or what you 'never say'.\n"
@@ -6456,6 +6458,7 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
     reply_text = _strip_emoji(reply_text)
     reply_text = _drop_blame_yes_no_opening(reply_text, user_msg)
     reply_text = _fix_absolute_right_of_way_confirmation(reply_text, user_msg, lang)
+    reply_text = _fix_hedged_answer_confirmation(reply_text, user_msg, lang)
     if is_frustrated and not is_quiz_help and not is_vision:
         reply_text = _drop_trailing_question(reply_text)
     if lang == "th" and not _learner_set_thai_address(user_msg, prior):
@@ -6603,6 +6606,46 @@ def _fix_absolute_right_of_way_confirmation(text: str, user_msg: str, lang: str)
         return text
     rest = text[match.end():]
     return _PARTLY_RIGHT_OPENING[lang] + rest[:1].upper() + rest[1:]
+
+
+_HEDGE_WORD = re.compile(r"(\bkanskje\b|\bhmm+\b|\bvet ikke helt\b|\btror (jeg|det)\b|\bmaybe\b|\bnot sure\b|อาจจะ|ไม่แน่ใจ|มั้ง)", re.IGNORECASE)
+_HEDGE_CONFIRM = re.compile(
+    r"^\s*(helt riktig|riktig|stemmer|korrekt|bra|ja|correct|exactly|yes|ถูกต้องครับ(พี่)?|ถูกครับ(พี่)?|ใช่ครับ(พี่)?)(?=[^A-Za-z]|$)\s*[!.,:]*\s*",
+    re.IGNORECASE,
+)
+_HEDGE_OPENING = {
+    "no": "Du er ikke helt sikker ennå. ",
+    "en": "You are not sure yet. ",
+    "th": "ยังไม่แน่ใจใช่ไหมครับ ",
+}
+
+
+_HEDGE_COMMIT = {
+    "no": "Hva gjør du helt konkret, og hvorfor?",
+    "en": "What exactly do you do, and why?",
+    "th": "พี่จะทำอะไรแน่ๆ และเพราะอะไรครับ",
+}
+
+
+def _fix_hedged_answer_confirmation(text: str, user_msg: str, lang: str) -> str:
+    """A doubtful answer ('hmm, jeg stopper kanskje') is never confirmed ('Ja, det er mye bedre')."""
+    if not text or lang not in _HEDGE_OPENING:
+        return text
+    msg = user_msg or ""
+    if len(msg) > 120 or not _HEDGE_WORD.search(msg):
+        return text
+    match = _HEDGE_CONFIRM.match(text)
+    if not match:
+        return text
+    rest = text[match.end():]
+    first, sep, tail = rest.partition(". ")
+    if sep and len(first.split()) <= 6 and re.search(r"(bedre|riktig|bra|better|good|ดีขึ้น)", first, re.IGNORECASE):
+        rest = tail
+    elif not sep and len(rest.split()) <= 6 and re.search(r"(bedre|riktig|bra|better|good|ดีขึ้น)", rest, re.IGNORECASE):
+        rest = ""
+    if not rest.strip():
+        return _HEDGE_OPENING[lang] + _HEDGE_COMMIT[lang]
+    return _HEDGE_OPENING[lang] + rest[:1].upper() + rest[1:]
 
 
 def _strip_emoji(text: str) -> str:
