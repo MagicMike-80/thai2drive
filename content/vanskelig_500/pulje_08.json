@@ -1,0 +1,2652 @@
+[
+ {
+  "id": "VQ-08-01",
+  "tema": "Glatt føre",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvilken situasjon gir ofte størst fare for glatt vei, selv om veien ikke ser ut som is?",
+   "en": "Which situation often gives the greatest risk of a slippery road, even if the road does not look like ice?",
+   "th": "สถานการณ์ใดมักทำให้ถนนลื่นอันตรายที่สุด แม้ถนนจะดูไม่เหมือนน้ำแข็ง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Våt asfalt og lufttemperatur rundt 0 °C",
+     "en": "Wet asphalt and an air temperature around 0 °C",
+     "th": "ถนนแอสฟัลต์เปียกและอุณหภูมิอากาศประมาณ 0 °C"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Tørr asfalt og kuldegrader på rundt −15 °C",
+     "en": "Dry asphalt and a temperature around −15 °C",
+     "th": "ถนนแอสฟัลต์แห้งและอุณหภูมิประมาณ −15 °C"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Våt asfalt og lufttemperatur rundt +10 °C",
+     "en": "Wet asphalt and an air temperature around +10 °C",
+     "th": "ถนนแอสฟัลต์เปียกและอุณหภูมิอากาศประมาณ +10 °C"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Tørr asfalt rett etter solnedgang",
+     "en": "Dry asphalt just after sunset",
+     "th": "ถนนแอสฟัลต์แห้งหลังพระอาทิตย์ตกใหม่ ๆ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Rundt 0 °C kan vann på veien fryse til tynn, nesten usynlig is. Da kan veien være mye glattere enn den ser ut til. Tilpass farten og hold god avstand.",
+   "en": "Around 0 °C, water on the road can freeze into a thin, almost invisible layer of ice. The road can then be much more slippery than it looks. Adjust your speed and keep a larger distance.",
+   "th": "ที่อุณหภูมิประมาณ 0 °C น้ำบนถนนอาจกลายเป็นน้ำแข็งบางที่แทบมองไม่เห็น ถนนจึงลื่นกว่าที่ตาเห็นมาก ให้ลดความเร็วและเว้นระยะให้มากขึ้น"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "Våt asfaltvei i skumring med lav sol, ingen synlig is"
+ },
+ {
+  "id": "VQ-08-02",
+  "tema": "Svart is",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "En kald morgen er veien tørr, men du kommer til en bru over en elv. Hva er mest sannsynlig?",
+   "en": "On a cold morning the road is dry, but you approach a bridge over a river. What is most likely?",
+   "th": "ในเช้าที่หนาวเย็นถนนแห้งดี แต่คุณกำลังเข้าใกล้สะพานข้ามแม่น้ำ อะไรเป็นไปได้มากที่สุด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Brua kan ha isbelegg selv om veien før den er bar",
+     "en": "The bridge may have ice even if the road before it is bare",
+     "th": "สะพานอาจมีน้ำแข็งแม้ถนนก่อนถึงสะพานจะโล่ง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Brua er tørrere enn veien fordi den får mer vind",
+     "en": "The bridge is drier than the road because it gets more wind",
+     "th": "สะพานแห้งกว่าถนนเพราะโดนลมมากกว่า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Brua har samme friksjon som resten av veien",
+     "en": "The bridge has the same grip as the rest of the road",
+     "th": "สะพานมีแรงยึดเกาะเท่ากับถนนส่วนอื่น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Brua er varmere fordi den ligger nær vann",
+     "en": "The bridge is warmer because it is close to water",
+     "th": "สะพานอุ่นกว่าเพราะอยู่ใกล้น้ำ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Broer er kalde både over og under, så de fryser før vanlig vei. Det samme gjelder skyggefulle partier. Ta av gassen før brua i stedet for å bremse på isen.",
+   "en": "Bridges are cold both above and below, so they freeze before ordinary road. The same goes for shaded stretches. Ease off the gas before the bridge instead of braking on the ice.",
+   "th": "สะพานเย็นทั้งด้านบนและด้านล่าง จึงเยือกแข็งก่อนถนนทั่วไป ทางร่มก็เช่นกัน ให้ปล่อยคันเร่งก่อนถึงสะพานแทนการเบรกบนน้ำแข็ง"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "Bru over elv på kald morgen, tilstøtende vei ser tørr ut"
+ },
+ {
+  "id": "VQ-08-03",
+  "tema": "Bremselengde",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du øker farten fra 40 km/t til 80 km/t på samme tørre vei. Omtrent hva skjer med bremselengden (selve bremsingen etter at du har begynt å bremse)?",
+   "en": "You increase your speed from 40 km/h to 80 km/h on the same dry road. Roughly what happens to the braking distance (the part after you start braking)?",
+   "th": "คุณเพิ่มความเร็วจาก 40 กม./ชม. เป็น 80 กม./ชม. บนถนนแห้งเดิม ระยะเบรก (ช่วงหลังเริ่มเบรก) จะเป็นอย่างไรโดยประมาณ"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Den blir omtrent fire ganger så lang",
+     "en": "It becomes about four times as long",
+     "th": "ยาวขึ้นประมาณ 4 เท่า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Den blir omtrent dobbelt så lang",
+     "en": "It becomes about twice as long",
+     "th": "ยาวขึ้นประมาณ 2 เท่า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Den blir omtrent tre ganger så lang",
+     "en": "It becomes about three times as long",
+     "th": "ยาวขึ้นประมาณ 3 เท่า"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Den blir omtrent åtte ganger så lang",
+     "en": "It becomes about eight times as long",
+     "th": "ยาวขึ้นประมาณ 8 เท่า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Bremselengden vokser med kvadratet av farten. Dobbel fart gir derfor omtrent fire ganger lengre bremselengde. På glatt føre er effekten like stor, bare med lengre tall.",
+   "en": "Braking distance grows with the square of the speed. Double the speed therefore gives about four times the braking distance. On slippery roads the effect is the same, just with longer distances.",
+   "th": "ระยะเบรกเพิ่มตามกำลังสองของความเร็ว ความเร็วเป็นสองเท่าจึงทำให้ระยะเบรกยาวขึ้นประมาณ 4 เท่า บนถนนลื่นผลก็เหมือนกันแต่ระยะยาวกว่า"
+  },
+  "kilde": "Trafikkreglene § 13 (fart)",
+  "bildebrief": "To biler på lik vei, den ene kjører fortere, kortreist skisse"
+ },
+ {
+  "id": "VQ-08-04",
+  "tema": "Understyring",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører inn i en sving på snødekt vei. Forhjulene peker inn i svingen, men bilen glir rett frem (understyring). Hva er riktig reaksjon?",
+   "en": "You enter a bend on a snowy road. The front wheels point into the bend, but the car slides straight ahead (understeer). What is the correct reaction?",
+   "th": "คุณเข้าโค้งบนถนนที่มีหิมะ ล้อหน้าหันเข้าโค้งแต่รถไถลตรงไปข้างหน้า (อันเดอร์สเตียร์) ปฏิกิริยาที่ถูกต้องคืออะไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Slipp gassen og vent til hjulene får grep igjen",
+     "en": "Ease off the gas and wait until the wheels regain grip",
+     "th": "ปล่อยคันเร่งแล้วรอจนล้อกลับมาเกาะถนน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Brems hardt for å stoppe glidningen",
+     "en": "Brake hard to stop the slide",
+     "th": "เบรกแรง ๆ เพื่อหยุดการไถล"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Gi mer gass så hjulene drar bilen inn",
+     "en": "Add more gas so the wheels pull the car in",
+     "th": "เพิ่มคันเร่งให้ล้อดึงรถเข้าโค้ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Vri rattet enda mer inn i svingen",
+     "en": "Turn the wheel even further into the bend",
+     "th": "หมุนพวงมาลัยเข้าโค้งเพิ่มอีก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når forhjulene mister grep hjelper det ikke å vri mer eller bremse hardt. Å slippe gassen flytter vekt til forhjulene, så de kan få grep igjen. Rett ut rattet litt og styr deretter på nytt.",
+   "en": "When the front wheels lose grip, turning more or braking hard does not help. Easing off the gas moves weight to the front wheels so they can regain grip. Straighten the wheel slightly and then steer again.",
+   "th": "เมื่อล้อหน้าเสียการยึดเกาะ การหมุนพวงมาลัยเพิ่มหรือเบรกแรงไม่ช่วย การปล่อยคันเร่งช่วยถ่ายน้ำหนักไปที่ล้อหน้าให้กลับมาเกาะถนนได้ คลายพวงมาลัยเล็กน้อยแล้วค่อยหมุนใหม่"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "Bil i en sving på snødekt vei, forhjulene peker innover men bilen glir rett frem"
+ },
+ {
+  "id": "VQ-08-05",
+  "tema": "Overstyring",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bakenden av bilen din glir ut mot venstre i en høyresving på isete vei (overstyring). Hva gjør du først?",
+   "en": "The rear of your car slides out to the left in a right-hand bend on an icy road (oversteer). What do you do first?",
+   "th": "ท้ายรถของคุณไถลออกไปทางซ้ายในโค้งขวาบนถนนน้ำแข็ง (โอเวอร์สเตียร์) คุณควรทำอะไรก่อน"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Styr rolig mot venstre, i den retningen bakenden glir, og slipp gassen",
+     "en": "Steer gently to the left, the direction the rear slides, and ease off the gas",
+     "th": "หมุนพวงมาลัยไปทางซ้ายอย่างนุ่มนวลตามทิศที่ท้ายรถไถล และปล่อยคันเร่ง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Styr kraftig mot høyre og gi mer gass",
+     "en": "Steer sharply to the right and add more gas",
+     "th": "หมุนพวงมาลัยไปทางขวาแรง ๆ และเพิ่มคันเร่ง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Brems så hardt du kan og hold rattet rett",
+     "en": "Brake as hard as you can and keep the wheel straight",
+     "th": "เบรกให้แรงที่สุดและถือพวงมาลัยให้ตรง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Hold rattet stille og vent til bilen stopper selv",
+     "en": "Keep the wheel still and wait for the car to stop on its own",
+     "th": "ถือพวงมาลัยนิ่ง ๆ แล้วรอให้รถหยุดเอง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du styrer dit bilen skal, altså i retning av glidningen, så bakenden kommer på linje igjen. Slipp gassen og unngå hard bremsing. Når bilen retter seg opp, styr tilbake rolig for å unngå et nytt sleng.",
+   "en": "You steer where you want the car to go, that is, in the direction of the slide, so the rear lines up again. Ease off the gas and avoid hard braking. When the car straightens, steer back gently to avoid a second slide.",
+   "th": "คุณหมุนพวงมาลัยไปทางที่ต้องการให้รถไป คือทิศเดียวกับการไถล เพื่อให้ท้ายรถกลับมาตรง ปล่อยคันเร่งและเลี่ยงการเบรกแรง เมื่อรถตรงแล้วให้หมุนกลับอย่างนุ่มนวลเพื่อไม่ให้ท้ายสะบัดอีก"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "Bil sett ovenfra i sving på isete vei, bakparten glir ut mot venstre"
+ },
+ {
+  "id": "VQ-08-06",
+  "tema": "ABS-bremsing",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bilen har ABS, og et barn løper ut foran deg på glatt vei. Hva er riktig bremsing?",
+   "en": "The car has ABS, and a child runs out in front of you on a slippery road. What is the correct way to brake?",
+   "th": "รถมี ABS และมีเด็กวิ่งออกมาตรงหน้าบนถนนลื่น การเบรกที่ถูกต้องคือข้อใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Tråkk bremsen hardt og hold den nede, og styr utenom hindret",
+     "en": "Press the brake hard and keep it down, and steer around the obstacle",
+     "th": "เหยียบเบรกแรง ๆ ค้างไว้ และหักหลบสิ่งกีดขวาง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Pump bremsen raskt så hjulene ikke låser seg",
+     "en": "Pump the brake quickly so the wheels do not lock",
+     "th": "เหยียบเบรกถี่ ๆ เพื่อไม่ให้ล้อล็อก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bremse lett og jevnt så ABS ikke griper inn",
+     "en": "Brake lightly and evenly so the ABS does not intervene",
+     "th": "เบรกเบา ๆ สม่ำเสมอเพื่อไม่ให้ ABS ทำงาน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Slipp bremsen når pedalen vibrerer",
+     "en": "Release the brake when the pedal vibrates",
+     "th": "ปล่อยเบรกเมื่อรู้สึกว่าแป้นเหยียบสั่น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "ABS hindrer at hjulene låser seg, så du kan styre mens du bremser. Derfor skal du tråkke hardt og holde pedalen nede. Vibrasjonen i pedalen er normal og betyr at systemet virker.",
+   "en": "ABS prevents the wheels from locking, so you can steer while braking. That is why you should press hard and hold the pedal down. The vibration in the pedal is normal and means the system is working.",
+   "th": "ABS ป้องกันไม่ให้ล้อล็อก ทำให้หักพวงมาลัยได้ขณะเบรก จึงควรเหยียบแรงและค้างไว้ แป้นเหยียบสั่นเป็นเรื่องปกติและแสดงว่าระบบกำลังทำงาน"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Bil med ABS foran et hinder på glatt vei"
+ },
+ {
+  "id": "VQ-08-07",
+  "tema": "Lang nedoverbakke",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal kjøre ned en lang, bratt bakke med manuell bil. Hva er best for å unngå at bremsene blir overopphetet?",
+   "en": "You are about to drive down a long, steep hill in a manual car. What is best to avoid overheating the brakes?",
+   "th": "คุณจะขับรถเกียร์ธรรมดาลงเนินยาวและชัน ทางใดดีที่สุดเพื่อไม่ให้เบรกร้อนจัด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Velg lavere gir før bakken og bruk motorbremsen",
+     "en": "Select a lower gear before the hill and use engine braking",
+     "th": "เปลี่ยนเป็นเกียร์ต่ำก่อนถึงเนินและใช้เอนจินเบรก"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjør i fri og bremse jevnt hele veien ned",
+     "en": "Coast in neutral and brake steadily all the way down",
+     "th": "เข้าเกียร์ว่างและเบรกต่อเนื่องตลอดทางลง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bruk høyest mulig gir for å spare drivstoff",
+     "en": "Use the highest possible gear to save fuel",
+     "th": "ใช้เกียร์สูงสุดเพื่อประหยัดน้ำมัน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Hold foten lett på bremsen hele veien ned",
+     "en": "Keep your foot lightly on the brake all the way down",
+     "th": "วางเท้าเบา ๆ บนเบรกตลอดทางลง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Motorbremsen tar mesteparten av jobben når du velger lavere gir i god tid. Da kan du bruke fotbremsen kort og sjelden. Vedvarende bremsing varmer opp bremsene, og de kan miste virkning.",
+   "en": "Engine braking does most of the work when you choose a lower gear in good time. Then you can use the foot brake briefly and rarely. Continuous braking heats the brakes, and they can lose effect.",
+   "th": "เอนจินเบรกช่วยได้มากเมื่อเปลี่ยนเป็นเกียร์ต่ำตั้งแต่เนิ่น ๆ แล้วใช้เบรกเท้าเป็นช่วงสั้น ๆ การเบรกต่อเนื่องทำให้เบรกร้อนและประสิทธิภาพลดลง"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "Lang, bratt nedoverbakke i fjellet med skilt for stigning"
+ },
+ {
+  "id": "VQ-08-08",
+  "tema": "Vinterdekk",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva er minste lovlige mønsterdybde på vinterdekk når du kjører på vinterføre med personbil?",
+   "en": "What is the legal minimum tread depth on winter tyres when driving in winter conditions in a passenger car?",
+   "th": "ความลึกดอกยางขั้นต่ำตามกฎหมายของยางหน้าหนาว (vinterdekk) เมื่อขับรถยนต์นั่งบนถนนสภาพหน้าหนาว คือเท่าใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "3 mm",
+     "en": "3 mm",
+     "th": "3 มม."
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "1,6 mm",
+     "en": "1.6 mm",
+     "th": "1.6 มม."
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "2 mm",
+     "en": "2 mm",
+     "th": "2 มม."
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "4 mm",
+     "en": "4 mm",
+     "th": "4 มม."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Vinterdekk skal ha minst 3 mm mønsterdybde når du kjører på vinterføre. Vanlig minstekrav for dekk ellers er 1,6 mm. Dyp mønster gir bedre grep og fører bort snø og slaps.",
+   "en": "Winter tyres must have at least 3 mm of tread when driving in winter conditions. The general minimum for tyres otherwise is 1.6 mm. Deeper tread gives better grip and clears snow and slush.",
+   "th": "ยางหน้าหนาวต้องมีดอกยางลึกอย่างน้อย 3 มม. เมื่อขับบนถนนสภาพหน้าหนาว ส่วนข้อกำหนดขั้นต่ำทั่วไปของยางคือ 1.6 มม. ดอกยางลึกช่วยยึดเกาะและระบายหิมะกับน้ำแข็งเหลว"
+  },
+  "kilde": "Forskrift om bruk av kjøretøy (dekk)",
+  "bildebrief": "Mønsterdybdemåler mot et vinterdekk"
+ },
+ {
+  "id": "VQ-08-09",
+  "tema": "Sommerdekk",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører på bar, tørr vei om sommeren. Hva er laveste lovlige mønsterdybde på dekkene på en personbil?",
+   "en": "You are driving on a bare, dry road in summer. What is the lowest legal tread depth on the tyres of a passenger car?",
+   "th": "คุณขับบนถนนโล่งและแห้งในฤดูร้อน ความลึกดอกยางต่ำสุดตามกฎหมายของรถยนต์นั่งคือเท่าใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "1,6 mm",
+     "en": "1.6 mm",
+     "th": "1.6 มม."
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "3 mm",
+     "en": "3 mm",
+     "th": "3 มม."
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "1,0 mm",
+     "en": "1.0 mm",
+     "th": "1.0 มม."
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "2,5 mm",
+     "en": "2.5 mm",
+     "th": "2.5 มม."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Minstekravet til mønsterdybde er 1,6 mm på dekk som brukes uten vinterføre. Under 3 mm er grepet likevel dårlig i regn, og vannplaning kommer tidligere. Et nesten utslitt dekk er derfor en trafikkfare selv om det er lovlig.",
+   "en": "The minimum tread depth is 1.6 mm on tyres used when there are no winter conditions. Below about 3 mm the grip is still poor in rain, and aquaplaning starts earlier. A nearly worn tyre is therefore a hazard even if it is legal.",
+   "th": "ความลึกดอกยางขั้นต่ำคือ 1.6 มม. สำหรับยางที่ใช้เมื่อไม่ใช่สภาพหน้าหนาว ต่ำกว่าประมาณ 3 มม. การยึดเกาะบนถนนเปียกยังไม่ดีและเกิดอุทกพลศาสตร์ (vannplaning) เร็วขึ้น ยางเกือบหมดสภาพจึงอันตรายแม้จะถูกกฎหมาย"
+  },
+  "kilde": "Forskrift om bruk av kjøretøy (dekk)",
+  "bildebrief": "Dekk med slitasjeindikator synlig på tørr vei"
+ },
+ {
+  "id": "VQ-08-10",
+  "tema": "Dekk og føre",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det er mai, men du møter snødekt vei på fjellet. Hva gjelder?",
+   "en": "It is May, but you meet a snow-covered road in the mountains. What applies?",
+   "th": "เป็นเดือนพฤษภาคม แต่คุณเจอถนนบนภูเขาที่มีหิมะปกคลุม ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du må ha dekk som passer for vinterføre, uansett dato",
+     "en": "You must have tyres suitable for winter conditions, regardless of the date",
+     "th": "คุณต้องมียางที่เหมาะกับสภาพหน้าหนาว ไม่ว่าจะเป็นวันที่เท่าใด"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Sommerdekk er greit så lenge du kjører sakte nok",
+     "en": "Summer tyres are fine as long as you drive slowly enough",
+     "th": "ยางหน้าร้อนใช้ได้ตราบเท่าที่ขับช้าพอ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Det er først krav om vinterdekk etter 1. november",
+     "en": "Winter tyres are only required after 1 November",
+     "th": "ต้องใช้ยางหน้าหนาวหลังวันที่ 1 พฤศจิกายนเท่านั้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan bruke sommerdekk hvis du har varseltrekant",
+     "en": "You can use summer tyres if you carry a warning triangle",
+     "th": "ใช้ยางหน้าร้อนได้ถ้ามีป้ายสามเหลี่ยมเตือน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Kravet om egnede dekk følger føret, ikke datoen. På snø og is må bilen ha vinterdekk eller annet utstyr som gir nok grep. Dato er bare relevant for når piggdekk er tillatt.",
+   "en": "The requirement for suitable tyres follows the road conditions, not the date. On snow and ice the car must have winter tyres or other equipment that gives enough grip. The date only matters for when studded tyres are allowed.",
+   "th": "ข้อกำหนดเรื่องยางที่เหมาะสมขึ้นกับสภาพถนน ไม่ใช่วันที่ บนหิมะและน้ำแข็งรถต้องมียางหน้าหนาวหรืออุปกรณ์อื่นที่ให้การยึดเกาะเพียงพอ วันที่เกี่ยวข้องเฉพาะช่วงที่อนุญาตให้ใช้ยางสตัด (piggdekk)"
+  },
+  "kilde": "Forskrift om bruk av kjøretøy (dekk)",
+  "bildebrief": "Personbil med sommerdekk på snødekt vei om våren"
+ },
+ {
+  "id": "VQ-08-11",
+  "tema": "Piggdekk",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "I hvilken periode er det generelt tillatt å bruke piggdekk på personbil (uten hensyn til egne regler for Nord-Norge)?",
+   "en": "In which period is it generally allowed to use studded tyres on a passenger car (not counting the separate rules for Northern Norway)?",
+   "th": "โดยทั่วไปอนุญาตให้ใช้ยางสตัด (piggdekk) กับรถยนต์นั่งในช่วงใด (ไม่นับกฎพิเศษของนอร์เวย์ตอนเหนือ)"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Fra 1. november til første søndag etter 2. påskedag",
+     "en": "From 1 November to the first Sunday after Easter Monday",
+     "th": "ตั้งแต่ 1 พฤศจิกายนถึงวันอาทิตย์แรกหลังวันจันทร์อีสเตอร์"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Fra 1. oktober til 1. april",
+     "en": "From 1 October to 1 April",
+     "th": "ตั้งแต่ 1 ตุลาคมถึง 1 เมษายน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Fra 15. november til 15. mars",
+     "en": "From 15 November to 15 March",
+     "th": "ตั้งแต่ 15 พฤศจิกายนถึง 15 มีนาคม"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Fra 1. desember til 1. mai",
+     "en": "From 1 December to 1 May",
+     "th": "ตั้งแต่ 1 ธันวาคมถึง 1 พฤษภาคม"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Hovedregelen er 1. november til første søndag etter 2. påskedag. 2. påskedag er påskemandag. Utenfor perioden er piggdekk ikke tillatt, så det er viktig å kjenne både start og slutt.",
+   "en": "The main rule is 1 November to the first Sunday after the second day of Easter (Easter Monday). Outside that period studded tyres are not allowed, so it is important to know both the start and the end.",
+   "th": "กฎหลักคือ 1 พฤศจิกายนถึงวันอาทิตย์แรกหลังวันที่สองของอีสเตอร์ (วันจันทร์อีสเตอร์) นอกช่วงนี้ห้ามใช้ยางสตัด จึงต้องรู้ทั้งวันเริ่มและวันสิ้นสุด"
+  },
+  "kilde": "Forskrift om bruk av kjøretøy (piggdekk)",
+  "bildebrief": "Piggdekk i nærbilde, kalender i bakgrunn uten tydelig dato"
+ },
+ {
+  "id": "VQ-08-12",
+  "tema": "Snøkjetting",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal montere snøkjetting på en personbil med forhjulsdrift. På hvilke hjul skal kjettingen sitte?",
+   "en": "You are fitting snow chains to a front-wheel-drive passenger car. On which wheels should the chains go?",
+   "th": "คุณจะใส่โซ่ล้อกับรถยนต์นั่งขับเคลื่อนล้อหน้า ควรใส่โซ่ที่ล้อใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "På forhjulene, som er drivhjulene",
+     "en": "On the front wheels, which are the driving wheels",
+     "th": "ที่ล้อหน้า ซึ่งเป็นล้อขับเคลื่อน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "På bakhjulene, for stabilitetens skyld",
+     "en": "On the rear wheels, for stability",
+     "th": "ที่ล้อหลัง เพื่อความเสถียร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "På ett forhjul og ett bakhjul på samme side",
+     "en": "On one front and one rear wheel on the same side",
+     "th": "ที่ล้อหน้าหนึ่งล้อและล้อหลังหนึ่งล้อด้านเดียวกัน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "På alle fire hjul, ellers er det ulovlig",
+     "en": "On all four wheels, otherwise it is illegal",
+     "th": "ที่ล้อทั้งสี่ มิฉะนั้นผิดกฎหมาย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Kjettingen skal på drivhjulene, for det er de som overfører kraften til veien. Kjør sakte og stopp for å stramme kjettingen etter noen hundre meter. Fjern kjettingen så snart du kommer på bar vei.",
+   "en": "The chains go on the driving wheels, because they transfer power to the road. Drive slowly and stop to tighten the chains after a few hundred metres. Remove them as soon as you reach bare road.",
+   "th": "โซ่ต้องใส่ที่ล้อขับเคลื่อน เพราะเป็นล้อที่ส่งกำลังลงสู่ถนน ขับช้า ๆ และหยุดตึงโซ่อีกครั้งหลังไปได้ไม่กี่ร้อยเมตร ถอดโซ่ทันทีเมื่อถึงถนนที่ไม่มีหิมะ"
+  },
+  "kilde": "Forskrift om bruk av kjøretøy (dekk)",
+  "bildebrief": "Hjul med snøkjetting på fjellvei"
+ },
+ {
+  "id": "VQ-08-13",
+  "tema": "Tåke og lys",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det er tett tåke på landeveien. Hvilket hovedlys skal du bruke?",
+   "en": "There is dense fog on the country road. Which main lights should you use?",
+   "th": "มีหมอกหนาบนถนนนอกเมือง ควรใช้ไฟหลักแบบใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Nærlys, eventuelt med tåkelys foran",
+     "en": "Dipped headlights, possibly with front fog lights",
+     "th": "ไฟต่ำ (nærlys) อาจใช้ร่วมกับไฟตัดหมอกหน้า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Fjernlys, siden det lyser lengst",
+     "en": "Main beam, since it shines the farthest",
+     "th": "ไฟสูง (fjernlys) เพราะส่องได้ไกลที่สุด"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kun parkeringslys for ikke å blende",
+     "en": "Only parking lights so you do not dazzle",
+     "th": "ไฟจอดรถอย่างเดียวเพื่อไม่ให้แยงตา"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Fjernlys og nødblink samtidig",
+     "en": "Main beam and hazard lights at the same time",
+     "th": "ไฟสูงและไฟฉุกเฉินพร้อมกัน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fjernlys reflekteres i tåkedråpene og skaper en lysvegg som gjør sikten dårligere. Nærlys lyser mer mot veien, og tåkelys foran gir et lavt, bredt lys. Nødblink brukes ikke for å kjøre i tåke.",
+   "en": "Main beam reflects off the fog droplets and creates a wall of light that worsens visibility. Dipped headlights point more towards the road, and front fog lights give a low, wide beam. Hazard lights are not used for driving in fog.",
+   "th": "ไฟสูงสะท้อนกับละอองหมอกและทำให้เกิดม่านแสงที่ทำให้มองเห็นแย่ลง ไฟต่ำส่องลงที่ถนนมากกว่า และไฟตัดหมอกหน้าให้แสงต่ำและกว้าง ไฟฉุกเฉินไม่ใช้ขับในหมอก"
+  },
+  "kilde": "Trafikkreglene § 27 (bruk av lykter)",
+  "bildebrief": "Kjøretøy i tett tåke på landevei, nærlys tent"
+ },
+ {
+  "id": "VQ-08-14",
+  "tema": "Tåkelys foran",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Når kan du bruke tåkelys foran?",
+   "en": "When may you use front fog lights?",
+   "th": "เมื่อใดที่ใช้ไฟตัดหมอกหน้าได้"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Når sikten er nedsatt av tåke, snø eller kraftig regn",
+     "en": "When visibility is reduced by fog, snow or heavy rain",
+     "th": "เมื่อทัศนวิสัยลดลงเพราะหมอก หิมะ หรือฝนตกหนัก"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Alltid i mørke, så du ser bedre",
+     "en": "Always in the dark, so that you see better",
+     "th": "ทุกครั้งที่มืด เพื่อให้มองเห็นดีขึ้น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bare i tunneler lengre enn 500 meter",
+     "en": "Only in tunnels longer than 500 metres",
+     "th": "เฉพาะในอุโมงค์ที่ยาวกว่า 500 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bare når du kjører i kolonne",
+     "en": "Only when you drive in a convoy",
+     "th": "เฉพาะเมื่อขับเป็นขบวน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Tåkelys foran er ment for dårlig sikt. Når sikten er god, kan de blende møtende og gjøre mer skade enn nytte, så de skal slås av.",
+   "en": "Front fog lights are meant for poor visibility. When visibility is good they can dazzle oncoming drivers and do more harm than good, so they should be switched off.",
+   "th": "ไฟตัดหมอกหน้าใช้เมื่อทัศนวิสัยไม่ดี เมื่อมองเห็นชัดอาจทำให้ผู้ขับสวนทางพร่าตาและเป็นโทษมากกว่าประโยชน์ จึงต้องปิด"
+  },
+  "kilde": "Trafikkreglene § 27 (bruk av lykter)",
+  "bildebrief": "Bil med tåkelys tent i snøvær"
+ },
+ {
+  "id": "VQ-08-15",
+  "tema": "Tåkebaklys",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvorfor skal bakre tåkelys slås av når sikten bedres?",
+   "en": "Why should the rear fog light be switched off when visibility improves?",
+   "th": "เหตุใดต้องปิดไฟตัดหมอกท้ายเมื่อทัศนวิสัยดีขึ้น"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Det er sterkt og blender bak, og kan skjule bremselysene",
+     "en": "It is strong, dazzles drivers behind and can hide the brake lights",
+     "th": "แสงจ้า ทำให้คนที่ตามหลังพร่าตา และอาจบังไฟเบรก"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Det bruker mye strøm og tømmer batteriet raskt",
+     "en": "It uses a lot of power and drains the battery quickly",
+     "th": "กินไฟมากและทำให้แบตเตอรี่หมดเร็ว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Det er bare lov å bruke det på motorveg",
+     "en": "It may only be used on motorways",
+     "th": "ใช้ได้เฉพาะบนมอเตอร์เวย์"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Det gjør at bilen ser kortere ut for andre",
+     "en": "It makes the car look shorter to others",
+     "th": "ทำให้รถดูสั้นลงในสายตาคนอื่น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Tåkelys bak er svært sterkt for å synes i tåke. I klar sikt blender det den som kjører bak, og det kan være vanskelig å se når du bremser. Slå det av så snart sikten er god.",
+   "en": "The rear fog light is very bright so that it can be seen in fog. In clear visibility it dazzles the driver behind, and it can be hard to see when you brake. Switch it off as soon as visibility is good.",
+   "th": "ไฟตัดหมอกท้ายสว่างมากเพื่อให้เห็นในหมอก เมื่อมองเห็นชัดจะแยงตาคนขับที่ตามหลัง และยากที่จะสังเกตเมื่อคุณเบรก ให้ปิดทันทีที่ทัศนวิสัยดี"
+  },
+  "kilde": "Trafikkreglene § 27 (bruk av lykter)",
+  "bildebrief": "Bil sett bakfra i tåke, rødt tåkebaklys tent og bilen bak i avstand"
+ },
+ {
+  "id": "VQ-08-16",
+  "tema": "Tåke og orientering",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører alene i tett tåke og ser nesten ingenting foran deg. Hva kan du bruke som hjelp til å holde bilen på riktig plass?",
+   "en": "You are driving alone in dense fog and can hardly see anything ahead. What can you use as a help to keep the car in the right position?",
+   "th": "คุณขับรถคนเดียวในหมอกหนาและแทบมองไม่เห็นข้างหน้า คุณใช้อะไรช่วยให้รถอยู่ในตำแหน่งที่ถูกต้องได้"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kantlinjen i høyre side av kjørebanen",
+     "en": "The edge line on the right side of the carriageway",
+     "th": "เส้นขอบทางทางด้านขวาของช่องจราจร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Baklysene på bilen foran, med kort avstand",
+     "en": "The tail lights of the car ahead, with a short distance",
+     "th": "ไฟท้ายของรถคันหน้า โดยเว้นระยะสั้น ๆ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Lysene til møtende biler på venstre side",
+     "en": "The lights of oncoming cars on the left side",
+     "th": "ไฟของรถสวนทางทางด้านซ้าย"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Midtlinjen, mens du kjører over den i svingene",
+     "en": "The centre line, driving over it in the bends",
+     "th": "เส้นกึ่งกลางถนน โดยขับคร่อมในโค้ง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Kantlinjen viser hvor veien går uten å villede deg. Å følge baklys på kort avstand gir for liten avstand og kan føre til påkjøring bakfra. Lysene til møtende biler får deg lett til å drive mot midten.",
+   "en": "The edge line shows where the road goes without misleading you. Following tail lights at a short distance gives too little space and can lead to a rear-end collision. The lights of oncoming cars can easily make you drift towards the middle.",
+   "th": "เส้นขอบทางบอกแนวถนนโดยไม่หลอกตา การตามไฟท้ายในระยะใกล้ทำให้ระยะห่างน้อยเกินไปและอาจชนท้าย ส่วนไฟรถสวนมักทำให้คุณเลื่อนเข้าหาแนวกลางถนน"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Smal landevei i tåke, kantlinje synlig langs høyre side"
+ },
+ {
+  "id": "VQ-08-17",
+  "tema": "Fart etter sikt",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvordan skal du tilpasse farten i tåke eller kraftig snøfall?",
+   "en": "How should you adapt your speed in fog or heavy snowfall?",
+   "th": "ควรปรับความเร็วอย่างไรในหมอกหรือหิมะตกหนัก"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Så du kan stanse på den strekningen du ser at veien er fri",
+     "en": "So that you can stop within the distance you can see the road is clear",
+     "th": "ให้หยุดได้ภายในระยะที่คุณเห็นว่าถนนโล่ง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Etter fartsgrensen, siden den gjelder uansett sikt",
+     "en": "According to the speed limit, since it applies whatever the visibility",
+     "th": "ตามเครื่องหมายจำกัดความเร็ว เพราะใช้ได้ไม่ว่าทัศนวิสัยจะเป็นอย่างไร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Etter bilen foran, så du ikke blir hengende etter",
+     "en": "According to the car ahead so that you do not fall behind",
+     "th": "ตามรถคันหน้า เพื่อไม่ให้ตามไม่ทัน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Litt under fartsgrensen, men ikke saktere",
+     "en": "Slightly below the speed limit, but no slower",
+     "th": "ต่ำกว่าเครื่องหมายจำกัดความเร็วเล็กน้อย แต่ไม่ช้ากว่านั้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal alltid kunne stanse innenfor den strekningen du ser fri. Er sikten 50 meter, må farten være så lav at bremselengden og reaksjonsveien er kortere enn det. Fartsgrensen er øvre grense, ikke et mål.",
+   "en": "You must always be able to stop within the distance you can see to be clear. If visibility is 50 metres, your speed must be low enough that your reaction and braking distance is shorter than that. The speed limit is an upper limit, not a target.",
+   "th": "คุณต้องหยุดได้ภายในระยะที่เห็นว่าถนนโล่งเสมอ ถ้ามองเห็น 50 เมตร ความเร็วต้องต่ำพอที่ระยะตอบสนองรวมระยะเบรกจะสั้นกว่านั้น ขีดจำกัดความเร็วเป็นเพดานสูงสุด ไม่ใช่เป้าหมาย"
+  },
+  "kilde": "Trafikkreglene § 13 (fart)",
+  "bildebrief": "Tåkebelagt vei, sikt omtrent bilens lengde i tre"
+ },
+ {
+  "id": "VQ-08-18",
+  "tema": "Fjernlys",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører på en mørk landevei utenfor tettbygd strøk. Når skal du bruke fjernlys?",
+   "en": "You are driving on a dark country road outside built-up areas. When should you use main beam?",
+   "th": "คุณขับบนถนนนอกเมืองที่มืด เมื่อใดควรใช้ไฟสูง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Når det ikke kommer møtende og ingen foran blir blendet",
+     "en": "When no one is coming towards you and nobody ahead will be dazzled",
+     "th": "เมื่อไม่มีรถสวนมาและไม่มีใครข้างหน้าถูกแยงตา"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Alltid, og du slår bare av når du møter noen",
+     "en": "Always, and you only switch off when you meet someone",
+     "th": "ใช้ตลอด และปิดเฉพาะเมื่อพบรถสวน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Aldri, siden nærlys er påbudt hele døgnet",
+     "en": "Never, since dipped lights are required around the clock",
+     "th": "ไม่เคยใช้ เพราะต้องใช้ไฟต่ำตลอด 24 ชั่วโมง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bare når du kjører fortere enn 80 km/t",
+     "en": "Only when you drive faster than 80 km/h",
+     "th": "เฉพาะเมื่อขับเร็วกว่า 80 กม./ชม."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fjernlys er lov når ingen blir blendet, og det gir mye bedre sikt. Du må blende ned i god tid før møtende kommer, og også når du kjører bak en annen bil. Å slå av først når du er rett ved dem er for sent.",
+   "en": "Main beam is allowed when no one is dazzled, and it gives much better visibility. You must dip in good time before oncoming traffic arrives, and also when you are following another vehicle. Switching off only when you are right next to them is too late.",
+   "th": "ไฟสูงใช้ได้เมื่อไม่มีใครถูกแยงตา และช่วยให้เห็นไกลขึ้นมาก ต้องลดเป็นไฟต่ำก่อนรถสวนมาถึงในระยะที่เหมาะสม รวมถึงเมื่อขับตามรถคันอื่น การปิดเมื่ออยู่ใกล้กันมากแล้วถือว่าสายไป"
+  },
+  "kilde": "Trafikkreglene § 27 (bruk av lykter)",
+  "bildebrief": "Mørk landevei uten gatelys, ingen møtende trafikk"
+ },
+ {
+  "id": "VQ-08-19",
+  "tema": "Blending",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "En møtende bil blender deg med fjernlys. Hvor bør du helst se?",
+   "en": "An oncoming car dazzles you with main beam. Where is it best to look?",
+   "th": "รถสวนทางเปิดไฟสูงแยงตาคุณ ควรมองไปที่ใดดีที่สุด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Mot høyre veikant eller kantlinjen",
+     "en": "Towards the right edge of the road or the edge line",
+     "th": "ไปทางขอบถนนด้านขวาหรือเส้นขอบทาง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Rett inn i lysene for å følge bilen",
+     "en": "Straight into the lights to follow the car",
+     "th": "มองตรงเข้าไปในไฟเพื่อติดตามรถ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Mot midtlinjen for å holde avstand",
+     "en": "Towards the centre line to keep your distance",
+     "th": "ไปทางเส้นกึ่งกลางเพื่อรักษาระยะ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Opp mot himmelen til bilen har passert",
+     "en": "Up at the sky until the car has passed",
+     "th": "มองขึ้นฟ้าจนกว่ารถจะผ่านไป"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Ved å se mot høyre veikant unngår du å se rett i lyset og beholder samtidig oversikt over hvor du kjører. Reduser farten om du er blendet. Er du fortsatt blendet, saktner du mer, eventuelt stanser du.",
+   "en": "By looking towards the right edge of the road you avoid looking straight into the light while still keeping track of where you are going. Reduce your speed if you are dazzled. If you are still dazzled, slow down more or stop.",
+   "th": "การมองไปทางขอบถนนด้านขวาช่วยไม่ให้มองตรงเข้าแสงและยังรู้ตำแหน่งที่กำลังขับ ให้ลดความเร็วถ้าถูกแยงตา หากยังพร่าอยู่ให้ช้าลงอีกหรือหยุดรถ"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Møtende bil med fjernlys på mørk vei"
+ },
+ {
+  "id": "VQ-08-20",
+  "tema": "Blending bakfra",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "En bil bak deg har sterke lys som blender deg i speilet. Hva er riktig tiltak?",
+   "en": "A car behind you has strong lights that dazzle you in the mirror. What is the correct measure?",
+   "th": "รถคันหลังมีไฟสว่างจ้าแยงตาคุณทางกระจกมองหลัง มาตรการที่ถูกต้องคืออะไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Stille speilet i antiblendingsstilling og beholde farten",
+     "en": "Set the mirror to the anti-dazzle position and keep your speed",
+     "th": "ปรับกระจกเป็นโหมดกันแสงสะท้อนและรักษาความเร็วเดิม"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bremse brått så den bakre bilen må ligge lenger bak",
+     "en": "Brake suddenly so that the car behind has to stay further back",
+     "th": "เบรกกะทันหันเพื่อให้รถคันหลังต้องห่างออกไป"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Slå på fjernlys så den bakre føreren blir blendet tilbake",
+     "en": "Switch on main beam so the other driver is dazzled back",
+     "th": "เปิดไฟสูงให้คนขับคันหลังแยงตากลับ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Vri speilet ned og kjøre uten å se bakover",
+     "en": "Tilt the mirror down and drive without looking behind",
+     "th": "ปรับกระจกลงและขับโดยไม่มองด้านหลัง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Antiblendingsstilling på speilet tar vekk det verste lyset, mens du fortsatt ser bak deg. Hevn med hard bremsing eller fjernlys skaper farlige situasjoner. Du skal fortsatt følge med på trafikken bak.",
+   "en": "The anti-dazzle position takes away the worst of the light while you can still see behind you. Revenge with hard braking or main beam creates dangerous situations. You must still keep an eye on the traffic behind.",
+   "th": "โหมดกันแสงสะท้อนลดแสงจ้าลงโดยที่ยังมองเห็นด้านหลัง การเอาคืนด้วยการเบรกแรงหรือเปิดไฟสูงสร้างสถานการณ์อันตราย คุณยังต้องสังเกตการจราจรด้านหลังต่อไป"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Innvendig speil sett fra førerplass med sterke lys bakfra"
+ },
+ {
+  "id": "VQ-08-21",
+  "tema": "Lysbruk hele døgnet",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det er klar sommerdag med sol, og du kjører personbil i tettbygd strøk. Hva gjelder for lys?",
+   "en": "It is a clear sunny summer day and you drive a passenger car in a built-up area. What applies to lights?",
+   "th": "เป็นวันฤดูร้อนที่แดดจ้า และคุณขับรถยนต์นั่งในเขตชุมชน ข้อใดเกี่ยวกับไฟถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Bilen skal ha nærlys eller kjørelys på hele døgnet",
+     "en": "The car must have dipped headlights or daytime running lights on around the clock",
+     "th": "รถต้องเปิดไฟต่ำหรือไฟกลางวันตลอด 24 ชั่วโมง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Lys er bare påbudt i mørke og ved dårlig sikt",
+     "en": "Lights are only required in the dark and in poor visibility",
+     "th": "ต้องเปิดไฟเฉพาะตอนมืดและเมื่อทัศนวิสัยไม่ดี"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Lys er bare påbudt utenfor tettbygd strøk",
+     "en": "Lights are only required outside built-up areas",
+     "th": "ต้องเปิดไฟเฉพาะนอกเขตชุมชน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Parkeringslys er nok når det er sol",
+     "en": "Parking lights are enough when it is sunny",
+     "th": "ไฟจอดรถก็พอเมื่อมีแดด"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "I Norge skal kjøretøy bruke lys hele døgnet når de kjører. Det gjør bilen lettere å se for andre, også i sol og i skygge. Parkeringslys alene er ikke nok under kjøring.",
+   "en": "In Norway vehicles must use lights around the clock when driving. This makes the car easier for others to see, also in sun and shade. Parking lights alone are not enough while driving.",
+   "th": "ในนอร์เวย์ยานพาหนะต้องเปิดไฟตลอด 24 ชั่วโมงขณะขับ ทำให้คนอื่นเห็นรถได้ง่ายขึ้นแม้ในที่มีแดดและร่มเงา ไฟจอดรถอย่างเดียวไม่เพียงพอขณะขับ"
+  },
+  "kilde": "Trafikkreglene § 27 (bruk av lykter)",
+  "bildebrief": "Bil på lys sommerdag med sol, lys tent"
+ },
+ {
+  "id": "VQ-08-22",
+  "tema": "Kjørelys og baklys",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bilen din har automatisk kjørelys foran. Det blir skumring og regn. Hva må du være oppmerksom på?",
+   "en": "Your car has automatic daytime running lights at the front. Dusk and rain set in. What must you be aware of?",
+   "th": "รถของคุณมีไฟกลางวันอัตโนมัติด้านหน้า เมื่อเริ่มมืดและฝนตก คุณต้องระวังเรื่องใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Slå på nærlys, så baklysene også lyser",
+     "en": "Switch on dipped headlights so the rear lights also come on",
+     "th": "เปิดไฟต่ำเพื่อให้ไฟท้ายติดด้วย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjørelys foran gir også synlighet bakover",
+     "en": "Daytime running lights at the front also give visibility to the rear",
+     "th": "ไฟกลางวันด้านหน้าทำให้เห็นรถจากด้านหลังด้วย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Nødblink gjør bilen synlig i stedet for baklys",
+     "en": "Hazard lights make the car visible instead of rear lights",
+     "th": "ไฟฉุกเฉินทำให้เห็นรถแทนไฟท้าย"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Parkeringslys bak skal brukes når det regner",
+     "en": "Rear parking lights should be used when it rains",
+     "th": "ควรใช้ไฟจอดรถด้านหลังเมื่อฝนตก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "På mange biler lyser kjørelyset bare foran, og baklysene er slukket. Da er du dårlig synlig bakfra i mørke og regn, og det er ikke lovlig i mørke. Slå på nærlys, så får du lys både foran og bak.",
+   "en": "On many cars the daytime running lights only shine at the front and the rear lights are off. Then you are poorly visible from behind in darkness and rain, and that is not legal in the dark. Switch on dipped headlights to get lights both at the front and at the rear.",
+   "th": "รถหลายคันมีไฟกลางวันเฉพาะด้านหน้า ไฟท้ายจึงดับ ทำให้เห็นรถจากด้านหลังได้ยากในที่มืดและฝนตก และไม่ถูกกฎหมายเมื่อมืด ให้เปิดไฟต่ำเพื่อให้มีไฟทั้งหน้าและหลัง"
+  },
+  "kilde": "Trafikkreglene § 27 (bruk av lykter)",
+  "bildebrief": "Bil sett bakfra i skumring, bare fremlys synlig tent på den ene bilen"
+ },
+ {
+  "id": "VQ-08-23",
+  "tema": "Første regn",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det begynner å regne etter flere tørre uker. Hvorfor kan veien da være spesielt glatt?",
+   "en": "It starts to rain after several dry weeks. Why can the road then be especially slippery?",
+   "th": "ฝนเริ่มตกหลังจากแล้งมาหลายสัปดาห์ เหตุใดถนนจึงลื่นเป็นพิเศษ"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Regnet blander seg med olje og støv på veien",
+     "en": "The rain mixes with oil and dust on the road",
+     "th": "น้ำฝนผสมกับน้ำมันและฝุ่นบนถนน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Tørr asfalt blir glattere av ren varme",
+     "en": "Dry asphalt becomes more slippery from pure heat",
+     "th": "แอสฟัลต์แห้งลื่นขึ้นเพราะความร้อนล้วน ๆ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Regn gir alltid mer grep enn tørr vei",
+     "en": "Rain always gives more grip than a dry road",
+     "th": "ฝนทำให้ยึดเกาะดีกว่าถนนแห้งเสมอ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Dekkene får for mye lufttrykk i regn",
+     "en": "The tyres get too much pressure in rain",
+     "th": "ยางมีแรงดันลมมากเกินไปเมื่อฝนตก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Over tid samler olje, gummi og støv seg på veien. De første dråpene gjør dette til en glatt hinne, og friksjonen kan bli dårlig før vannet har skylt det bort. Kjør rolig og hold god avstand de første minuttene.",
+   "en": "Over time oil, rubber and dust build up on the road. The first drops turn this into a slippery film, and grip can be poor before the water has washed it away. Drive calmly and keep a good distance during the first minutes.",
+   "th": "เมื่อเวลาผ่านไปน้ำมัน ยาง และฝุ่นสะสมบนถนน หยดฝนแรก ๆ ทำให้กลายเป็นฟิล์มลื่น และการยึดเกาะอาจแย่ก่อนน้ำจะชะล้างออก ให้ขับอย่างใจเย็นและเว้นระยะให้มากในไม่กี่นาทีแรก"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "Tørr vei med de første regndråpene"
+ },
+ {
+  "id": "VQ-08-24",
+  "tema": "Vannplaning",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du merker at rattet blir lett og bilen svever i et vannfylt hjulspor (vannplaning). Hva gjør du?",
+   "en": "You feel the steering go light and the car floating in a water-filled rut (aquaplaning). What do you do?",
+   "th": "คุณรู้สึกว่าพวงมาลัยเบาและรถลอยบนร่องล้อที่มีน้ำขัง (vannplaning) คุณควรทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Slipp gassen, hold rattet rolig rett frem og bremse ikke hardt",
+     "en": "Ease off the gas, hold the wheel steady and straight, and do not brake hard",
+     "th": "ปล่อยคันเร่ง ถือพวงมาลัยให้นิ่งตรง และไม่เบรกแรง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Brems så hardt du kan til bilen stopper",
+     "en": "Brake as hard as you can until the car stops",
+     "th": "เบรกให้แรงที่สุดจนรถหยุด"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Gi mer gass for å komme gjennom vannet",
+     "en": "Give more gas to get through the water",
+     "th": "เพิ่มคันเร่งเพื่อผ่านน้ำไป"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Vri raskt til siden for å finne tørr vei",
+     "en": "Turn quickly sideways to find dry road",
+     "th": "หักพวงมาลัยไปด้านข้างอย่างรวดเร็วเพื่อหาถนนแห้ง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Ved vannplaning har dekkene mistet kontakt med veien, så bremsing og brå styring virker ikke. Når farten synker, får dekkene grep igjen. Da kan du bremse og styre mykt igjen.",
+   "en": "In aquaplaning the tyres have lost contact with the road, so braking and sudden steering do not work. When your speed drops, the tyres regain grip. Then you can brake and steer smoothly again.",
+   "th": "เมื่อเกิดอุทกพลศาสตร์ ยางหลุดจากพื้นถนน การเบรกและหักพวงมาลัยกะทันหันจึงไม่ได้ผล เมื่อความเร็วลดลงยางจะกลับมาเกาะถนน จากนั้นจึงเบรกและเลี้ยวอย่างนุ่มนวลได้"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Bil på vannfylt kjørebane med stående vann i sporene"
+ },
+ {
+  "id": "VQ-08-25",
+  "tema": "Risiko for vannplaning",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvilken kombinasjon gir størst risiko for vannplaning?",
+   "en": "Which combination gives the greatest risk of aquaplaning?",
+   "th": "ข้อใดผสมกันแล้วเสี่ยงเกิดอุทกพลศาสตร์มากที่สุด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Slitte dekk, høy fart og stående vann i sporene",
+     "en": "Worn tyres, high speed and standing water in the ruts",
+     "th": "ยางสึก ความเร็วสูง และน้ำขังในร่องล้อ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Nye dekk, lav fart og tynn vannfilm",
+     "en": "New tyres, low speed and a thin film of water",
+     "th": "ยางใหม่ ความเร็วต่ำ และน้ำเป็นฟิล์มบาง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Nye dekk, høy fart og tørr asfalt",
+     "en": "New tyres, high speed and dry asphalt",
+     "th": "ยางใหม่ ความเร็วสูง และแอสฟัลต์แห้ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Slitte dekk, lav fart og lett duskregn",
+     "en": "Worn tyres, low speed and light drizzle",
+     "th": "ยางสึก ความเร็วต่ำ และฝนปรอย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Dekkmønsteret skal presse vannet bort. Er mønsteret slitt, farten høy og vannet dypt, rekker ikke dekkene det, og de glir på vannet. Sakte ned i regn, særlig der det står vann i hjulsporene.",
+   "en": "The tread is supposed to push the water away. If the tread is worn, the speed high and the water deep, the tyres cannot keep up and they ride on the water. Slow down in rain, especially where water stands in the ruts.",
+   "th": "ดอกยางมีหน้าที่ไล่น้ำออก ถ้าดอกสึก ความเร็วสูงและน้ำลึก ยางไล่น้ำไม่ทันและลอยบนน้ำ ให้ลดความเร็วในฝน โดยเฉพาะตรงที่มีน้ำขังในร่องล้อ"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Bil på motorveg i kraftig regn med dype hjulspor"
+ },
+ {
+  "id": "VQ-08-26",
+  "tema": "Dype vannpytter",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du har kjørt sakte gjennom en dyp vannpytt. Hva bør du gjøre like etterpå?",
+   "en": "You have driven slowly through a deep puddle. What should you do right afterwards?",
+   "th": "คุณขับช้า ๆ ผ่านแอ่งน้ำลึก ควรทำอะไรทันทีหลังจากนั้น"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Bremse lett noen ganger for å tørke bremsene",
+     "en": "Brake lightly a few times to dry the brakes",
+     "th": "เบรกเบา ๆ สองสามครั้งเพื่อให้เบรกแห้ง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre i full fart så bremsene blir varme",
+     "en": "Drive at full speed so the brakes get hot",
+     "th": "ขับเร็วเต็มที่ให้เบรกร้อน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Holde foten helt av bremsen i flere kilometer",
+     "en": "Keep your foot completely off the brake for several kilometres",
+     "th": "ไม่แตะเบรกเลยหลายกิโลเมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Slå av motoren og rulle videre",
+     "en": "Turn off the engine and coast on",
+     "th": "ดับเครื่องแล้วปล่อยรถไหลต่อ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Vann på bremseskivene og klossene gir dårligere bremsevirkning. Lette bremsetrykk varmer og tørker dem. Sjekk at det er trygt og ingen er tett bak før du gjør det.",
+   "en": "Water on the brake discs and pads gives poorer braking. Light brake applications warm and dry them. Check that it is safe and that nobody is close behind before you do it.",
+   "th": "น้ำที่จานเบรกและผ้าเบรกทำให้เบรกแย่ลง การเบรกเบา ๆ ช่วยให้ร้อนและแห้ง ตรวจดูก่อนว่าปลอดภัยและไม่มีรถตามติดเกินไป"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Bil har akkurat kjørt gjennom en stor vannpytt, nedoverbakke"
+ },
+ {
+  "id": "VQ-08-27",
+  "tema": "Sidevind",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvor er du mest utsatt for et plutselig kast fra sidevind?",
+   "en": "Where are you most exposed to a sudden gust of crosswind?",
+   "th": "คุณเสี่ยงโดนลมพัดด้านข้างกะทันหันมากที่สุดที่ใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Ved utkjøring fra tunnel eller skog til åpent parti eller bro",
+     "en": "When leaving a tunnel or forest onto an open stretch or a bridge",
+     "th": "ขณะออกจากอุโมงค์หรือป่าสู่ช่วงโล่งหรือสะพาน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Midt i en lang tunnel",
+     "en": "In the middle of a long tunnel",
+     "th": "กลางอุโมงค์ยาว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "I en tett skog uten åpninger",
+     "en": "In a dense forest with no openings",
+     "th": "ในป่าทึบที่ไม่มีช่องเปิด"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bak en stor lastebil i rolig vær",
+     "en": "Behind a large lorry in calm weather",
+     "th": "ด้านหลังรถบรรทุกใหญ่ในอากาศสงบ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Der vinden har vært skjermet og plutselig slipper til, kommer kastet uten forvarsel. Hold godt fast i rattet med begge hender og senk farten før partiet. Vær særlig forsiktig når du passerer store kjøretøy.",
+   "en": "Where the wind has been blocked and suddenly gets through, the gust comes without warning. Hold the wheel firmly with both hands and lower your speed before the stretch. Be especially careful when passing large vehicles.",
+   "th": "จุดที่ลมถูกบังแล้วพัดผ่านเข้ามากะทันหัน แรงลมจะมาโดยไม่ทันตั้งตัว จับพวงมาลัยให้แน่นด้วยสองมือและลดความเร็วก่อนถึงช่วงนั้น ระวังเป็นพิเศษเมื่อแซงยานพาหนะขนาดใหญ่"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Bil kommer ut av en lukket tunnelåpning mot åpent landskap med vindpose i bakgrunnen"
+ },
+ {
+  "id": "VQ-08-28",
+  "tema": "Sidevind og henger",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører med campingvogn, og det blåser kraftig sidevind. Hva er riktig?",
+   "en": "You are towing a caravan, and there is strong crosswind. What is correct?",
+   "th": "คุณลากคาราวาน และมีลมแรงพัดด้านข้าง ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Senke farten kraftig, for vognen kan begynne å slingre",
+     "en": "Reduce your speed considerably, since the caravan may start to snake",
+     "th": "ลดความเร็วลงมาก เพราะคาราวานอาจเริ่มส่ายไปมา"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Øke farten for å stabilisere vognen",
+     "en": "Increase your speed to stabilise the caravan",
+     "th": "เพิ่มความเร็วเพื่อให้คาราวานนิ่ง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre midt i veien for å få mer margin",
+     "en": "Drive in the middle of the road to get more margin",
+     "th": "ขับกลางถนนเพื่อให้มีระยะเผื่อมากขึ้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Holde samme fart, siden vognen gir ekstra tyngde",
+     "en": "Keep the same speed, since the caravan adds weight",
+     "th": "รักษาความเร็วเดิม เพราะคาราวานเพิ่มน้ำหนัก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Vinden tar godt tak i en høy, lett vogn og kan få den til å slingre eller velte. Lavere fart gir mer tid og mindre kraft i sleng. Bremser du hardt, kan vognen skyve bilen ut av kurs.",
+   "en": "Wind catches a tall, light caravan and can make it snake or tip over. Lower speed gives more time and less force in a sway. If you brake hard, the caravan can push the car off course.",
+   "th": "ลมปะทะคาราวานที่สูงและเบาได้ดี ทำให้ส่ายหรือพลิกคว่ำได้ ความเร็วต่ำให้เวลามากขึ้นและแรงสะบัดน้อยลง ถ้าเบรกแรงคาราวานอาจดันรถให้หลุดเส้นทาง"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "Bil med campingvogn i kraftig vind på åpen bro"
+ },
+ {
+  "id": "VQ-08-29",
+  "tema": "Elg på vegen",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "En elg står midt i veien rett foran deg, og du kan ikke stoppe før den. Hva er best?",
+   "en": "A moose stands in the middle of the road just ahead, and you cannot stop before it. What is best?",
+   "th": "มูสยืนกลางถนนตรงหน้าคุณ และคุณหยุดไม่ทัน ทางที่ดีที่สุดคืออะไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Bremse så mye du kan og holde bilen på sitt kjørefelt",
+     "en": "Brake as much as you can and keep the car in your lane",
+     "th": "เบรกให้มากที่สุดและให้รถอยู่ในช่องของตน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Svinge kraftig ut til siden så du unngår dyret",
+     "en": "Swerve sharply to the side to avoid the animal",
+     "th": "หักหลบออกข้างอย่างแรงเพื่อเลี่ยงสัตว์"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Gi gass og kjøre forbi før den rekker å bevege seg",
+     "en": "Accelerate and pass before it has time to move",
+     "th": "เร่งเครื่องแซงก่อนที่มันจะขยับ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Slå av lysene så dyret ikke blir skremt",
+     "en": "Turn off the lights so the animal is not frightened",
+     "th": "ปิดไฟเพื่อไม่ให้สัตว์ตกใจ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Elgen er tung og høy, og en kollisjon er alvorlig, men en brå sidebevegelse kan gi sleng, utforkjøring eller frontkollisjon. Full bremsing reduserer farten og slagkraften mest. Hold rattet stødig og styr unna bare hvis det er trygt.",
+   "en": "A moose is heavy and tall, and a collision is serious, but a sudden swerve can cause a skid, a run off the road or a head-on collision. Full braking reduces speed and impact force the most. Hold the wheel steady and steer aside only if it is safe.",
+   "th": "มูสตัวใหญ่และสูง การชนร้ายแรง แต่การหักหลบกะทันหันอาจทำให้ไถล ตกถนน หรือชนประสานงา การเบรกเต็มที่ลดความเร็วและแรงกระแทกได้มากที่สุด ถือพวงมาลัยให้มั่นและหักหลบเฉพาะเมื่อปลอดภัย"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "Elg står midt i veien i skumring, bil nærmer seg"
+ },
+ {
+  "id": "VQ-08-30",
+  "tema": "Flere dyr",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Et rådyr har akkurat løpt over veien foran deg og er borte i skogen. Hva er mest fornuftig?",
+   "en": "A roe deer has just run across the road in front of you and disappeared into the forest. What is most sensible?",
+   "th": "กวางโรวิ่งข้ามถนนตรงหน้าคุณแล้วหายเข้าไปในป่า อะไรสมเหตุสมผลที่สุด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Redusere farten og være forberedt på flere dyr",
+     "en": "Reduce your speed and be prepared for more animals",
+     "th": "ลดความเร็วและเตรียมพร้อมสำหรับสัตว์ตัวอื่น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Øke farten for å komme raskt forbi stedet",
+     "en": "Increase your speed to get quickly past the spot",
+     "th": "เพิ่มความเร็วเพื่อผ่านบริเวณนั้นอย่างรวดเร็ว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Fortsette som før, siden faren er over",
+     "en": "Continue as before, since the danger is over",
+     "th": "ขับต่อเหมือนเดิมเพราะอันตรายผ่านไปแล้ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Stoppe midt i veien og vente på neste dyr",
+     "en": "Stop in the middle of the road and wait for the next animal",
+     "th": "หยุดกลางถนนรอสัตว์ตัวถัดไป"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Rådyr og andre dyr går ofte i flokk eller følger hverandre. Når ett dyr har krysset, kommer det ofte flere etter. Senk farten og se godt langs veikanten før du kjører videre.",
+   "en": "Roe deer and other animals often travel in groups or follow one another. When one animal has crossed, more often follow. Lower your speed and look carefully along the roadside before you continue.",
+   "th": "กวางโรและสัตว์อื่นมักเดินเป็นฝูงหรือเดินตามกัน เมื่อตัวหนึ่งข้ามไปแล้ว มักมีตัวอื่นตามมา ให้ลดความเร็วและมองริมถนนให้ดีก่อนขับต่อ"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Rådyr krysser vegen i skumring, skog på begge sider"
+ },
+ {
+  "id": "VQ-08-31",
+  "tema": "Påkjørsel av vilt",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører på en elg, og den løper inn i skogen og er borte. Bilen er lite skadet. Hva skal du gjøre?",
+   "en": "You hit a moose, and it runs into the forest and is gone. The car has little damage. What must you do?",
+   "th": "คุณขับชนมูส มันวิ่งเข้าป่าและหายไป รถเสียหายเล็กน้อย คุณต้องทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Sikre stedet og varsle politiet så dyret kan letes opp",
+     "en": "Secure the scene and notify the police so the animal can be searched for",
+     "th": "ทำให้จุดเกิดเหตุปลอดภัยและแจ้งตำรวจเพื่อให้ตามหาสัตว์"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre videre siden dyret er borte og skaden er liten",
+     "en": "Drive on since the animal is gone and the damage is small",
+     "th": "ขับต่อเพราะสัตว์หายไปแล้วและความเสียหายเล็กน้อย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Lete etter dyret i skogen og avlive det selv",
+     "en": "Search for the animal in the forest and put it down yourself",
+     "th": "เข้าไปหาสัตว์ในป่าและปลิดชีวิตมันเอง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Varsle bare forsikringsselskapet neste dag",
+     "en": "Only notify the insurance company the next day",
+     "th": "แจ้งเฉพาะบริษัทประกันในวันรุ่งขึ้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Ved påkjørsel av elg og annet hjortevilt skal politiet varsles, også når dyret forsvinner. Et skadet dyr kan lide og er en fare for andre. Sett ut varseltrekant og bruk nødblink for å sikre stedet.",
+   "en": "When you hit a moose or other deer species, the police must be notified, also when the animal disappears. An injured animal can suffer and is a danger to others. Put out the warning triangle and use hazard lights to secure the scene.",
+   "th": "เมื่อชนมูสหรือสัตว์ตระกูลกวางต้องแจ้งตำรวจแม้สัตว์จะหายไป สัตว์ที่บาดเจ็บอาจทุกข์ทรมานและเป็นอันตรายต่อผู้อื่น ให้วางป้ายสามเหลี่ยมเตือนและเปิดไฟฉุกเฉินเพื่อทำให้จุดเกิดเหตุปลอดภัย"
+  },
+  "kilde": "Vegtrafikkloven § 12 (plikter ved ulykke)",
+  "bildebrief": "Bil stoppet langs vei om natten med varseltrekant, dyr ikke synlig"
+ },
+ {
+  "id": "VQ-08-32",
+  "tema": "Tamme dyr på vegen",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "På en fjellvei står sauer ved veikanten og noen går ut i veien. Hva er riktig?",
+   "en": "On a mountain road sheep stand at the roadside and some walk out onto the road. What is correct?",
+   "th": "บนถนนภูเขามีแกะยืนริมถนนและบางตัวเดินออกมากลางถนน ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Senke farten og være klar til å stanse til dyrene har passert",
+     "en": "Lower your speed and be ready to stop until the animals have passed",
+     "th": "ลดความเร็วและเตรียมหยุดจนกว่าสัตว์จะผ่านไป"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Tute kraftig og kjøre gjennom flokken",
+     "en": "Honk loudly and drive through the flock",
+     "th": "บีบแตรดัง ๆ และขับผ่านฝูงไป"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Øke farten så dyrene rekker å hoppe unna",
+     "en": "Increase your speed so the animals have time to jump aside",
+     "th": "เพิ่มความเร็วให้สัตว์มีเวลากระโดดหลบ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre som normalt siden dyrene eies av noen",
+     "en": "Drive normally since the animals belong to someone",
+     "th": "ขับตามปกติเพราะสัตว์มีเจ้าของ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Tamme dyr som sau og kuer reagerer uforutsigbart og kan gå på tvers når som helst. Senk farten tidlig og vær klar til å stanse. Fører du kjøretøy, har du ansvar for å unngå skade på dyr og andre.",
+   "en": "Domestic animals such as sheep and cows react unpredictably and can cross at any time. Lower your speed early and be ready to stop. As a driver you are responsible for avoiding harm to animals and others.",
+   "th": "สัตว์เลี้ยงเช่นแกะและวัวตอบสนองคาดเดาไม่ได้ และอาจข้ามถนนได้ทุกเมื่อ ให้ลดความเร็วแต่เนิ่น ๆ และเตรียมหยุด ผู้ขับมีหน้าที่หลีกเลี่ยงไม่ให้สัตว์และผู้อื่นได้รับอันตราย"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "Sau på veien i bakke, bil kommer rolig frem"
+ },
+ {
+  "id": "VQ-08-33",
+  "tema": "Solblending",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Lav sol skinner rett inn i frontruta, og ruta er skitten. Hva er mest riktig?",
+   "en": "The low sun shines straight into the windscreen, and the screen is dirty. What is most correct?",
+   "th": "แสงแดดต่ำส่องเข้ากระจกหน้าตรง ๆ และกระจกสกปรก ข้อใดถูกต้องที่สุด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Senke solskjermen, rense ruta, redusere farten og øke avstanden",
+     "en": "Lower the sun visor, clean the screen, reduce speed and increase the gap",
+     "th": "ลดที่บังแดด เช็ดกระจก ลดความเร็ว และเพิ่มระยะห่าง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holde farten og stole på at andre ser deg",
+     "en": "Keep your speed and trust that others see you",
+     "th": "รักษาความเร็วและเชื่อว่าคนอื่นเห็นคุณ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Øke farten for å komme fortere ut av solen",
+     "en": "Increase your speed to get out of the sun faster",
+     "th": "เพิ่มความเร็วเพื่อพ้นแสงแดดเร็วขึ้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Lukke øynene kort og kjøre på hukommelsen",
+     "en": "Close your eyes briefly and drive from memory",
+     "th": "หลับตาชั่วครู่และขับตามความจำ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Skitt og striper på ruta sprer sollyset og gjør blendingen mye verre. Når du ser dårlig, trenger du mer tid og plass. Bruk solskjerm og solbriller, og hold større avstand til bilen foran.",
+   "en": "Dirt and streaks on the screen scatter the sunlight and make the glare much worse. When you see poorly, you need more time and space. Use the sun visor and sunglasses, and keep a larger distance to the car ahead.",
+   "th": "คราบสกปรกและรอยบนกระจกกระจายแสงแดดและทำให้แสงแยงตาแย่ลงมาก เมื่อมองเห็นไม่ดีต้องมีเวลาและระยะมากขึ้น ใช้ที่บังแดดและแว่นกันแดด และเว้นระยะจากรถคันหน้าให้มากขึ้น"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Lav sol rett foran bilen på rett vei, skitten frontrute"
+ },
+ {
+  "id": "VQ-08-34",
+  "tema": "Lysforskjell i tunnel",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører fra sterk sol og inn i en lang tunnel med solbriller på. Hva er riktig?",
+   "en": "You drive from bright sun into a long tunnel wearing sunglasses. What is correct?",
+   "th": "คุณขับจากแดดจ้าเข้าอุโมงค์ยาวขณะสวมแว่นกันแดด ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Ta av solbrillene før innkjøring og senk farten mens øynene venner seg til",
+     "en": "Take off the sunglasses before entering and slow down while your eyes adjust",
+     "th": "ถอดแว่นกันแดดก่อนเข้าและลดความเร็วจนกว่าสายตาจะปรับ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Beholde solbrillene og øke farten for å komme gjennom",
+     "en": "Keep the sunglasses and increase speed to get through",
+     "th": "ใส่แว่นกันแดดต่อและเร่งความเร็วเพื่อผ่านไปเร็ว ๆ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Stoppe like innenfor åpningen til øynene har tilpasset seg",
+     "en": "Stop just inside the opening until your eyes have adjusted",
+     "th": "หยุดตรงปากอุโมงค์ด้านในจนกว่าสายตาจะปรับ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bruke fjernlys for å kompensere for mørket",
+     "en": "Use main beam to compensate for the darkness",
+     "th": "ใช้ไฟสูงเพื่อชดเชยความมืด"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Øyet bruker flere sekunder på å tilpasse seg fra sterkt til svakt lys. I mellomtiden ser du dårlig, så du må kjøre rolig. Å stoppe i tunnelåpningen er farlig, og fjernlys blender møtende.",
+   "en": "The eye needs several seconds to adjust from bright to dim light. In the meantime you see poorly, so you must drive calmly. Stopping at the tunnel mouth is dangerous, and main beam dazzles oncoming traffic.",
+   "th": "ดวงตาต้องใช้เวลาหลายวินาทีเพื่อปรับจากแสงจ้าเป็นแสงสลัว ระหว่างนั้นมองเห็นไม่ชัด จึงต้องขับอย่างใจเย็น การหยุดตรงปากอุโมงค์อันตราย และไฟสูงทำให้รถสวนพร่าตา"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Tunnelåpning sett i sterk sol, mørkt innvendig"
+ },
+ {
+  "id": "VQ-08-35",
+  "tema": "Brann i tunnel",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det er brann i en tunnel og du kan ikke kjøre ut. Hva er riktig?",
+   "en": "There is a fire in a tunnel and you cannot drive out. What is correct?",
+   "th": "เกิดไฟไหม้ในอุโมงค์และคุณขับออกไม่ได้ ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Stoppe, slå av motoren og gå til nærmeste nødutgang",
+     "en": "Stop, switch off the engine and walk to the nearest emergency exit",
+     "th": "หยุดรถ ดับเครื่อง และเดินไปที่ทางออกฉุกเฉินที่ใกล้ที่สุด"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bli i bilen med vinduene åpne til hjelpen kommer",
+     "en": "Stay in the car with the windows open until help arrives",
+     "th": "อยู่ในรถโดยเปิดหน้าต่างจนกว่าความช่วยเหลือจะมา"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Vende bilen og kjøre tilbake mot innkjøringen",
+     "en": "Turn the car around and drive back towards the entrance",
+     "th": "กลับรถและขับย้อนไปทางทางเข้า"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre så nært brannen som mulig for å slokke den",
+     "en": "Drive as close to the fire as possible to put it out",
+     "th": "ขับเข้าใกล้ไฟให้มากที่สุดเพื่อดับไฟ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Røyk og giftig gass sprer seg raskt, så du skal bort fra køen og ut av tunnelen. Er det umulig å kjøre ut, forlater du bilen og går til nødutgang mot frisk luft. Vending er forbudt og farlig.",
+   "en": "Smoke and toxic gases spread quickly, so you must get away from the queue and out of the tunnel. If it is impossible to drive out, you leave the car and walk to an emergency exit towards fresh air. Turning around is forbidden and dangerous.",
+   "th": "ควันและก๊าซพิษแพร่เร็ว จึงต้องออกจากแถวและออกจากอุโมงค์ หากขับออกไม่ได้ให้ทิ้งรถและเดินไปทางออกฉุกเฉินสู่อากาศบริสุทธิ์ การกลับรถเป็นสิ่งต้องห้ามและอันตราย"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Vegtrafikkloven § 12",
+  "bildebrief": "Tunnel med røyk bak en stoppet bil, nødutgangsskilt synlig"
+ },
+ {
+  "id": "VQ-08-36",
+  "tema": "Vending i tunnel",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kommer til en stopp i en tunnel pga. kø, og det er plass til å vende. Hva gjelder?",
+   "en": "You come to a halt in a tunnel because of queues, and there is room to turn. What applies?",
+   "th": "คุณหยุดอยู่ในอุโมงค์เพราะรถติด และมีที่พอจะกลับรถได้ ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Vending i tunnel er forbudt",
+     "en": "Turning around in a tunnel is forbidden",
+     "th": "ห้ามกลับรถในอุโมงค์"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Vending er lov hvis du bruker nødblink",
+     "en": "Turning is allowed if you use hazard lights",
+     "th": "กลับรถได้ถ้าเปิดไฟฉุกเฉิน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Vending er lov når tunnelen er under 500 meter",
+     "en": "Turning is allowed when the tunnel is under 500 metres",
+     "th": "กลับรถได้เมื่ออุโมงค์สั้นกว่า 500 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Vending er lov hvis det ikke er møtende trafikk",
+     "en": "Turning is allowed if there is no oncoming traffic",
+     "th": "กลับรถได้ถ้าไม่มีรถสวนมา"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Det er forbudt å vende i tunnel, uansett lengde og trafikk. Vending blokkerer hele veien og skaper fare for kollisjon og for redningsmannskap. Følg køen og vent på beskjed.",
+   "en": "Turning around in a tunnel is forbidden regardless of length and traffic. Turning blocks the whole road and creates a risk of collision and for rescue crews. Follow the queue and wait for instructions.",
+   "th": "ห้ามกลับรถในอุโมงค์ไม่ว่ายาวเท่าใดหรือมีรถหรือไม่ การกลับรถขวางถนนทั้งเส้นและเสี่ยงชนทั้งเจ้าหน้าที่กู้ภัย ให้ตามแถวและรอคำสั่ง"
+  },
+  "kilde": "Trafikkreglene § 12 (vending)",
+  "bildebrief": "To-felts tunnel med en bil som har stoppet foran"
+ },
+ {
+  "id": "VQ-08-37",
+  "tema": "Kolonne etter brøytebil",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du er i en kolonne bak en brøytebil på en fjellovergang i snøvær. Hva er riktig?",
+   "en": "You are in a convoy behind a snowplough on a mountain pass in snowy weather. What is correct?",
+   "th": "คุณอยู่ในขบวนตามหลังรถไถหิมะบนช่องเขาในหิมะตก ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Følg etter med trygg avstand og ikke forbikjør brøytebilen",
+     "en": "Follow at a safe distance and do not overtake the snowplough",
+     "th": "ตามด้วยระยะปลอดภัยและไม่แซงรถไถหิมะ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre tett på for å se baklysene hele tiden",
+     "en": "Drive close behind to see the tail lights all the time",
+     "th": "ขับชิดเพื่อเห็นไฟท้ายตลอด"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Forbikjøre brøytebilen så snart sikten er litt bedre",
+     "en": "Overtake the snowplough as soon as visibility is a little better",
+     "th": "แซงรถไถหิมะทันทีที่ทัศนวิสัยดีขึ้นเล็กน้อย"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Stoppe og vente til brøytebilen er ute av syne",
+     "en": "Stop and wait until the snowplough is out of sight",
+     "th": "หยุดรอจนรถไถหิมะลับสายตา"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Brøytebilen skaper snøskyer og sikten bak den er dårlig, så å forbikjøre er farlig. Hold god avstand og følg rolig. Tett oppfølging gir ingen tid til å reagere hvis noen foran stopper.",
+   "en": "The snowplough creates clouds of snow, so overtaking is dangerous. Keep a good distance and follow calmly. Following closely gives no time to react if someone ahead stops.",
+   "th": "รถไถหิมะทำให้เกิดม่านหิมะและทัศนวิสัยด้านหลังแย่ การแซงจึงอันตราย เว้นระยะให้มากและตามอย่างใจเย็น การตามชิดทำให้ไม่มีเวลาตอบสนองหากคันข้างหน้าหยุด"
+  },
+  "kilde": "Trafikkreglene § 13 (fart) / Vegtrafikkloven § 3",
+  "bildebrief": "Brøytebil med gult blinklys foran en kolonne i snøvær"
+ },
+ {
+  "id": "VQ-08-38",
+  "tema": "Stengt fjellovergang",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kommer til en bom med rødt lys foran en fjellovergang som er stengt på grunn av uvær. Hva gjør du?",
+   "en": "You come to a barrier with a red light before a mountain pass that is closed because of bad weather. What do you do?",
+   "th": "คุณมาถึงไม้กั้นที่มีไฟแดงก่อนช่องเขาที่ปิดเพราะอากาศเลวร้าย คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Stopper og venter til veien åpnes igjen",
+     "en": "Stop and wait until the road reopens",
+     "th": "หยุดรอจนกว่าถนนจะเปิดอีกครั้ง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjører rundt bommen hvis det ser trygt ut",
+     "en": "Drive around the barrier if it looks safe",
+     "th": "ขับอ้อมไม้กั้นถ้าดูปลอดภัย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Åpner bommen selv og kjører sakte",
+     "en": "Open the barrier yourself and drive slowly",
+     "th": "เปิดไม้กั้นเองและขับช้า ๆ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjører inn med kjetting siden det er lov",
+     "en": "Drive in with chains since that is permitted",
+     "th": "ขับเข้าไปพร้อมโซ่เพราะอนุญาต"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Stengt vei betyr at forholdene er for farlige, også for biler med kjetting. Du skal følge stengingen og ikke gå forbi bom eller sperring. Å kjøre inn kan sette deg og redningsmannskap i fare.",
+   "en": "A closed road means conditions are too dangerous, even for cars with chains. You must obey the closure and not pass a barrier or block. Driving in can put you and rescue crews at risk.",
+   "th": "ถนนปิดหมายความว่าสภาพอันตรายเกินไป แม้สำหรับรถที่ใส่โซ่ คุณต้องปฏิบัติตามการปิดและไม่ผ่านไม้กั้นหรือสิ่งกีดขวาง การขับเข้าไปอาจทำให้ตัวคุณและเจ้าหน้าที่กู้ภัยเสี่ยงอันตราย"
+  },
+  "kilde": "Trafikkreglene § 13 / Vegtrafikkloven § 3",
+  "bildebrief": "Bom og varselskilt for stengt vei, snøfokk"
+ },
+ {
+  "id": "VQ-08-39",
+  "tema": "Forberedelse til fjelltur",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal over en fjellovergang om vinteren. Hva er mest fornuftig å ha gjort i forkant?",
+   "en": "You are crossing a mountain pass in winter. What is most sensible to have done beforehand?",
+   "th": "คุณจะข้ามช่องเขาในฤดูหนาว สิ่งใดสมเหตุสมผลที่สุดที่ควรทำไว้ก่อน"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Sjekke veimeldingen og ha full tank, varme klær og mat",
+     "en": "Check the road report and have a full tank, warm clothes and food",
+     "th": "ตรวจรายงานสภาพถนนและมีน้ำมันเต็มถัง เสื้อผ้าอุ่น และอาหาร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre så fort som mulig for å rekke over før mørket",
+     "en": "Drive as fast as possible to get across before dark",
+     "th": "ขับให้เร็วที่สุดเพื่อข้ามให้ทันก่อนมืด"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Pakke lett for å spare vekt og drivstoff",
+     "en": "Pack light to save weight and fuel",
+     "th": "เก็บของให้น้อยเพื่อประหยัดน้ำหนักและน้ำมัน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Droppe kjetting siden vinterdekk alltid holder",
+     "en": "Skip the chains since winter tyres always suffice",
+     "th": "ไม่พกโซ่เพราะยางหน้าหนาวเพียงพอเสมอ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Vær og føre i fjellet endrer seg raskt, og kolonner kan stå stille i timevis. Med full tank, klær og mat klarer du deg om du blir stående. Sjekk veimeldingen før du reiser, og ha kjetting når det trengs.",
+   "en": "Weather and road conditions in the mountains change quickly, and convoys can stand still for hours. With a full tank, clothes and food you cope if you get stuck. Check the road report before you leave, and carry chains when needed.",
+   "th": "อากาศและสภาพถนนบนภูเขาเปลี่ยนเร็ว และขบวนรถอาจหยุดนิ่งนานหลายชั่วโมง การมีน้ำมันเต็ม เสื้อผ้า และอาหารช่วยให้รับมือได้ถ้าติดอยู่ ตรวจรายงานสภาพถนนก่อนออกเดินทางและพกโซ่เมื่อจำเป็น"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Pakket bil med tepper, vannflaske og kjetting på vinterlig fjellvei"
+ },
+ {
+  "id": "VQ-08-40",
+  "tema": "Langsomt kjøretøy og kø",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører langsomt på en smal vei og får en lang kø bak deg. Hva forventes av deg?",
+   "en": "You drive slowly on a narrow road and get a long queue behind you. What is expected of you?",
+   "th": "คุณขับช้า ๆ บนถนนแคบและมีแถวรถยาวตามหลัง คาดหวังให้คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Å kjøre til side og slippe forbi når det kan gjøres uten fare",
+     "en": "To pull aside and let others pass when it can be done safely",
+     "th": "เบี่ยงเข้าข้างและให้คันอื่นแซงเมื่อทำได้อย่างปลอดภัย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Å holde farten, siden du følger fartsgrensen",
+     "en": "To hold your speed, since you follow the speed limit",
+     "th": "รักษาความเร็วเดิมเพราะคุณทำตามขีดจำกัดความเร็ว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Å øke farten til køen er borte",
+     "en": "To speed up until the queue is gone",
+     "th": "เร่งความเร็วจนกว่าแถวรถจะหายไป"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Å bremse når noen prøver å forbikjøre",
+     "en": "To brake when someone tries to overtake",
+     "th": "เบรกเมื่อมีคนพยายามแซง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Den som kjører langsomt og får kø bak seg, skal gi andre mulighet til å komme forbi når det er trygt. Det gjelder også om du holder lovlig fart. Det reduserer risikoen for farlige forbikjøringer.",
+   "en": "A driver who goes slowly and has a queue behind should give others the chance to pass when it is safe. This applies even if you are within the speed limit. It reduces the risk of dangerous overtaking.",
+   "th": "ผู้ที่ขับช้าและมีแถวรถตามหลังควรเปิดโอกาสให้คนอื่นแซงเมื่อปลอดภัย ข้อนี้ใช้แม้คุณขับไม่เกินขีดจำกัดความเร็ว ช่วยลดความเสี่ยงจากการแซงที่อันตราย"
+  },
+  "kilde": "Trafikkreglene § 6 (forbikjøring) / Trafikkreglene § 13",
+  "bildebrief": "Traktor med lang bilkø bak på smal vei"
+ },
+ {
+  "id": "VQ-08-41",
+  "tema": "Avstand på snø",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvor stor avstand bør du holde til bilen foran på snødekt vei, sammenlignet med bar og tørr vei?",
+   "en": "How large a gap should you keep to the car ahead on a snow-covered road compared with a bare, dry road?",
+   "th": "ควรเว้นระยะจากรถคันหน้าบนถนนที่มีหิมะมากเพียงใดเมื่อเทียบกับถนนแห้งและโล่ง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Minst dobbelt så stor avstand",
+     "en": "At least twice the distance",
+     "th": "อย่างน้อยสองเท่าของระยะปกติ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Omtrent samme avstand, bare du bruker lys",
+     "en": "About the same distance, as long as you use lights",
+     "th": "ประมาณระยะเดิม ขอเพียงเปิดไฟ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Litt kortere, så du ser bilen bedre",
+     "en": "Slightly shorter, so you see the car better",
+     "th": "สั้นลงเล็กน้อยเพื่อให้เห็นรถชัดขึ้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bare 10 prosent lengre",
+     "en": "Only 10 percent longer",
+     "th": "ยาวขึ้นเพียง 10 เปอร์เซ็นต์"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "På snø og is er bremselengden mye lengre, så du trenger mer plass. Det gir mer tid til å reagere og stoppe uten sleng. Hold minst dobbelt så stor avstand, og mer på is.",
+   "en": "On snow and ice the braking distance is much longer, so you need more space. That gives more time to react and stop without skidding. Keep at least twice the distance, and more on ice.",
+   "th": "บนหิมะและน้ำแข็งระยะเบรกยาวกว่ามาก จึงต้องมีที่ว่างมากขึ้น ช่วยให้มีเวลาตอบสนองและหยุดโดยไม่ไถล เว้นระยะอย่างน้อยสองเท่า และมากกว่านั้นบนน้ำแข็ง"
+  },
+  "kilde": "Trafikkreglene § 4 / Vegtrafikkloven § 3",
+  "bildebrief": "To biler på snødekt vei, avstandsmåling vist med stolper"
+ },
+ {
+  "id": "VQ-08-42",
+  "tema": "Bremselengde på is",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvordan er bremselengden på isete vei sammenlignet med bar, tørr asfalt ved samme fart?",
+   "en": "How is the braking distance on an icy road compared with bare, dry asphalt at the same speed?",
+   "th": "ระยะเบรกบนถนนน้ำแข็งเมื่อเทียบกับแอสฟัลต์แห้งที่ความเร็วเท่ากันเป็นอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Mange ganger lengre",
+     "en": "Many times longer",
+     "th": "ยาวกว่าหลายเท่า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Omtrent like lang",
+     "en": "About the same",
+     "th": "ใกล้เคียงกัน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Omtrent 20 prosent lengre",
+     "en": "About 20 percent longer",
+     "th": "ยาวกว่าประมาณ 20 เปอร์เซ็นต์"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Litt kortere fordi bilen er lettere",
+     "en": "A little shorter because the car is lighter",
+     "th": "สั้นกว่าเล็กน้อยเพราะรถเบากว่า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Is gir svært lite friksjon, og bremselengden kan bli mange ganger lengre enn på tørr asfalt. Du merker det ofte først når du skal stanse. Reduser farten tidlig og start bremsingen i god tid.",
+   "en": "Ice gives very little friction, and braking distance can become many times longer than on dry asphalt. You often notice only when you need to stop. Reduce your speed early and start braking in good time.",
+   "th": "น้ำแข็งให้แรงเสียดทานน้อยมาก และระยะเบรกอาจยาวกว่าบนแอสฟัลต์แห้งหลายเท่า มักรู้ตัวตอนจะหยุดเท่านั้น ให้ลดความเร็วแต่เนิ่น ๆ และเริ่มเบรกให้เร็ว"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "To bremsespor, ett kort på asfalt og ett langt på isete vei"
+ },
+ {
+  "id": "VQ-08-43",
+  "tema": "Snø og is på bilen",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du har kjørt ut av garasjen og skal av gårde, og det ligger snø på taket og panseret. Hva er riktig?",
+   "en": "You are leaving the garage and it is time to go, and there is snow on the roof and bonnet. What is correct?",
+   "th": "คุณออกจากโรงรถและพร้อมไป มีหิมะบนหลังคาและฝากระโปรง ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Fjerne snø og is fra alle ruter, lykter og taket før du kjører",
+     "en": "Remove snow and ice from all windows, lights and the roof before driving",
+     "th": "ปัดหิมะและน้ำแข็งออกจากกระจกทุกบาน ไฟ และหลังคาก่อนขับ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Rydde bare en liten flekk på frontruta",
+     "en": "Clear only a small patch on the windscreen",
+     "th": "ปัดเฉพาะจุดเล็ก ๆ บนกระจกหน้า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre av gårde og la vinden blåse snøen av",
+     "en": "Drive off and let the wind blow the snow away",
+     "th": "ขับไปและปล่อยให้ลมพัดหิมะออกเอง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Rydde bare frontruta, for resten er ikke viktig",
+     "en": "Clear only the windscreen, since the rest is not important",
+     "th": "ปัดเฉพาะกระจกหน้า ที่เหลือไม่สำคัญ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du må ha fri sikt i alle retninger og synlige lykter. Snø på taket kan gli ned over frontruta når du bremser, eller fly mot bilen bak. Bruk tid på å rydde hele bilen.",
+   "en": "You must have clear vision in all directions and visible lights. Snow on the roof can slide down over the windscreen when you brake, or fly towards the car behind. Take time to clear the whole car.",
+   "th": "คุณต้องมองเห็นได้ชัดทุกทิศและไฟต้องเห็นได้ หิมะบนหลังคาอาจไหลลงมาปิดกระจกหน้าเมื่อเบรก หรือปลิวไปใส่รถด้านหลัง ใช้เวลาปัดหิมะออกให้ทั้งคัน"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Forskrift om bruk av kjøretøy",
+  "bildebrief": "Bil dekket av snø på tak og panser, kun et lite felt på frontruten er klart"
+ },
+ {
+  "id": "VQ-08-44",
+  "tema": "Antiskrens og ESC",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bilen din har ESC (stabilitetskontroll), og lampen blinker i en sving på glatt vei. Hva betyr det?",
+   "en": "Your car has ESC (stability control), and the lamp is flashing in a bend on a slippery road. What does it mean?",
+   "th": "รถของคุณมี ESC (ระบบควบคุมเสถียรภาพ) และไฟกะพริบในโค้งบนถนนลื่น หมายความว่าอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Systemet griper inn fordi du nærmer deg grensen for veigrepet",
+     "en": "The system is intervening because you are nearing the limit of grip",
+     "th": "ระบบกำลังแทรกแซงเพราะคุณใกล้ถึงขีดจำกัดการยึดเกาะ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Systemet er ødelagt og må skrus av",
+     "en": "The system is broken and must be switched off",
+     "th": "ระบบเสียและต้องปิด"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du har uendelig grep og kan øke farten",
+     "en": "You have unlimited grip and can increase your speed",
+     "th": "คุณมีแรงยึดเกาะไม่จำกัดและเพิ่มความเร็วได้"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bilen varsler at dekktrykket er for høyt",
+     "en": "The car warns that the tyre pressure is too high",
+     "th": "รถเตือนว่าแรงดันลมยางสูงเกินไป"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "En blinkende ESC-lampe viser at systemet hjelper deg akkurat nå. Det betyr at du er nær grensen, og at du må senke farten. ESC kan ikke overstyre fysikken, så du må ha tilpasset farten på forhånd.",
+   "en": "A flashing ESC lamp shows that the system is helping you right now. It means you are near the limit and need to slow down. ESC cannot override physics, so you must have adjusted your speed beforehand.",
+   "th": "ไฟ ESC กะพริบแสดงว่าระบบกำลังช่วยคุณอยู่ หมายความว่าคุณใกล้ขีดจำกัดและต้องลดความเร็ว ESC เอาชนะกฎฟิสิกส์ไม่ได้ จึงต้องปรับความเร็วไว้ล่วงหน้า"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Dashbord med ESC-lampe som blinker i en sving på glatt vei"
+ },
+ {
+  "id": "VQ-08-45",
+  "tema": "Nødblink",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kommer til en uventet kø-hale bak en kurve og må bremse kraftig. Hva er riktig bruk av nødblink?",
+   "en": "You come to an unexpected tail of a queue behind a bend and have to brake hard. What is the correct use of hazard lights?",
+   "th": "คุณเจอท้ายแถวรถติดที่ไม่คาดคิดหลังโค้งและต้องเบรกแรง การใช้ไฟฉุกเฉินที่ถูกต้องคือข้อใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Slå dem på for å varsle bakfra om faren",
+     "en": "Switch them on to warn those behind of the danger",
+     "th": "เปิดเพื่อเตือนคนข้างหลังถึงอันตราย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Ikke bruke dem, for de er bare for parkering",
+     "en": "Not use them, since they are only for parking",
+     "th": "ไม่ใช้ เพราะมีไว้เฉพาะตอนจอดรถ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bruke dem til å vise at du har forkjørsrett",
+     "en": "Use them to show that you have right of way",
+     "th": "ใช้เพื่อแสดงว่าคุณมีสิทธิ์ไปก่อน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bruke dem som takk når noen slipper deg inn",
+     "en": "Use them as a thank-you when someone lets you in",
+     "th": "ใช้เป็นการขอบคุณเมื่อมีคนให้ทางเข้า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Nødblink skal varsle fare, for eksempel en uventet kø eller stopp i trafikken. Da får de bak deg tid til å reagere. Slå dem av når faren er over og trafikken beveger seg igjen.",
+   "en": "Hazard lights are to warn of danger, for example an unexpected queue or a stop in traffic. That gives those behind you time to react. Switch them off when the danger is over and traffic is moving again.",
+   "th": "ไฟฉุกเฉินมีไว้เตือนอันตราย เช่น รถติดกะทันหันหรือการหยุดในกระแสจราจร ทำให้คนข้างหลังมีเวลาตอบสนอง ปิดเมื่ออันตรายผ่านไปและการจราจรเคลื่อนต่อ"
+  },
+  "kilde": "Trafikkreglene § 27 (bruk av lykter)",
+  "bildebrief": "Bil på motorveg bremser mot kø-hale i tåke, nødblink tent"
+ },
+ {
+  "id": "VQ-08-46",
+  "tema": "Slaps og snøsørpe",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kommer til slapset vei med tung snøsørpe i hjulsporene. Hva er mest riktig?",
+   "en": "You come to a slushy road with heavy slush in the wheel ruts. What is most correct?",
+   "th": "คุณมาถึงถนนที่มีหิมะเหลวหนาในร่องล้อ ข้อใดถูกต้องที่สุด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Redusere farten og holde godt fast i rattet, siden slapset kan dra bilen",
+     "en": "Reduce your speed and hold the wheel firmly, since the slush can pull the car",
+     "th": "ลดความเร็วและจับพวงมาลัยให้แน่น เพราะหิมะเหลวอาจดึงรถ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holde farten, siden slaps gir mer grep enn snø",
+     "en": "Hold your speed, since slush gives more grip than snow",
+     "th": "รักษาความเร็ว เพราะหิมะเหลวให้การยึดเกาะดีกว่าหิมะ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Brems hardt for å komme gjennom raskere",
+     "en": "Brake hard to get through faster",
+     "th": "เบรกแรงเพื่อให้ผ่านไปเร็วขึ้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre i fri gjennom hele slapset",
+     "en": "Coast in neutral through all the slush",
+     "th": "เข้าเกียร์ว่างผ่านหิมะเหลวทั้งหมด"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Tykt slaps kan bremse ett hjul mer enn det andre og dra bilen til siden. Det kan også gi vannplaning ved relativt lav fart. Senk farten og hold rattet rolig.",
+   "en": "Thick slush can slow one wheel more than the other and pull the car sideways. It can also cause aquaplaning at fairly low speed. Slow down and keep the wheel steady.",
+   "th": "หิมะเหลวหนาอาจทำให้ล้อข้างหนึ่งช้ากว่าอีกข้างและดึงรถไปด้านข้าง ยังทำให้เกิดอุทกพลศาสตร์ที่ความเร็วค่อนข้างต่ำได้ ลดความเร็วและถือพวงมาลัยให้นิ่ง"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "Slapset vei med tykk snøsørpe i sporene, bil i fart"
+ },
+ {
+  "id": "VQ-08-47",
+  "tema": "Fart etter forhold",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Fartsgrensen er 80 km/t, men veien er isete og det er dårlig sikt. Hva gjelder?",
+   "en": "The speed limit is 80 km/h, but the road is icy and visibility is poor. What applies?",
+   "th": "ขีดจำกัดความเร็ว 80 กม./ชม. แต่ถนนเป็นน้ำแข็งและทัศนวิสัยไม่ดี ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du skal kjøre langsommere enn fartsgrensen når forholdene tilsier det",
+     "en": "You must drive slower than the speed limit when conditions require it",
+     "th": "คุณต้องขับช้ากว่าขีดจำกัดความเร็วเมื่อสภาพต้องการ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan kjøre 80 km/t fordi det er lovlig",
+     "en": "You may drive 80 km/h because it is legal",
+     "th": "ขับ 80 กม./ชม. ได้เพราะถูกกฎหมาย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du må holde minst 60 km/t for ikke å hindre trafikken",
+     "en": "You must keep at least 60 km/h so as not to obstruct traffic",
+     "th": "ต้องขับอย่างน้อย 60 กม./ชม. เพื่อไม่ให้กีดขวางจราจร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan kjøre fortere hvis du har vinterdekk",
+     "en": "You may drive faster if you have winter tyres",
+     "th": "ขับเร็วกว่าได้ถ้ามียางหน้าหนาว"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fartsgrensen viser høyeste lovlige fart under gode forhold. Du skal alltid kjøre så langsomt som forholdene krever, og du kan bli straffet for å kjøre for fort etter forholdene selv under skiltet fart.",
+   "en": "The speed limit shows the highest legal speed in good conditions. You must always drive as slowly as conditions require, and you can be punished for driving too fast for the conditions even below the signed speed.",
+   "th": "ขีดจำกัดความเร็วคือความเร็วสูงสุดตามกฎหมายในสภาพที่ดี คุณต้องขับช้าเท่าที่สภาพต้องการเสมอ และอาจถูกลงโทษได้หากขับเร็วเกินสภาพแม้จะต่ำกว่าเครื่องหมาย"
+  },
+  "kilde": "Trafikkreglene § 13 (fart)",
+  "bildebrief": "Skilt for fartsgrense 80 på snøfokk-vei"
+ },
+ {
+  "id": "VQ-08-48",
+  "tema": "Vilt i skumring",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Når må du være ekstra på vakt mot elg og rådyr på skogveier?",
+   "en": "When must you be extra alert for moose and roe deer on forest roads?",
+   "th": "เมื่อใดต้องระวังมูสและกวางโรเป็นพิเศษบนถนนป่า"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "I skumring og ved daggry, når dyrene er mest aktive",
+     "en": "At dusk and dawn, when the animals are most active",
+     "th": "ตอนพลบค่ำและรุ่งอรุณ เมื่อสัตว์เคลื่อนไหวมากที่สุด"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Midt på dagen, når solen står høyest",
+     "en": "In the middle of the day when the sun is highest",
+     "th": "กลางวัน ตอนที่ดวงอาทิตย์สูงที่สุด"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kun når det er snø på bakken",
+     "en": "Only when there is snow on the ground",
+     "th": "เฉพาะเมื่อมีหิมะบนพื้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kun etter midnatt, når det er helt mørkt",
+     "en": "Only after midnight, when it is completely dark",
+     "th": "เฉพาะหลังเที่ยงคืนเมื่อมืดสนิท"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Vilt er mest aktivt i skumring og ved daggry, og da er sikten dårlig for deg også. Se langs veikanten, og bruk fjernlys når du kan uten å blende. Dyr har ikke trafikksans og kan komme brått inn i veien.",
+   "en": "Wildlife is most active at dusk and dawn, and your own visibility is poor then too. Look along the roadside and use main beam when you can without dazzling. Animals have no traffic sense and can suddenly step onto the road.",
+   "th": "สัตว์ป่าเคลื่อนไหวมากที่สุดตอนพลบค่ำและรุ่งเช้า ซึ่งทัศนวิสัยของคุณก็ไม่ดีเช่นกัน มองริมถนนและใช้ไฟสูงเมื่อไม่แยงตาคนอื่น สัตว์ไม่รู้กฎจราจรและอาจพุ่งเข้ามาในถนนกะทันหัน"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Skogkledd vei i skumring med lite lys, dyrespor i snøen"
+ },
+ {
+  "id": "VQ-08-49",
+  "tema": "Rein på vegen",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "En stor reinflokk går på veien foran deg. Hva er riktig?",
+   "en": "A large reindeer herd is walking on the road ahead of you. What is correct?",
+   "th": "ฝูงกวางเรนเดียร์ขนาดใหญ่เดินอยู่บนถนนตรงหน้าคุณ ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Senke farten, stanse om nødvendig og la flokken passere rolig",
+     "en": "Slow down, stop if necessary and let the herd pass calmly",
+     "th": "ลดความเร็ว หยุดถ้าจำเป็น และปล่อยให้ฝูงผ่านไปอย่างสงบ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Tute og kjøre gjennom flokken i vanlig fart",
+     "en": "Honk and drive through the herd at normal speed",
+     "th": "บีบแตรและขับผ่านฝูงด้วยความเร็วปกติ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre forbi på siden i full fart",
+     "en": "Drive past on the side at full speed",
+     "th": "ขับแซงข้างด้วยความเร็วเต็มที่"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bruke fjernlys for å skremme dem av veien",
+     "en": "Use main beam to scare them off the road",
+     "th": "เปิดไฟสูงเพื่อขู่ให้ออกจากถนน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Reinflokker reagerer uforutsigbart og kan snu eller løpe på tvers. Kjør rolig og vær forberedt på å stanse helt. Ta hensyn til dyrene og andre som kommer etter deg.",
+   "en": "Reindeer herds react unpredictably and can turn or run across. Drive calmly and be prepared to stop completely. Show consideration for the animals and for others coming behind you.",
+   "th": "ฝูงกวางเรนเดียร์ตอบสนองคาดเดาไม่ได้ อาจหันกลับหรือวิ่งตัดถนน ขับอย่างใจเย็นและเตรียมหยุดสนิท เผื่อใจให้สัตว์และผู้ที่ตามมาด้านหลัง"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene § 13",
+  "bildebrief": "Reinflokk i veien i nordnorsk landskap, bil nærmer seg sakte"
+ },
+ {
+  "id": "VQ-08-50",
+  "tema": "Start på glatt føre",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal starte på isete vei og hjulene spinner. Hva bør du gjøre?",
+   "en": "You are starting on an icy road and the wheels spin. What should you do?",
+   "th": "คุณจะออกรถบนถนนน้ำแข็งและล้อหมุนฟรี คุณควรทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Gi mindre gass og slipp clutchen rolig for å få jevnt grep",
+     "en": "Use less gas and release the clutch gently to get steady grip",
+     "th": "ใช้คันเร่งน้อยลงและปล่อยคลัตช์เบา ๆ เพื่อให้เกาะถนนสม่ำเสมอ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Gi full gass til hjulene biter",
+     "en": "Give full gas until the wheels bite",
+     "th": "เหยียบคันเร่งเต็มที่จนล้อเกาะ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Slippe clutchen brått for å rykke bilen i gang",
+     "en": "Release the clutch suddenly to jerk the car moving",
+     "th": "ปล่อยคลัตช์เร็วเพื่อกระชากรถให้เคลื่อน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Rygge og kjøre på igjen i høy fart",
+     "en": "Reverse and then drive at high speed again",
+     "th": "ถอยหลังแล้วขับกลับมาด้วยความเร็วสูง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når hjulene spinner, mister de grepet og bilen blir stående eller sklir. Mykere gass og forsiktig kobling gir mindre kraft og dermed mer grep. Bruk gjerne et høyere gir eller start i 2. gir hvis bilen har det.",
+   "en": "When wheels spin they lose grip and the car stays put or slides. Softer throttle and careful clutch give less force and therefore more grip. Use a higher gear or start in 2nd gear if the car allows it.",
+   "th": "เมื่อล้อหมุนฟรีจะเสียการยึดเกาะและรถไม่ไปหรือไถล คันเร่งเบาและคลัตช์นุ่มนวลให้แรงน้อยลงจึงเกาะดีขึ้น ใช้เกียร์สูงขึ้นหรือออกตัวในเกียร์ 2 หากรถรองรับ"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Bil på isete bakketopp, forhjulene spinner"
+ }
+]
