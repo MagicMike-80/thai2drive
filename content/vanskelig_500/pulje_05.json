@@ -272,7 +272,7 @@
   "question": {
    "no": "Foran et stoppskilt er det en hvit heltrukket linje tvers over vegen. Hvor skal du stoppe?",
    "en": "There is a white solid line across the road at a stop sign. Where must you stop?",
-   "th": "หน้าป้ายหยุด (stoppskilt) มีเส้นขาวทึบ (stopplinje)ขวางถนน ต้องหยุดตรงไหน?"
+   "th": "หน้าป้ายหยุด (stoppskilt) มีเส้นขาวทึบ (stopplinje) ขวางถนน ต้องหยุดตรงไหน?"
   },
   "options": [
    {
@@ -789,7 +789,7 @@
   "explanation": {
    "no": "Rødt lys betyr stopp for alle som ikke har egen grønn pil. I Norge er det ikke lov å svinge til høyre mot rødt, selv om det er tomt.",
    "en": "A red light means stop for everyone who has no green arrow of their own. In Norway you may not turn right on red, even if it is empty.",
-   "th": "ไฟแดงหมายถึงหยุดสำหรับทุกคนที่ไม่มีลูกศรเขียว (grønn pil)ของตนเอง ในนอร์เวย์ห้ามเลี้ยวขวาตอนไฟแดง แม้ถนนจะว่าง"
+   "th": "ไฟแดงหมายถึงหยุดสำหรับทุกคนที่ไม่มีลูกศรเขียว (grønn pil) ของตนเอง ในนอร์เวย์ห้ามเลี้ยวขวาตอนไฟแดง แม้ถนนจะว่าง"
   },
   "kilde": "Trafikkreglene, tema lyssignaler (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med rødt lys og bil som vil svinge til høyre"
@@ -1014,7 +1014,7 @@
   "question": {
    "no": "Du står i et felt der hovedlyset er rødt, men en grønn pil peker til høyre. Hva kan du gjøre?",
    "en": "In your lane the main light is red, but a green arrow points to the right. What may you do?",
-   "th": "ในเลนของคุณไฟหลักเป็นสีแดง แต่มีลูกศรเขียว (grønn pil)ชี้ไปทางขวา ทำอะไรได้?"
+   "th": "ในเลนของคุณไฟหลักเป็นสีแดง แต่มีลูกศรเขียว (grønn pil) ชี้ไปทางขวา ทำอะไรได้?"
   },
   "options": [
    {

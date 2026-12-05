@@ -543,9 +543,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Stans trygt, slå av motoren, få alle ut og bort fra bilen, og ring 110",
-     "en": "Stop safely, switch off the engine, get everyone out and away from the car, and call 110",
-     "th": "จอดอย่างปลอดภัย ดับเครื่องยนต์ พาทุกคนออกไปให้ห่างจากรถ แล้วโทร 110"
+     "no": "Stans trygt, slå av motoren, få alle ut og bort fra bilen, og ring deretter 110 fra trygg avstand",
+     "en": "Stop safely, switch off the engine, get everyone out and away from the car, and then call 110 from a safe distance",
+     "th": "จอดอย่างปลอดภัย ดับเครื่องยนต์ พาทุกคนออกไปให้ห่างจากรถ แล้วโทร 110 จากระยะที่ปลอดภัย"
     }
    },
    {
@@ -596,8 +596,8 @@
    {
     "id": "A",
     "text": {
-     "no": "Åpne panseret bare på gløtt og sprøyt inn i åpningen, uten å bøye deg over",
-     "en": "Open the bonnet only a crack and spray into the gap without leaning over it",
+     "no": "Åpne panseret bare litt på gløtt og sprøyt inn gjennom åpningen, uten å bøye deg over den",
+     "en": "Open the bonnet only slightly and spray in through the gap, without leaning over it",
      "th": "เปิดฝากระโปรง (panser)เพียงเล็กน้อยแล้วฉีดผ่านช่อง โดยไม่ก้มตัวเหนือช่อง"
     }
    },
@@ -808,8 +808,8 @@
    {
     "id": "A",
     "text": {
-     "no": "Du skal holde høyre felt når det er mulig og bruke venstre felt til forbikjøring",
-     "en": "You must stay in the right lane when possible and use the left lane for overtaking",
+     "no": "Du skal holde høyre felt når det er mulig og bare bruke venstre felt til forbikjøring",
+     "en": "You must stay in the right lane when possible and only use the left lane for overtaking",
      "th": "คุณต้องขับในเลนขวาเมื่อทำได้ และใช้เลนซ้ายเพื่อแซง (forbikjøring) เท่านั้น"
     }
    },
@@ -861,9 +861,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Ensformigheten gjør at føreren lett blir trøtt og mister oppmerksomheten",
-     "en": "The monotony makes the driver tired and inattentive easily",
-     "th": "ความซ้ำซากทำให้ผู้ขับเหนื่อยล้าและขาดสมาธิได้ง่าย"
+     "no": "Ensformigheten gjør at føreren lett blir trøtt og mister oppmerksomheten mot trafikken",
+     "en": "The monotony makes the driver tired easily and lose attention to the traffic",
+     "th": "ความซ้ำซากทำให้ผู้ขับเหนื่อยล้าและขาดสมาธิต่อการจราจรได้ง่าย"
     }
    },
    {
@@ -914,8 +914,8 @@
    {
     "id": "A",
     "text": {
-     "no": "Øynene trenger tid til å tilpasse seg mørket, og solbriller forverrer synet inne",
-     "en": "The eyes need time to adjust to the dark, and sunglasses make your vision worse inside",
+     "no": "Øynene trenger tid til å tilpasse seg mørket, og solbriller forverrer synet enda mer inne",
+     "en": "The eyes need time to adjust to the dark, and sunglasses make your vision even worse inside",
      "th": "ดวงตาต้องใช้เวลาปรับตัวกับความมืด และแว่นกันแดดทำให้มองเห็นแย่ลงเมื่ออยู่ข้างใน"
     }
    },
@@ -1444,9 +1444,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Slå av motoren og bruk klær, og eventuelt seteoppvarming med måte",
-     "en": "Switch off the engine and use clothing, and perhaps the seat heating in moderation",
-     "th": "ดับเครื่องยนต์และใช้เสื้อผ้าให้อบอุ่น และอาจใช้ฮีตเตอร์เบาะเท่าที่จำเป็น"
+     "no": "Slå av motoren og bruk klær, og eventuelt seteoppvarming med måte mens du venter",
+     "en": "Switch off the engine and use clothing, and perhaps the seat heating in moderation while you wait",
+     "th": "ดับเครื่องยนต์และใช้เสื้อผ้าให้อบอุ่น และอาจใช้ฮีตเตอร์เบาะเท่าที่จำเป็นระหว่างรอ"
     }
    },
    {
@@ -1550,9 +1550,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Piggdekk sliter opp asfalten og lager svevestøv som er dårlig å puste inn",
-     "en": "Studded tyres wear the asphalt and create dust that is harmful to breathe",
-     "th": "ยางหมุด (piggdekk)ทำให้ผิวถนนสึกและเกิดฝุ่นละออง (svevestøv)ที่ไม่ดีต่อการหายใจ"
+     "no": "Piggdekk sliter opp asfalten og lager mye svevestøv som er skadelig å puste inn",
+     "en": "Studded tyres wear down the asphalt and create a lot of airborne dust that is harmful to breathe in",
+     "th": "ยางหมุดทำให้ผิวถนนสึกและเกิดฝุ่นละออง (svevestøv) จำนวนมากที่เป็นอันตรายต่อการหายใจ"
     }
    },
    {
@@ -1603,9 +1603,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Unødvendig last øker forbruket, særlig ved mye akselerasjon og i bakker",
-     "en": "Unnecessary load increases consumption, especially with a lot of acceleration and on hills",
-     "th": "สัมภาระที่ไม่จำเป็นเพิ่มการสิ้นเปลือง โดยเฉพาะเมื่อเร่งบ่อยและขึ้นเนิน"
+     "no": "Unødvendig last øker drivstofforbruket, særlig ved mye akselerasjon og i bakker",
+     "en": "Unnecessary load increases fuel consumption, especially with a lot of acceleration and on hills",
+     "th": "สัมภาระที่ไม่จำเป็นเพิ่มการสิ้นเปลืองน้ำมัน โดยเฉพาะเมื่อเร่งบ่อยและขึ้นเนิน"
     }
    },
    {
@@ -1762,9 +1762,9 @@
    {
     "id": "A",
     "text": {
-     "no": "De overvurderer ofte egne ferdigheter og har lite erfaring med å oppdage fare",
-     "en": "They often overestimate their own skills and have little experience in spotting danger",
-     "th": "มักประเมินทักษะของตัวเองสูงเกินไป และมีประสบการณ์น้อยในการมองเห็นอันตราย"
+     "no": "De overvurderer ofte egne ferdigheter og har lite erfaring med å oppdage fare tidlig",
+     "en": "They often overestimate their own skills and have little experience in spotting danger early",
+     "th": "มักประเมินทักษะของตัวเองสูงเกินไป และมีประสบการณ์น้อยในการมองเห็นอันตรายตั้งแต่เนิ่น ๆ"
     }
    },
    {
@@ -1974,9 +1974,9 @@
    {
     "id": "A",
     "text": {
-     "no": "At du hele tiden følger med og ser etter farer og andre trafikanter",
-     "en": "That you constantly watch and look out for dangers and other road users",
-     "th": "ว่าคุณคอยสังเกตและมองหาอันตรายและผู้ใช้ถนนอื่น ๆ อยู่ตลอดเวลา"
+     "no": "At du hele tiden følger med og ser etter farer og andre trafikanter rundt deg",
+     "en": "That you keep paying attention the whole time and look out for hazards and other road users around you",
+     "th": "ว่าคุณคอยสังเกตและมองหาอันตรายและผู้ใช้ถนนอื่น ๆ รอบตัวอยู่ตลอดเวลา"
     }
    },
    {
@@ -2398,9 +2398,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Se langt frem og la blikket gå jevnlig mellom frem, sidene og speilene",
-     "en": "Look far ahead and let your gaze move regularly between ahead, the sides and the mirrors",
-     "th": "มองไกลไปข้างหน้าและเลื่อนสายตาไปมาระหว่างด้านหน้า ด้านข้าง และกระจก (speil) อย่างสม่ำเสมอ"
+     "no": "Se langt frem og la blikket gå jevnlig mellom frem, sidene og speilene mens du kjører",
+     "en": "Look far ahead and let your gaze move regularly between ahead, the sides and the mirrors while you drive",
+     "th": "มองไกลไปข้างหน้าและเลื่อนสายตาไปมาระหว่างด้านหน้า ด้านข้าง และกระจก (speil) อย่างสม่ำเสมอขณะขับรถ"
     }
    },
    {
@@ -2504,8 +2504,8 @@
    {
     "id": "A",
     "text": {
-     "no": "Du kommer for nær, og den foran kan stoppe brått uten at du rekker å stanse",
-     "en": "You get too close and the car ahead may stop suddenly before you can stop",
+     "no": "Du kommer for nær, og den foran kan stoppe brått uten at du rekker å stanse i tide",
+     "en": "You get too close, and the car in front can stop suddenly without you being able to stop in time",
      "th": "คุณเข้าใกล้เกินไปและรถคันหน้าอาจหยุดกะทันหันก่อนที่คุณจะหยุดทัน"
     }
    },
