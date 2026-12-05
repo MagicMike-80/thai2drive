@@ -47,7 +47,7 @@
   "explanation": {
    "no": "Parkering betyr at kjøretøyet blir stående. Skiltet forbyr det, men kort stans for å slippe av eller ta imot passasjerer er ikke parkering. Varsellys eller avslått motor endrer ikke forbudet.",
    "en": "Parking means the vehicle stays put. The sign forbids that, but a short stop to drop off or pick up passengers is not parking. Hazard lights or a switched-off engine do not change the ban.",
-   "th": "การจอดหมายถึงปล่อยรถให้อยู่กับที่ ป้ายนี้ห้ามอย่างนั้น แต่การหยุดสั้นๆ เพื่อส่งหรือรับผู้โดยสารไม่ถือว่าเป็นการจอด ไฟฉุกเฉิน (varsellys)หรือการดับเครื่องไม่ได้เปลี่ยนข้อห้าม"
+   "th": "การจอดหมายถึงปล่อยรถให้อยู่กับที่ ป้ายนี้ห้ามอย่างนั้น แต่การหยุดสั้นๆ เพื่อส่งหรือรับผู้โดยสารไม่ถือว่าเป็นการจอด ไฟฉุกเฉิน (varsellys) หรือการดับเครื่องไม่ได้เปลี่ยนข้อห้าม"
   },
   "kilde": "Skiltforskriften § 12 skilt 372 (parkering forbudt)",
   "bildebrief": "Gate med blått skilt med rød ring og én rød skråstrek, bil ved fortauskant"
@@ -113,7 +113,7 @@
   "question": {
    "no": "Du passerer skiltet parkering forbudt uten underskilt. Etter 100 meter kommer du til et vanlig vegkryss med en annen offentlig veg, og du kjører rett fram gjennom krysset. 50 meter etter krysset vil du parkere på samme side. Hva gjelder?",
    "en": "You pass a no-parking sign with no supplementary plate. After 100 metres you reach an ordinary junction with another public road and drive straight through it. 50 metres after the junction you want to park on the same side. What applies?",
-   "th": "คุณผ่านป้ายห้ามจอด (parkering forbudt)ที่ไม่มีป้ายเสริม (underskilt) หลังจาก 100 เมตรคุณมาถึงทางแยกธรรมดาที่ตัดกับถนนสาธารณะอีกสายและขับตรงผ่านไป เลยทางแยกไป 50 เมตรคุณอยากจอดฝั่งเดียวกัน กฎว่าอย่างไร"
+   "th": "คุณผ่านป้ายห้ามจอด (parkering forbudt) ที่ไม่มีป้ายเสริม (underskilt) หลังจาก 100 เมตรคุณมาถึงทางแยกธรรมดาที่ตัดกับถนนสาธารณะอีกสายและขับตรงผ่านไป เลยทางแยกไป 50 เมตรคุณอยากจอดฝั่งเดียวกัน กฎว่าอย่างไร"
   },
   "options": [
    {
@@ -153,7 +153,7 @@
   "explanation": {
    "no": "Et forbudsskilt gjelder fra skiltet og fram til neste kryss, hvis ikke underskilt eller opphørsskilt sier noe annet. Her er krysset en veg mellom to offentlige veger, så forbudet opphørte der. Etter krysset kan du parkere hvis ikke et nytt skilt eller en annen regel forbyr det.",
    "en": "A prohibition sign applies from the sign up to the next junction, unless a supplementary plate or an end sign says otherwise. Here the junction is a road between two public roads, so the ban ended there. After the junction you may park unless a new sign or another rule forbids it.",
-   "th": "ป้ายห้ามมีผลตั้งแต่ตำแหน่งป้ายจนถึงทางแยกถัดไป เว้นแต่ป้ายเสริม (underskilt)หรือป้ายสิ้นสุดระบุเป็นอย่างอื่น ในที่นี้ทางแยกเป็นการตัดกันของถนนสาธารณะสองสาย ข้อห้ามจึงสิ้นสุดที่นั่น หลังทางแยกคุณจอดได้ เว้นแต่มีป้ายใหม่หรือกฎอื่นห้ามไว้"
+   "th": "ป้ายห้ามมีผลตั้งแต่ตำแหน่งป้ายจนถึงทางแยกถัดไป เว้นแต่ป้ายเสริม (underskilt) หรือป้ายสิ้นสุดระบุเป็นอย่างอื่น ในที่นี้ทางแยกเป็นการตัดกันของถนนสาธารณะสองสาย ข้อห้ามจึงสิ้นสุดที่นั่น หลังทางแยกคุณจอดได้ เว้นแต่มีป้ายใหม่หรือกฎอื่นห้ามไว้"
   },
   "kilde": "Skiltforskriften, tema virkeområde for forbudsskilt (paragraf ikke verifisert)",
   "bildebrief": "Gate med parkeringsforbudsskilt, en sideveg og en bil parkert etter krysset"
@@ -166,7 +166,7 @@
   "question": {
    "no": "Under skiltet parkering forbudt står underskiltet «08–16 (08–13)». Det er lørdag klokken 14.00. Hva gjelder?",
    "en": "Under a no-parking sign there is a supplementary plate reading «08–16 (08–13)». It is Saturday at 14:00. What applies?",
-   "th": "ใต้ป้ายห้ามจอด (parkering forbudt)มีป้ายเสริม (underskilt)เขียนว่า «08–16 (08–13)» ตอนนี้เป็นวันเสาร์เวลา 14.00 น. กฎว่าอย่างไร"
+   "th": "ใต้ป้ายห้ามจอด (parkering forbudt) มีป้ายเสริม (underskilt) เขียนว่า «08–16 (08–13)» ตอนนี้เป็นวันเสาร์เวลา 14.00 น. กฎว่าอย่างไร"
   },
   "options": [
    {
@@ -219,7 +219,7 @@
   "question": {
    "no": "Under skiltet parkering forbudt står et underskilt med «08–16» i svart og «10–14» i rødt. Du vil parkere søndag klokken 11.00. Hva gjelder?",
    "en": "Under a no-parking sign there is a plate with «08–16» in black and «10–14» in red. You want to park on Sunday at 11:00. What applies?",
-   "th": "ใต้ป้ายห้ามจอด (parkering forbudt)มีป้ายเสริม (underskilt)ที่เขียน «08–16» ด้วยสีดำ และ «10–14» ด้วยสีแดง คุณอยากจอดวันอาทิตย์เวลา 11.00 น. กฎว่าอย่างไร"
+   "th": "ใต้ป้ายห้ามจอด (parkering forbudt) มีป้ายเสริม (underskilt) ที่เขียน «08–16» ด้วยสีดำ และ «10–14» ด้วยสีแดง คุณอยากจอดวันอาทิตย์เวลา 11.00 น. กฎว่าอย่างไร"
   },
   "options": [
    {
@@ -312,7 +312,7 @@
   "explanation": {
    "no": "Et fartsgrenseskilt gjelder til det kommer et nytt skilt som endrer fartsgrensen. Det opphører ikke av at en sideveg krysser. Det er forskjellen fra mange andre forbudsskilt.",
    "en": "A speed limit sign applies until a new sign changes the limit. A crossing side road does not end it. That is the difference from many other prohibition signs.",
-   "th": "ป้ายจำกัดความเร็ว (fartsgrenseskilt)มีผลจนกว่าจะมีป้ายใหม่เปลี่ยนความเร็ว ทางแยกที่ตัดผ่านไม่ได้ทำให้ป้ายสิ้นสุด ต่างจากป้ายห้ามอื่นหลายชนิด"
+   "th": "ป้ายจำกัดความเร็ว (fartsgrenseskilt) มีผลจนกว่าจะมีป้ายใหม่เปลี่ยนความเร็ว ทางแยกที่ตัดผ่านไม่ได้ทำให้ป้ายสิ้นสุด ต่างจากป้ายห้ามอื่นหลายชนิด"
   },
   "kilde": "Skiltforskriften § 12 skilt 362 (fartsgrense), tema virkeområde (paragraf ikke verifisert)",
   "bildebrief": "Landeveg med fartsgrenseskilt 60 og en sideveg uten nytt skilt"
@@ -365,7 +365,7 @@
   "explanation": {
    "no": "Uten skilt er den generelle fartsgrensen utenfor tettbygd strøk 80 km/t. Høyere fart krever at vegen er skiltet for det.",
    "en": "Without signs, the general speed limit outside built-up areas is 80 km/h. A higher speed requires the road to be signed for it.",
-   "th": "เมื่อไม่มีป้าย ความเร็วสูงสุดทั่วไปนอกเขตชุมชน (tettbygd strøk)คือ 80 กม./ชม. ความเร็วที่สูงกว่านี้ต้องมีป้ายระบุไว้"
+   "th": "เมื่อไม่มีป้าย ความเร็วสูงสุดทั่วไปนอกเขตชุมชน (tettbygd strøk) คือ 80 กม./ชม. ความเร็วที่สูงกว่านี้ต้องมีป้ายระบุไว้"
   },
   "kilde": "Trafikkreglene, tema fartsgrenser (paragraf ikke verifisert)",
   "bildebrief": "Tom landeveg uten skilt"
@@ -394,7 +394,7 @@
     "text": {
      "no": "60 km/t, for fartsgrenseskiltet gjelder alltid, uansett underskilt",
      "en": "60 km/h, because the speed limit sign always applies, whatever the supplementary plate says",
-     "th": "60 กม./ชม. เพราะป้ายจำกัดความเร็ว (fartsgrenseskilt) มีผลเสมอ ไม่ว่าป้ายเสริม (underskilt)จะว่าอย่างไร"
+     "th": "60 กม./ชม. เพราะป้ายจำกัดความเร็ว (fartsgrenseskilt) มีผลเสมอ ไม่ว่าป้ายเสริม (underskilt) จะว่าอย่างไร"
     }
    },
    {
@@ -402,7 +402,7 @@
     "text": {
      "no": "70 km/t, for det er et mellomting når underskiltet ikke passer",
      "en": "70 km/h, because it is a compromise when the plate does not fit the conditions",
-     "th": "70 กม./ชม. เพราะเป็นค่ากลางเมื่อป้ายเสริม (underskilt)ไม่ตรงกับสภาพถนน"
+     "th": "70 กม./ชม. เพราะเป็นค่ากลางเมื่อป้ายเสริม (underskilt) ไม่ตรงกับสภาพถนน"
     }
    },
    {
@@ -410,7 +410,7 @@
     "text": {
      "no": "50 km/t, for et underskilt som ikke passer gir grensen for tettbygd strøk",
      "en": "50 km/h, because a plate that does not fit gives the limit for built-up areas",
-     "th": "50 กม./ชม. เพราะป้ายเสริม (underskilt)ที่ไม่ตรงสภาพให้ใช้ความเร็วของเขตชุมชน (tettbygd strøk)"
+     "th": "50 กม./ชม. เพราะป้ายเสริม (underskilt) ที่ไม่ตรงสภาพให้ใช้ความเร็วของเขตชุมชน (tettbygd strøk)"
     }
    }
   ],
@@ -418,7 +418,7 @@
   "explanation": {
    "no": "Underskiltet setter et vilkår. Fartsgrensen 60 gjelder bare når vegen er våt. Er vegen tørr, gjelder den generelle fartsgrensen på 80 km/t utenfor tettbygd strøk.",
    "en": "The plate sets a condition. The 60 limit only applies when the road is wet. When it is dry, the general limit of 80 km/h outside built-up areas applies.",
-   "th": "ป้ายเสริม (underskilt)กำหนดเงื่อนไข ความเร็ว 60 ใช้เฉพาะเมื่อถนนเปียก ถ้าถนนแห้ง ใช้ความเร็วทั่วไป 80 กม./ชม. นอกเขตชุมชน (tettbygd strøk)"
+   "th": "ป้ายเสริม (underskilt) กำหนดเงื่อนไข ความเร็ว 60 ใช้เฉพาะเมื่อถนนเปียก ถ้าถนนแห้ง ใช้ความเร็วทั่วไป 80 กม./ชม. นอกเขตชุมชน (tettbygd strøk)"
   },
   "kilde": "Skiltforskriften, tema underskilt som setter vilkår (paragraf ikke verifisert)",
   "bildebrief": "Fartsgrenseskilt 60 med underskilt om våt veg, tørr landeveg"
@@ -431,7 +431,7 @@
   "question": {
    "no": "Du har passert skiltet som viser at tettbygd strøk begynner, og kjører inn på en bygate. Det er ikke satt opp noe fartsgrenseskilt. Hva er høyeste fart?",
    "en": "You have passed the sign showing that a built-up area begins, and you drive into a town street. No speed limit sign has been put up. What is the highest speed?",
-   "th": "คุณผ่านป้ายที่บอกว่าเขตชุมชน (tettbygd strøk)เริ่มต้น และขับเข้าถนนในเมือง ไม่มีป้ายจำกัดความเร็ว (fartsgrenseskilt) ความเร็วสูงสุดคือเท่าไร"
+   "th": "คุณผ่านป้ายที่บอกว่าเขตชุมชน (tettbygd strøk) เริ่มต้น และขับเข้าถนนในเมือง ไม่มีป้ายจำกัดความเร็ว (fartsgrenseskilt) ความเร็วสูงสุดคือเท่าไร"
   },
   "options": [
    {
@@ -447,7 +447,7 @@
     "text": {
      "no": "60 km/t, for det er grensen i tettbygd strøk på veger med to felt",
      "en": "60 km/h, because that is the limit in built-up areas on roads with two lanes",
-     "th": "60 กม./ชม. เพราะเป็นความเร็วในเขตชุมชน (tettbygd strøk)บนถนนสองช่องจราจร"
+     "th": "60 กม./ชม. เพราะเป็นความเร็วในเขตชุมชน (tettbygd strøk) บนถนนสองช่องจราจร"
     }
    },
    {
@@ -455,7 +455,7 @@
     "text": {
      "no": "40 km/t, for det er grensen i tettbygd strøk i boligområder",
      "en": "40 km/h, because that is the limit in built-up areas in residential streets",
-     "th": "40 กม./ชม. เพราะเป็นความเร็วในเขตชุมชน (tettbygd strøk)ในย่านที่อยู่อาศัย"
+     "th": "40 กม./ชม. เพราะเป็นความเร็วในเขตชุมชน (tettbygd strøk) ในย่านที่อยู่อาศัย"
     }
    },
    {
@@ -463,7 +463,7 @@
     "text": {
      "no": "80 km/t, for skiltet om tettbygd strøk endrer ikke grensen uten eget fartsgrenseskilt",
      "en": "80 km/h, because the built-up area sign does not change the limit without its own speed limit sign",
-     "th": "80 กม./ชม. เพราะป้ายเขต (soneskilt)ชุมชนไม่เปลี่ยนความเร็วถ้าไม่มีป้ายจำกัดความเร็ว (fartsgrenseskilt) ของตัวเอง"
+     "th": "80 กม./ชม. เพราะป้ายเขต (soneskilt) ชุมชนไม่เปลี่ยนความเร็วถ้าไม่มีป้ายจำกัดความเร็ว (fartsgrenseskilt) ของตัวเอง"
     }
    }
   ],
@@ -471,7 +471,7 @@
   "explanation": {
    "no": "I tettbygd strøk er den generelle fartsgrensen 50 km/t når ingen skilt sier noe annet. Skiltet om tettbygd strøk gjør at du må regne med dette.",
    "en": "In built-up areas the general speed limit is 50 km/h when no sign says otherwise. The built-up area sign tells you to expect this.",
-   "th": "ในเขตชุมชน (tettbygd strøk) ความเร็วทั่วไปคือ 50 กม./ชม. เมื่อไม่มีป้ายระบุเป็นอย่างอื่น ป้ายเขต (soneskilt)ชุมชนบอกให้คุณคาดหมายความเร็วนี้"
+   "th": "ในเขตชุมชน (tettbygd strøk) ความเร็วทั่วไปคือ 50 กม./ชม. เมื่อไม่มีป้ายระบุเป็นอย่างอื่น ป้ายเขต (soneskilt) ชุมชนบอกให้คุณคาดหมายความเร็วนี้"
   },
   "kilde": "Trafikkreglene, tema fartsgrenser (paragraf ikke verifisert)",
   "bildebrief": "Boliggate etter skilt som viser tettbygd strøk"
@@ -524,7 +524,7 @@
   "explanation": {
    "no": "Et soneskilt gjelder for hele området det omfatter, også sidevegene, til du kommer til skiltet som viser slutt på sonen.",
    "en": "A zone sign applies to the whole area it covers, including the side roads, until you reach the sign showing the end of the zone.",
-   "th": "ป้ายเขต (soneskilt)มีผลกับพื้นที่ทั้งหมดที่ครอบคลุม รวมถึงถนนแยก จนกว่าจะถึงป้ายที่บอกว่าเขตสิ้นสุด"
+   "th": "ป้ายเขต (soneskilt) มีผลกับพื้นที่ทั้งหมดที่ครอบคลุม รวมถึงถนนแยก จนกว่าจะถึงป้ายที่บอกว่าเขตสิ้นสุด"
   },
   "kilde": "Skiltforskriften, tema soneskilt for fartsgrense (paragraf ikke verifisert)",
   "bildebrief": "Boligområde med soneskilt 30 og flere sideveger"
@@ -590,7 +590,7 @@
   "question": {
    "no": "Lyssignalet i krysset viser grønt for deg, men en politibetjent står i krysset og gir tegn om at du skal stoppe. Hva gjør du?",
    "en": "The traffic light in the junction shows green for you, but a police officer stands in the junction and signals you to stop. What do you do?",
-   "th": "สัญญาณไฟ (lyssignal)ในทางแยกเป็นสีเขียวสำหรับคุณ แต่ตำรวจยืนอยู่ในทางแยกและให้สัญญาณให้คุณหยุด คุณทำอย่างไร"
+   "th": "สัญญาณไฟ (lyssignal) ในทางแยกเป็นสีเขียวสำหรับคุณ แต่ตำรวจยืนอยู่ในทางแยกและให้สัญญาณให้คุณหยุด คุณทำอย่างไร"
   },
   "options": [
    {
@@ -630,7 +630,7 @@
   "explanation": {
    "no": "Politiets tegn og anvisninger gjelder foran både lyssignal og skilt. Derfor følger du betjentens tegn selv om lyset er grønt.",
    "en": "Police signals and instructions take precedence over both traffic lights and signs. So you follow the officer even if the light is green.",
-   "th": "สัญญาณและคำสั่งของตำรวจ (politiets tegn)มีผลก่อนทั้งสัญญาณไฟ (lyssignal)และป้าย ดังนั้นคุณต้องทำตามตำรวจแม้ไฟจะเขียว"
+   "th": "สัญญาณและคำสั่งของตำรวจ (politiets tegn) มีผลก่อนทั้งสัญญาณไฟ (lyssignal) และป้าย ดังนั้นคุณต้องทำตามตำรวจแม้ไฟจะเขียว"
   },
   "kilde": "Trafikkreglene, tema politiets tegn og lyssignal (paragraf ikke verifisert)",
   "bildebrief": "Lysregulert kryss med politibetjent som gir stopptegn"
@@ -643,7 +643,7 @@
   "question": {
    "no": "I et kryss er lyssignalet i vanlig drift og viser grønt for deg. Ved siden av står det fortsatt et stoppskilt (åttekantet, rødt). Hva gjelder?",
    "en": "At a junction the traffic light is working normally and shows green for you. Next to it there is still a stop sign (octagonal, red). What applies?",
-   "th": "ที่ทางแยก สัญญาณไฟ (lyssignal)ทำงานตามปกติและเป็นสีเขียวสำหรับคุณ ข้างๆ ยังมีป้ายหยุด (stoppskilt) (แปดเหลี่ยม สีแดง) อยู่ กฎว่าอย่างไร"
+   "th": "ที่ทางแยก สัญญาณไฟ (lyssignal) ทำงานตามปกติและเป็นสีเขียวสำหรับคุณ ข้างๆ ยังมีป้ายหยุด (stoppskilt) (แปดเหลี่ยม สีแดง) อยู่ กฎว่าอย่างไร"
   },
   "options": [
    {
@@ -659,7 +659,7 @@
     "text": {
      "no": "Du må stoppe helt først, for et stoppskilt gjelder alltid, selv med grønt lys",
      "en": "You must stop completely first, because a stop sign always applies, even with a green light",
-     "th": "คุณต้องหยุดสนิทก่อน เพราะป้ายหยุด (stoppskilt)มีผลเสมอ แม้ไฟจะเขียว"
+     "th": "คุณต้องหยุดสนิทก่อน เพราะป้ายหยุด (stoppskilt) มีผลเสมอ แม้ไฟจะเขียว"
     }
    },
    {
@@ -683,7 +683,7 @@
   "explanation": {
    "no": "Lyssignaler gjelder foran skilt og vikeregler. Når lyset er grønt, kjører du i tråd med signalet og viser vanlig aktsomhet.",
    "en": "Traffic lights take precedence over signs and priority rules. When the light is green, you drive according to the signal and take normal care.",
-   "th": "สัญญาณไฟ (lyssignal)มีผลก่อนป้ายและกฎการให้ทาง เมื่อไฟเขียว คุณขับตามสัญญาณและระมัดระวังตามปกติ"
+   "th": "สัญญาณไฟ (lyssignal) มีผลก่อนป้ายและกฎการให้ทาง เมื่อไฟเขียว คุณขับตามสัญญาณและระมัดระวังตามปกติ"
   },
   "kilde": "Trafikkreglene, tema lyssignal gjelder foran skilt (paragraf ikke verifisert)",
   "bildebrief": "Lysregulert kryss med stoppskilt som står igjen"
@@ -736,7 +736,7 @@
   "explanation": {
    "no": "Stoppskiltet betyr at du alltid må stanse helt, også når det er tomt. Etter stoppen har du vikeplikt for all trafikk i krysset.",
    "en": "A stop sign means you must always stop completely, even when it is empty. After stopping you must give way to all traffic in the junction.",
-   "th": "ป้ายหยุด (stoppskilt)หมายความว่าต้องหยุดสนิทเสมอ แม้ไม่มีรถ หลังหยุดแล้วคุณต้องให้ทางแก่รถทุกคันในทางแยก"
+   "th": "ป้ายหยุด (stoppskilt) หมายความว่าต้องหยุดสนิทเสมอ แม้ไม่มีรถ หลังหยุดแล้วคุณต้องให้ทางแก่รถทุกคันในทางแยก"
   },
   "kilde": "Skiltforskriften § 12 skilt 204 (stopp)",
   "bildebrief": "Kryss med åttekantet stoppskilt, ingen biler synlige"
@@ -765,7 +765,7 @@
     "text": {
      "no": "Bilen fra høyre, for du var på forkjørsveg like før krysset",
      "en": "The car from the right, because you were on a priority road just before the junction",
-     "th": "รถจากขวา เพราะคุณเพิ่งอยู่บนทางเอก (forkjørsvei)ก่อนถึงทางแยก"
+     "th": "รถจากขวา เพราะคุณเพิ่งอยู่บนทางเอก (forkjørsvei) ก่อนถึงทางแยก"
     }
    },
    {
@@ -802,7 +802,7 @@
   "question": {
    "no": "Hva skiller vikepliktsskiltet fra et farevarselskilt når du ser formen?",
    "en": "What distinguishes the give way sign from a warning sign when you look at the shape?",
-   "th": "เมื่อดูจากรูปร่าง อะไรทำให้ป้ายให้ทาง (vikeplikt) ต่างจากป้ายเตือน (farevarselskilt)อันตราย"
+   "th": "เมื่อดูจากรูปร่าง อะไรทำให้ป้ายให้ทาง (vikeplikt) ต่างจากป้ายเตือน (farevarselskilt) อันตราย"
   },
   "options": [
    {
@@ -818,7 +818,7 @@
     "text": {
      "no": "Vikepliktskiltet har gul bunn og svart ramme, farevarsel har hvit bunn og rød ramme",
      "en": "The give-way sign has a yellow background and a black border, a warning sign has a white background and a red border",
-     "th": "ป้ายให้ทาง (vikepliktskilt)พื้นสีเหลืองขอบดำ ส่วนป้ายเตือน (farevarselskilt)พื้นสีขาวขอบแดง"
+     "th": "ป้ายให้ทาง (vikepliktskilt) พื้นสีเหลืองขอบดำ ส่วนป้ายเตือน (farevarselskilt) พื้นสีขาวขอบแดง"
     }
    },
    {
@@ -826,7 +826,7 @@
     "text": {
      "no": "Vikepliktskiltet er rundt med rød ring, farevarsel er en trekant med spissen opp",
      "en": "The give-way sign is round with a red ring, a warning sign is a triangle pointing up",
-     "th": "ป้ายให้ทาง (vikepliktskilt)เป็นวงกลมมีวงแหวนสีแดง ส่วนป้ายเตือน (farevarselskilt)เป็นสามเหลี่ยมชี้ขึ้น"
+     "th": "ป้ายให้ทาง (vikepliktskilt) เป็นวงกลมมีวงแหวนสีแดง ส่วนป้ายเตือน (farevarselskilt) เป็นสามเหลี่ยมชี้ขึ้น"
     }
    },
    {
@@ -834,7 +834,7 @@
     "text": {
      "no": "Vikepliktskiltet har blå ramme og hvit bunn, farevarsel har rød ramme og hvit bunn",
      "en": "The give-way sign has a blue border and a white background, a warning sign has a red border and a white background",
-     "th": "ป้ายให้ทาง (vikepliktskilt)มีขอบสีน้ำเงินพื้นสีขาว ส่วนป้ายเตือน (farevarselskilt)มีขอบสีแดงพื้นสีขาว"
+     "th": "ป้ายให้ทาง (vikepliktskilt) มีขอบสีน้ำเงินพื้นสีขาว ส่วนป้ายเตือน (farevarselskilt) มีขอบสีแดงพื้นสีขาว"
     }
    }
   ],
@@ -842,7 +842,7 @@
   "explanation": {
    "no": "Begge har rød ramme og hvit bunn, men vikepliktsskiltet peker nedover mens farevarselskilt peker oppover. Det gjør at du kan kjenne dem fra hverandre selv på avstand.",
    "en": "Both have a red border and white background, but the give way sign points downwards while warning signs point upwards. This lets you tell them apart even from a distance.",
-   "th": "ทั้งสองมีขอบสีแดงและพื้นสีขาว แต่ป้ายให้ทาง (vikepliktskilt)ชี้ลง ส่วนป้ายเตือน (farevarselskilt)ชี้ขึ้น ทำให้แยกออกได้แม้อยู่ไกล"
+   "th": "ทั้งสองมีขอบสีแดงและพื้นสีขาว แต่ป้ายให้ทาง (vikepliktskilt) ชี้ลง ส่วนป้ายเตือน (farevarselskilt) ชี้ขึ้น ทำให้แยกออกได้แม้อยู่ไกล"
   },
   "kilde": "Skiltforskriften § 12 skilt 202 (vikeplikt)",
   "bildebrief": "To trekantede skilt side om side, ett med spiss opp og ett med spiss ned"
@@ -895,7 +895,7 @@
   "explanation": {
    "no": "Farevarselskilt advarer om en fare foran. De gir ingen egen fartsgrense eller forbud. Du skal tilpasse farten til faren, i tråd med plikten til å være aktpågivende.",
    "en": "Warning signs alert you to a danger ahead. They give no speed limit or ban of their own. You must adapt your speed to the hazard, in line with the duty to be attentive.",
-   "th": "ป้ายเตือน (farevarselskilt)แจ้งอันตรายข้างหน้า ไม่ได้กำหนดความเร็วหรือข้อห้ามเอง คุณต้องปรับความเร็วให้เหมาะกับอันตราย ตามหน้าที่ต้องระมัดระวัง"
+   "th": "ป้ายเตือน (farevarselskilt) แจ้งอันตรายข้างหน้า ไม่ได้กำหนดความเร็วหรือข้อห้ามเอง คุณต้องปรับความเร็วให้เหมาะกับอันตราย ตามหน้าที่ต้องระมัดระวัง"
   },
   "kilde": "Skiltforskriften, tema farevarselskilt (paragraf ikke verifisert)",
   "bildebrief": "Skole med farevarselskilt barn langs vegen"
@@ -914,9 +914,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Du må ikke kjøre inn i gaten fra denne siden",
-     "en": "You must not drive into the street from this side",
-     "th": "คุณห้ามขับเข้าถนนจากด้านนี้"
+     "no": "Du må ikke kjøre inn i gaten fra den siden skiltet står",
+     "en": "You must not drive into the street from the side where the sign stands",
+     "th": "คุณห้ามขับเข้าถนนจากด้านที่ป้ายตั้งอยู่"
     }
    },
    {
@@ -948,7 +948,7 @@
   "explanation": {
    "no": "Skiltet forbyr innkjøring fra den siden det står. Trafikk kan komme ut av gaten mot deg, og derfor er det forbudt å kjøre inn. Fart har ingen betydning.",
    "en": "The sign forbids entering from the side where it stands. Traffic may come out of the street towards you, which is why entering is forbidden. Speed makes no difference.",
-   "th": "ป้ายห้ามเข้า (innkjøring forbudt)จากด้านที่ป้ายตั้งอยู่ รถอาจออกมาจากถนนสวนทางกับคุณ จึงห้ามขับเข้า ความเร็วไม่เกี่ยวข้อง"
+   "th": "ป้ายห้ามเข้า (innkjøring forbudt) จากด้านที่ป้ายตั้งอยู่ รถอาจออกมาจากถนนสวนทางกับคุณ จึงห้ามขับเข้า ความเร็วไม่เกี่ยวข้อง"
   },
   "kilde": "Skiltforskriften § 12 skilt 302 (innkjøring forbudt)",
   "bildebrief": "Enveisgate sett fra enden der innkjøring er forbudt"
@@ -1067,7 +1067,7 @@
   "question": {
    "no": "Du kommer inn mot en rundkjøring med vikepliktskilt på tilfarten. En bil er allerede i rundkjøringen og kjører mot deg fra venstre. Hva gjelder?",
    "en": "You approach a roundabout with a give way sign on the entry. A car is already in the roundabout, coming towards you from the left. What applies?",
-   "th": "คุณเข้าใกล้วงเวียน (rundkjøring)ที่มีป้ายให้ทาง (vikepliktskilt)ที่ทางเข้า มีรถคันหนึ่งอยู่ในวงเวียนแล้วและวิ่งมาจากทางซ้าย กฎว่าอย่างไร"
+   "th": "คุณเข้าใกล้วงเวียน (rundkjøring) ที่มีป้ายให้ทาง (vikepliktskilt) ที่ทางเข้า มีรถคันหนึ่งอยู่ในวงเวียนแล้วและวิ่งมาจากทางซ้าย กฎว่าอย่างไร"
   },
   "options": [
    {
@@ -1083,7 +1083,7 @@
     "text": {
      "no": "Bilen i rundkjøringen har vikeplikt for deg, siden du står ved skiltet",
      "en": "The car in the roundabout must give way to you, since you are at the sign",
-     "th": "รถในวงเวียน (rundkjøring)ต้องให้ทางคุณ เพราะคุณอยู่ที่ป้าย"
+     "th": "รถในวงเวียน (rundkjøring) ต้องให้ทางคุณ เพราะคุณอยู่ที่ป้าย"
     }
    },
    {
@@ -1091,7 +1091,7 @@
     "text": {
      "no": "Den som kjører raskest inn mot rundkjøringen har forkjørsrett",
      "en": "Whoever approaches the roundabout fastest has priority",
-     "th": "คนที่ขับเข้าวงเวียน (rundkjøring)เร็วที่สุดมีสิทธิ์ก่อน (forkjørsrett)"
+     "th": "คนที่ขับเข้าวงเวียน (rundkjøring) เร็วที่สุดมีสิทธิ์ก่อน (forkjørsrett)"
     }
    },
    {
@@ -1099,7 +1099,7 @@
     "text": {
      "no": "Du har forkjørsrett fordi du kommer fra høyre i forhold til bilen",
      "en": "You have priority because you come from the right relative to the car",
-     "th": "คุณมีสิทธิ์ก่อน (forkjørsrett)เพราะคุณมาจากทางขวาเมื่อเทียบกับรถคันนั้น"
+     "th": "คุณมีสิทธิ์ก่อน (forkjørsrett) เพราะคุณมาจากทางขวาเมื่อเทียบกับรถคันนั้น"
     }
    }
   ],
@@ -1107,7 +1107,7 @@
   "explanation": {
    "no": "Trafikk som kjører inn i en rundkjøring har vikeplikt for den som allerede er i den. Her gjelder skiltet på tilfarten, ikke hvem som kommer fra høyre.",
    "en": "Traffic entering a roundabout must give way to traffic already in it. The sign on the entry applies here, not who comes from the right.",
-   "th": "รถที่จะเข้าวงเวียน (rundkjøring)ต้องให้ทางรถที่อยู่ในวงเวียนแล้ว ในกรณีนี้ใช้ป้ายที่ทางเข้า ไม่ใช่ว่าใครมาจากทางขวา"
+   "th": "รถที่จะเข้าวงเวียน (rundkjøring) ต้องให้ทางรถที่อยู่ในวงเวียนแล้ว ในกรณีนี้ใช้ป้ายที่ทางเข้า ไม่ใช่ว่าใครมาจากทางขวา"
   },
   "kilde": "Trafikkreglene, tema vikeplikt i rundkjøring (paragraf ikke verifisert)",
   "bildebrief": "Rundkjøring med vikepliktskilt på tilfarten og bil i sirkelen"
@@ -1173,7 +1173,7 @@
   "question": {
    "no": "Skiltet innkjøring forbudt har et underskilt som viser at forbudet ikke gjelder for buss. Du kjører personbil. Hva gjelder?",
    "en": "The no entry sign has a plate showing that the ban does not apply to buses. You drive a passenger car. What applies?",
-   "th": "ป้ายห้ามเข้า (innkjøring forbudt)มีป้ายเสริม (underskilt)ที่แสดงว่าข้อห้ามไม่ใช้กับรถบัส คุณขับรถยนต์นั่ง กฎว่าอย่างไร"
+   "th": "ป้ายห้ามเข้า (innkjøring forbudt) มีป้ายเสริม (underskilt) ที่แสดงว่าข้อห้ามไม่ใช้กับรถบัส คุณขับรถยนต์นั่ง กฎว่าอย่างไร"
   },
   "options": [
    {
@@ -1213,7 +1213,7 @@
   "explanation": {
    "no": "Et underskilt som sier at forbudet ikke gjelder en gruppe, unntar bare den gruppen. Alle andre kjøretøy er fortsatt forbudt å kjøre inn.",
    "en": "A plate saying that the ban does not apply to a group only exempts that group. All other vehicles are still forbidden to enter.",
-   "th": "ป้ายเสริม (underskilt)ที่ยกเว้นข้อห้ามให้กลุ่มหนึ่งยกเว้นเฉพาะกลุ่มนั้น ยานพาหนะอื่นทั้งหมดยังห้ามเข้า"
+   "th": "ป้ายเสริม (underskilt) ที่ยกเว้นข้อห้ามให้กลุ่มหนึ่งยกเว้นเฉพาะกลุ่มนั้น ยานพาหนะอื่นทั้งหมดยังห้ามเข้า"
   },
   "kilde": "Skiltforskriften § 12 skilt 302 (innkjøring forbudt) med underskilt (paragraf for underskilt ikke verifisert)",
   "bildebrief": "Innkjøring forbudt med underskilt som unntar buss"
@@ -1319,7 +1319,7 @@
   "explanation": {
    "no": "Motorveg er forbeholdt motorkjøretøy som kan holde høy fart. Gående og syklister er forbudt. Bil, bobil og motorsykkel er vanlige kjøretøy på motorveg.",
    "en": "A motorway is reserved for motor vehicles that can keep up a high speed. Pedestrians and cyclists are forbidden. Cars, motorhomes and motorcycles are normal on a motorway.",
-   "th": "ทางด่วน (motorveg)สงวนไว้สำหรับยานยนต์ที่ขับด้วยความเร็วสูงได้ คนเดินเท้าและผู้ขี่จักรยานห้ามใช้ รถยนต์ รถบ้าน และมอเตอร์ไซค์ใช้ได้ตามปกติ"
+   "th": "ทางด่วน (motorveg) สงวนไว้สำหรับยานยนต์ที่ขับด้วยความเร็วสูงได้ คนเดินเท้าและผู้ขี่จักรยานห้ามใช้ รถยนต์ รถบ้าน และมอเตอร์ไซค์ใช้ได้ตามปกติ"
   },
   "kilde": "Trafikkreglene, tema motorveg (paragraf ikke verifisert)",
   "bildebrief": "Motorveg med blått skilt og trafikk"
@@ -1332,7 +1332,7 @@
   "question": {
    "no": "Du kjører på motorveg og blir sulten og vil ta en pause. Når er det lov å stanse på motorvegen?",
    "en": "You are driving on a motorway and become hungry and want a break. When is it allowed to stop on the motorway?",
-   "th": "คุณขับบนทางด่วน (motorveg)และรู้สึกหิวอยากพัก เมื่อไรจึงจะหยุดรถบนทางด่วนได้"
+   "th": "คุณขับบนทางด่วน (motorveg) และรู้สึกหิวอยากพัก เมื่อไรจึงจะหยุดรถบนทางด่วนได้"
   },
   "options": [
    {
@@ -1354,9 +1354,9 @@
    {
     "id": "C",
     "text": {
-     "no": "Når det er tomt for trafikk i begge retninger",
-     "en": "When there is no traffic in either direction",
-     "th": "เมื่อไม่มีรถเลยในทั้งสองทิศทาง"
+     "no": "Når det er helt tomt for trafikk i begge kjøreretninger",
+     "en": "When there is absolutely no traffic in either direction",
+     "th": "เมื่อไม่มีรถเลยในทั้งสองทิศทางโดยสิ้นเชิง"
     }
    },
    {
@@ -1372,7 +1372,7 @@
   "explanation": {
    "no": "På motorveg er det forbudt å stanse, med unntak for nødstilfeller. Du må kjøre til en rasteplass eller ta av fra vegen for å hvile.",
    "en": "On a motorway stopping is forbidden, except in emergencies. You must drive to a rest area or leave the road to take a break.",
-   "th": "บนทางด่วน (motorveg)ห้ามหยุดรถ ยกเว้นกรณีฉุกเฉิน คุณต้องขับไปที่จุดพักรถ (rasteplass)หรือออกจากทางด่วนเพื่อพัก"
+   "th": "บนทางด่วน (motorveg) ห้ามหยุดรถ ยกเว้นกรณีฉุกเฉิน คุณต้องขับไปที่จุดพักรถ (rasteplass) หรือออกจากทางด่วนเพื่อพัก"
   },
   "kilde": "Trafikkreglene, tema motorveg (paragraf ikke verifisert)",
   "bildebrief": "Motorveg med kjøretøy stoppet på skulderen"
@@ -1385,7 +1385,7 @@
   "question": {
    "no": "Du kjører på motorveg og oppdager at du har passert avkjøringen. Det er lite trafikk. Hva er riktig?",
    "en": "You are driving on a motorway and notice you have passed your exit. There is little traffic. What is correct?",
-   "th": "คุณขับบนทางด่วน (motorveg)และพบว่าเลยทางออกไปแล้ว รถไม่มาก อะไรถูกต้อง"
+   "th": "คุณขับบนทางด่วน (motorveg) และพบว่าเลยทางออกไปแล้ว รถไม่มาก อะไรถูกต้อง"
   },
   "options": [
    {
@@ -1425,7 +1425,7 @@
   "explanation": {
    "no": "På motorveg er det forbudt å vende og rygge, også ved liten trafikk. Det er farlig fordi andre holder høy fart. Kjør til neste avkjøring.",
    "en": "On a motorway it is forbidden to turn round and reverse, even in light traffic. It is dangerous because others drive at high speed. Drive on to the next exit.",
-   "th": "บนทางด่วน (motorveg)ห้ามกลับรถและห้ามถอยหลัง แม้รถน้อย เพราะอันตรายเมื่อคนอื่นขับเร็ว ให้ขับต่อไปทางออกถัดไป"
+   "th": "บนทางด่วน (motorveg) ห้ามกลับรถและห้ามถอยหลัง แม้รถน้อย เพราะอันตรายเมื่อคนอื่นขับเร็ว ให้ขับต่อไปทางออกถัดไป"
   },
   "kilde": "Trafikkreglene, tema motorveg (paragraf ikke verifisert)",
   "bildebrief": "Motorveg der en bil har passert avkjøringen"
@@ -1454,7 +1454,7 @@
     "text": {
      "no": "Motorveg tillater sykkel på skulderen, men motortrafikkveg gjør ikke det",
      "en": "A motorway allows bicycles on the shoulder, but a motor traffic road does not",
-     "th": "ทางด่วน (motorveg)อนุญาตให้จักรยานใช้ไหล่ทาง แต่ถนนยานยนต์ (motortrafikkveg)ไม่อนุญาต"
+     "th": "ทางด่วน (motorveg) อนุญาตให้จักรยานใช้ไหล่ทาง แต่ถนนยานยนต์ (motortrafikkveg) ไม่อนุญาต"
     }
    },
    {
@@ -1462,7 +1462,7 @@
     "text": {
      "no": "Motortrafikkveg har alltid lavere fartsgrense enn 50 km/t",
      "en": "A motor traffic road always has a speed limit below 50 km/h",
-     "th": "ถนนยานยนต์ (motortrafikkveg)มีความเร็วจำกัดต่ำกว่า 50 กม./ชม. เสมอ"
+     "th": "ถนนยานยนต์ (motortrafikkveg) มีความเร็วจำกัดต่ำกว่า 50 กม./ชม. เสมอ"
     }
    },
    {
@@ -1470,7 +1470,7 @@
     "text": {
      "no": "Motorveg tillater gående på skulderen, men ikke motortrafikkveg",
      "en": "A motorway allows pedestrians on the shoulder, but a motor traffic road does not",
-     "th": "ทางด่วน (motorveg)อนุญาตให้คนเดินเท้าใช้ไหล่ทาง แต่ถนนยานยนต์ (motortrafikkveg)ไม่อนุญาต"
+     "th": "ทางด่วน (motorveg) อนุญาตให้คนเดินเท้าใช้ไหล่ทาง แต่ถนนยานยนต์ (motortrafikkveg) ไม่อนุญาต"
     }
    }
   ],
@@ -1478,7 +1478,7 @@
   "explanation": {
    "no": "Begge er forbeholdt motorkjøretøy. Motorveg har midtdeler og bare planskilte kryss, mens motortrafikkveg også kan ha vanlige kryss i plan.",
    "en": "Both are reserved for motor vehicles. A motorway has a central reservation and only grade-separated junctions, while a motor traffic road may also have ordinary at-grade junctions.",
-   "th": "ทั้งสองแบบสงวนไว้สำหรับยานยนต์ ทางด่วน (motorveg)มีเกาะกลางและมีทางแยกต่างระดับเท่านั้น ส่วนถนนยานยนต์ (motortrafikkveg)อาจมีทางแยกระดับเดียวกันแบบธรรมดาด้วย"
+   "th": "ทั้งสองแบบสงวนไว้สำหรับยานยนต์ ทางด่วน (motorveg) มีเกาะกลางและมีทางแยกต่างระดับเท่านั้น ส่วนถนนยานยนต์ (motortrafikkveg) อาจมีทางแยกระดับเดียวกันแบบธรรมดาด้วย"
   },
   "kilde": "Trafikkreglene / Skiltforskriften, tema motorveg og motortrafikkveg (paragraf ikke verifisert)",
   "bildebrief": "Motortrafikkveg med et kryss i plan"
@@ -1621,7 +1621,7 @@
     "text": {
      "no": "Alle blå skilt er påbudsskilt uansett om de er runde eller firkantede",
      "en": "All blue signs are mandatory signs whether they are round or square",
-     "th": "ป้ายสีน้ำเงินทุกป้ายเป็นป้ายบังคับ (påbudsskilt)ไม่ว่าจะกลมหรือสี่เหลี่ยม"
+     "th": "ป้ายสีน้ำเงินทุกป้ายเป็นป้ายบังคับ (påbudsskilt) ไม่ว่าจะกลมหรือสี่เหลี่ยม"
     }
    },
    {
@@ -1637,7 +1637,7 @@
   "explanation": {
    "no": "Påbudsskilt er runde og blå med hvitt symbol, de sier at du må gjøre noe. Opplysningsskilt er firkantede og blå, de forteller bare om noe, for eksempel gangfelt.",
    "en": "Mandatory signs are round and blue with a white symbol, they say you must do something. Information signs are square and blue, they only tell you about something, such as a pedestrian crossing.",
-   "th": "ป้ายบังคับ (påbudsskilt)เป็นวงกลมสีน้ำเงินมีสัญลักษณ์สีขาว บอกว่าต้องทำบางอย่าง ป้ายข้อมูล (opplysningsskilt)เป็นสี่เหลี่ยมสีน้ำเงิน บอกข้อมูลเท่านั้น เช่นทางม้าลาย (gangfelt)"
+   "th": "ป้ายบังคับ (påbudsskilt) เป็นวงกลมสีน้ำเงินมีสัญลักษณ์สีขาว บอกว่าต้องทำบางอย่าง ป้ายข้อมูล (opplysningsskilt) เป็นสี่เหลี่ยมสีน้ำเงิน บอกข้อมูลเท่านั้น เช่นทางม้าลาย (gangfelt)"
   },
   "kilde": "Skiltforskriften, tema skiltkategorier påbud og opplysning (paragraf ikke verifisert)",
   "bildebrief": "To blå skilt, ett rundt og ett firkantet"
@@ -1666,7 +1666,7 @@
     "text": {
      "no": "Det forbyr all innkjøring for kjøretøy som ikke har ærend i vegen",
      "en": "It forbids all entry for vehicles that have no business on the road",
-     "th": "ป้ายห้ามเข้า (innkjøring forbudt)สำหรับยานพาหนะทุกคันที่ไม่มีธุระในถนนนั้น"
+     "th": "ป้ายห้ามเข้า (innkjøring forbudt) สำหรับยานพาหนะทุกคันที่ไม่มีธุระในถนนนั้น"
     }
    },
    {
@@ -1674,7 +1674,7 @@
     "text": {
      "no": "Det påbyr deg å snu etter 100 meter og kjøre samme veg tilbake",
      "en": "It requires you to turn round after 100 metres and drive back the same way",
-     "th": "ป้ายบังคับ (påbudsskilt)ให้คุณกลับรถหลัง 100 เมตรและขับกลับทางเดิม"
+     "th": "ป้ายบังคับ (påbudsskilt) ให้คุณกลับรถหลัง 100 เมตรและขับกลับทางเดิม"
     }
    },
    {
@@ -1690,7 +1690,7 @@
   "explanation": {
    "no": "Opplysningsskilt gir informasjon og gir ikke forbud eller påbud selv. Skiltet forteller deg at vegen ender, så du kan velge en annen veg.",
    "en": "Information signs provide information and do not give a ban or an order themselves. The sign tells you the road ends, so you may choose another road.",
-   "th": "ป้ายข้อมูล (opplysningsskilt)ให้ข้อมูล ไม่ได้ห้ามหรือบังคับเอง ป้ายบอกว่าถนนสิ้นสุด คุณจึงเลือกใช้ถนนอื่นได้"
+   "th": "ป้ายข้อมูล (opplysningsskilt) ให้ข้อมูล ไม่ได้ห้ามหรือบังคับเอง ป้ายบอกว่าถนนสิ้นสุด คุณจึงเลือกใช้ถนนอื่นได้"
   },
   "kilde": "Skiltforskriften, tema opplysningsskilt, blindveg (paragraf ikke verifisert)",
   "bildebrief": "Veg med skilt som viser at vegen er blindveg"
@@ -1703,7 +1703,7 @@
   "question": {
    "no": "Du står ved et vikepliktskilt i et T-kryss og skal svinge til høyre inn på hovedvegen. Bil 1 kommer fra venstre, og bil 2 kommer fra høyre på hovedvegen. Hvem har du vikeplikt for?",
    "en": "You are at a give way sign at a T-junction and will turn right onto the main road. Car 1 comes from the left, and car 2 comes from the right on the main road. Who must you give way to?",
-   "th": "คุณอยู่ที่ป้ายให้ทาง (vikepliktskilt)ในทางแยกรูปตัว T และจะเลี้ยวขวาเข้าถนนสายหลัก (hovedveg) รถ 1 มาจากทางซ้าย และรถ 2 มาจากทางขวาบนถนนสายหลัก คุณต้องให้ทางใคร"
+   "th": "คุณอยู่ที่ป้ายให้ทาง (vikepliktskilt) ในทางแยกรูปตัว T และจะเลี้ยวขวาเข้าถนนสายหลัก (hovedveg) รถ 1 มาจากทางซ้าย และรถ 2 มาจากทางขวาบนถนนสายหลัก คุณต้องให้ทางใคร"
   },
   "options": [
    {
@@ -1743,7 +1743,7 @@
   "explanation": {
    "no": "Vikepliktskiltet gjelder for all trafikk på hovedvegen, uansett om den kommer fra høyre eller venstre. Å svinge til høyre fritar deg ikke fra å vike for bil 1 og bil 2.",
    "en": "The give way sign applies to all traffic on the main road, whether it comes from the right or the left. Turning right does not exempt you from giving way to car 1 and car 2.",
-   "th": "ป้ายให้ทาง (vikeplikt) ใช้กับรถทุกคันบนถนนสายหลัก (hovedveg)ไม่ว่ามาจากขวาหรือซ้าย การเลี้ยวขวาไม่ได้ทำให้คุณพ้นหน้าที่ให้ทางรถ 1 และรถ 2"
+   "th": "ป้ายให้ทาง (vikeplikt) ใช้กับรถทุกคันบนถนนสายหลัก (hovedveg) ไม่ว่ามาจากขวาหรือซ้าย การเลี้ยวขวาไม่ได้ทำให้คุณพ้นหน้าที่ให้ทางรถ 1 และรถ 2"
   },
   "kilde": "Skiltforskriften § 12 skilt 202 (vikeplikt)",
   "bildebrief": "T-kryss med vikepliktskilt der biler kommer fra både høyre og venstre"
@@ -1825,7 +1825,7 @@
     "text": {
      "no": "At du har forkjørsrett inn i rundkjøringen foran alle som allerede er i den",
      "en": "That you have priority into the roundabout over everyone already in it",
-     "th": "ว่าคุณมีสิทธิ์ก่อน (forkjørsrett) เข้าวงเวียน (rundkjøring)เหนือทุกคนที่อยู่ในวงเวียนแล้ว"
+     "th": "ว่าคุณมีสิทธิ์ก่อน (forkjørsrett) เข้าวงเวียน (rundkjøring) เหนือทุกคนที่อยู่ในวงเวียนแล้ว"
     }
    },
    {
@@ -1841,7 +1841,7 @@
     "text": {
      "no": "At alle andre i rundkjøringen har vikeplikt for deg",
      "en": "That everyone else in the roundabout must give way to you",
-     "th": "ว่าทุกคนในวงเวียน (rundkjøring)ต้องให้ทางคุณ (vikeplikt)"
+     "th": "ว่าทุกคนในวงเวียน (rundkjøring) ต้องให้ทางคุณ (vikeplikt)"
     }
    }
   ],
@@ -1862,7 +1862,7 @@
   "question": {
    "no": "Du kjører ut av byen og passerer skiltet som viser at tettbygd strøk slutter. Det står ingen nye fartsgrenseskilt. Hva er høyeste fart for personbil uten tilhenger?",
    "en": "You drive out of town and pass the sign showing that the built-up area ends. There are no new speed limit signs. What is the highest speed for a passenger car without a trailer?",
-   "th": "คุณขับออกจากเมืองและผ่านป้ายที่บอกว่าเขตชุมชน (tettbygd strøk)สิ้นสุด ไม่มีป้ายจำกัดความเร็ว (fartsgrenseskilt)ใหม่ ความเร็วสูงสุดสำหรับรถยนต์นั่งที่ไม่ลากพ่วงคือเท่าไร"
+   "th": "คุณขับออกจากเมืองและผ่านป้ายที่บอกว่าเขตชุมชน (tettbygd strøk) สิ้นสุด ไม่มีป้ายจำกัดความเร็ว (fartsgrenseskilt) ใหม่ ความเร็วสูงสุดสำหรับรถยนต์นั่งที่ไม่ลากพ่วงคือเท่าไร"
   },
   "options": [
    {
@@ -1902,7 +1902,7 @@
   "explanation": {
    "no": "Når tettbygd strøk slutter, gjelder den generelle fartsgrensen utenfor tettbygd strøk, 80 km/t, hvis ikke skilt viser noe annet.",
    "en": "When the built-up area ends, the general limit outside built-up areas, 80 km/h, applies unless signs show something else.",
-   "th": "เมื่อเขตชุมชน (tettbygd strøk)สิ้นสุด ใช้ความเร็วทั่วไปนอกเขตชุมชนคือ 80 กม./ชม. เว้นแต่มีป้ายระบุเป็นอย่างอื่น"
+   "th": "เมื่อเขตชุมชน (tettbygd strøk) สิ้นสุด ใช้ความเร็วทั่วไปนอกเขตชุมชนคือ 80 กม./ชม. เว้นแต่มีป้ายระบุเป็นอย่างอื่น"
   },
   "kilde": "Trafikkreglene, tema fartsgrenser (paragraf ikke verifisert)",
   "bildebrief": "Veg ut av byen forbi skilt som viser slutt på tettbygd strøk"
@@ -2008,7 +2008,7 @@
   "explanation": {
    "no": "Politiets tegn gjelder foran lyssignal. Lyssignal gjelder foran skilt. Skilt gjelder foran de vanlige vikereglene, som høyreregelen.",
    "en": "Police signals take precedence over traffic lights. Traffic lights take precedence over signs. Signs take precedence over the ordinary priority rules, such as priority to the right.",
-   "th": "สัญญาณตำรวจ (politiets tegn)มีผลก่อนสัญญาณไฟ (lyssignal) สัญญาณไฟมีผลก่อนป้าย และป้ายมีผลก่อนกฎการให้ทางทั่วไป เช่นกฎให้ทางรถจากขวา (høyreregelen)"
+   "th": "สัญญาณตำรวจ (politiets tegn) มีผลก่อนสัญญาณไฟ (lyssignal) สัญญาณไฟมีผลก่อนป้าย และป้ายมีผลก่อนกฎการให้ทางทั่วไป เช่นกฎให้ทางรถจากขวา (høyreregelen)"
   },
   "kilde": "Trafikkreglene, tema forholdet mellom politiets tegn, lyssignal, skilt og vikeregler (paragraf ikke verifisert)",
   "bildebrief": "Kryss med politi, lyssignal, skilt og høyreregel som alternativ"
@@ -2021,7 +2021,7 @@
   "question": {
    "no": "Skiltet parkering forbudt har et underskilt med symbol av en lastebil. Du har en personbil. Hva gjelder?",
    "en": "The no-parking sign has a plate with a lorry symbol. You have a passenger car. What applies?",
-   "th": "ป้ายห้ามจอด (parkering forbudt)มีป้ายเสริม (underskilt)เป็นสัญลักษณ์รถบรรทุก คุณมีรถยนต์นั่ง กฎว่าอย่างไร"
+   "th": "ป้ายห้ามจอด (parkering forbudt) มีป้ายเสริม (underskilt) เป็นสัญลักษณ์รถบรรทุก คุณมีรถยนต์นั่ง กฎว่าอย่างไร"
   },
   "options": [
    {
@@ -2061,7 +2061,7 @@
   "explanation": {
    "no": "Et underskilt med kjøretøysymbol begrenser forbudet til den typen kjøretøy. Personbil rammes ikke av dette skiltet.",
    "en": "A plate with a vehicle symbol limits the ban to that type of vehicle. A passenger car is not covered by this sign.",
-   "th": "ป้ายเสริม (underskilt)ที่มีสัญลักษณ์พาหนะจำกัดข้อห้ามไว้เฉพาะพาหนะประเภทนั้น รถยนต์นั่งไม่ถูกป้ายนี้ห้าม"
+   "th": "ป้ายเสริม (underskilt) ที่มีสัญลักษณ์พาหนะจำกัดข้อห้ามไว้เฉพาะพาหนะประเภทนั้น รถยนต์นั่งไม่ถูกป้ายนี้ห้าม"
   },
   "kilde": "Skiltforskriften, tema underskilt som avgrenser til kjøretøygruppe (paragraf ikke verifisert)",
   "bildebrief": "Parkeringsforbud med underskilt som viser en lastebil, personbil parkert"
@@ -2114,7 +2114,7 @@
   "explanation": {
    "no": "Skiltet er et påbudsskilt som setter av vegen til gående og syklende. Bil er ikke tillatt der, uansett fart eller hvor kort du skal.",
    "en": "The sign is a mandatory sign reserving the road for pedestrians and cyclists. Cars are not allowed, regardless of speed or how short the trip is.",
-   "th": "ป้ายนี้เป็นป้ายบังคับ (påbudsskilt)ที่สงวนถนนไว้ให้คนเดินและจักรยาน รถยนต์เข้าไม่ได้ ไม่ว่าจะขับเร็วเท่าใดหรือไปใกล้แค่ไหน"
+   "th": "ป้ายนี้เป็นป้ายบังคับ (påbudsskilt) ที่สงวนถนนไว้ให้คนเดินและจักรยาน รถยนต์เข้าไม่ได้ ไม่ว่าจะขับเร็วเท่าใดหรือไปใกล้แค่ไหน"
   },
   "kilde": "Skiltforskriften, tema gang- og sykkelveg (paragraf ikke verifisert)",
   "bildebrief": "Blått rundt skilt med gående og syklist, bil ved innkjøring"
@@ -2167,7 +2167,7 @@
   "explanation": {
    "no": "Plassen er forbeholdt kjøretøy med gyldig parkeringsbevis for forflytningshemmede. Kort tid eller ledig plass gir ingen unntak.",
    "en": "The space is reserved for vehicles with a valid parking permit for disabled people. A short time or an empty space gives no exceptions.",
-   "th": "ช่องนี้สงวนไว้สำหรับรถที่มีบัตรจอดรถสำหรับผู้พิการ (parkeringsbevis for forflytningshemmede)ที่ยังใช้ได้ เวลาสั้นหรือช่องว่างไม่ใช่ข้อยกเว้น"
+   "th": "ช่องนี้สงวนไว้สำหรับรถที่มีบัตรจอดรถสำหรับผู้พิการ (parkeringsbevis for forflytningshemmede) ที่ยังใช้ได้ เวลาสั้นหรือช่องว่างไม่ใช่ข้อยกเว้น"
   },
   "kilde": "Skiltforskriften, tema parkering for forflytningshemmede (paragraf ikke verifisert)",
   "bildebrief": "P-plass med blått skilt og rullestolsymbol"
@@ -2220,7 +2220,7 @@
   "explanation": {
    "no": "Underskiltet viser hvor lenge du kan stå parkert. «2 t» betyr at du kan parkere inntil to timer, så du må ha flyttet bilen innen kl. 12.00.",
    "en": "The plate shows how long you may stay parked. «2 h» means you may park for up to two hours, so you must have moved the car by 12:00.",
-   "th": "ป้ายเสริม (underskilt)บอกว่าจอดได้นานแค่ไหน «2 ชม.» หมายความว่าจอดได้ไม่เกินสองชั่วโมง ดังนั้นต้องเอารถออกภายใน 12.00 น."
+   "th": "ป้ายเสริม (underskilt) บอกว่าจอดได้นานแค่ไหน «2 ชม.» หมายความว่าจอดได้ไม่เกินสองชั่วโมง ดังนั้นต้องเอารถออกภายใน 12.00 น."
   },
   "kilde": "Skiltforskriften, tema parkering med tidsbegrensning (paragraf ikke verifisert)",
   "bildebrief": "P-skilt med underskilt som viser to timer"
@@ -2233,7 +2233,7 @@
   "question": {
    "no": "Du kommer til en jernbaneovergang uten bom, med skiltet andreaskors (rødt X på hvit bunn). Du ser et tog som nærmer seg. Hva må du gjøre?",
    "en": "You reach a level crossing without barriers, with the St Andrew's cross sign (red X on white). You see a train approaching. What must you do?",
-   "th": "คุณมาถึงทางข้ามทางรถไฟ (jernbaneovergang)ที่ไม่มีไม้กั้น มีป้ายกากบาทเซนต์แอนดรูว์ (andreaskors) (X สีแดงบนพื้นขาว) และเห็นรถไฟกำลังมา คุณต้องทำอย่างไร"
+   "th": "คุณมาถึงทางข้ามทางรถไฟ (jernbaneovergang) ที่ไม่มีไม้กั้น มีป้ายกากบาทเซนต์แอนดรูว์ (andreaskors) (X สีแดงบนพื้นขาว) และเห็นรถไฟกำลังมา คุณต้องทำอย่างไร"
   },
   "options": [
    {
@@ -2273,7 +2273,7 @@
   "explanation": {
    "no": "Andreaskorset betyr at du har vikeplikt for tog. Tog har alltid forkjørsrett, uansett hvor langt unna det er. Du kjører ikke over når et tog nærmer seg.",
    "en": "The St Andrew's cross means you must give way to trains. Trains always have priority, however far away they are. You do not cross when a train is approaching.",
-   "th": "ป้ายกากบาทเซนต์แอนดรูว์ (andreaskors) หมายความว่าคุณต้องให้ทางรถไฟ รถไฟมีสิทธิ์ก่อน (forkjørsrett)เสมอ ไม่ว่าจะอยู่ไกลแค่ไหน คุณห้ามข้ามเมื่อมีรถไฟกำลังมา"
+   "th": "ป้ายกากบาทเซนต์แอนดรูว์ (andreaskors) หมายความว่าคุณต้องให้ทางรถไฟ รถไฟมีสิทธิ์ก่อน (forkjørsrett) เสมอ ไม่ว่าจะอยู่ไกลแค่ไหน คุณห้ามข้ามเมื่อมีรถไฟกำลังมา"
   },
   "kilde": "Trafikkreglene, tema andreaskors og jernbaneovergang (paragraf ikke verifisert)",
   "bildebrief": "Jernbaneovergang uten bom med andreaskors, tog i det fjerne"
@@ -2286,7 +2286,7 @@
   "question": {
    "no": "Du kjører på forkjørsveg (gul rute med hvit kant). En bil fra sidevegen med vikepliktskilt kommer i fart og ser ikke ut til å stanse. Hva er riktig?",
    "en": "You are driving on a priority road (yellow diamond with white border). A car from a side road with a give way sign approaches fast and does not seem to stop. What is correct?",
-   "th": "คุณขับบนทางเอก (forkjørsvei) (สี่เหลี่ยมข้าวหลามตัดสีเหลืองขอบขาว) มีรถจากถนนแยกที่มีป้ายให้ทาง (vikepliktskilt)เข้ามาเร็วและดูเหมือนจะไม่หยุด อะไรถูกต้อง"
+   "th": "คุณขับบนทางเอก (forkjørsvei) (สี่เหลี่ยมข้าวหลามตัดสีเหลืองขอบขาว) มีรถจากถนนแยกที่มีป้ายให้ทาง (vikepliktskilt) เข้ามาเร็วและดูเหมือนจะไม่หยุด อะไรถูกต้อง"
   },
   "options": [
    {
@@ -2302,7 +2302,7 @@
     "text": {
      "no": "Du kan kjøre på uten å bremse, for forkjørsretten er din",
      "en": "You can drive on without braking, because the priority is yours",
-     "th": "คุณขับต่อได้โดยไม่ต้องเบรก เพราะสิทธิ์ก่อน (forkjørsrett)เป็นของคุณ"
+     "th": "คุณขับต่อได้โดยไม่ต้องเบรก เพราะสิทธิ์ก่อน (forkjørsrett) เป็นของคุณ"
     }
    },
    {
@@ -2326,7 +2326,7 @@
   "explanation": {
    "no": "Forkjørsrett fritar ikke for plikten til å være aktpågivende og unngå ulykker. Er det tydelig at den andre ikke vil stanse, må du gjøre noe selv.",
    "en": "Having priority does not remove the duty to be attentive and avoid accidents. If it is clear the other driver will not stop, you must act yourself.",
-   "th": "การมีสิทธิ์ก่อน (forkjørsrett)ไม่ได้ทำให้พ้นหน้าที่ระมัดระวังและหลีกเลี่ยงอุบัติเหตุ ถ้าเห็นชัดว่าอีกคันจะไม่หยุด คุณต้องทำอะไรเอง"
+   "th": "การมีสิทธิ์ก่อน (forkjørsrett) ไม่ได้ทำให้พ้นหน้าที่ระมัดระวังและหลีกเลี่ยงอุบัติเหตุ ถ้าเห็นชัดว่าอีกคันจะไม่หยุด คุณต้องทำอะไรเอง"
   },
   "kilde": "Vegtrafikkloven § 3; Skiltforskriften § 12 skilt 206 (forkjørsveg)",
   "bildebrief": "Forkjørsveg der en bil fra sidevegen ikke ser ut til å stoppe"
@@ -2339,7 +2339,7 @@
   "question": {
    "no": "Lyssignalet i et kryss er slukket (ute av drift), og det står ingen vikepliktsskilt eller forkjørsskilt. En bil kommer fra høyre. Hva gjelder?",
    "en": "The traffic light at a junction is off (out of order), and there are no give way or priority signs. A car comes from the right. What applies?",
-   "th": "สัญญาณไฟ (lyssignal)ในทางแยกดับ (ใช้การไม่ได้) และไม่มีป้ายให้ทาง (vikepliktskilt)หรือป้ายทางเอก (forkjørsvei) มีรถมาจากทางขวา กฎว่าอย่างไร"
+   "th": "สัญญาณไฟ (lyssignal) ในทางแยกดับ (ใช้การไม่ได้) และไม่มีป้ายให้ทาง (vikepliktskilt) หรือป้ายทางเอก (forkjørsvei) มีรถมาจากทางขวา กฎว่าอย่างไร"
   },
   "options": [
    {
@@ -2355,7 +2355,7 @@
     "text": {
      "no": "Du har forkjørsrett fordi lyssignalet er slukket og ikke gjelder",
      "en": "You have priority because the traffic light is off and does not apply",
-     "th": "คุณมีสิทธิ์ก่อน (forkjørsrett)เพราะสัญญาณไฟ (lyssignal)ดับและไม่มีผล"
+     "th": "คุณมีสิทธิ์ก่อน (forkjørsrett) เพราะสัญญาณไฟ (lyssignal) ดับและไม่มีผล"
     }
    },
    {
@@ -2363,7 +2363,7 @@
     "text": {
      "no": "Den som kommer først inn i krysset har alltid forkjørsrett",
      "en": "Whoever enters the junction first always has priority",
-     "th": "คนที่เข้าทางแยกก่อนมีสิทธิ์ก่อน (forkjørsrett)เสมอ"
+     "th": "คนที่เข้าทางแยกก่อนมีสิทธิ์ก่อน (forkjørsrett) เสมอ"
     }
    },
    {
@@ -2371,7 +2371,7 @@
     "text": {
      "no": "Du må stoppe helt og vente til lyset kommer tilbake i drift",
      "en": "You must stop completely and wait until the light is working again",
-     "th": "คุณต้องหยุดสนิทและรอจนสัญญาณไฟ (lyssignal)กลับมาทำงาน"
+     "th": "คุณต้องหยุดสนิทและรอจนสัญญาณไฟ (lyssignal) กลับมาทำงาน"
     }
    }
   ],
@@ -2379,7 +2379,7 @@
   "explanation": {
    "no": "Når lyssignalet ikke er i drift, gjelder skiltene og de vanlige vikereglene. Uten skilt er det høyreregelen, så du viker for bilen fra høyre.",
    "en": "When the traffic light is not working, the signs and the ordinary priority rules apply. Without signs it is priority to the right, so you give way to the car from the right.",
-   "th": "เมื่อสัญญาณไฟ (lyssignal)ไม่ทำงาน ให้ใช้ป้ายและกฎการให้ทางทั่วไป เมื่อไม่มีป้ายใช้กฎให้ทางรถจากขวา (høyreregelen) คุณจึงต้องให้ทางรถจากขวา"
+   "th": "เมื่อสัญญาณไฟ (lyssignal) ไม่ทำงาน ให้ใช้ป้ายและกฎการให้ทางทั่วไป เมื่อไม่มีป้ายใช้กฎให้ทางรถจากขวา (høyreregelen) คุณจึงต้องให้ทางรถจากขวา"
   },
   "kilde": "Trafikkreglene, tema lyssignal ute av drift og høyreregelen (paragraf ikke verifisert)",
   "bildebrief": "Kryss der lyssignalet er slukket og ingen skilt står"
@@ -2392,7 +2392,7 @@
   "question": {
    "no": "Du passerer skiltet som viser slutt på motorveg og kommer inn på en vanlig veg. Hva gjelder nå?",
    "en": "You pass the sign showing the end of the motorway and come onto an ordinary road. What applies now?",
-   "th": "คุณผ่านป้ายที่บอกว่าทางด่วน (motorveg)สิ้นสุด และเข้าสู่ถนนทั่วไป ตอนนี้กฎว่าอย่างไร"
+   "th": "คุณผ่านป้ายที่บอกว่าทางด่วน (motorveg) สิ้นสุด และเข้าสู่ถนนทั่วไป ตอนนี้กฎว่าอย่างไร"
   },
   "options": [
    {
@@ -2408,23 +2408,23 @@
     "text": {
      "no": "Du kan fortsette i motorvegens fart uansett hvilke skilt som står langs vegen",
      "en": "You may continue at motorway speed regardless of which signs stand along the road",
-     "th": "คุณขับต่อด้วยความเร็วระดับทางด่วน (motorveg)ได้ ไม่ว่าจะมีป้ายอะไรตั้งอยู่ข้างทาง"
+     "th": "คุณขับต่อด้วยความเร็วระดับทางด่วน (motorveg) ได้ ไม่ว่าจะมีป้ายอะไรตั้งอยู่ข้างทาง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Gående og syklister er fortsatt forbudt på denne vegen",
-     "en": "Pedestrians and cyclists are still forbidden on this road",
-     "th": "คนเดินเท้าและนักปั่นจักรยานยังคงห้ามใช้ถนนนี้"
+     "no": "Gående og syklister er fortsatt forbudt å bruke vegen etter skiltet",
+     "en": "Pedestrians and cyclists are still forbidden to use the road after the sign",
+     "th": "คนเดินเท้าและนักปั่นจักรยานยังคงห้ามใช้ถนนหลังป้ายนี้"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du har forkjørsrett i alle kryss videre langs vegen",
-     "en": "You have priority at all junctions further along the road",
-     "th": "คุณมีสิทธิ์ก่อน (forkjørsrett)ในทุกทางแยกต่อไปตามถนน"
+     "no": "Du har forkjørsrett i alle kryss videre langs hele vegen du kommer inn på",
+     "en": "You have priority at all junctions further along the whole road you enter",
+     "th": "คุณมีสิทธิ์ก่อน (forkjørsrett) ในทุกทางแยกตลอดถนนที่คุณเข้าไป"
     }
    }
   ],
@@ -2432,7 +2432,7 @@
   "explanation": {
    "no": "Slutt på motorveg betyr at du er på en vanlig veg med vanlige regler. Fartsgrense og andre regler følger av skilt og de generelle reglene.",
    "en": "End of motorway means you are on an ordinary road with ordinary rules. Speed limit and other rules follow from signs and the general rules.",
-   "th": "ป้ายทางด่วน (motorveg)สิ้นสุดหมายความว่าคุณอยู่บนถนนทั่วไปที่ใช้กฎปกติ ความเร็วจำกัดและกฎอื่นเป็นไปตามป้ายและกฎทั่วไป"
+   "th": "ป้ายทางด่วน (motorveg) สิ้นสุดหมายความว่าคุณอยู่บนถนนทั่วไปที่ใช้กฎปกติ ความเร็วจำกัดและกฎอื่นเป็นไปตามป้ายและกฎทั่วไป"
   },
   "kilde": "Skiltforskriften, tema slutt på motorveg (paragraf ikke verifisert)",
   "bildebrief": "Avkjøring fra motorveg til vanlig veg etter skilt om slutt på motorveg"
@@ -2485,7 +2485,7 @@
   "explanation": {
    "no": "Et soneskilt gjelder hele området og alle gatene i det. Forbudet opphører ikke i kryss, men først ved skiltet som viser slutt på sonen.",
    "en": "A zone sign covers the whole area and all the streets in it. The ban does not end at junctions, but only at the sign showing the end of the zone.",
-   "th": "ป้ายเขต (soneskilt)ครอบคลุมพื้นที่ทั้งหมดและทุกถนนในเขต ข้อห้ามไม่สิ้นสุดที่ทางแยก แต่สิ้นสุดเมื่อถึงป้ายสิ้นสุดเขต"
+   "th": "ป้ายเขต (soneskilt) ครอบคลุมพื้นที่ทั้งหมดและทุกถนนในเขต ข้อห้ามไม่สิ้นสุดที่ทางแยก แต่สิ้นสุดเมื่อถึงป้ายสิ้นสุดเขต"
   },
   "kilde": "Skiltforskriften, tema soneskilt for parkeringsforbud (paragraf ikke verifisert)",
   "bildebrief": "Boligområde med sone der parkering er forbudt"
@@ -2538,7 +2538,7 @@
   "explanation": {
    "no": "Et underskilt med avstand under et farevarselskilt forteller hvor langt fram faren ligger. Det gir deg tid til å tilpasse farten.",
    "en": "A plate with a distance under a warning sign tells you how far ahead the hazard lies. It gives you time to adjust your speed.",
-   "th": "ป้ายเสริม (underskilt)ที่ระบุระยะทางใต้ป้ายเตือน (farevarselskilt)บอกว่าอันตรายอยู่ข้างหน้าไกลเท่าไร ช่วยให้คุณมีเวลาปรับความเร็ว"
+   "th": "ป้ายเสริม (underskilt) ที่ระบุระยะทางใต้ป้ายเตือน (farevarselskilt) บอกว่าอันตรายอยู่ข้างหน้าไกลเท่าไร ช่วยให้คุณมีเวลาปรับความเร็ว"
   },
   "kilde": "Skiltforskriften, tema underskilt med avstand (paragraf ikke verifisert)",
   "bildebrief": "Farevarselskilt for rasfare med underskilt som viser meter"
@@ -2551,7 +2551,7 @@
   "question": {
    "no": "I tettbygd strøk står fartsgrenseskilt 30 med underskiltet «07–16». Klokka er 20.00 en hverdag, og det står ingen andre fartsgrenseskilt. Hva er høyeste fart?",
    "en": "In a built-up area there is a 30 km/h speed limit sign with the plate «07–16». It is 20:00 on a weekday, and there are no other speed limit signs. What is the highest speed?",
-   "th": "ในเขตชุมชน (tettbygd strøk)มีป้ายจำกัดความเร็ว (fartsgrenseskilt) 30 พร้อมป้ายเสริม (underskilt) «07–16» เวลา 20.00 น. ในวันธรรมดา และไม่มีป้ายจำกัดความเร็วอื่น ความเร็วสูงสุดคือเท่าไร"
+   "th": "ในเขตชุมชน (tettbygd strøk) มีป้ายจำกัดความเร็ว (fartsgrenseskilt) 30 พร้อมป้ายเสริม (underskilt) «07–16» เวลา 20.00 น. ในวันธรรมดา และไม่มีป้ายจำกัดความเร็วอื่น ความเร็วสูงสุดคือเท่าไร"
   },
   "options": [
    {
@@ -2567,7 +2567,7 @@
     "text": {
      "no": "30 km/t, for fartsgrenseskiltet gjelder alltid uansett underskilt",
      "en": "30 km/h, because the speed limit sign always applies regardless of the plate",
-     "th": "30 กม./ชม. เพราะป้ายจำกัดความเร็ว (fartsgrenseskilt) มีผลเสมอ ไม่ว่าจะมีป้ายเสริม (underskilt)หรือไม่"
+     "th": "30 กม./ชม. เพราะป้ายจำกัดความเร็ว (fartsgrenseskilt) มีผลเสมอ ไม่ว่าจะมีป้ายเสริม (underskilt) หรือไม่"
     }
    },
    {
@@ -2591,7 +2591,7 @@
   "explanation": {
    "no": "Underskiltet gjør at 30 km/t gjelder bare i tidsrommet 07–16. Utenom det gjelder den generelle fartsgrensen i tettbygd strøk, 50 km/t.",
    "en": "The plate means 30 km/h applies only between 07 and 16. Outside that time the general limit in built-up areas, 50 km/h, applies.",
-   "th": "ป้ายเสริม (underskilt)ทำให้ 30 กม./ชม. ใช้เฉพาะเวลา 07 ถึง 16 นอกเวลานั้นใช้ความเร็วทั่วไปในเขตชุมชน (tettbygd strøk)คือ 50 กม./ชม."
+   "th": "ป้ายเสริม (underskilt) ทำให้ 30 กม./ชม. ใช้เฉพาะเวลา 07 ถึง 16 นอกเวลานั้นใช้ความเร็วทั่วไปในเขตชุมชน (tettbygd strøk) คือ 50 กม./ชม."
   },
   "kilde": "Skiltforskriften, tema fartsgrense med underskilt for tid (paragraf ikke verifisert)",
   "bildebrief": "Skolevei med fartsgrenseskilt 30 og underskilt med klokkeslett, tettbygd strøk"
@@ -2604,7 +2604,7 @@
   "question": {
    "no": "Hvilket av disse skiltene gir deg forkjørsrett i krysset?",
    "en": "Which of these signs gives you priority at the junction?",
-   "th": "ป้ายใดต่อไปนี้ให้สิทธิ์ก่อน (forkjørsrett)แก่คุณที่ทางแยก"
+   "th": "ป้ายใดต่อไปนี้ให้สิทธิ์ก่อน (forkjørsrett) แก่คุณที่ทางแยก"
   },
   "options": [
    {
@@ -2644,7 +2644,7 @@
   "explanation": {
    "no": "Den gule ruten med hvit kant viser at du er på forkjørsveg. Farevarsel og rundkjøringsskilt gir ikke forkjørsrett i seg selv. Stoppskiltet gir deg vikeplikt.",
    "en": "The yellow diamond with a white border shows that you are on a priority road. Warning signs and roundabout signs do not give priority by themselves. The stop sign gives you a duty to give way.",
-   "th": "สี่เหลี่ยมข้าวหลามตัดสีเหลืองขอบขาวบอกว่าคุณอยู่บนทางเอก (forkjørsvei) ป้ายเตือน (farevarselskilt)และป้ายวงเวียน (rundkjøring)ไม่ได้ให้สิทธิ์ก่อน (forkjørsrett)ด้วยตัวเอง ส่วนป้ายหยุด (stoppskilt)ทำให้คุณมีหน้าที่ต้องให้ทาง"
+   "th": "สี่เหลี่ยมข้าวหลามตัดสีเหลืองขอบขาวบอกว่าคุณอยู่บนทางเอก (forkjørsvei) ป้ายเตือน (farevarselskilt) และป้ายวงเวียน (rundkjøring) ไม่ได้ให้สิทธิ์ก่อน (forkjørsrett) ด้วยตัวเอง ส่วนป้ายหยุด (stoppskilt) ทำให้คุณมีหน้าที่ต้องให้ทาง"
   },
   "kilde": "Skiltforskriften § 12 skilt 206 (forkjørsveg)",
   "bildebrief": "Fire ulike skilt side om side"
