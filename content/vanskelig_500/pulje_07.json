@@ -7,7 +7,7 @@
   "question": {
    "no": "Hva er minste tillatte mønsterdybde på dekkene på en personbil om sommeren?",
    "en": "What is the minimum legal tread depth on a passenger car's tyres in summer?",
-   "th": "ความลึกของดอกยางขั้นต่ำที่กฎหมายอนุญาตสำหรับรถยนต์นั่งในฤดูร้อนคือเท่าใด"
+   "th": "ความลึกของดอกยาง (mønsterdybde) ขั้นต่ำที่กฎหมายอนุญาตสำหรับรถยนต์นั่งในฤดูร้อนคือเท่าใด"
   },
   "options": [
    {
@@ -21,25 +21,25 @@
    {
     "id": "B",
     "text": {
-     "no": "2,5 mm",
-     "en": "2.5 mm",
-     "th": "2.5 มม."
+     "no": "2,5 mm på hvert hjul",
+     "en": "2.5 mm on every wheel",
+     "th": "2.5 มม. ที่ทุกล้อ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "3,0 mm",
-     "en": "3.0 mm",
-     "th": "3.0 มม."
+     "no": "3,0 mm på drivhjulene",
+     "en": "3.0 mm on the driven wheels",
+     "th": "3.0 มม. ที่ล้อขับเคลื่อน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "0,8 mm",
-     "en": "0.8 mm",
-     "th": "0.8 มม."
+     "no": "0,8 mm på alle dekk",
+     "en": "0.8 mm on all tyres",
+     "th": "0.8 มม. ที่ยางทุกเส้น"
     }
    }
   ],
@@ -47,9 +47,9 @@
   "explanation": {
    "no": "Kravet er 1,6 mm. Under det er dekket ulovlig og har dårlig veigrep på vått føre. Mønsteret leder vekk vann, og mindre dybde gir økt fare for vannplaning.",
    "en": "The requirement is 1.6 mm. Below that the tyre is illegal and grips poorly on wet roads. The tread channels water away, so less depth raises the risk of aquaplaning.",
-   "th": "ข้อกำหนดคือ 1.6 มม. ต่ำกว่านั้นยางผิดกฎหมายและยึดเกาะถนนเปียกได้ไม่ดี ดอกยางช่วยไล่น้ำ ดอกตื้นจึงเสี่ยงต่อการลอยบนน้ำ (vannplaning) มากขึ้น"
+   "th": "ข้อกำหนดคือ 1.6 มม. ต่ำกว่านั้นยางผิดกฎหมายและยึดเกาะถนนเปียกได้ไม่ดี ดอกยาง (mønster) ช่วยไล่น้ำ ดอกตื้นจึงเสี่ยงต่อการลอยบนน้ำ (vannplaning) มากขึ้น"
   },
-  "kilde": "Kjøretøyforskriften (krav til dekk)",
+  "kilde": "Kjøretøyforskriften, tema dekk og mønsterdybde (paragraf ikke verifisert)",
   "bildebrief": "Nærbilde av et dekk med målelære i mønsterfuren"
  },
  {
@@ -58,51 +58,51 @@
   "category": "Road Conditions",
   "difficulty": "hard",
   "question": {
-   "no": "Hvor dype må mønsteret på dekkene være for å regnes som vinterdekk når føret er vinterlig?",
-   "en": "How deep must the tread be for tyres to count as winter tyres when road conditions are wintry?",
-   "th": "ดอกยางต้องลึกอย่างน้อยเท่าใดจึงจะนับเป็นยางหน้าหนาวเมื่อสภาพถนนเป็นแบบฤดูหนาว"
+   "no": "Hvor stor må mønsterdybden på dekkene minst være når det er vinterføre?",
+   "en": "What is the minimum tread depth the tyres must have when driving conditions are wintry?",
+   "th": "เมื่อสภาพถนนเป็นแบบหน้าหนาว ดอกยาง (mønsterdybde) ต้องลึกอย่างน้อยเท่าใด"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Minst 3 mm",
-     "en": "At least 3 mm",
-     "th": "อย่างน้อย 3 มม."
+     "no": "Minst 3 mm på dekkene",
+     "en": "At least 3 mm on the tyres",
+     "th": "อย่างน้อย 3 มม. ที่ยาง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Minst 1,6 mm",
-     "en": "At least 1.6 mm",
-     "th": "อย่างน้อย 1.6 มม."
+     "no": "Minst 1,6 mm, som om sommeren",
+     "en": "At least 1.6 mm, as in summer",
+     "th": "อย่างน้อย 1.6 มม. เหมือนหน้าร้อน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Minst 2 mm",
-     "en": "At least 2 mm",
-     "th": "อย่างน้อย 2 มม."
+     "no": "Minst 2 mm på drivhjulene alene",
+     "en": "At least 2 mm on the driven wheels only",
+     "th": "อย่างน้อย 2 มม. เฉพาะที่ล้อขับเคลื่อน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Minst 5 mm",
-     "en": "At least 5 mm",
-     "th": "อย่างน้อย 5 มม."
+     "no": "Minst 5 mm på alle fire hjulene",
+     "en": "At least 5 mm on all four wheels",
+     "th": "อย่างน้อย 5 มม. ที่ล้อทั้งสี่"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Ved vinterføre skal bilen ha vinterdekk med minst 3 mm mønster. Vanlig minstekrav på 1,6 mm er for lavt for å gi nok grep på snø og is.",
-   "en": "In wintry conditions the car must have winter tyres with at least 3 mm tread. The normal 1.6 mm minimum is too low for enough grip on snow and ice.",
-   "th": "เมื่อถนนเป็นแบบหน้าหนาว รถต้องใช้ยางหน้าหนาวที่ดอกลึกอย่างน้อย 3 มม. เกณฑ์ปกติ 1.6 มม. ต่ำเกินไปที่จะยึดเกาะหิมะและน้ำแข็งได้พอ"
+   "no": "Ved vinterføre kreves minst 3 mm mønsterdybde. Sommerkravet på 1,6 mm gir for dårlig grep på snø og is, og dekkene må være egnet for føret.",
+   "en": "On wintry roads at least 3 mm of tread is required. The summer minimum of 1.6 mm gives too little grip on snow and ice, and the tyres must suit the conditions.",
+   "th": "เมื่อถนนเป็นแบบหน้าหนาว ต้องมีดอกยาง (mønsterdybde) ลึกอย่างน้อย 3 มม. เกณฑ์หน้าร้อน 1.6 มม. ยึดเกาะหิมะและน้ำแข็งได้ไม่พอ และยางต้องเหมาะกับสภาพถนน"
   },
-  "kilde": "Trafikkreglene / Kjøretøyforskriften (vinterdekk)",
+  "kilde": "Forskrift om bruk av kjøretøy (bruksforskriften), tema dekk ved vinterføre (paragraf ikke verifisert)",
   "bildebrief": "Snødekt vei sett fra førerplass, vinterdekk i nærbilde"
  },
  {
@@ -113,13 +113,13 @@
   "question": {
    "no": "Hva er en typisk følge av at lufttrykket i dekkene er for lavt?",
    "en": "What is a typical result of tyre pressure being too low?",
-   "th": "ผลที่มักเกิดขึ้นเมื่อลมยางอ่อนเกินไปคืออะไร"
+   "th": "ผลที่มักเกิดขึ้นเมื่อลมยาง (lufttrykk) อ่อนเกินไปคืออะไร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Økt drivstofforbruk og mer slitasje på dekkets ytterkanter",
+     "no": "Økt drivstofforbruk og mer slitasje i dekkets ytterkanter",
      "en": "Higher fuel use and more wear on the tyre's outer edges",
      "th": "กินน้ำมันมากขึ้นและขอบยางด้านนอกสึกมากขึ้น"
     }
@@ -127,25 +127,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Kortere bremselengde og mindre slitasje",
-     "en": "A shorter braking distance and less wear",
-     "th": "ระยะเบรกสั้นลงและยางสึกน้อยลง"
+     "no": "Kortere bremselengde og jevnere slitasje over hele mønsteret",
+     "en": "A shorter braking distance and more even wear across the whole tread",
+     "th": "ระยะเบรก (bremselengde) สั้นลงและยางสึกสม่ำเสมอทั่วหน้ายาง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bedre grep i svingene og lavere forbruk",
-     "en": "Better grip in bends and lower fuel use",
-     "th": "เกาะโค้งดีขึ้นและกินน้ำมันน้อยลง"
+     "no": "Bedre grep i svingene og lavere drivstofforbruk på lange turer",
+     "en": "Better grip in bends and lower fuel use on long trips",
+     "th": "เกาะโค้งดีขึ้นและกินน้ำมันน้อยลงในการเดินทางไกล"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Mer slitasje bare midt på dekkets mønster",
-     "en": "More wear only in the middle of the tread",
-     "th": "ดอกยางสึกมากเฉพาะตรงกลาง"
+     "no": "Mer slitasje bare midt på mønsteret og mykere kjøring over humper",
+     "en": "More wear only in the middle of the tread and softer driving over bumps",
+     "th": "ดอกยาง (mønster) สึกมากเฉพาะตรงกลางและขับนุ่มขึ้นเมื่อผ่านลูกระนาด"
     }
    }
   ],
@@ -155,7 +155,7 @@
    "en": "Low pressure gives more rolling resistance and flexes the sidewalls, so fuel use rises and the outer edges wear. The tyre also gets hotter and can fail in the worst case.",
    "th": "ลมอ่อนทำให้แรงต้านการหมุนมากขึ้นและแก้มยางงอมาก น้ำมันจึงสิ้นเปลืองและขอบยางสึก ยางยังร้อนขึ้นและอาจแตกได้ในกรณีร้ายแรง"
   },
-  "kilde": "Kjøretøyforskriften / bilens instruksjonsbok",
+  "kilde": "Bilens instruksjonsbok, tema lufttrykk i dekk (ikke regelverk)",
   "bildebrief": "Mann som sjekker dekktrykk med manometer ved bensinstasjon"
  },
  {
@@ -173,32 +173,32 @@
     "id": "A",
     "text": {
      "no": "Slippe gassen og holde rattet rolig rett frem uten hard bremsing",
-     "en": "Ease off the accelerator and hold the wheel steady without hard braking",
+     "en": "Ease off the accelerator and hold the wheel steady and straight without hard braking",
      "th": "ปล่อยคันเร่งและจับพวงมาลัยให้นิ่งตรงโดยไม่เบรกแรง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bremse så hardt som mulig for å få grep",
-     "en": "Brake as hard as possible to regain grip",
-     "th": "เบรกให้แรงที่สุดเพื่อให้ยางกลับมาเกาะถนน"
+     "no": "Bremse så hardt som mulig for å få dekkene til å gripe igjen",
+     "en": "Brake as hard as possible to make the tyres grip again",
+     "th": "เบรกให้แรงที่สุดเพื่อให้ยางกลับมาเกาะถนนอีกครั้ง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Svinge kraftig til siden for å komme ut av vannet",
-     "en": "Swerve sharply sideways to get out of the water",
-     "th": "หักพวงมาลัยแรงไปด้านข้างเพื่อพ้นน้ำ"
+     "no": "Svinge kraftig til siden for å komme raskt ut av vannet",
+     "en": "Swerve sharply to the side to get out of the water quickly",
+     "th": "หักพวงมาลัยแรงไปด้านข้างเพื่อให้พ้นน้ำอย่างรวดเร็ว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Gi litt mer gass for å kjøre over vannet",
-     "en": "Add more power to drive over the water",
-     "th": "เพิ่มคันเร่งเพื่อให้พ้นน้ำไป"
+     "no": "Gi litt mer gass slik at bilen kjører over vannfilmen",
+     "en": "Add a little more power so the car drives across the water film",
+     "th": "เพิ่มคันเร่งเล็กน้อยให้รถวิ่งข้ามแผ่นน้ำไป"
     }
    }
   ],
@@ -208,7 +208,7 @@
    "en": "The tyres have lost contact with the road, so braking and sharp steering do not work. Ease off, keep the wheel straight and let the speed drop until the tyres grip again.",
    "th": "ยางเสียการสัมผัสกับพื้นถนน การเบรกและหักพวงมาลัยแรงจึงไม่ได้ผล ให้ปล่อยคันเร่ง จับพวงมาลัยตรง และรอให้ความเร็วลดจนยางเกาะถนนอีกครั้ง"
   },
-  "kilde": "Vegtrafikkloven § 3 / generell kjøreteknikk",
+  "kilde": "Vegtrafikkloven § 3 (generell aktsomhetsplikt) og generell kjøreteknikk",
   "bildebrief": "Vei med store vannpytter i regnvær"
  },
  {
@@ -219,39 +219,39 @@
   "question": {
    "no": "Du må nødbremse i en bil med ABS og vil samtidig unngå en hindring. Hva er riktig?",
    "en": "You must emergency-brake in a car with ABS and also want to avoid an obstacle. What is correct?",
-   "th": "ต้องเบรกฉุกเฉินในรถที่มี ABS และต้องการหลบสิ่งกีดขวางด้วย ข้อใดถูกต้อง"
+   "th": "ต้องเบรกฉุกเฉินในรถที่มี ABS (ABS-bremser) และต้องการหลบสิ่งกีดขวางด้วย ข้อใดถูกต้อง"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Trykk bremsepedalen helt ned, hold trykket og styr rundt hindringen",
-     "en": "Press the brake pedal fully, keep the pressure and steer around the obstacle",
+     "no": "Trykke bremsepedalen helt ned, holde trykket og styre rundt hindringen",
+     "en": "Press the brake pedal fully down, keep the pressure and steer around the obstacle",
      "th": "เหยียบเบรกจนสุด คงแรงกดไว้ และหักหลบสิ่งกีดขวาง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Pump bremsen raskt så hjulene ikke låser seg",
-     "en": "Pump the brake quickly so the wheels do not lock",
-     "th": "เหยียบเบรกถี่ ๆ เพื่อไม่ให้ล้อล็อก"
+     "no": "Pumpe bremsen raskt og kraftig så hjulene ikke får tid til å låse seg",
+     "en": "Pump the brake quickly and hard so the wheels have no time to lock",
+     "th": "เหยียบเบรกถี่ ๆ และแรง เพื่อไม่ให้ล้อมีเวลาล็อก"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Slipp pedalen når den begynner å vibrere",
-     "en": "Release the pedal when it starts to pulse",
-     "th": "ปล่อยแป้นเมื่อรู้สึกว่าแป้นสั่น"
+     "no": "Slippe pedalen når den begynner å vibrere og trykke på nytt etterpå",
+     "en": "Release the pedal when it starts to pulse and press again afterwards",
+     "th": "ปล่อยแป้นเมื่อรู้สึกว่าแป้นสั่น แล้วเหยียบใหม่ภายหลัง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bremse lett og styre først etter at bilen står stille",
-     "en": "Brake lightly and only steer once the car has stopped",
-     "th": "เบรกเบา ๆ และเลี้ยวหลังจากรถหยุดสนิทเท่านั้น"
+     "no": "Bremse lett og vente med å styre til bilen har stoppet helt",
+     "en": "Brake lightly and wait to steer until the car has stopped completely",
+     "th": "เบรกเบา ๆ และรอเลี้ยวจนกว่ารถจะหยุดสนิท"
     }
    }
   ],
@@ -259,9 +259,9 @@
   "explanation": {
    "no": "ABS hindrer at hjulene låser seg og gjør at du kan styre mens du bremser fullt. Pedalen kan pulsere og durre, og det er normalt, så du skal ikke slippe eller pumpe.",
    "en": "ABS stops the wheels locking so you can steer while braking fully. The pedal may pulse and buzz, which is normal, so do not release or pump it.",
-   "th": "ABS ป้องกันล้อล็อกจึงหักหลบได้ขณะเบรกเต็มที่ แป้นเบรกอาจสั่นกระตุก ซึ่งเป็นเรื่องปกติ จึงไม่ต้องปล่อยหรือเหยียบถี่ ๆ"
+   "th": "ABS (ABS-bremser) ป้องกันล้อล็อกจึงหักหลบได้ขณะเบรกเต็มที่ แป้นเบรกอาจสั่นกระตุก ซึ่งเป็นเรื่องปกติ จึงไม่ต้องปล่อยหรือเหยียบถี่ ๆ"
   },
-  "kilde": "Bilens instruksjonsbok / generell kjøreteknikk",
+  "kilde": "Bilens instruksjonsbok, tema ABS-bremser og generell kjøreteknikk (ikke regelverk)",
   "bildebrief": "Bil som bremser hardt foran en hindring med svingende bane"
  },
  {
@@ -272,7 +272,7 @@
   "question": {
    "no": "Hva er ABS-bremsenes viktigste fordel?",
    "en": "What is the main advantage of ABS brakes?",
-   "th": "ข้อดีสำคัญที่สุดของเบรก ABS คืออะไร"
+   "th": "ข้อดีสำคัญที่สุดของเบรก ABS (ABS-bremser) คืออะไร"
   },
   "options": [
    {
@@ -286,25 +286,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Bremselengden blir alltid kortere enn uten ABS",
-     "en": "The braking distance is always shorter than without ABS",
-     "th": "ระยะเบรกสั้นกว่ารถที่ไม่มี ABS เสมอ"
+     "no": "Bremselengden blir alltid kortere enn i en bil uten ABS",
+     "en": "The braking distance is always shorter than in a car without ABS",
+     "th": "ระยะเบรก (bremselengde) สั้นกว่ารถที่ไม่มี ABS (ABS-bremser) เสมอ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bilen kan kjøre raskere i sving",
-     "en": "The car can take bends faster",
-     "th": "รถเข้าโค้งด้วยความเร็วสูงขึ้นได้"
+     "no": "Bilen kan kjøres raskere gjennom svinger uten å miste grepet",
+     "en": "The car can be driven faster through bends without losing grip",
+     "th": "รถผ่านโค้งด้วยความเร็วสูงขึ้นได้โดยไม่เสียการยึดเกาะ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du trenger ikke tilpasse farten etter føret",
-     "en": "You do not need to adapt speed to the conditions",
-     "th": "ไม่ต้องปรับความเร็วให้เหมาะกับสภาพถนน"
+     "no": "Du kan holde høyere fart på glatt føre fordi bremsene aldri svikter",
+     "en": "You can keep a higher speed on slippery roads because the brakes never fail",
+     "th": "ขับเร็วขึ้นบนถนนลื่นได้เพราะเบรกไม่มีทางล้มเหลว"
     }
    }
   ],
@@ -312,9 +312,9 @@
   "explanation": {
    "no": "ABS styrer bremsetrykket per hjul slik at hjulene ikke låser, og da kan bilen styres. På løs grus eller snø kan bremselengden faktisk bli lengre. Farten må alltid tilpasses føret.",
    "en": "ABS controls brake pressure at each wheel so they do not lock, which keeps the car steerable. On loose gravel or snow the braking distance can even be longer. Speed must always suit the conditions.",
-   "th": "ABS ควบคุมแรงเบรกที่ล้อแต่ละล้อไม่ให้ล็อก รถจึงยังหักเลี้ยวได้ บนกรวดหรือหิมะระยะเบรกอาจยาวขึ้นด้วยซ้ำ ต้องปรับความเร็วให้เหมาะกับสภาพถนนเสมอ"
+   "th": "ABS (ABS-bremser) ควบคุมแรงเบรกที่ล้อแต่ละล้อไม่ให้ล็อก รถจึงยังหักเลี้ยวได้ บนกรวดหรือหิมะระยะเบรก (bremselengde) อาจยาวขึ้นด้วยซ้ำ ต้องปรับความเร็วให้เหมาะกับสภาพถนนเสมอ"
   },
-  "kilde": "Bilens instruksjonsbok / generell kjøreteknikk",
+  "kilde": "Bilens instruksjonsbok, tema ABS-bremser (ikke regelverk)",
   "bildebrief": "Illustrasjon av hjul med og uten låsing, ingen fasit"
  },
  {
@@ -325,13 +325,13 @@
   "question": {
    "no": "Hvordan hjelper ESP (elektronisk stabilitetskontroll) føreren?",
    "en": "How does ESP (electronic stability control) help the driver?",
-   "th": "ESP (ระบบควบคุมเสถียรภาพอิเล็กทรอนิกส์) ช่วยผู้ขับขี่อย่างไร"
+   "th": "ESP (stabilitetskontroll หรือระบบควบคุมเสถียรภาพอิเล็กทรอนิกส์) ช่วยผู้ขับขี่อย่างไร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Den bremser enkelthjul og reduserer motorkraft når bilen er i ferd med å skli",
+     "no": "Den bremser enkelthjul og kutter motorkraft når bilen er i ferd med å skli",
      "en": "It brakes individual wheels and cuts engine power when the car is about to skid",
      "th": "เบรกที่ล้อแต่ละล้อและลดกำลังเครื่องเมื่อรถกำลังจะลื่นไถล"
     }
@@ -339,25 +339,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Den gjør at bilen får kortere stopplengde på all type vei",
-     "en": "It gives the car a shorter stopping distance on every road type",
-     "th": "ทำให้ระยะหยุดรถสั้นลงบนถนนทุกชนิด"
+     "no": "Den gir bilen kortere stopplengde på alle typer veier og føre",
+     "en": "It gives the car a shorter stopping distance on every type of road and surface",
+     "th": "ทำให้ระยะหยุดรถ (stopplengde) สั้นลงบนถนนและสภาพพื้นผิวทุกประเภท"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Den hindrer at hjulene spinner bare ved start fra stillstand",
-     "en": "It only stops the wheels spinning when pulling away from standstill",
-     "th": "กันล้อหมุนฟรีเฉพาะตอนออกตัวจากจุดหยุดนิ่ง"
+     "no": "Den hindrer bare at hjulene spinner når bilen starter fra stillstand",
+     "en": "It only stops the wheels spinning when the car pulls away from standstill",
+     "th": "กันล้อหมุนฟรีเฉพาะตอนที่รถออกตัวจากจุดหยุดนิ่ง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den holder bilen i kjørefeltet ved å styre selv",
-     "en": "It keeps the car in its lane by steering itself",
-     "th": "ช่วยให้รถอยู่ในเลนโดยบังคับพวงมาลัยเอง"
+     "no": "Den holder bilen i kjørefeltet ved å styre selv gjennom svingene",
+     "en": "It keeps the car in its lane by steering itself through the bends",
+     "th": "ช่วยให้รถอยู่ในเลนโดยบังคับพวงมาลัยเองตลอดโค้ง"
     }
    }
   ],
@@ -367,7 +367,7 @@
    "en": "ESP compares the steering angle with the car's movement. If the car skids, it brakes single wheels and cuts power to stabilise it. It cannot change the limits of physics, so speed must still be adapted.",
    "th": "ESP เปรียบเทียบมุมพวงมาลัยกับการเคลื่อนที่ของรถ หากรถเริ่มลื่นไถล ระบบจะเบรกล้อบางล้อและลดกำลังเครื่องเพื่อให้รถนิ่ง แต่ไม่อาจเอาชนะขีดจำกัดทางฟิสิกส์ ความเร็วจึงยังต้องเหมาะสม"
   },
-  "kilde": "Bilens instruksjonsbok / generell kjøreteknikk",
+  "kilde": "Bilens instruksjonsbok, tema ESP/stabilitetskontroll (ikke regelverk)",
   "bildebrief": "Bil i en glatt sving sett ovenfra"
  },
  {
@@ -378,7 +378,7 @@
   "question": {
    "no": "Hva gjør antispinn (traction control) når et drivhjul begynner å spinne på glatt underlag?",
    "en": "What does traction control do when a driven wheel starts to spin on a slippery surface?",
-   "th": "ระบบกันล้อหมุนฟรี (traction control) ทำอะไรเมื่อล้อขับเคลื่อนเริ่มหมุนฟรีบนพื้นลื่น"
+   "th": "ระบบกันล้อหมุนฟรี (antispinn) (traction control) ทำอะไรเมื่อล้อขับเคลื่อนเริ่มหมุนฟรีบนพื้นลื่น"
   },
   "options": [
    {
@@ -392,25 +392,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Den låser alle hjulene for å stoppe bilen",
-     "en": "It locks all wheels to stop the car",
-     "th": "ล็อกล้อทุกล้อเพื่อหยุดรถ"
+     "no": "Den låser alle hjulene samtidig for å stoppe bilen fortere",
+     "en": "It locks all wheels at once to stop the car faster",
+     "th": "ล็อกล้อทุกล้อพร้อมกันเพื่อหยุดรถให้เร็วขึ้น"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Den øker motorkraften slik at bilen kommer seg ut",
-     "en": "It increases engine power so the car gets out",
-     "th": "เพิ่มกำลังเครื่องเพื่อให้รถหลุดออกไป"
+     "no": "Den øker motorkraften slik at bilen kommer seg løs fra underlaget",
+     "en": "It increases engine power so the car breaks free of the surface",
+     "th": "เพิ่มกำลังเครื่องเพื่อให้รถหลุดจากพื้นผิว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den slår av bremselysene for å spare strøm",
-     "en": "It switches off the brake lights to save power",
-     "th": "ปิดไฟเบรกเพื่อประหยัดไฟฟ้า"
+     "no": "Den kobler ut drivlinjen så bilen ruller fritt til hjulene får grep",
+     "en": "It disconnects the drivetrain so the car rolls freely until the wheels grip",
+     "th": "ตัดระบบขับเคลื่อนให้รถไหลเองจนกว่าล้อจะเกาะถนน"
     }
    }
   ],
@@ -420,7 +420,7 @@
    "en": "Traction control detects that one wheel spins faster than the others. It then brakes that wheel or cuts power so the car regains grip and stays stable while accelerating.",
    "th": "ระบบตรวจพบว่าล้อหนึ่งหมุนเร็วกว่าล้ออื่น จึงเบรกล้อนั้นหรือลดกำลังเครื่อง ทำให้รถกลับมาเกาะถนนและมั่นคงขณะเร่ง"
   },
-  "kilde": "Bilens instruksjonsbok",
+  "kilde": "Bilens instruksjonsbok, tema antispinn (ikke regelverk)",
   "bildebrief": "Bil som starter i en glatt bakke"
  },
  {
@@ -445,25 +445,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Bremsene slutter helt å virke",
-     "en": "The brakes stop working completely",
-     "th": "เบรกใช้ไม่ได้เลย"
+     "no": "Bremsene slutter helt å virke så snart motoren stopper",
+     "en": "The brakes stop working completely as soon as the engine stops",
+     "th": "เบรกใช้ไม่ได้เลยทันทีที่เครื่องดับ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bare parkeringsbremsen virker",
-     "en": "Only the parking brake works",
-     "th": "ใช้ได้เฉพาะเบรกมือ"
+     "no": "Bare parkeringsbremsen virker når motoren er avslått",
+     "en": "Only the parking brake works when the engine is off",
+     "th": "ใช้ได้เฉพาะเบรกมือ (parkeringsbrems) เมื่อเครื่องดับ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bremsene virker like lett som før",
-     "en": "The brakes work as lightly as before",
-     "th": "เบรกยังเบาเหมือนเดิม"
+     "no": "Bremsene virker like lett som før, uten at du må bruke mer kraft på pedalen enn vanlig",
+     "en": "The brakes work just as lightly as before, without you using more force on the pedal than usual",
+     "th": "เบรกยังเบาเหมือนเดิมโดยไม่ต้องออกแรงเหยียบแป้นมากกว่าปกติ"
     }
    }
   ],
@@ -471,9 +471,9 @@
   "explanation": {
    "no": "Bremseservoen får hjelp fra motoren. Når motoren er av, virker fortsatt bremsene hydraulisk, men du må bruke mye mer kraft. Ikke pump pedalen, og styr bilen trygt til siden.",
    "en": "The brake servo gets assistance from the engine. With the engine off the brakes still work hydraulically, but you need much more force. Do not pump the pedal, and steer the car safely aside.",
-   "th": "เซอร์โวเบรกอาศัยกำลังจากเครื่องยนต์ เมื่อเครื่องดับเบรกยังทำงานด้วยระบบไฮดรอลิก แต่ต้องออกแรงมากขึ้นมาก อย่าเหยียบถี่ ๆ และบังคับรถเข้าข้างทางอย่างปลอดภัย"
+   "th": "เซอร์โวเบรก (bremseservo) อาศัยกำลังจากเครื่องยนต์ เมื่อเครื่องดับเบรกยังทำงานด้วยระบบไฮดรอลิก แต่ต้องออกแรงมากขึ้นมาก อย่าเหยียบถี่ ๆ และบังคับรถเข้าข้างทางอย่างปลอดภัย"
   },
-  "kilde": "Bilens instruksjonsbok / generell kjøreteknikk",
+  "kilde": "Bilens instruksjonsbok, tema bremseservo (ikke regelverk)",
   "bildebrief": "Førers fot på bremsepedal i en bil med motor av"
  },
  {
@@ -492,31 +492,31 @@
     "text": {
      "no": "Velge lavt gir og bruke motorbrems, med korte bremsetrykk ved behov",
      "en": "Select a low gear and use engine braking, with short brake applications when needed",
-     "th": "ใช้เกียร์ต่ำและเบรกด้วยเครื่องยนต์ แล้วเบรกสั้น ๆ เมื่อจำเป็น"
+     "th": "ใช้เกียร์ต่ำและเบรกด้วยเครื่องยนต์ (motorbrems) แล้วเบรกสั้น ๆ เมื่อจำเป็น"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Kjøre i fri og bremse jevnt hele veien ned",
-     "en": "Coast in neutral and brake steadily all the way down",
-     "th": "เข้าเกียร์ว่างแล้วเบรกต่อเนื่องตลอดทางลง"
+     "no": "Kjøre i fri og bremse jevnt og lett hele veien ned",
+     "en": "Coast in neutral and brake steadily and lightly all the way down",
+     "th": "เข้าเกียร์ว่างแล้วเบรกเบา ๆ ต่อเนื่องตลอดทางลง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjøre i høyt gir og holde bremsepedalen lett nede",
-     "en": "Drive in a high gear and rest the brake pedal lightly",
-     "th": "ใช้เกียร์สูงและแตะแป้นเบรกค้างไว้เบา ๆ"
+     "no": "Kjøre i høyt gir og la foten hvile lett på bremsepedalen hele veien",
+     "en": "Drive in a high gear and rest your foot lightly on the brake pedal all the way",
+     "th": "ใช้เกียร์สูงและวางเท้าแตะแป้นเบรกเบา ๆ ตลอดทาง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Slå av motoren for å spare drivstoff",
-     "en": "Switch off the engine to save fuel",
-     "th": "ดับเครื่องเพื่อประหยัดน้ำมัน"
+     "no": "Slå av motoren for å spare drivstoff og rulle ned i bakken",
+     "en": "Switch off the engine to save fuel and roll down the hill",
+     "th": "ดับเครื่องเพื่อประหยัดน้ำมันแล้วปล่อยรถไหลลงเนิน"
     }
    }
   ],
@@ -526,7 +526,7 @@
    "en": "Continuous braking makes the brakes so hot they lose effect (brake fade). A low gear gives engine braking, and the brakes are saved for when you really need them.",
    "th": "การเบรกต่อเนื่องทำให้เบรกร้อนจัดจนประสิทธิภาพลดลง (bremsefading) เกียร์ต่ำให้เครื่องช่วยหน่วง และเก็บเบรกไว้ใช้เมื่อจำเป็นจริง ๆ"
   },
-  "kilde": "Generell kjøreteknikk / Trafikkreglene",
+  "kilde": "Generell kjøreteknikk (ikke regelverk), tema nedoverbakke og bremsefading",
   "bildebrief": "Lang, bratt nedoverbakke på fjellvei"
  },
  {
@@ -543,33 +543,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Kjøre sakte og bremse lett flere ganger på en trygg strekning for å tørke dem",
-     "en": "Drive slowly and brake lightly several times on a safe stretch to dry them",
-     "th": "ขับช้า ๆ แล้วเบรกเบา ๆ หลายครั้งในช่วงที่ปลอดภัยเพื่อให้เบรกแห้ง"
+     "no": "Kjøre sakte og bremse lett flere ganger på en trygg strekning",
+     "en": "Drive slowly and brake lightly several times on a safe stretch",
+     "th": "ขับช้า ๆ แล้วเบรกเบา ๆ หลายครั้งในช่วงที่ปลอดภัย"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Fortsette i samme fart siden bremsene tørker av seg selv",
-     "en": "Continue at the same speed since the brakes dry by themselves",
-     "th": "ขับต่อด้วยความเร็วเท่าเดิมเพราะเบรกจะแห้งเอง"
+     "no": "Fortsette i samme fart siden bremsene tørker av seg selv etter hvert",
+     "en": "Continue at the same speed since the brakes dry by themselves in time",
+     "th": "ขับต่อด้วยความเร็วเท่าเดิมเพราะเบรกจะแห้งเองในที่สุด"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bremse hardt én gang og holde pedalen nede",
-     "en": "Brake hard once and hold the pedal down",
-     "th": "เบรกแรงหนึ่งครั้งแล้วเหยียบค้างไว้"
+     "no": "Bremse hardt én gang og holde pedalen nede til bremsene er tørre",
+     "en": "Brake hard once and hold the pedal down until the brakes are dry",
+     "th": "เบรกแรงหนึ่งครั้งแล้วเหยียบค้างไว้จนกว่าเบรกจะแห้ง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Trekke i parkeringsbremsen så lenge du kjører",
-     "en": "Apply the parking brake for as long as you drive",
-     "th": "ดึงเบรกมือไว้ตลอดที่ขับ"
+     "no": "Trekke i parkeringsbremsen så lenge bilen er i bevegelse",
+     "en": "Apply the parking brake for as long as the car is moving",
+     "th": "ดึงเบรกมือ (parkeringsbrems) ไว้ตลอดเวลาที่รถเคลื่อนที่"
     }
    }
   ],
@@ -579,7 +579,7 @@
    "en": "Water between pads and discs reduces friction. Light braking warms the brakes and drives the water out. Do it without creating danger for the traffic behind.",
    "th": "น้ำระหว่างผ้าเบรกกับจานเบรกลดแรงเสียดทาน การเบรกเบา ๆ ทำให้เบรกอุ่นและไล่น้ำออก ทำโดยไม่ให้เกิดอันตรายกับรถที่ตามหลัง"
   },
-  "kilde": "Generell kjøreteknikk",
+  "kilde": "Generell kjøreteknikk (ikke regelverk), tema våte bremser",
   "bildebrief": "Bil som kjører ut av en dyp vannpytt"
  },
  {
@@ -590,7 +590,7 @@
   "question": {
    "no": "Du dobler farten fra 40 til 80 km/t. Omtrent hvor mye lengre blir selve bremselengden (uten reaksjonstid)?",
    "en": "You double speed from 40 to 80 km/h. Roughly how much longer does the braking distance itself become (without reaction time)?",
-   "th": "คุณเพิ่มความเร็วจาก 40 เป็น 80 กม./ชม. ระยะเบรกจริง (ไม่รวมระยะตอบสนอง) จะยาวขึ้นประมาณกี่เท่า"
+   "th": "คุณเพิ่มความเร็วจาก 40 เป็น 80 กม./ชม. ระยะเบรก (bremselengde) จริง (ไม่รวมระยะตอบสนอง (reaksjonslengde) ) จะยาวขึ้นประมาณกี่เท่า"
   },
   "options": [
    {
@@ -604,25 +604,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Omtrent dobbelt så lang",
-     "en": "About twice as long",
-     "th": "ประมาณ 2 เท่า"
+     "no": "Omtrent dobbelt så lang som ved 40 km/t",
+     "en": "About twice as long as at 40 km/h",
+     "th": "ประมาณ 2 เท่าของที่ 40 กม./ชม."
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Omtrent tre ganger så lang",
-     "en": "About three times as long",
-     "th": "ประมาณ 3 เท่า"
+     "no": "Omtrent tre ganger så lang som ved 40 km/t",
+     "en": "About three times as long as at 40 km/h",
+     "th": "ประมาณ 3 เท่าของที่ 40 กม./ชม."
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Omtrent like lang som før",
-     "en": "About the same as before",
-     "th": "ประมาณเท่าเดิม"
+     "no": "Omtrent like lang som ved 40 km/t",
+     "en": "About the same as at 40 km/h",
+     "th": "ประมาณเท่าเดิมกับที่ 40 กม./ชม."
     }
    }
   ],
@@ -630,9 +630,9 @@
   "explanation": {
    "no": "Bevegelsesenergien vokser med farten i andre potens. Dobbel fart gir derfor fire ganger så lang bremselengde, og det er grunnen til at litt fart ekstra gjør stor forskjell.",
    "en": "Kinetic energy grows with the square of speed. Double speed therefore gives four times the braking distance, which is why a little extra speed makes a big difference.",
-   "th": "พลังงานจลน์เพิ่มตามกำลังสองของความเร็ว ความเร็วสองเท่าจึงทำให้ระยะเบรกยาวเป็น 4 เท่า นี่คือเหตุผลที่ความเร็วเพิ่มเพียงเล็กน้อยก็เพิ่มความเสี่ยงมาก"
+   "th": "พลังงานจลน์เพิ่มตามกำลังสองของความเร็ว ความเร็วสองเท่าจึงทำให้ระยะเบรก (bremselengde) ยาวเป็น 4 เท่า นี่คือเหตุผลที่ความเร็วเพิ่มเพียงเล็กน้อยก็เพิ่มความเสี่ยงมาก"
   },
-  "kilde": "Generell fysikk i kjøreopplæringen",
+  "kilde": "Generell fysikk i kjøreopplæringen (ikke regelverk), tema bremselengde og fart",
   "bildebrief": "Diagram med to biler i ulik fart som bremser"
  },
  {
@@ -643,7 +643,7 @@
   "question": {
    "no": "Hvordan består stopplengden av deler?",
    "en": "What does the stopping distance consist of?",
-   "th": "ระยะหยุดรถประกอบด้วยอะไรบ้าง"
+   "th": "ระยะหยุดรถ (stopplengde) ประกอบด้วยอะไรบ้าง"
   },
   "options": [
    {
@@ -651,31 +651,31 @@
     "text": {
      "no": "Reaksjonslengde pluss bremselengde",
      "en": "Reaction distance plus braking distance",
-     "th": "ระยะตอบสนองบวกระยะเบรก"
+     "th": "ระยะตอบสนอง (reaksjonslengde) บวกระยะเบรก (bremselengde)"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bare bremselengden",
-     "en": "Only the braking distance",
-     "th": "ระยะเบรกอย่างเดียว"
+     "no": "Bare bremselengden, fra du trykker på pedalen til bilen står",
+     "en": "Only the braking distance, from pressing the pedal until the car stops",
+     "th": "ระยะเบรก (bremselengde) อย่างเดียว ตั้งแต่เหยียบแป้นจนรถหยุด"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bremselengde pluss lengden av bilen",
-     "en": "Braking distance plus the length of the car",
-     "th": "ระยะเบรกบวกความยาวของรถ"
+     "no": "Bremselengde pluss bilens egen lengde",
+     "en": "Braking distance plus the car's own length",
+     "th": "ระยะเบรก (bremselengde) บวกความยาวของตัวรถเอง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Reaksjonslengde minus bremselengde",
-     "en": "Reaction distance minus braking distance",
-     "th": "ระยะตอบสนองลบระยะเบรก"
+     "no": "Reaksjonslengde minus bremselengde, siden de motvirker hverandre",
+     "en": "Reaction distance minus braking distance, since they work against each other",
+     "th": "ระยะตอบสนอง (reaksjonslengde) ลบระยะเบรก (bremselengde) เพราะสองอย่างหักล้างกัน"
     }
    }
   ],
@@ -683,9 +683,9 @@
   "explanation": {
    "no": "Fra du ser faren til du har reagert, kjører bilen reaksjonslengden. Deretter kommer bremselengden til bilen står. Begge delene øker med farten.",
    "en": "From seeing the hazard until you react, the car travels the reaction distance. Then comes the braking distance until it stops. Both grow with speed.",
-   "th": "ตั้งแต่เห็นอันตรายจนถึงตอบสนอง รถเคลื่อนไปตามระยะตอบสนอง จากนั้นเป็นระยะเบรกจนรถหยุด ทั้งสองส่วนยาวขึ้นตามความเร็ว"
+   "th": "ตั้งแต่เห็นอันตรายจนถึงตอบสนอง รถเคลื่อนไปตามระยะตอบสนอง (reaksjonslengde) จากนั้นเป็นระยะเบรก (bremselengde) จนรถหยุด ทั้งสองส่วนยาวขึ้นตามความเร็ว"
   },
-  "kilde": "Generell kjøreteknikk",
+  "kilde": "Generell kjøreteknikk (ikke regelverk), tema stopplengde",
   "bildebrief": "Skisse av reaksjonsstrekning og bremsestrekning"
  },
  {
@@ -710,25 +710,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Ignorere lampen siden bilen går som vanlig",
-     "en": "Ignore the light since the car runs as usual",
-     "th": "ไม่ต้องสนใจเพราะรถเดินปกติ"
+     "no": "Ignorere lampen så lenge bilen går som den skal",
+     "en": "Ignore the light as long as the car runs as it should",
+     "th": "ไม่ต้องสนใจไฟตราบเท่าที่รถเดินปกติ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Stoppe umiddelbart og la bilen stå til den er kald",
-     "en": "Stop immediately and leave the car until it is cold",
-     "th": "จอดทันทีและทิ้งรถไว้จนเย็น"
+     "no": "Stoppe umiddelbart og la bilen stå til den er helt kald",
+     "en": "Stop immediately and leave the car until it is completely cold",
+     "th": "จอดทันทีและทิ้งรถไว้จนเย็นสนิท"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Fylle mer drivstoff slik at lampen slukker",
-     "en": "Add more fuel so the light goes out",
-     "th": "เติมน้ำมันเพิ่มเพื่อให้ไฟดับ"
+     "no": "Fylle på mer drivstoff slik at lampen slukker av seg selv",
+     "en": "Add more fuel so that the light goes out by itself",
+     "th": "เติมน้ำมันเพิ่มเพื่อให้ไฟดับไปเอง"
     }
    }
   ],
@@ -738,7 +738,7 @@
    "en": "A yellow light means something needs checking but is not necessarily urgent. It can raise emissions or damage the engine over time, so the car should go to a workshop without long delay.",
    "th": "ไฟสีเหลืองหมายความว่าต้องตรวจสอบ แต่ไม่จำเป็นต้องเร่งด่วนทันที อาจทำให้ไอเสียแย่ลงหรือเครื่องเสียหายในระยะยาว จึงควรนำรถเข้าอู่โดยไม่รอนาน"
   },
-  "kilde": "Bilens instruksjonsbok",
+  "kilde": "Bilens instruksjonsbok, tema varsellamper (ikke regelverk)",
   "bildebrief": "Instrumentpanel med lyst symbol, uten tekst"
  },
  {
@@ -763,25 +763,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Kjøre rolig videre til neste verksted",
-     "en": "Drive on calmly to the next workshop",
-     "th": "ขับต่ออย่างช้า ๆ ไปอู่ถัดไป"
+     "no": "Kjøre rolig videre til neste verksted uten å øke farten",
+     "en": "Drive on calmly to the next workshop without raising your speed",
+     "th": "ขับต่ออย่างช้า ๆ ไปอู่ถัดไปโดยไม่เพิ่มความเร็ว"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Øke turtallet slik at oljen sirkulerer bedre",
-     "en": "Raise the revs so the oil circulates better",
-     "th": "เร่งรอบเครื่องให้น้ำมันไหลเวียนดีขึ้น"
+     "no": "Øke turtallet en stund slik at oljen sirkulerer bedre",
+     "en": "Raise the revs for a while so the oil circulates better",
+     "th": "เร่งรอบเครื่องสักพักให้น้ำมันไหลเวียนดีขึ้น"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Vente til lampen slukker av seg selv uten å stoppe",
-     "en": "Wait for it to go out by itself without stopping",
-     "th": "รอให้ไฟดับเองโดยไม่ต้องจอด"
+     "no": "Vente til lampen slukker av seg selv uten å stoppe bilen eller lete etter årsaken",
+     "en": "Wait for the light to go out by itself without stopping the car or looking for the cause",
+     "th": "รอให้ไฟดับเองโดยไม่ต้องจอดรถหรือหาสาเหตุ"
     }
    }
   ],
@@ -791,7 +791,7 @@
    "en": "A red warning means danger. Without oil pressure the engine is poorly lubricated and can be destroyed within a short time. Stop safely, switch off and get help instead of driving on.",
    "th": "ไฟสีแดงหมายถึงอันตราย เมื่อไม่มีแรงดันน้ำมัน เครื่องจะหล่อลื่นไม่พอและอาจพังภายในเวลาสั้น ๆ ให้จอดอย่างปลอดภัย ดับเครื่อง และขอความช่วยเหลือแทนการขับต่อ"
   },
-  "kilde": "Bilens instruksjonsbok",
+  "kilde": "Bilens instruksjonsbok, tema varsellamper (ikke regelverk)",
   "bildebrief": "Instrumentpanel med rød lampe i form av oljekanne"
  },
  {
@@ -802,13 +802,13 @@
   "question": {
    "no": "Lampen for dekktrykk (TPMS) begynner å lyse. Hva betyr det vanligvis?",
    "en": "The tyre pressure light (TPMS) comes on. What does it usually mean?",
-   "th": "ไฟเตือนแรงดันลมยาง (TPMS) ติด โดยทั่วไปหมายความว่าอย่างไร"
+   "th": "ไฟเตือนแรงดันลมยาง (lufttrykk) (TPMS (dekktrykkvarsler) ) ติด โดยทั่วไปหมายความว่าอย่างไร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Trykket i minst ett dekk er for lavt og bør kontrolleres",
+     "no": "Trykket i minst ett dekk er for lavt og bør sjekkes",
      "en": "The pressure in at least one tyre is too low and should be checked",
      "th": "แรงดันลมในยางอย่างน้อยหนึ่งเส้นต่ำเกินไปและควรตรวจ"
     }
@@ -816,25 +816,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Dekkene har for dypt mønster",
-     "en": "The tyres have too deep tread",
-     "th": "ดอกยางลึกเกินไป"
+     "no": "Mønsteret på dekkene er for dypt og må slipes ned",
+     "en": "The tread on the tyres is too deep and must be ground down",
+     "th": "ดอกยาง (mønster) ลึกเกินไปและต้องเจียให้ตื้นลง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Hjulene må rotere i bytte med de andre",
-     "en": "The wheels must be rotated with the others",
-     "th": "ต้องสลับตำแหน่งล้อ"
+     "no": "Hjulene må byttes om i en bestemt rekkefølge snart",
+     "en": "The wheels must soon be swapped round in a set order",
+     "th": "ต้องสลับตำแหน่งล้อตามลำดับที่กำหนดโดยเร็ว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bremseklossene er slitt ut",
-     "en": "The brake pads are worn out",
-     "th": "ผ้าเบรกหมด"
+     "no": "Bremseklossene på forhjulene er slitt ut og må skiftes",
+     "en": "The brake pads on the front wheels are worn out and must be replaced",
+     "th": "ผ้าเบรกที่ล้อหน้าหมดและต้องเปลี่ยน"
     }
    }
   ],
@@ -842,9 +842,9 @@
   "explanation": {
    "no": "Systemet måler trykket i dekkene og varsler når det er for lavt. Kjør til nærmeste sted og kontroller trykket med en trykkmåler, og fyll luft til anbefalt verdi.",
    "en": "The system measures tyre pressure and warns when it is too low. Go to the nearest suitable place, check the pressure with a gauge and inflate to the recommended value.",
-   "th": "ระบบวัดแรงดันลมยางและเตือนเมื่อต่ำเกินไป ให้ไปยังที่ใกล้ที่สุดที่เหมาะสม ตรวจแรงดันด้วยเกจ และเติมลมตามค่าที่แนะนำ"
+   "th": "ระบบวัดแรงดันลมยาง (lufttrykk) และเตือนเมื่อต่ำเกินไป ให้ไปยังที่ใกล้ที่สุดที่เหมาะสม ตรวจแรงดันด้วยเกจ และเติมลมตามค่าที่แนะนำ"
   },
-  "kilde": "Bilens instruksjonsbok",
+  "kilde": "Bilens instruksjonsbok, tema dekktrykkvarsler TPMS (ikke regelverk)",
   "bildebrief": "Instrumentpanel med lite symbol av dekk"
  },
  {
@@ -863,31 +863,31 @@
     "text": {
      "no": "Kjørelys eller nærlys hele døgnet",
      "en": "Daytime running lights or dipped headlights around the clock",
-     "th": "ไฟเดย์ไทม์รันนิ่งไลท์หรือไฟต่ำตลอด 24 ชั่วโมง"
+     "th": "ไฟเดย์ไทม์รันนิ่งไลท์ (kjørelys) หรือไฟต่ำ (nærlys) ตลอด 24 ชั่วโมง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Nærlys bare i mørket",
-     "en": "Dipped headlights only in the dark",
-     "th": "ไฟต่ำเฉพาะตอนมืด"
+     "no": "Nærlys bare når det er mørkt eller dårlig sikt",
+     "en": "Dipped headlights only when it is dark or visibility is poor",
+     "th": "ไฟต่ำ (nærlys) เฉพาะเมื่อมืดหรือทัศนวิสัยไม่ดี"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Parkeringslys i dagslys",
-     "en": "Parking lights in daylight",
-     "th": "ไฟจอดเมื่อมีแสงสว่าง"
+     "no": "Parkeringslys alene når det er dagslys ute",
+     "en": "Parking lights alone when it is daylight",
+     "th": "ไฟจอด (parkeringslys) อย่างเดียวเมื่อมีแสงสว่างตอนกลางวัน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Lys bare utenfor tettbygd strøk",
-     "en": "Lights only outside built-up areas",
-     "th": "เปิดไฟเฉพาะนอกเขตชุมชน"
+     "no": "Lys bare utenfor tettbygd strøk, ikke inne i byer",
+     "en": "Lights only outside built-up areas, not inside towns",
+     "th": "เปิดไฟเฉพาะนอกเขตชุมชน ไม่ต้องเปิดในเมือง"
     }
    }
   ],
@@ -895,9 +895,9 @@
   "explanation": {
    "no": "I Norge skal kjøretøy ha lys på døgnet rundt når de er i bevegelse. Kjørelys eller nærlys gjør bilen lettere å se for andre. Parkeringslys alene er ikke nok.",
    "en": "In Norway vehicles must have lights on around the clock while moving. Daytime running lights or dipped headlights make the car easier for others to see. Parking lights alone are not enough.",
-   "th": "ในนอร์เวย์รถที่กำลังเคลื่อนที่ต้องเปิดไฟตลอด 24 ชั่วโมง ไฟเดย์ไทม์หรือไฟต่ำทำให้ผู้อื่นเห็นรถง่ายขึ้น ไฟจอดอย่างเดียวไม่เพียงพอ"
+   "th": "ในนอร์เวย์รถที่กำลังเคลื่อนที่ต้องเปิดไฟตลอด 24 ชั่วโมง ไฟเดย์ไทม์หรือไฟต่ำ (nærlys) ทำให้ผู้อื่นเห็นรถง่ายขึ้น ไฟจอด (parkeringslys) อย่างเดียวไม่เพียงพอ"
   },
-  "kilde": "Trafikkreglene (bruk av lykter)",
+  "kilde": "Trafikkreglene (forskrift 21. mars 1986 nr. 747), tema bruk av lykter (paragraf ikke verifisert)",
   "bildebrief": "Bil på åpen vei i sterk dagslys"
  },
  {
@@ -908,23 +908,23 @@
   "question": {
    "no": "I hvilken situasjon skal du bytte fra fjernlys til nærlys?",
    "en": "In which situation must you switch from main beam to dipped beam?",
-   "th": "ในสถานการณ์ใดที่ต้องเปลี่ยนจากไฟสูงเป็นไฟต่ำ"
+   "th": "ในสถานการณ์ใดที่ต้องเปลี่ยนจากไฟสูง (fjernlys) เป็นไฟต่ำ (nærlys)"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Når du møter en bil eller kommer rett bak en annen bil du har tenkt å kjøre forbi",
-     "en": "When you meet a car or are close behind a car you intend to overtake",
-     "th": "เมื่อสวนกับรถหรืออยู่ใกล้หลังรถคันที่จะแซง"
+     "no": "Når du møter en bil eller kjører tett bak en annen bil",
+     "en": "When you meet a car or drive close behind another car",
+     "th": "เมื่อสวนกับรถหรือขับตามใกล้หลังรถอีกคัน"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bare når du møter en bil med fjernlys på",
-     "en": "Only when you meet a car with its main beam on",
-     "th": "เฉพาะเมื่อสวนกับรถที่เปิดไฟสูง"
+     "no": "Bare når du møter en bil som selv har fjernlys på",
+     "en": "Only when you meet a car that has its own main beam on",
+     "th": "เฉพาะเมื่อสวนกับรถที่เปิดไฟสูง (fjernlys) อยู่เอง"
     }
    },
    {
@@ -938,9 +938,9 @@
    {
     "id": "D",
     "text": {
-     "no": "Aldri, fjernlys er lov når veien er mørk",
-     "en": "Never, main beam is allowed whenever the road is dark",
-     "th": "ไม่ต้องเปลี่ยนเลย ไฟสูงใช้ได้เมื่อถนนมืด"
+     "no": "Aldri, så lenge veien er mørk er fjernlys alltid lov",
+     "en": "Never; as long as the road is dark, main beam is always allowed",
+     "th": "ไม่ต้องเปลี่ยนเลย ตราบใดที่ถนนมืด ไฟสูง (fjernlys) ใช้ได้เสมอ"
     }
    }
   ],
@@ -948,9 +948,9 @@
   "explanation": {
    "no": "Fjernlys blender og kan skape farlige situasjoner. Du skal bruke nærlys når du møter andre og når du kjører tett bak en bil, selv om den ikke selv har fjernlys.",
    "en": "Main beam dazzles and can create dangerous situations. You must use dipped beam when meeting others and when driving close behind a car, even if it does not use main beam itself.",
-   "th": "ไฟสูงทำให้ตาพร่าและอาจก่ออันตราย ต้องใช้ไฟต่ำเมื่อสวนกับผู้อื่นและเมื่อขับใกล้หลังรถคันหน้า แม้รถคันนั้นจะไม่ได้เปิดไฟสูงก็ตาม"
+   "th": "ไฟสูง (fjernlys) ทำให้ตาพร่าและอาจก่ออันตราย ต้องใช้ไฟต่ำ (nærlys) เมื่อสวนกับผู้อื่นและเมื่อขับใกล้หลังรถคันหน้า แม้รถคันนั้นจะไม่ได้เปิดไฟสูงก็ตาม"
   },
-  "kilde": "Trafikkreglene (bruk av lykter)",
+  "kilde": "Trafikkreglene (forskrift 21. mars 1986 nr. 747), tema bruk av lykter (paragraf ikke verifisert)",
   "bildebrief": "Mørk landevei med møtende bil i horisonten"
  },
  {
@@ -959,51 +959,51 @@
   "category": "Traffic Rules",
   "difficulty": "hard",
   "question": {
-   "no": "Når skal du bruke bakre tåkelys?",
-   "en": "When should you use the rear fog light?",
-   "th": "ควรใช้ไฟตัดหมอกท้ายเมื่อใด"
+   "no": "Hvorfor skal du slå av bakre tåkelys når sikten er blitt god igjen?",
+   "en": "Why should you switch off the rear fog light once visibility is good again?",
+   "th": "ทำไมจึงต้องปิดไฟตัดหมอกท้าย (tåkelys bak) เมื่อทัศนวิสัยกลับมาดีแล้ว"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Når sikten er sterkt redusert av tåke eller tett snøvær, og slå det av når sikten blir bedre",
-     "en": "When visibility is greatly reduced by fog or heavy snowfall, and switch it off when it improves",
-     "th": "เมื่อทัศนวิสัยแย่มากจากหมอกหรือหิมะตกหนัก และปิดเมื่อทัศนวิสัยดีขึ้น"
+     "no": "Det blender de bak og kan skjule bremselysene dine",
+     "en": "It dazzles those behind and can hide your brake lights",
+     "th": "ทำให้ผู้ตามหลังตาพร่าและอาจบังไฟเบรก (bremselys) ของคุณ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Alltid når det regner",
-     "en": "Always when it rains",
-     "th": "เมื่อฝนตกทุกครั้ง"
+     "no": "Det bruker så mye strøm at batteriet blir flatt etter få minutter",
+     "en": "It uses so much power that the battery goes flat after a few minutes",
+     "th": "สิ้นเปลืองไฟมากจนแบตเตอรี่หมดภายในไม่กี่นาที"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Når du kjører i mørket på tom vei",
-     "en": "When you drive in the dark on an empty road",
-     "th": "เมื่อขับในที่มืดบนถนนที่ว่างเปล่า"
+     "no": "Det er ulovlig å ha andre lykter tent samtidig som tåkelyset",
+     "en": "It is illegal to have other lights on at the same time as the fog light",
+     "th": "ผิดกฎหมายที่เปิดไฟอื่นพร้อมกับไฟตัดหมอก"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Når du står parkert langs veien om natten",
-     "en": "When you are parked by the road at night",
-     "th": "เมื่อจอดข้างทางตอนกลางคืน"
+     "no": "Det får bilen til å se ut som den står parkert og i ro",
+     "en": "It makes the car look as if it is parked and standing still",
+     "th": "ทำให้รถดูเหมือนจอดอยู่นิ่ง ๆ"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Det bakre tåkelyset er veldig sterkt og kan blende den som kommer bak når sikten er normal. Bruk det derfor bare ved virkelig dårlig sikt, og slå det av så snart sikten er god.",
-   "en": "The rear fog light is very bright and can dazzle the driver behind in normal visibility. Use it only when visibility is really poor and turn it off as soon as it is good.",
-   "th": "ไฟตัดหมอกท้ายสว่างมากและอาจทำให้ผู้ขับตามหลังตาพร่าเมื่อทัศนวิสัยปกติ จึงใช้เฉพาะเมื่อทัศนวิสัยแย่จริง ๆ และปิดทันทีเมื่อดีขึ้น"
+   "no": "Bakre tåkelys er veldig sterkt. Når sikten er god, blender det de som kommer bak deg, og det kan gjøre det vanskeligere å se bremselysene dine. Bruk det bare ved sterkt nedsatt sikt, og slå det av så snart sikten blir bedre.",
+   "en": "The rear fog light is very bright. When visibility is good it dazzles drivers behind you and can make your brake lights harder to see. Use it only when visibility is greatly reduced, and switch it off as soon as it improves.",
+   "th": "ไฟตัดหมอกท้าย (tåkelys bak) สว่างมาก เมื่อทัศนวิสัยดีจะทำให้ผู้ที่ตามหลังตาพร่าและอาจมองเห็นไฟเบรก (bremselys) ของคุณยากขึ้น ใช้เฉพาะเมื่อทัศนวิสัยแย่มาก และปิดทันทีเมื่อดีขึ้น"
   },
-  "kilde": "Trafikkreglene (bruk av lykter)",
+  "kilde": "Trafikkreglene (forskrift 21. mars 1986 nr. 747), tema bruk av lykter (paragraf ikke verifisert)",
   "bildebrief": "Bil i tett tåke sett bakfra"
  },
  {
@@ -1014,39 +1014,39 @@
   "question": {
    "no": "Når er det riktig å bruke nødlys (varselblink)?",
    "en": "When is it correct to use hazard lights?",
-   "th": "เมื่อใดที่การใช้ไฟฉุกเฉินถูกต้อง"
+   "th": "เมื่อใดที่การใช้ไฟฉุกเฉิน (nødlys) ถูกต้อง"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Når bilen stanser eller går sakte på grunn av fare, uhell eller feil, og kan hindre andre",
-     "en": "When the car stops or moves slowly because of danger, accident or fault and could obstruct others",
-     "th": "เมื่อรถหยุดหรือเคลื่อนช้าเพราะอันตราย อุบัติเหตุ หรือขัดข้อง และอาจกีดขวางผู้อื่น"
+     "no": "Når bilen stanser eller går sakte på grunn av fare, uhell eller feil",
+     "en": "When the car stops or moves slowly because of danger, an accident or a fault",
+     "th": "เมื่อรถหยุดหรือเคลื่อนช้าเพราะอันตราย อุบัติเหตุ หรือขัดข้อง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Når du parkerer ulovlig en kort stund",
-     "en": "When you park illegally for a short time",
-     "th": "เมื่อจอดผิดกฎหมายชั่วครู่"
+     "no": "Når du parkerer ulovlig en kort stund for å gjøre et raskt ærend i butikken",
+     "en": "When you park illegally for a short time to run a quick errand in a shop",
+     "th": "เมื่อจอดผิดกฎหมายชั่วครู่เพื่อไปทำธุระสั้น ๆ ในร้านค้า"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "For å takke en bil som slapp deg forbi",
-     "en": "To thank a car that let you pass",
-     "th": "เพื่อขอบคุณรถที่ให้ทาง"
+     "no": "For å takke en bil som slapp deg forbi i et smalt parti",
+     "en": "To thank a car that let you pass in a narrow stretch",
+     "th": "เพื่อขอบคุณรถที่ให้คุณผ่านในช่วงถนนแคบ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Når du kjører i tett tåke for å bli sett",
-     "en": "When driving in thick fog to be seen",
-     "th": "เมื่อขับในหมอกหนาเพื่อให้คนเห็น"
+     "no": "Når du kjører i tett tåke for at andre lettere skal se deg",
+     "en": "When driving in thick fog so that others can see you more easily",
+     "th": "เมื่อขับในหมอกหนาเพื่อให้ผู้อื่นเห็นคุณได้ง่ายขึ้น"
     }
    }
   ],
@@ -1054,9 +1054,9 @@
   "explanation": {
    "no": "Nødlys varsler om fare eller hindring. Å bruke dem for å unngå bot ved ulovlig parkering eller som takk er feil. I tåke skal du bruke riktig lys, ikke nødlys, mens du kjører.",
    "en": "Hazard lights warn of danger or an obstruction. Using them to avoid a fine for illegal parking or to say thanks is wrong. In fog use the proper lights, not hazard lights, while driving.",
-   "th": "ไฟฉุกเฉินใช้เตือนอันตรายหรือสิ่งกีดขวาง การใช้เพื่อเลี่ยงค่าปรับจากการจอดผิดกฎหมายหรือเพื่อขอบคุณถือว่าผิด ในหมอกให้ใช้ไฟที่ถูกต้องขณะขับ ไม่ใช่ไฟฉุกเฉิน"
+   "th": "ไฟฉุกเฉิน (nødlys) ใช้เตือนอันตรายหรือสิ่งกีดขวาง การใช้เพื่อเลี่ยงค่าปรับจากการจอดผิดกฎหมายหรือเพื่อขอบคุณถือว่าผิด ในหมอกให้ใช้ไฟที่ถูกต้องขณะขับ ไม่ใช่ไฟฉุกเฉิน"
   },
-  "kilde": "Trafikkreglene (bruk av nødlys)",
+  "kilde": "Trafikkreglene (forskrift 21. mars 1986 nr. 747), tema bruk av nødlys (paragraf ikke verifisert)",
   "bildebrief": "Bil stoppet i veikanten med blinkende lys"
  },
  {
@@ -1081,25 +1081,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Høyt oppe på lasten så den er lett å nå",
-     "en": "High on top of the load so it is easy to reach",
-     "th": "วางไว้บนสุดเพื่อหยิบง่าย"
+     "no": "Høyt oppe på lasten så den er lett å nå ved neste stopp",
+     "en": "High on top of the load so it is easy to reach at the next stop",
+     "th": "วางไว้บนสุดของสัมภาระเพื่อหยิบง่ายเมื่อจอดครั้งถัดไป"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Helt bakerst mot bakluken",
-     "en": "Right at the back against the tailgate",
-     "th": "วางชิดท้ายประตูหลังสุด"
+     "no": "Helt bakerst mot bakluken så den ikke tar plass fremme",
+     "en": "Right at the back against the tailgate so it takes no room further forward",
+     "th": "วางชิดท้ายประตูหลังสุดเพื่อไม่ให้เปลืองที่ด้านหน้า"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Løst i baksetet uten feste",
-     "en": "Loose on the back seat with no fastening",
-     "th": "วางหลวม ๆ บนเบาะหลังโดยไม่ยึด"
+     "no": "Løst i baksetet slik at den kan flyttes på underveis",
+     "en": "Loose on the back seat so it can be moved around on the way",
+     "th": "วางหลวม ๆ บนเบาะหลังเพื่อให้ย้ายได้ระหว่างทาง"
     }
    }
   ],
@@ -1107,9 +1107,9 @@
   "explanation": {
    "no": "Lav og fremskutt plassering holder tyngdepunktet lavt og gjør bilen stabil. Last som ikke er sikret kan fly fremover ved hard bremsing og skade de som sitter i bilen.",
    "en": "Low and forward placement keeps the centre of gravity low and the car stable. Unsecured cargo can fly forward under hard braking and injure the people in the car.",
-   "th": "การวางต่ำและชิดด้านหน้าทำให้จุดศูนย์ถ่วงต่ำและรถทรงตัวดี สัมภาระที่ไม่ยึดอาจพุ่งไปข้างหน้าเมื่อเบรกแรงและทำให้ผู้โดยสารบาดเจ็บ"
+   "th": "การวางต่ำและชิดด้านหน้าทำให้จุดศูนย์ถ่วง (tyngdepunkt) ต่ำและรถทรงตัวดี สัมภาระที่ไม่ยึดอาจพุ่งไปข้างหน้าเมื่อเบรกแรงและทำให้ผู้โดยสารบาดเจ็บ"
   },
-  "kilde": "Trafikkreglene / Kjøretøyforskriften (last)",
+  "kilde": "Trafikkreglene / Kjøretøyforskriften, tema last (paragraf ikke verifisert)",
   "bildebrief": "Bagasjerom lastet med tung kasse og lette poser"
  },
  {
@@ -1128,31 +1128,31 @@
     "text": {
      "no": "Tyngdepunktet blir høyere, så bilen blir mer ustabil i sving og sidevind",
      "en": "The centre of gravity rises, so the car becomes less stable in bends and crosswinds",
-     "th": "จุดศูนย์ถ่วงสูงขึ้น รถจึงทรงตัวแย่ลงในโค้งและลมข้าง"
+     "th": "จุดศูนย์ถ่วง (tyngdepunkt) สูงขึ้น รถจึงทรงตัวแย่ลงในโค้งและลมข้าง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bilen blir mer stabil fordi den blir tyngre",
-     "en": "The car becomes more stable because it is heavier",
-     "th": "รถทรงตัวดีขึ้นเพราะหนักขึ้น"
+     "no": "Bilen blir mer stabil i svingene fordi den blir tyngre og får mer masse å stå imot med",
+     "en": "The car becomes more stable in bends because it is heavier and has more mass to resist with",
+     "th": "รถทรงตัวดีขึ้นในโค้งเพราะหนักขึ้นและมีมวลต้านแรงมากขึ้น"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bremselengden blir kortere",
-     "en": "The braking distance gets shorter",
-     "th": "ระยะเบรกสั้นลง"
+     "no": "Bremselengden blir kortere fordi dekkene presses hardere mot veien",
+     "en": "The braking distance gets shorter because the tyres press harder on the road",
+     "th": "ระยะเบรก (bremselengde) สั้นลงเพราะยางกดถนนแรงขึ้น"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Det er ingen forskjell så lenge lasten er festet",
-     "en": "There is no difference as long as the cargo is fastened",
-     "th": "ไม่มีความแตกต่างถ้ายึดของแน่น"
+     "no": "Det blir ingen forskjell så lenge lasten er godt festet og jevnt fordelt",
+     "en": "There is no difference as long as the cargo is well secured and evenly spread",
+     "th": "ไม่มีความแตกต่างตราบที่ยึดของแน่นและกระจายน้ำหนักสม่ำเสมอ"
     }
    }
   ],
@@ -1160,9 +1160,9 @@
   "explanation": {
    "no": "Vekt høyt oppe løfter tyngdepunktet og øker veltefaren i sving og vind. Du må ikke overskride største tillatte taklast i bilens instruksjonsbok, og du må kjøre rolig.",
    "en": "Weight high up raises the centre of gravity and increases the rollover risk in bends and wind. You must not exceed the maximum roof load in the car's manual, and drive calmly.",
-   "th": "น้ำหนักที่อยู่สูงยกจุดศูนย์ถ่วงขึ้น เพิ่มความเสี่ยงรถพลิกในโค้งและลม ห้ามเกินน้ำหนักบรรทุกหลังคาสูงสุดในคู่มือรถ และต้องขับอย่างนุ่มนวล"
+   "th": "น้ำหนักที่อยู่สูงยกจุดศูนย์ถ่วง (tyngdepunkt) ขึ้น เพิ่มความเสี่ยงรถพลิกในโค้งและลม ห้ามเกินน้ำหนักบรรทุกหลังคาสูงสุดในคู่มือรถ และต้องขับอย่างนุ่มนวล"
   },
-  "kilde": "Kjøretøyforskriften / bilens instruksjonsbok",
+  "kilde": "Kjøretøyforskriften / bilens instruksjonsbok, tema taklast (paragraf ikke verifisert)",
   "bildebrief": "Bil med takboks i sidevind"
  },
  {
@@ -1173,39 +1173,39 @@
   "question": {
    "no": "Lasten på bilen dekker bakre lykter og skiltet. Hva er riktig?",
    "en": "The load on the car covers the rear lights and the number plate. What is correct?",
-   "th": "สัมภาระบนรถบังไฟท้ายและป้ายทะเบียน ข้อใดถูกต้อง"
+   "th": "สัมภาระบนรถบังไฟท้ายและป้ายทะเบียน (skilt) ข้อใดถูกต้อง"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Lykter og skilt må være synlige, så lasten må flyttes eller det må brukes ekstra lykter og skilt",
-     "en": "Lights and plate must be visible, so move the load or use extra lights and a plate",
-     "th": "ไฟและป้ายต้องมองเห็นได้ จึงต้องย้ายสัมภาระหรือใช้ไฟและป้ายเพิ่ม"
+     "no": "Lykter og skilt må være synlige for de bak, så lasten må flyttes",
+     "en": "Lights and plate must be visible to those behind, so the load must be moved",
+     "th": "ไฟและป้ายต้องมองเห็นได้สำหรับผู้ที่ตามหลัง จึงต้องย้ายสัมภาระ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Det er lov når turen er kort",
-     "en": "It is allowed when the trip is short",
-     "th": "ทำได้ถ้าเป็นการเดินทางสั้น ๆ"
+     "no": "Det er lov så lenge turen er kort, farten er lav og det er dagslys ute",
+     "en": "It is allowed as long as the trip is short, the speed is low and it is daylight",
+     "th": "ทำได้ตราบที่เดินทางสั้น ความเร็วต่ำ และมีแสงกลางวัน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Det er lov i dagslys",
-     "en": "It is allowed in daylight",
-     "th": "ทำได้ตอนกลางวัน"
+     "no": "Det er lov så lenge du holder deg utenfor tettbygd strøk og ikke kjører i mørket",
+     "en": "It is allowed as long as you stay outside built-up areas and do not drive in the dark",
+     "th": "ทำได้ตราบที่อยู่นอกเขตชุมชนและไม่ขับตอนมืด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Det er lov hvis blinklysene fungerer",
-     "en": "It is allowed if the indicators work",
-     "th": "ทำได้ถ้าไฟเลี้ยวยังใช้งานได้"
+     "no": "Det er lov hvis blinklysene og nærlyset foran fungerer som de skal",
+     "en": "It is allowed if the indicators and the front dipped lights work as they should",
+     "th": "ทำได้ถ้าไฟเลี้ยว (blinklys) และไฟต่ำ (nærlys) ด้านหน้ายังใช้งานได้ปกติ"
     }
    }
   ],
@@ -1213,9 +1213,9 @@
   "explanation": {
    "no": "Bremselys, blinklys og skilt skal kunne sees av de som kommer bak, uansett tid på døgnet. Dekker lasten dem, må du ordne synlighet før du kjører.",
    "en": "Brake lights, indicators and number plate must be seen by those behind at any time of day. If the load covers them, you must arrange visibility before driving.",
-   "th": "ไฟเบรก ไฟเลี้ยว และป้ายทะเบียนต้องให้ผู้ที่ตามหลังมองเห็นได้ทุกเวลา หากสัมภาระบัง ต้องจัดการให้มองเห็นก่อนออกเดินทาง"
+   "th": "ไฟเบรก (bremselys) ไฟเลี้ยว (blinklys) และป้ายทะเบียน (skilt) ต้องให้ผู้ที่ตามหลังมองเห็นได้ทุกเวลา หากสัมภาระบัง ต้องจัดการให้มองเห็นก่อนออกเดินทาง"
   },
-  "kilde": "Trafikkreglene / Kjøretøyforskriften (last)",
+  "kilde": "Trafikkreglene / Kjøretøyforskriften, tema last som skjuler lykter og skilt (paragraf ikke verifisert)",
   "bildebrief": "Bil med sykler på bakre feste som dekker lysene"
  },
  {
@@ -1232,33 +1232,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Ved kraftig bremsing eller kollisjon beholder de farten og kan kastes fremover mot de i bilen",
-     "en": "In heavy braking or a crash they keep their speed and can be thrown forward against the occupants",
-     "th": "เมื่อเบรกแรงหรือชน ของจะยังคงความเร็วเดิมและอาจพุ่งไปข้างหน้าใส่คนในรถ"
+     "no": "Ved hard bremsing eller kollisjon kastes de fremover mot de i bilen",
+     "en": "In hard braking or a crash they are thrown forward against the occupants",
+     "th": "เมื่อเบรกแรงหรือชน ของจะพุ่งไปข้างหน้าใส่คนในรถ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "De gjør bremsene varmere",
-     "en": "They make the brakes hotter",
-     "th": "ทำให้เบรกร้อนขึ้น"
+     "no": "De gjør at bremsene blir varmere og får svakere virkning over tid",
+     "en": "They make the brakes hotter and weaker in effect over time",
+     "th": "ทำให้เบรกร้อนขึ้นและประสิทธิภาพลดลงเมื่อเวลาผ่านไป"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "De øker bare drivstofforbruket",
-     "en": "They only increase fuel use",
-     "th": "ทำให้สิ้นเปลืองน้ำมันเท่านั้น"
+     "no": "De øker bare drivstofforbruket litt uten at det påvirker sikkerheten",
+     "en": "They only increase fuel use slightly without affecting safety",
+     "th": "ทำให้สิ้นเปลืองน้ำมันเพิ่มเล็กน้อยโดยไม่กระทบความปลอดภัย"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "De gjør dekkene mer utsatt for vannplaning",
-     "en": "They make the tyres more prone to aquaplaning",
-     "th": "ทำให้ยางลอยบนน้ำง่ายขึ้น"
+     "no": "De gjør dekkene mer utsatt for vannplaning på vått føre i høy fart",
+     "en": "They make the tyres more prone to aquaplaning on wet roads at high speed",
+     "th": "ทำให้ยางลอยบนน้ำง่ายขึ้นบนถนนเปียกเมื่อขับเร็ว"
     }
    }
   ],
@@ -1268,7 +1268,7 @@
    "en": "Loose items travel at the car's speed and in heavy braking they continue forward with great force. Cargo should therefore be secured with nets, straps or a partition.",
    "th": "ของที่วางหลวมเคลื่อนไปด้วยความเร็วเท่ารถ เมื่อเบรกแรงจะพุ่งไปข้างหน้าด้วยแรงมาก จึงควรยึดสัมภาระด้วยตาข่าย สายรัด หรือผนังกั้น"
   },
-  "kilde": "Trafikkreglene / Vegtrafikkloven § 3",
+  "kilde": "Trafikkreglene, tema sikring av last (paragraf ikke verifisert) / Vegtrafikkloven § 3 (generell aktsomhetsplikt)",
   "bildebrief": "Bagasjerom med løse gjenstander i bråbrems"
  },
  {
@@ -1279,7 +1279,7 @@
   "question": {
    "no": "Du skal kjøre en lang tur med full last og fullt belastet bil. Hva er normalt riktig med dekktrykket?",
    "en": "You are going on a long trip with a fully loaded car. What is normally correct about tyre pressure?",
-   "th": "คุณจะขับทางไกลโดยรถบรรทุกเต็ม โดยปกติเรื่องแรงดันลมยางข้อใดถูกต้อง"
+   "th": "คุณจะขับทางไกลโดยรถบรรทุกเต็ม โดยปกติเรื่องแรงดันลมยาง (lufttrykk) ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -1293,25 +1293,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Redusere trykket for å få bedre grep",
-     "en": "Reduce the pressure for better grip",
-     "th": "ลดแรงดันเพื่อให้เกาะถนนดีขึ้น"
+     "no": "Redusere trykket litt for å få bedre grep og mykere kjøring",
+     "en": "Reduce the pressure a little for better grip and a softer ride",
+     "th": "ลดแรงดันลงเล็กน้อยเพื่อให้เกาะถนนดีขึ้นและนุ่มขึ้น"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Holde samme trykk uansett last",
-     "en": "Keep the same pressure regardless of load",
-     "th": "ใช้แรงดันเท่าเดิมไม่ว่าจะบรรทุกเท่าใด"
+     "no": "Holde samme trykk som ved vanlig last uansett hvor tungt bilen er lastet",
+     "en": "Keep the same pressure as with a normal load however heavily the car is loaded",
+     "th": "ใช้แรงดันเท่ากับการบรรทุกปกติไม่ว่าจะบรรทุกหนักเพียงใด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Slippe ut luft slik at dekkene blir mykere",
-     "en": "Let air out so the tyres become softer",
-     "th": "ปล่อยลมออกให้ยางนุ่มขึ้น"
+     "no": "Slippe ut luft slik at dekkene blir mykere og bærer vekten bedre",
+     "en": "Let air out so the tyres become softer and carry the weight better",
+     "th": "ปล่อยลมออกให้ยางนุ่มขึ้นและรับน้ำหนักได้ดีขึ้น"
     }
    }
   ],
@@ -1321,7 +1321,7 @@
    "en": "Heavy load squashes the tyres, so pressure must be higher to hold the right shape. The manufacturer gives values for normal and full load, usually in the manual or on the door.",
    "th": "น้ำหนักมากกดยางให้แบน จึงต้องเพิ่มแรงดันเพื่อรักษารูปทรง ผู้ผลิตรถระบุค่าสำหรับการบรรทุกปกติและเต็ม ซึ่งมักอยู่ในคู่มือหรือที่ขอบประตู"
   },
-  "kilde": "Bilens instruksjonsbok / dekkprodusent",
+  "kilde": "Bilens instruksjonsbok / dekkprodusent, tema lufttrykk ved full last (ikke regelverk)",
   "bildebrief": "Bil med full bagasje og fire personer"
  },
  {
@@ -1330,9 +1330,9 @@
   "category": "Traffic Rules",
   "difficulty": "hard",
   "question": {
-   "no": "Du har førerkort klasse B. Hva kan du uten tilleggsopplæring trekke etter en personbil?",
-   "en": "You hold a class B licence. What may you tow behind a car without further training?",
-   "th": "คุณมีใบขับขี่ชั้น B โดยไม่ต้องฝึกเพิ่ม ลากอะไรได้บ้างหลังรถยนต์นั่ง"
+   "no": "Du har førerkort klasse B uten kode 96. Hvilken tilhenger kan du trekke uavhengig av hva bilen veier, så lenge bilen er godkjent for å trekke den?",
+   "en": "You hold a class B licence without code 96. Which trailer can you pull regardless of the car's own weight, as long as the car is approved to pull it?",
+   "th": "คุณมีใบขับขี่ชั้น B (klasse B) โดยไม่มีรหัส 96 ลากรถพ่วง (tilhenger) แบบใดได้ไม่ว่ารถจะหนักเท่าใด ตราบที่รถได้รับอนุญาตให้ลาก"
   },
   "options": [
    {
@@ -1340,41 +1340,41 @@
     "text": {
      "no": "En tilhenger med tillatt totalvekt på inntil 750 kg",
      "en": "A trailer with a maximum permitted weight of up to 750 kg",
-     "th": "รถพ่วงที่มีน้ำหนักรวมสูงสุดที่อนุญาตไม่เกิน 750 กก."
+     "th": "รถพ่วง (tilhenger) ที่มีน้ำหนักรวมสูงสุดที่อนุญาตไม่เกิน 750 กก."
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "En tilhenger på inntil 1000 kg uansett bilens vekt",
-     "en": "A trailer up to 1000 kg whatever the car weighs",
-     "th": "รถพ่วงไม่เกิน 1000 กก. ไม่ว่ารถจะหนักเท่าใด"
+     "no": "En tilhenger med tillatt totalvekt på inntil 1000 kg",
+     "en": "A trailer with a maximum permitted weight of up to 1000 kg",
+     "th": "รถพ่วง (tilhenger) ที่มีน้ำหนักรวมสูงสุดที่อนุญาตไม่เกิน 1000 กก."
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "En tilhenger på inntil 1500 kg uansett bilens vekt",
-     "en": "A trailer up to 1500 kg whatever the car weighs",
-     "th": "รถพ่วงไม่เกิน 1500 กก. ไม่ว่ารถจะหนักเท่าใด"
+     "no": "En tilhenger med tillatt totalvekt på inntil 1500 kg",
+     "en": "A trailer with a maximum permitted weight of up to 1500 kg",
+     "th": "รถพ่วง (tilhenger) ที่มีน้ำหนักรวมสูงสุดที่อนุญาตไม่เกิน 1500 กก."
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Enhver tilhenger så lenge bilen er sterk nok",
-     "en": "Any trailer as long as the car is strong enough",
-     "th": "รถพ่วงใดก็ได้ตราบที่รถแรงพอ"
+     "no": "Enhver tilhenger så lenge bilen er sterk nok til å trekke den",
+     "en": "Any trailer as long as the car is strong enough to pull it",
+     "th": "รถพ่วง (tilhenger) ใดก็ได้ตราบที่รถแรงพอจะลาก"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Klasse B gir rett til tilhenger inntil 750 kg totalvekt. Tyngre tilhengere er tillatt bare når samlet totalvekt for bil og tilhenger ikke overstiger grensen på 4250 kg.",
-   "en": "Class B allows a trailer up to 750 kg gross weight. Heavier trailers are allowed only when the combined weight of car and trailer does not exceed the 4250 kg limit.",
-   "th": "ชั้น B ให้ลากรถพ่วงที่น้ำหนักรวมไม่เกิน 750 กก. รถพ่วงที่หนักกว่านั้นลากได้เมื่อน้ำหนักรวมของรถและรถพ่วงไม่เกิน 4250 กก. เท่านั้น"
+   "no": "Klasse B gir rett til å trekke tilhenger med tillatt totalvekt inntil 750 kg. Er tilhengeren tyngre, må samlet tillatt totalvekt for bil og tilhenger være høyst 3500 kg. Over det kreves kode 96 eller klasse BE.",
+   "en": "Class B lets you pull a trailer with a maximum permitted weight of up to 750 kg. If the trailer is heavier, the combined permitted weight of car and trailer must be at most 3500 kg. Above that you need code 96 or class BE.",
+   "th": "ชั้น B (klasse B) ให้ลากรถพ่วง (tilhenger) ที่มีน้ำหนักรวมที่อนุญาตไม่เกิน 750 กก. หากรถพ่วงหนักกว่านั้น น้ำหนักรวมที่อนุญาตของรถและรถพ่วงต้องไม่เกิน 3500 กก. เกินกว่านั้นต้องมีรหัส 96 (kode 96) หรือชั้น BE"
   },
-  "kilde": "Førerkortforskriften (klasse B)",
+  "kilde": "Førerkortforskriften, tema klasse B og tilhenger (paragraf ikke verifisert)",
   "bildebrief": "Personbil med liten tilhenger"
  },
  {
@@ -1383,13 +1383,21 @@
   "category": "Traffic Rules",
   "difficulty": "hard",
   "question": {
-   "no": "En bil har tillatt totalvekt 2200 kg. Hva er høyeste tillatte totalvekt for en tilhenger du kan kjøre med klasse B?",
-   "en": "A car has a permitted gross weight of 2200 kg. What is the highest permitted gross weight of a trailer you may tow with class B?",
-   "th": "รถคันหนึ่งมีน้ำหนักรวมที่อนุญาต 2200 กก. รถพ่วงที่คุณลากได้ด้วยชั้น B มีน้ำหนักรวมสูงสุดเท่าใด"
+   "no": "Du har klasse B uten kode 96. Bilen har tillatt totalvekt 2200 kg, og du vil trekke en tilhenger som er tyngre enn 750 kg. Hva er høyeste tillatte totalvekt for tilhengeren?",
+   "en": "You hold class B without code 96. The car has a permitted total weight of 2200 kg and you want to pull a trailer heavier than 750 kg. What is the highest permitted total weight of the trailer?",
+   "th": "คุณมีชั้น B (klasse B) โดยไม่มีรหัส 96 รถมีน้ำหนักรวมที่อนุญาต 2200 กก. และคุณจะลากรถพ่วง (tilhenger) ที่หนักเกิน 750 กก. รถพ่วงมีน้ำหนักรวมสูงสุดที่อนุญาตได้เท่าใด"
   },
   "options": [
    {
     "id": "A",
+    "text": {
+     "no": "1300 kg, slik at kombinasjonen blir 3500 kg",
+     "en": "1300 kg, so that the combination is 3500 kg",
+     "th": "1300 กก. เพื่อให้รวมเป็น 3500 กก."
+    }
+   },
+   {
+    "id": "B",
     "text": {
      "no": "2050 kg, slik at kombinasjonen blir 4250 kg",
      "en": "2050 kg, so that the combination is 4250 kg",
@@ -1397,37 +1405,29 @@
     }
    },
    {
-    "id": "B",
-    "text": {
-     "no": "2300 kg, slik at kombinasjonen blir 4500 kg",
-     "en": "2300 kg, so that the combination is 4500 kg",
-     "th": "2300 กก. เพื่อให้รวมเป็น 4500 กก."
-    }
-   },
-   {
     "id": "C",
     "text": {
-     "no": "3500 kg, som er grensen for tilhengeren",
-     "en": "3500 kg, which is the trailer limit",
-     "th": "3500 กก. ซึ่งเป็นขีดจำกัดของรถพ่วง"
+     "no": "3500 kg, som er grensen for selve tilhengeren",
+     "en": "3500 kg, which is the limit for the trailer itself",
+     "th": "3500 กก. ซึ่งเป็นขีดจำกัดของตัวรถพ่วง (tilhenger) เอง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "1050 kg, som er halvparten av 2100 kg",
-     "en": "1050 kg, which is half of 2100 kg",
-     "th": "1050 กก. ซึ่งเป็นครึ่งหนึ่งของ 2100 กก."
+     "no": "1500 kg, slik at kombinasjonen blir 3700 kg",
+     "en": "1500 kg, so that the combination is 3700 kg",
+     "th": "1500 กก. เพื่อให้รวมเป็น 3700 กก."
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Når tilhengeren er tyngre enn 750 kg, kan samlet totalvekt for bil og tilhenger høyst være 4250 kg. 4250 minus 2200 gir 2050 kg. Tilhengeren må også være innenfor bilens egen tillatte tilhengervekt.",
-   "en": "When the trailer is heavier than 750 kg, the combined gross weight of car and trailer can be at most 4250 kg. 4250 minus 2200 gives 2050 kg. The trailer must also be within the car's own permitted towing weight.",
-   "th": "เมื่อรถพ่วงหนักเกิน 750 กก. น้ำหนักรวมของรถและรถพ่วงต้องไม่เกิน 4250 กก. 4250 ลบ 2200 ได้ 2050 กก. และรถพ่วงต้องไม่เกินน้ำหนักลากที่รถอนุญาตด้วย"
+   "no": "Er tilhengeren tyngre enn 750 kg, kan samlet tillatt totalvekt for bil og tilhenger høyst være 3500 kg med klasse B uten kode 96. 3500 minus 2200 gir 1300 kg. Tilhengeren må også være innenfor bilens egen tillatte tilhengervekt.",
+   "en": "If the trailer is heavier than 750 kg, the combined permitted weight of car and trailer can be at most 3500 kg with class B without code 96. 3500 minus 2200 gives 1300 kg. The trailer must also be within the car's own permitted trailer weight.",
+   "th": "หากรถพ่วง (tilhenger) หนักเกิน 750 กก. น้ำหนักรวมที่อนุญาตของรถและรถพ่วงต้องไม่เกิน 3500 กก. สำหรับชั้น B ที่ไม่มีรหัส 96 (kode 96) 3500 ลบ 2200 ได้ 1300 กก. และรถพ่วงต้องไม่เกินน้ำหนักลากที่รถอนุญาตด้วย"
   },
-  "kilde": "Førerkortforskriften (klasse B)",
+  "kilde": "Førerkortforskriften, tema klasse B og kombinasjonsvekt (paragraf ikke verifisert)",
   "bildebrief": "Bil med stor campingvogn"
  },
  {
@@ -1438,39 +1438,39 @@
   "question": {
    "no": "Hvor finner du hvor tung tilhenger bilen din har lov til å trekke?",
    "en": "Where do you find how heavy a trailer your car is allowed to tow?",
-   "th": "คุณดูได้จากที่ใดว่ารถของคุณลากรถพ่วงหนักได้เท่าใด"
+   "th": "คุณดูได้จากที่ใดว่ารถของคุณลากรถพ่วง (tilhenger) หนักได้เท่าใด"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "I vognkortet til bilen",
-     "en": "In the car's registration certificate",
-     "th": "ในเล่มทะเบียนรถ (vognkort)"
+     "no": "I vognkortet til bilen din",
+     "en": "In your car's registration certificate",
+     "th": "ในเล่มทะเบียนรถ (vognkort) ของรถคุณ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "I førerkortet ditt",
-     "en": "On your driving licence",
-     "th": "ในใบขับขี่ของคุณ"
+     "no": "I førerkortet ditt, under kodene for klasse B",
+     "en": "On your driving licence, under the class B codes",
+     "th": "ในใบขับขี่ของคุณ ใต้รหัสของชั้น B"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "På tilhengerens dekk",
-     "en": "On the trailer's tyres",
-     "th": "บนยางของรถพ่วง"
+     "no": "På tilhengerens dekk, ved siden av lasteindeksen",
+     "en": "On the trailer's tyres, next to the load index",
+     "th": "บนยางของรถพ่วง (tilhenger) ข้างค่าดัชนีน้ำหนักบรรทุก"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Det er fritt valg så lenge du kjører sakte",
-     "en": "It is a free choice as long as you drive slowly",
-     "th": "เลือกได้อย่างอิสระถ้าขับช้า"
+     "no": "Det er fritt valg så lenge du kjører sakte og forsiktig",
+     "en": "It is a free choice as long as you drive slowly and carefully",
+     "th": "เลือกได้อย่างอิสระตราบที่ขับช้าและระมัดระวัง"
     }
    }
   ],
@@ -1478,9 +1478,9 @@
   "explanation": {
    "no": "Vognkortet oppgir største tillatte tilhengervekt for akkurat denne bilen. Overskrider du den, er det ulovlig og kan gi dårlig bremseevne og stabilitet.",
    "en": "The registration certificate states the maximum permitted trailer weight for this particular car. Exceeding it is illegal and can give poor braking and stability.",
-   "th": "เล่มทะเบียนระบุน้ำหนักรถพ่วงสูงสุดที่อนุญาตสำหรับรถคันนี้ การเกินถือว่าผิดกฎหมายและอาจทำให้เบรกและการทรงตัวแย่"
+   "th": "เล่มทะเบียน (vognkort) ระบุน้ำหนักรถพ่วง (tilhenger) สูงสุดที่อนุญาตสำหรับรถคันนี้ การเกินถือว่าผิดกฎหมายและอาจทำให้เบรกและการทรงตัวแย่"
   },
-  "kilde": "Kjøretøyforskriften / vognkort",
+  "kilde": "Kjøretøyforskriften, tema tillatt tilhengervekt og vognkort (paragraf ikke verifisert)",
   "bildebrief": "Utsnitt av vognkort uten tall"
  },
  {
@@ -1491,7 +1491,7 @@
   "question": {
    "no": "Tilhengeren begynner å slingre bakfra på en rett vei. Hva er riktig å gjøre?",
    "en": "The trailer starts to sway from behind on a straight road. What is the correct response?",
-   "th": "รถพ่วงเริ่มแกว่งด้านหลังบนถนนตรง ควรทำอย่างไรจึงถูกต้อง"
+   "th": "รถพ่วง (tilhenger) เริ่มแกว่งด้านหลังบนถนนตรง ควรทำอย่างไรจึงถูกต้อง"
   },
   "options": [
    {
@@ -1505,35 +1505,35 @@
    {
     "id": "B",
     "text": {
-     "no": "Bremse kraftig for å stoppe raskt",
-     "en": "Brake hard to stop quickly",
-     "th": "เบรกแรงเพื่อหยุดให้เร็ว"
+     "no": "Bremse kraftig for å stoppe hele kombinasjonen så fort som mulig",
+     "en": "Brake hard to stop the whole combination as quickly as possible",
+     "th": "เบรกแรงเพื่อหยุดรถและรถพ่วง (tilhenger) ทั้งชุดให้เร็วที่สุด"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Gi mer gass for å trekke tilhengeren rett",
-     "en": "Accelerate to pull the trailer straight",
-     "th": "เร่งความเร็วเพื่อดึงรถพ่วงให้ตรง"
+     "no": "Gi mer gass for å trekke tilhengeren rett ut av slingringen",
+     "en": "Accelerate to pull the trailer straight out of the sway",
+     "th": "เร่งความเร็วเพื่อดึงรถพ่วง (tilhenger) ให้ตรงออกจากการแกว่ง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Rykke i rattet motsatt vei av slingringen",
-     "en": "Jerk the wheel against the swaying",
-     "th": "สะบัดพวงมาลัยสวนทางกับการแกว่ง"
+     "no": "Rykke i rattet motsatt vei av slingringen for å rette opp raskt",
+     "en": "Jerk the wheel against the swaying to straighten up quickly",
+     "th": "สะบัดพวงมาลัยสวนทางกับการแกว่งเพื่อแก้ให้ตรงเร็ว ๆ"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Hard bremsing eller rattrykk kan gjøre slingringen verre og få tilhengeren til å bli en kniv. Ta av gassen, hold bilen rett og la farten synke naturlig før du bremser forsiktig.",
+   "no": "Hard bremsing eller rykk i rattet kan gjøre slingringen verre og få tilhengeren til å knekke inn mot bilen. Ta av gassen, hold bilen rett og la farten synke naturlig før du bremser forsiktig.",
    "en": "Hard braking or wheel jerks can make the swaying worse and cause the trailer to jackknife. Lift off, keep the car straight and let the speed fall before braking gently.",
-   "th": "การเบรกแรงหรือสะบัดพวงมาลัยทำให้แกว่งหนักขึ้นและรถพ่วงอาจหักพับ ให้ปล่อยคันเร่ง ประคองรถให้ตรง ปล่อยให้ความเร็วลดลงก่อนแล้วจึงเบรกเบา ๆ"
+   "th": "การเบรกแรงหรือสะบัดพวงมาลัยทำให้แกว่งหนักขึ้นและรถพ่วง (tilhenger) อาจหักพับ ให้ปล่อยคันเร่ง ประคองรถให้ตรง ปล่อยให้ความเร็วลดลงก่อนแล้วจึงเบรกเบา ๆ"
   },
-  "kilde": "Generell kjøreteknikk / Vegtrafikkloven § 3",
+  "kilde": "Vegtrafikkloven § 3 (generell aktsomhetsplikt) og generell kjøreteknikk",
   "bildebrief": "Bil med tilhenger som svinger fra side til side"
  },
  {
@@ -1544,7 +1544,7 @@
   "question": {
    "no": "Hva er formålet med brytervire (nødbremsewire) på en tilhenger med egne bremser?",
    "en": "What is the purpose of the breakaway cable on a trailer with its own brakes?",
-   "th": "สายเบรกฉุกเฉินบนรถพ่วงที่มีเบรกของตัวเองมีไว้เพื่ออะไร"
+   "th": "สายเบรกฉุกเฉินบนรถพ่วง (tilhenger) ที่มีเบรกของตัวเองมีไว้เพื่ออะไร"
   },
   "options": [
    {
@@ -1552,31 +1552,31 @@
     "text": {
      "no": "Å aktivere tilhengerens bremser hvis den løsner fra bilen",
      "en": "To apply the trailer's brakes if it breaks away from the car",
-     "th": "ให้เบรกรถพ่วงทำงานหากหลุดจากรถ"
+     "th": "ให้เบรกรถพ่วง (tilhenger) ทำงานหากหลุดจากรถ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Å lade tilhengerens batteri under kjøring",
-     "en": "To charge the trailer's battery while driving",
-     "th": "ชาร์จแบตเตอรี่รถพ่วงขณะขับ"
+     "no": "Å lade tilhengerens batteri mens du kjører, via bilens elanlegg",
+     "en": "To charge the trailer's battery while driving, via the car's electrical system",
+     "th": "ชาร์จแบตเตอรี่ของรถพ่วง (tilhenger) ขณะขับผ่านระบบไฟของรถ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Å holde lysene på tilhengeren tent",
-     "en": "To keep the trailer's lights on",
-     "th": "ให้ไฟรถพ่วงติดอยู่"
+     "no": "Å holde lysene på tilhengeren tent når den står parkert",
+     "en": "To keep the trailer's lights on when it is parked",
+     "th": "ให้ไฟรถพ่วง (tilhenger) ติดอยู่เมื่อจอด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Å støtte vekten av lasten på tilhengeren",
-     "en": "To support the weight of the load on the trailer",
-     "th": "รับน้ำหนักสัมภาระบนรถพ่วง"
+     "no": "Å bære vekten av lasten slik at dragkulen avlastes",
+     "en": "To carry the weight of the load so the tow ball is relieved",
+     "th": "รับน้ำหนักสัมภาระเพื่อลดภาระที่หัวลาก (kulevekt)"
     }
    }
   ],
@@ -1584,9 +1584,9 @@
   "explanation": {
    "no": "Hvis tilhengeren kobler fra under kjøring, trekker wiren i en mekanisme og bremser tilhengeren. Det hindrer at en fri tilhenger kommer inn i møtende trafikk.",
    "en": "If the trailer detaches while driving, the cable pulls a mechanism and brakes the trailer. This prevents a free trailer from entering oncoming traffic.",
-   "th": "หากรถพ่วงหลุดขณะขับ สายจะดึงกลไกให้เบรกรถพ่วง ช่วยป้องกันไม่ให้รถพ่วงที่หลุดเข้าไปในการจราจรสวนมา"
+   "th": "หากรถพ่วง (tilhenger) หลุดขณะขับ สายจะดึงกลไกให้เบรกรถพ่วง ช่วยป้องกันไม่ให้รถพ่วงที่หลุดเข้าไปในการจราจรสวนมา"
   },
-  "kilde": "Kjøretøyforskriften (tilhengerbremser)",
+  "kilde": "Kjøretøyforskriften, tema bremser på tilhenger (paragraf ikke verifisert)",
   "bildebrief": "Tilhengerdrag med liten wire festet til bilen"
  },
  {
@@ -1597,39 +1597,39 @@
   "question": {
    "no": "Hvilken effekt har det om tilhengeren er lastet slik at kulevekten (trykket på dragkulen) blir for lav?",
    "en": "What is the effect of loading the trailer so the nose weight (pressure on the towball) is too low?",
-   "th": "เมื่อโหลดรถพ่วงจนแรงกดบนหัวลาก (kulevekt) ต่ำเกินไป จะเกิดผลอย่างไร"
+   "th": "เมื่อโหลดรถพ่วง (tilhenger) จนแรงกดบนหัวลาก (kulevekt) ต่ำเกินไป จะเกิดผลอย่างไร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Tilhengeren kan slingre og bilens styring blir lett",
-     "en": "The trailer may sway and the car's steering feels light",
-     "th": "รถพ่วงอาจแกว่งและพวงมาลัยรถรู้สึกเบา"
+     "no": "Tilhengeren kan slingre og bilens styring kan kjennes lett",
+     "en": "The trailer may sway and the car's steering may feel light",
+     "th": "รถพ่วง (tilhenger) อาจแกว่งและพวงมาลัยรถอาจรู้สึกเบา"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bilen får bedre veigrep på forhjulene",
-     "en": "The car gets better front-wheel grip",
-     "th": "รถเกาะถนนที่ล้อหน้าดีขึ้น"
+     "no": "Bilen får bedre veigrep på forhjulene og mer stabil kjøring",
+     "en": "The car gets better front-wheel grip and steadier driving",
+     "th": "รถเกาะถนนที่ล้อหน้าดีขึ้นและขับนิ่งขึ้น"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Tilhengerens dekk holder lenger",
-     "en": "The trailer's tyres last longer",
-     "th": "ยางรถพ่วงใช้ได้นานขึ้น"
+     "no": "Tilhengerens dekk holder lenger fordi de belastes jevnere",
+     "en": "The trailer's tyres last longer because they are loaded more evenly",
+     "th": "ยางรถพ่วง (tilhenger) ใช้ได้นานขึ้นเพราะรับน้ำหนักสม่ำเสมอกว่า"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bremselengden blir alltid kortere",
-     "en": "The braking distance is always shorter",
-     "th": "ระยะเบรกสั้นลงเสมอ"
+     "no": "Bremselengden blir alltid kortere fordi tilhengeren er lettere",
+     "en": "The braking distance is always shorter because the trailer is lighter",
+     "th": "ระยะเบรก (bremselengde) สั้นลงเสมอเพราะรถพ่วง (tilhenger) เบากว่า"
     }
    }
   ],
@@ -1637,9 +1637,9 @@
   "explanation": {
    "no": "For lite vekt på dragkulen gjør tilhengeren ustabil, og den kan begynne å slingre. For mye vekt belaster bakakselen og løfter forhjulene. Tung last bør ligge over tilhengerens aksel.",
    "en": "Too little weight on the towball makes the trailer unstable and it can start to sway. Too much loads the rear axle and lightens the front wheels. Heavy cargo should sit over the trailer axle.",
-   "th": "น้ำหนักบนหัวลากน้อยเกินไปทำให้รถพ่วงไม่นิ่งและแกว่งได้ น้ำหนักมากเกินไปกดเพลาหลังและทำให้ล้อหน้าเบา สัมภาระหนักควรอยู่เหนือเพลารถพ่วง"
+   "th": "น้ำหนักบนหัวลาก (kulevekt) น้อยเกินไปทำให้รถพ่วง (tilhenger) ไม่นิ่งและแกว่งได้ น้ำหนักมากเกินไปกดเพลาหลังและทำให้ล้อหน้าเบา สัมภาระหนักควรอยู่เหนือเพลารถพ่วง"
   },
-  "kilde": "Kjøretøyforskriften / bilens instruksjonsbok",
+  "kilde": "Kjøretøyforskriften / bilens instruksjonsbok, tema kulevekt (paragraf ikke verifisert)",
   "bildebrief": "Tilhenger med kulekobling og lastet baksiden"
  },
  {
@@ -1664,25 +1664,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Ett år etter registrering",
-     "en": "One year after registration",
-     "th": "1 ปีหลังจดทะเบียน"
+     "no": "Ett år etter første gang bilen ble registrert",
+     "en": "One year after the car was first registered",
+     "th": "1 ปีหลังจดทะเบียนครั้งแรก"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "To år etter registrering",
-     "en": "Two years after registration",
-     "th": "2 ปีหลังจดทะเบียน"
+     "no": "To år etter første gang bilen ble registrert",
+     "en": "Two years after the car was first registered",
+     "th": "2 ปีหลังจดทะเบียนครั้งแรก"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Seks år etter registrering",
-     "en": "Six years after registration",
-     "th": "6 ปีหลังจดทะเบียน"
+     "no": "Seks år etter første gang bilen ble registrert i Norge",
+     "en": "Six years after the car was first registered in Norway",
+     "th": "6 ปีหลังจดทะเบียนครั้งแรกในนอร์เวย์"
     }
    }
   ],
@@ -1692,7 +1692,7 @@
    "en": "A new car is inspected for the first time four years after first registration. The owner is responsible for turning up in time, and the car must be roadworthy at all times.",
    "th": "รถใหม่ต้องตรวจครั้งแรก 4 ปีหลังจดทะเบียนครั้งแรก เจ้าของรับผิดชอบนำรถไปตรวจให้ทันเวลา และรถต้องอยู่ในสภาพปลอดภัยตลอดเวลา"
   },
-  "kilde": "Kjøretøyforskriften (periodisk kontroll)",
+  "kilde": "Kjøretøyforskriften, tema periodisk kjøretøykontroll (paragraf ikke verifisert)",
   "bildebrief": "Bil på kontrollstasjon"
  },
  {
@@ -1717,25 +1717,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Hvert år",
-     "en": "Every year",
-     "th": "ทุกปี"
+     "no": "Hvert år, uansett hvor gammel bilen er",
+     "en": "Every year, however old the car is",
+     "th": "ทุกปี ไม่ว่ารถจะเก่าเพียงใด"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Hvert fjerde år",
-     "en": "Every four years",
-     "th": "ทุก 4 ปี"
+     "no": "Hvert fjerde år, slik som ved første kontroll",
+     "en": "Every four years, as with the first inspection",
+     "th": "ทุก 4 ปี เหมือนการตรวจครั้งแรก"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Hvert tredje år",
-     "en": "Every three years",
-     "th": "ทุก 3 ปี"
+     "no": "Hvert tredje år for biler som er under ti år gamle",
+     "en": "Every three years for cars under ten years old",
+     "th": "ทุก 3 ปีสำหรับรถที่อายุไม่ถึงสิบปี"
     }
    }
   ],
@@ -1745,7 +1745,7 @@
    "en": "After the first inspection the car must be inspected every second year. If you drive after the deadline you risk a fine and the car may be prohibited from use.",
    "th": "หลังตรวจครั้งแรกต้องตรวจรถยนต์นั่งทุก 2 ปี หากขับเกินกำหนดอาจถูกปรับ และอาจถูกห้ามใช้รถ"
   },
-  "kilde": "Kjøretøyforskriften (periodisk kontroll)",
+  "kilde": "Kjøretøyforskriften, tema periodisk kjøretøykontroll (paragraf ikke verifisert)",
   "bildebrief": "Kontrollklistremerke på nummerskilt"
  },
  {
@@ -1764,31 +1764,31 @@
     "text": {
      "no": "Bilen bremser og lader batteriet, og bremselysene kan tennes",
      "en": "The car slows and charges the battery, and the brake lights may come on",
-     "th": "รถชะลอและชาร์จแบตเตอรี่ และไฟเบรกอาจติด"
+     "th": "รถชะลอและชาร์จแบตเตอรี่ และไฟเบรก (bremselys) อาจติด"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bilen ruller fritt uten å bremse",
-     "en": "The car coasts freely without slowing",
-     "th": "รถไหลเรื่อย ๆ โดยไม่ชะลอ"
+     "no": "Bilen ruller fritt uten å bremse, som i en bil med gir i fri og motoren slått av",
+     "en": "The car coasts freely without slowing, as in a car in neutral with the motor switched off",
+     "th": "รถไหลเรื่อย ๆ โดยไม่ชะลอ เหมือนรถที่เข้าเกียร์ว่างและดับมอเตอร์"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bremselysene tennes aldri",
-     "en": "The brake lights never come on",
-     "th": "ไฟเบรกไม่ติดเลย"
+     "no": "Bremselysene tennes aldri uansett hvor kraftig bilen bremser",
+     "en": "The brake lights never come on however hard the car slows",
+     "th": "ไฟเบรก (bremselys) ไม่ติดเลยไม่ว่ารถจะชะลอแรงเพียงใด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Motoren varmes opp for å spare strøm",
-     "en": "The motor warms up to save power",
-     "th": "มอเตอร์อุ่นขึ้นเพื่อประหยัดไฟ"
+     "no": "Motoren varmes opp for å spare strøm i batteriet",
+     "en": "The motor warms up to save power in the battery",
+     "th": "มอเตอร์อุ่นขึ้นเพื่อประหยัดไฟในแบตเตอรี่"
     }
    }
   ],
@@ -1798,7 +1798,7 @@
    "en": "The motor works as a generator and gives engine braking, so the car can slow noticeably without you pressing the brake. Be aware that the driver behind may get less warning.",
    "th": "มอเตอร์ทำหน้าที่เป็นเครื่องกำเนิดไฟฟ้าและหน่วงรถ รถจึงชะลอได้ชัดเจนโดยไม่ต้องแตะเบรก ควรระวังว่าผู้ขับที่ตามหลังอาจได้รับสัญญาณเตือนน้อยลง"
   },
-  "kilde": "Generell kjøreteknikk / Trafikkreglene",
+  "kilde": "Generell kjøreteknikk (ikke regelverk), tema elbil og regenerativ bremsing",
   "bildebrief": "Elbil som ruller av gassen"
  },
  {
@@ -1823,25 +1823,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Elbiler har lengre bremselengde enn alle andre biler",
-     "en": "Electric cars have a longer braking distance than all other cars",
-     "th": "รถไฟฟ้ามีระยะเบรกยาวกว่ารถทุกประเภท"
+     "no": "Elbiler har alltid lengre bremselengde enn alle andre biler",
+     "en": "Electric cars always have a longer braking distance than all other cars",
+     "th": "รถไฟฟ้ามีระยะเบรก (bremselengde) ยาวกว่ารถทุกประเภทเสมอ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Elbiler har ikke blinklys",
-     "en": "Electric cars do not have indicators",
-     "th": "รถไฟฟ้าไม่มีไฟเลี้ยว"
+     "no": "Elbiler mangler blinklys, så andre ikke ser hva du skal gjøre",
+     "en": "Electric cars lack indicators, so others cannot see what you will do",
+     "th": "รถไฟฟ้าไม่มีไฟเลี้ยว (blinklys) ผู้อื่นจึงไม่เห็นว่าคุณจะทำอะไร"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Fotgjengere har ikke vikeplikt mot elbiler",
-     "en": "Pedestrians have no duty to give way to electric cars",
-     "th": "คนเดินเท้าไม่มีหน้าที่ให้ทางรถไฟฟ้า"
+     "no": "Elbiler har egne regler som gir dem forkjørsrett over fotgjengere",
+     "en": "Electric cars have special rules giving them priority over pedestrians",
+     "th": "รถไฟฟ้ามีกฎพิเศษที่ให้สิทธิ์ก่อนคนเดินเท้า"
     }
    }
   ],
@@ -1851,7 +1851,7 @@
    "en": "Pedestrians and cyclists often use hearing to notice traffic. A quiet electric car can surprise them, so drive calmly, look carefully and show consideration.",
    "th": "คนเดินเท้าและนักปั่นมักใช้การได้ยินสังเกตการจราจร รถไฟฟ้าที่เงียบอาจทำให้พวกเขาตกใจ จึงควรขับช้า มองให้ดี และแสดงความเกรงใจ"
   },
-  "kilde": "Generell trafikksikkerhet",
+  "kilde": "Vegtrafikkloven § 3 (hensynsfull og aktpågivende), generell trafikksikkerhet",
   "bildebrief": "Elbil i lav fart ved fotgjengerfelt"
  },
  {
@@ -1876,25 +1876,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Bilen er helt avslått og kan ikke bevege seg",
-     "en": "The car is completely off and cannot move",
-     "th": "รถดับสนิทและเคลื่อนที่ไม่ได้"
+     "no": "Bilen er helt avslått og kan ikke bevege seg før du gir gass",
+     "en": "The car is completely off and cannot move until you press the accelerator",
+     "th": "รถดับสนิทและเคลื่อนที่ไม่ได้จนกว่าจะเหยียบคันเร่ง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bilen kan kun kjøre bakover",
-     "en": "The car can only drive in reverse",
-     "th": "รถไปได้เฉพาะถอยหลัง"
+     "no": "Bilen kan bare kjøre bakover til forbrenningsmotoren er varm",
+     "en": "The car can only drive in reverse until the combustion engine is warm",
+     "th": "รถไปได้เฉพาะถอยหลังจนกว่าเครื่องยนต์สันดาปจะอุ่น"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Forbrenningsmotoren starter bare når du skrur på radioen",
-     "en": "The combustion engine only starts when you turn on the radio",
-     "th": "เครื่องยนต์สันดาปสตาร์ตเมื่อเปิดวิทยุเท่านั้น"
+     "no": "Forbrenningsmotoren starter bare når du skrur på radioen eller lyset",
+     "en": "The combustion engine only starts when you turn on the radio or the lights",
+     "th": "เครื่องยนต์สันดาปสตาร์ตเมื่อเปิดวิทยุหรือไฟเท่านั้น"
     }
    }
   ],
@@ -1902,9 +1902,9 @@
   "explanation": {
    "no": "På en hybrid betyr «klar» at systemet er aktivt, selv om du ikke hører noe. Motoren kan starte av seg selv, og elmotoren kan gi kraft. Bruk parkeringsbrems og P-stilling når du forlater bilen.",
    "en": "On a hybrid, ready means the system is active even if you hear nothing. The engine can start by itself and the electric motor can give power. Use the parking brake and P when leaving the car.",
-   "th": "ในรถไฮบริด ready หมายความว่าระบบทำงานอยู่แม้ไม่ได้ยินเสียง เครื่องยนต์อาจสตาร์ตเองและมอเตอร์ไฟฟ้าส่งกำลังได้ ควรใช้เบรกมือและเกียร์ P เมื่อออกจากรถ"
+   "th": "ในรถไฮบริด ready หมายความว่าระบบทำงานอยู่แม้ไม่ได้ยินเสียง เครื่องยนต์อาจสตาร์ตเองและมอเตอร์ไฟฟ้าส่งกำลังได้ ควรใช้เบรกมือ (parkeringsbrems) และเกียร์ P เมื่อออกจากรถ"
   },
-  "kilde": "Bilens instruksjonsbok",
+  "kilde": "Bilens instruksjonsbok, tema hybridbil (ikke regelverk)",
   "bildebrief": "Dashbord på hybridbil med klar-lampe"
  },
  {
@@ -1921,33 +1921,33 @@
    {
     "id": "A",
     "text": {
-     "no": "La være å starte motoren og få bilen tømt og kjørt til verksted",
-     "en": "Do not start the engine and have the tank emptied and the car taken to a workshop",
-     "th": "ไม่สตาร์ตเครื่อง และให้ระบายถังน้ำมันและนำรถไปอู่"
+     "no": "La være å starte motoren og få bilen tømt og slept til verksted",
+     "en": "Do not start the engine and have the tank emptied and the car towed to a workshop",
+     "th": "ไม่สตาร์ตเครื่อง และให้ระบายถังน้ำมันและลากรถไปอู่"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Starte og kjøre til du har brukt opp tanken",
-     "en": "Start and drive until the tank is used up",
-     "th": "สตาร์ตและขับจนน้ำมันหมดถัง"
+     "no": "Starte og kjøre til du har brukt opp det som er i tanken",
+     "en": "Start and drive until you have used up what is in the tank",
+     "th": "สตาร์ตและขับจนน้ำมันในถังหมด"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Fylle riktig drivstoff på toppen og kjøre som vanlig",
-     "en": "Top up with the right fuel and drive as normal",
-     "th": "เติมน้ำมันที่ถูกต้องเพิ่มแล้วขับตามปกติ"
+     "no": "Fylle riktig drivstoff på toppen og kjøre som vanlig videre",
+     "en": "Top up with the right fuel and carry on driving as normal",
+     "th": "เติมน้ำมันที่ถูกต้องเพิ่มแล้วขับต่อตามปกติ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Starte motoren og kjøre sakte i 100 meter",
-     "en": "Start the engine and drive slowly for 100 metres",
-     "th": "สตาร์ตแล้วขับช้า ๆ ไป 100 เมตร"
+     "no": "Starte motoren og kjøre sakte i 100 meter for å se om den går som den skal",
+     "en": "Start the engine and drive slowly for 100 metres to see whether it runs as it should",
+     "th": "สตาร์ตแล้วขับช้า ๆ ไป 100 เมตรเพื่อดูว่าเครื่องเดินปกติไหม"
     }
    }
   ],
@@ -1957,7 +1957,7 @@
    "en": "If you start it, the wrong fuel circulates in the system and can ruin the pump and engine. The car should therefore not be started but towed away so the tank can be emptied and the system cleaned.",
    "th": "หากสตาร์ต น้ำมันที่ผิดจะไหลเวียนในระบบและอาจทำให้ปั๊มและเครื่องยนต์เสียหาย จึงไม่ควรสตาร์ต ให้ลากรถไปเพื่อระบายถังและล้างระบบ"
   },
-  "kilde": "Bilens instruksjonsbok",
+  "kilde": "Bilens instruksjonsbok, tema feil drivstoff (ikke regelverk)",
   "bildebrief": "Pistol i tank ved bensinstasjon"
  },
  {
@@ -1968,7 +1968,7 @@
   "question": {
    "no": "Hva er riktig om forholdet mellom kollisjonspute og setebelte?",
    "en": "What is correct about the relationship between the airbag and the seat belt?",
-   "th": "ข้อใดถูกต้องเกี่ยวกับความสัมพันธ์ระหว่างถุงลมนิรภัยกับเข็มขัดนิรภัย"
+   "th": "ข้อใดถูกต้องเกี่ยวกับความสัมพันธ์ระหว่างถุงลมนิรภัย (kollisjonspute) กับเข็มขัดนิรภัย (setebelte)"
   },
   "options": [
    {
@@ -1976,31 +1976,31 @@
     "text": {
      "no": "Kollisjonsputen er et supplement og virker best sammen med bruk av setebelte",
      "en": "The airbag is a supplement and works best together with a worn seat belt",
-     "th": "ถุงลมเป็นอุปกรณ์เสริมและทำงานได้ดีที่สุดเมื่อคาดเข็มขัดด้วย"
+     "th": "ถุงลม (kollisjonspute) เป็นอุปกรณ์เสริมและทำงานได้ดีที่สุดเมื่อคาดเข็มขัด (setebelte) ด้วย"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Kollisjonsputen gjør setebeltet unødvendig",
-     "en": "The airbag makes the seat belt unnecessary",
-     "th": "ถุงลมทำให้ไม่จำเป็นต้องคาดเข็มขัด"
+     "no": "Kollisjonsputen gjør setebeltet unødvendig fordi den beskytter hele kroppen",
+     "en": "The airbag makes the seat belt unnecessary because it protects the whole body",
+     "th": "ถุงลม (kollisjonspute) ทำให้ไม่จำเป็นต้องคาดเข็มขัด (setebelte) เพราะปกป้องทั้งร่างกาย"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Setebeltet trengs bare uten kollisjonspute",
-     "en": "The belt is only needed without an airbag",
-     "th": "ต้องคาดเข็มขัดเฉพาะเมื่อไม่มีถุงลม"
+     "no": "Setebeltet trengs bare i biler som ikke har kollisjonspute",
+     "en": "The seat belt is only needed in cars that have no airbag",
+     "th": "ต้องคาดเข็มขัด (setebelte) เฉพาะในรถที่ไม่มีถุงลม (kollisjonspute)"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Kollisjonsputen utløses bare ved lave hastigheter",
-     "en": "The airbag only deploys at low speeds",
-     "th": "ถุงลมทำงานเฉพาะที่ความเร็วต่ำ"
+     "no": "Kollisjonsputen utløses bare ved svært lave hastigheter",
+     "en": "The airbag only deploys at very low speeds",
+     "th": "ถุงลม (kollisjonspute) ทำงานเฉพาะที่ความเร็วต่ำมากเท่านั้น"
     }
    }
   ],
@@ -2008,9 +2008,9 @@
   "explanation": {
    "no": "Kollisjonsputen utløses raskt og hjelper mest når kroppen er festet med belte. Uten belte kan du bli kastet feil og få skader av selve puten.",
    "en": "The airbag deploys fast and helps most when the body is held by the belt. Without a belt you can be thrown out of position and be hurt by the airbag itself.",
-   "th": "ถุงลมพองตัวเร็วและช่วยได้มากที่สุดเมื่อร่างกายถูกยึดด้วยเข็มขัด หากไม่คาดเข็มขัด อาจถูกเหวี่ยงผิดตำแหน่งและบาดเจ็บจากถุงลมเอง"
+   "th": "ถุงลม (kollisjonspute) พองตัวเร็วและช่วยได้มากที่สุดเมื่อร่างกายถูกยึดด้วยเข็มขัด (setebelte) หากไม่คาดเข็มขัด อาจถูกเหวี่ยงผิดตำแหน่งและบาดเจ็บจากถุงลมเอง"
   },
-  "kilde": "Vegtrafikkloven / bilens instruksjonsbok",
+  "kilde": "Bilens instruksjonsbok, tema kollisjonspute og setebelte (ikke regelverk)",
   "bildebrief": "Dashbord med airbag-merking"
  },
  {
@@ -2021,7 +2021,7 @@
   "question": {
    "no": "Et bakovervendt barnesete skal plasseres på forsetet med aktiv kollisjonspute foran. Hva er riktig?",
    "en": "A rear-facing child seat is to be placed on the front seat with an active airbag in front. What is correct?",
-   "th": "จะวางที่นั่งเด็กหันหลังบนเบาะหน้าที่มีถุงลมทำงานอยู่ด้านหน้า ข้อใดถูกต้อง"
+   "th": "จะวางที่นั่งเด็กหันหลังบนเบาะหน้าที่มีถุงลม (kollisjonspute) ทำงานอยู่ด้านหน้า ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -2029,31 +2029,31 @@
     "text": {
      "no": "Det er farlig, så kollisjonsputen må kobles ut eller setet plasseres bak",
      "en": "It is dangerous, so the airbag must be switched off or the seat placed in the rear",
-     "th": "อันตราย จึงต้องปิดถุงลมหรือวางที่นั่งไว้ด้านหลัง"
+     "th": "อันตราย จึงต้องปิดถุงลม (kollisjonspute) หรือวางที่นั่งไว้ด้านหลัง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Det er trygt siden puten beskytter barnet",
-     "en": "It is safe since the airbag protects the child",
-     "th": "ปลอดภัยเพราะถุงลมปกป้องเด็ก"
+     "no": "Det er trygt siden kollisjonsputen beskytter barnet mot støt",
+     "en": "It is safe since the airbag protects the child from impact",
+     "th": "ปลอดภัยเพราะถุงลม (kollisjonspute) ช่วยปกป้องเด็กจากแรงกระแทก"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Det er trygt hvis du kjører sakte",
-     "en": "It is safe if you drive slowly",
-     "th": "ปลอดภัยถ้าขับช้า"
+     "no": "Det er trygt hvis du kjører sakte og holder god avstand foran",
+     "en": "It is safe if you drive slowly and keep a good distance ahead",
+     "th": "ปลอดภัยถ้าขับช้าและเว้นระยะข้างหน้าให้มาก"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Det er trygt hvis barnet ikke er festet",
-     "en": "It is safe if the child is not fastened",
-     "th": "ปลอดภัยถ้าไม่ได้คาดเด็กไว้"
+     "no": "Det er trygt hvis setet er festet med både belte og isofix",
+     "en": "It is safe if the seat is fixed with both belt and Isofix",
+     "th": "ปลอดภัยถ้ายึดที่นั่งด้วยทั้งเข็มขัด (setebelte) และ Isofix"
     }
    }
   ],
@@ -2061,9 +2061,9 @@
   "explanation": {
    "no": "Hvis puten utløses, treffer den baksiden av setet og skyver mot barnets hode med stor kraft. Bakovervendt sete skal derfor ikke brukes foran aktiv kollisjonspute.",
    "en": "If the airbag deploys it hits the back of the seat and pushes against the child's head with great force. A rear-facing seat must therefore not be used in front of an active airbag.",
-   "th": "หากถุงลมพองจะกระแทกหลังที่นั่งและดันศีรษะเด็กด้วยแรงมาก จึงห้ามใช้ที่นั่งหันหลังหน้าถุงลมที่ยังทำงานอยู่"
+   "th": "หากถุงลม (kollisjonspute) พองจะกระแทกหลังที่นั่งและดันศีรษะเด็กด้วยแรงมาก จึงห้ามใช้ที่นั่งหันหลังหน้าถุงลมที่ยังทำงานอยู่"
   },
-  "kilde": "Trafikkreglene / bilens instruksjonsbok",
+  "kilde": "Trafikkreglene, tema barn og sikring (paragraf ikke verifisert) / bilens instruksjonsbok",
   "bildebrief": "Barnesete på forsete med airbag-skilt"
  },
  {
@@ -2088,25 +2088,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Armene helt strake og rattet i ansiktshøyde",
-     "en": "Arms fully straight and the wheel at face height",
-     "th": "แขนเหยียดตรงและพวงมาลัยอยู่ระดับใบหน้า"
+     "no": "Armene helt strake og rattet i ansiktshøyde for best oversikt",
+     "en": "Arms fully straight and the wheel at face height for the best view",
+     "th": "แขนเหยียดตรงและพวงมาลัยอยู่ระดับใบหน้าเพื่อมองเห็นดีที่สุด"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Armene tett inntil kroppen og rattet helt nær magen",
-     "en": "Arms close to the body and the wheel right against the stomach",
-     "th": "แขนแนบลำตัวและพวงมาลัยชิดท้อง"
+     "no": "Armene tett inntil kroppen og rattet helt nær magen for stabilitet",
+     "en": "Arms close to the body and the wheel right against the stomach for stability",
+     "th": "แขนแนบลำตัวและพวงมาลัยชิดท้องเพื่อความมั่นคง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Én hånd nederst på rattet og armen helt utstrakt",
-     "en": "One hand low on the wheel and the arm fully extended",
-     "th": "มือหนึ่งอยู่ล่างพวงมาลัยและแขนเหยียดสุด"
+     "no": "Én hånd nederst på rattet og armen helt utstrakt for å hvile",
+     "en": "One hand low on the wheel and the arm fully extended to rest",
+     "th": "มือหนึ่งอยู่ล่างพวงมาลัยและแขนเหยียดสุดเพื่อพัก"
     }
    }
   ],
@@ -2114,9 +2114,9 @@
   "explanation": {
    "no": "Med lett bøyde armer har du kontroll og kan svinge. Rattet bør sikte mot brystet og ikke ansiktet, slik at en utløst kollisjonspute treffer riktig sted.",
    "en": "With slightly bent arms you have control and can steer. The wheel should point towards the chest and not the face so that a deployed airbag hits the right place.",
-   "th": "เมื่อแขนงอเล็กน้อยจะควบคุมและหมุนพวงมาลัยได้ดี พวงมาลัยควรชี้ไปที่หน้าอกไม่ใช่ใบหน้า เพื่อให้ถุงลมที่พองกระทบถูกตำแหน่ง"
+   "th": "เมื่อแขนงอเล็กน้อยจะควบคุมและหมุนพวงมาลัยได้ดี พวงมาลัยควรชี้ไปที่หน้าอกไม่ใช่ใบหน้า เพื่อให้ถุงลม (kollisjonspute) ที่พองกระทบถูกตำแหน่ง"
   },
-  "kilde": "Generell kjøreopplæring",
+  "kilde": "Generell kjøreopplæring (ikke regelverk), tema sittestilling",
   "bildebrief": "Fører i riktig sittestilling med armene på ratt"
  },
  {
@@ -2141,25 +2141,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Du må strekke benet helt ut for å nå pedalen",
-     "en": "You have to stretch your leg fully to reach the pedal",
-     "th": "ต้องเหยียดขาตรงสุดจึงจะถึงแป้น"
+     "no": "Du må strekke benet helt ut for å rekke ned til pedalen",
+     "en": "You have to stretch your leg fully to reach down to the pedal",
+     "th": "ต้องเหยียดขาตรงสุดเพื่อให้ถึงแป้น"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kneet skal være presset mot rattet",
-     "en": "The knee should be pressed against the wheel",
-     "th": "เข่าต้องกดชิดพวงมาลัย"
+     "no": "Kneet skal presses inn mot rattet for best mulig kontroll",
+     "en": "The knee should be pressed against the wheel for the best control",
+     "th": "เข่าต้องกดชิดพวงมาลัยเพื่อควบคุมได้ดีที่สุด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Setet skal være så langt bak som mulig",
-     "en": "The seat should be as far back as possible",
-     "th": "เบาะควรอยู่ไกลหลังที่สุด"
+     "no": "Setet skal skyves så langt bak som mulig for komfort",
+     "en": "The seat should be pushed as far back as possible for comfort",
+     "th": "เบาะควรเลื่อนไปไกลหลังที่สุดเพื่อความสบาย"
     }
    }
   ],
@@ -2169,7 +2169,7 @@
    "en": "With a slightly bent leg you get full force and quick reaction in emergency braking, and the injury risk in a crash is smaller. A straight leg gives poor force and can cause injury.",
    "th": "เมื่อขางอเล็กน้อยจะมีแรงเต็มที่และตอบสนองเร็วตอนเบรกฉุกเฉิน และเสี่ยงบาดเจ็บน้อยลงเมื่อชน ขาตรงมีแรงน้อยและอาจเกิดบาดเจ็บ"
   },
-  "kilde": "Generell kjøreopplæring",
+  "kilde": "Generell kjøreopplæring (ikke regelverk), tema sittestilling",
   "bildebrief": "Fører med fot på clutchpedal i sidebilde"
  },
  {
@@ -2180,7 +2180,7 @@
   "question": {
    "no": "Hvordan skal hodestøtten stilles for å beskytte mot nakkesleng?",
    "en": "How should the head restraint be set to protect against whiplash?",
-   "th": "ควรปรับที่พิงศีรษะอย่างไรเพื่อป้องกันอาการบาดเจ็บที่คอจากการกระชาก"
+   "th": "ควรปรับที่พิงศีรษะ (hodestøtte) อย่างไรเพื่อป้องกันอาการบาดเจ็บที่คอจากการกระชาก"
   },
   "options": [
    {
@@ -2194,25 +2194,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Så lavt at den støtter skuldrene",
-     "en": "So low that it supports the shoulders",
-     "th": "ต่ำจนรองรับไหล่"
+     "no": "Så lavt at den støtter skuldrene og øvre del av ryggen",
+     "en": "So low that it supports the shoulders and upper back",
+     "th": "ต่ำจนรองรับไหล่และหลังส่วนบน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Så langt unna hodet som mulig for komfort",
-     "en": "As far from the head as possible for comfort",
-     "th": "ไกลจากศีรษะที่สุดเพื่อความสบาย"
+     "no": "Så langt unna hodet som mulig, slik at nakken kan bevege seg fritt",
+     "en": "As far from the head as possible, so the neck can move freely",
+     "th": "ไกลจากศีรษะที่สุดเพื่อให้คอขยับได้อิสระ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Fjernet helt for bedre sikt bakover",
-     "en": "Removed entirely for better rear view",
-     "th": "ถอดออกเพื่อให้มองหลังได้ดีขึ้น"
+     "no": "Fjernet helt for bedre sikt bakover i trafikken",
+     "en": "Removed entirely for a better view to the rear in traffic",
+     "th": "ถอดออกเพื่อให้มองหลังในการจราจรได้ดีขึ้น"
     }
    }
   ],
@@ -2220,9 +2220,9 @@
   "explanation": {
    "no": "Ved påkjørsel bakfra kastes hodet bakover. En riktig innstilt hodestøtte, høyt og nær, tar imot bevegelsen og reduserer faren for nakkeskade.",
    "en": "In a rear-end collision the head is thrown backwards. A correctly set restraint, high and close, catches the movement and reduces the risk of neck injury.",
-   "th": "เมื่อถูกชนท้าย ศีรษะจะถูกเหวี่ยงไปด้านหลัง ที่พิงศีรษะที่ปรับถูกต้อง คือสูงและชิด จะรับการเคลื่อนไหวและลดความเสี่ยงบาดเจ็บที่คอ"
+   "th": "เมื่อถูกชนท้าย ศีรษะจะถูกเหวี่ยงไปด้านหลัง ที่พิงศีรษะ (hodestøtte) ที่ปรับถูกต้อง คือสูงและชิด จะรับการเคลื่อนไหวและลดความเสี่ยงบาดเจ็บที่คอ"
   },
-  "kilde": "Generell kjøreopplæring / bilens instruksjonsbok",
+  "kilde": "Generell kjøreopplæring / bilens instruksjonsbok, tema hodestøtte (ikke regelverk)",
   "bildebrief": "Fører sett fra siden med hodestøtte"
  },
  {
@@ -2233,7 +2233,7 @@
   "question": {
    "no": "Hvordan skal en voksen ha setebeltet på?",
    "en": "How should an adult wear the seat belt?",
-   "th": "ผู้ใหญ่ควรคาดเข็มขัดนิรภัยอย่างไร"
+   "th": "ผู้ใหญ่ควรคาดเข็มขัดนิรภัย (setebelte) อย่างไร"
   },
   "options": [
    {
@@ -2247,25 +2247,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Skråbåndet under armen og hoftebåndet over magen",
-     "en": "The diagonal strap under the arm and the lap strap over the stomach",
-     "th": "สายพาดใต้รักแร้และสายคาดเอวพาดท้อง"
+     "no": "Skråbåndet under armen og hoftebåndet over magen for komfort",
+     "en": "The diagonal strap under the arm and the lap strap over the stomach for comfort",
+     "th": "สายพาดใต้รักแร้และสายคาดเอวพาดท้องเพื่อความสบาย"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Skråbåndet bak ryggen for komfort",
-     "en": "The diagonal strap behind the back for comfort",
-     "th": "สายพาดไหล่อยู่ด้านหลังเพื่อความสบาย"
+     "no": "Skråbåndet bak ryggen, og bare hoftebåndet festet foran",
+     "en": "The diagonal strap behind the back, with only the lap strap fastened in front",
+     "th": "สายพาดไหล่อยู่ด้านหลัง และคาดเฉพาะสายเอวด้านหน้า"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Hoftebåndet høyt oppe over brystet",
-     "en": "The lap strap high up over the chest",
-     "th": "สายคาดเอวอยู่สูงบนหน้าอก"
+     "no": "Hoftebåndet høyt oppe over brystet og skråbåndet over magen",
+     "en": "The lap strap high up over the chest and the diagonal strap over the stomach",
+     "th": "สายคาดเอวอยู่สูงบนหน้าอกและสายพาดไหล่พาดท้อง"
     }
    }
   ],
@@ -2273,9 +2273,9 @@
   "explanation": {
    "no": "Beltet skal ligge mot sterke deler av kroppen som skulder, bryst og hofter. Ligger det over magen eller bak ryggen, kan det gi alvorlige skader og virker dårligere.",
    "en": "The belt must lie against strong parts of the body such as shoulder, chest and hips. If it lies over the stomach or behind the back, it can cause serious injury and works worse.",
-   "th": "เข็มขัดต้องแนบกับส่วนที่แข็งแรงของร่างกาย เช่น ไหล่ หน้าอก และสะโพก หากพาดท้องหรืออยู่ด้านหลัง อาจเกิดบาดเจ็บรุนแรงและป้องกันได้แย่ลง"
+   "th": "เข็มขัด (setebelte) ต้องแนบกับส่วนที่แข็งแรงของร่างกาย เช่น ไหล่ หน้าอก และสะโพก หากพาดท้องหรืออยู่ด้านหลัง อาจเกิดบาดเจ็บรุนแรงและป้องกันได้แย่ลง"
   },
-  "kilde": "Trafikkreglene / bilens instruksjonsbok",
+  "kilde": "Trafikkreglene, tema bruk av setebelte (paragraf ikke verifisert) / bilens instruksjonsbok",
   "bildebrief": "Fører med setebelte, tydelig bånd over skulder og hofte"
  },
  {
@@ -2300,35 +2300,35 @@
    {
     "id": "B",
     "text": {
-     "no": "På forakselen, siden den driver bilen",
-     "en": "On the front axle, since it drives the car",
-     "th": "ที่เพลาหน้าเพราะขับเคลื่อนรถ"
+     "no": "På forakselen, siden det er forhjulene som driver og bremser bilen",
+     "en": "On the front axle, since the front wheels drive and brake the car",
+     "th": "ที่เพลาหน้าเพราะล้อหน้าเป็นตัวขับเคลื่อนและเบรกรถ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Ett nytt og ett gammelt dekk på hver aksel",
-     "en": "One new and one old tyre on each axle",
-     "th": "ยางใหม่หนึ่งเส้นและยางเก่าหนึ่งเส้นในแต่ละเพลา"
+     "no": "Ett nytt og ett gammelt dekk på hver aksel for jevn slitasje",
+     "en": "One new and one old tyre on each axle for even wear",
+     "th": "ยางใหม่หนึ่งเส้นและยางเก่าหนึ่งเส้นในแต่ละเพลาเพื่อให้สึกเท่ากัน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Det spiller ingen rolle hvor de monteres",
-     "en": "It does not matter where they are fitted",
-     "th": "ไม่สำคัญว่าติดที่ไหน"
+     "no": "Det spiller ingen rolle hvor på bilen de nye dekkene monteres",
+     "en": "It does not matter where on the car the new tyres are fitted",
+     "th": "ไม่สำคัญว่าจะติดยางใหม่ที่ตำแหน่งใดของรถ"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Dekk med best mønster bør sitte bak. Hvis bakdekkene har dårligere grep enn forhjulene, kan bakenden miste feste og bilen får overstyring, som er vanskelig å korrigere.",
-   "en": "The tyres with the best tread should go on the rear. If the rear tyres grip worse than the front, the rear can lose traction and the car oversteers, which is hard to correct.",
-   "th": "ยางที่ดอกดีกว่าควรติดที่ด้านหลัง หากยางหลังยึดเกาะแย่กว่ายางหน้า ท้ายรถอาจเสียการยึดเกาะและรถจะท้ายปัด (overstyring) ซึ่งแก้ยาก"
+   "no": "Dekkene med best mønster bør sitte bak. Har bakdekkene dårligere grep enn forhjulene, kan bakenden miste feste og bilen får overstyring, som er vanskelig å korrigere. Dette er en anbefaling, ikke et lovkrav.",
+   "en": "The tyres with the best tread should go on the rear. If the rear tyres grip worse than the front ones, the rear can lose traction and the car oversteers, which is hard to correct. This is a recommendation, not a legal requirement.",
+   "th": "ยางที่ดอกดีกว่าควรติดที่ด้านหลัง หากยางหลังยึดเกาะแย่กว่ายางหน้า ท้ายรถอาจเสียการยึดเกาะและรถจะท้ายปัด (overstyring) ซึ่งแก้ยาก นี่เป็นคำแนะนำ ไม่ใช่ข้อบังคับทางกฎหมาย"
   },
-  "kilde": "Generell kjøreteknikk / dekkprodusent",
+  "kilde": "Anbefaling fra dekkprodusenter og trafikkorganisasjoner (ikke lovkrav), tema dekk og veigrep",
   "bildebrief": "Bil med to nye dekk på bakakselen"
  },
  {
@@ -2339,7 +2339,7 @@
   "question": {
    "no": "Hvorfor må bremsevæske skiftes med jevne mellomrom?",
    "en": "Why must brake fluid be replaced at regular intervals?",
-   "th": "ทำไมต้องเปลี่ยนน้ำมันเบรกเป็นระยะ"
+   "th": "ทำไมต้องเปลี่ยนน้ำมันเบรก (bremsevæske) เป็นระยะ"
   },
   "options": [
    {
@@ -2353,25 +2353,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Den fordamper helt av seg selv",
-     "en": "It evaporates completely by itself",
-     "th": "ระเหยหมดเอง"
+     "no": "Den fordamper helt av seg selv etter noen år i lukket system",
+     "en": "It evaporates completely by itself after a few years in a sealed system",
+     "th": "ระเหยหมดเองหลังผ่านไปไม่กี่ปีในระบบปิด"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Den blir tykkere av kulde slik at bremsene låser",
-     "en": "It thickens in cold so the brakes lock",
-     "th": "ข้นขึ้นเมื่อหนาวทำให้เบรกล็อก"
+     "no": "Den blir tykkere i kulde slik at bremsene låser seg på vinteren",
+     "en": "It thickens in the cold so the brakes lock up in winter",
+     "th": "ข้นขึ้นเมื่อหนาวจนเบรกล็อกในหน้าหนาว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den bidrar til å smøre motoren",
-     "en": "It helps lubricate the engine",
-     "th": "ช่วยหล่อลื่นเครื่องยนต์"
+     "no": "Den bidrar til å smøre motoren og må fornyes sammen med oljen",
+     "en": "It helps lubricate the engine and must be renewed together with the oil",
+     "th": "ช่วยหล่อลื่นเครื่องยนต์และต้องเปลี่ยนพร้อมน้ำมันเครื่อง"
     }
    }
   ],
@@ -2379,9 +2379,9 @@
   "explanation": {
    "no": "Bremsevæske tiltrekker seg vann. Vann koker ved lavere temperatur og danner damp i systemet, som kan komprimeres og gi en myk pedal. Derfor skal væsken skiftes etter produsentens anbefaling.",
    "en": "Brake fluid attracts water. Water boils at a lower temperature and forms vapour in the system, which compresses and gives a soft pedal. The fluid should therefore be replaced as the manufacturer recommends.",
-   "th": "น้ำมันเบรกดูดน้ำ น้ำเดือดที่อุณหภูมิต่ำกว่าและเกิดไอในระบบ ซึ่งถูกอัดได้และทำให้แป้นเบรกนิ่ม จึงควรเปลี่ยนตามที่ผู้ผลิตแนะนำ"
+   "th": "น้ำมันเบรก (bremsevæske) ดูดน้ำ น้ำเดือดที่อุณหภูมิต่ำกว่าและเกิดไอในระบบ ซึ่งถูกอัดได้และทำให้แป้นเบรกนิ่ม จึงควรเปลี่ยนตามที่ผู้ผลิตแนะนำ"
   },
-  "kilde": "Bilens servicehefte",
+  "kilde": "Bilens servicehefte, tema bremsevæske (ikke regelverk)",
   "bildebrief": "Mekaniker som sjekker bremsevæske"
  },
  {
@@ -2406,25 +2406,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Bremse hardt og holde rattet stille",
-     "en": "Brake hard and keep the wheel still",
-     "th": "เบรกแรงและคงพวงมาลัยไว้"
+     "no": "Bremse hardt og holde rattet helt stille til bilen stopper",
+     "en": "Brake hard and keep the wheel completely still until the car stops",
+     "th": "เบรกแรงและคงพวงมาลัยไว้นิ่งจนกว่ารถจะหยุด"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Gi full gass og styre mot svingen",
-     "en": "Accelerate fully and steer into the bend",
-     "th": "เร่งเต็มที่และหักเข้าโค้ง"
+     "no": "Gi full gass og styre kraftig inn mot svingen",
+     "en": "Accelerate fully and steer hard into the bend",
+     "th": "เร่งเต็มที่และหักพวงมาลัยแรงเข้าโค้ง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Styre motsatt vei av glidningen",
-     "en": "Steer in the opposite direction of the slide",
-     "th": "หักพวงมาลัยสวนทางกับการไถล"
+     "no": "Styre motsatt vei av glidningen for å dra bakenden tilbake",
+     "en": "Steer the opposite way to the slide to pull the rear back",
+     "th": "หักพวงมาลัยสวนทางกับการไถลเพื่อดึงท้ายรถกลับ"
     }
    }
   ],
@@ -2434,7 +2434,7 @@
    "en": "You must point the front wheels where the car is heading to get it straight again. Hard braking or power shifts weight and makes the slide worse. Use smooth movements.",
    "th": "ต้องหันล้อหน้าไปยังทิศที่รถพุ่งไปเพื่อให้รถกลับมาตรง การเบรกแรงหรือเร่งแรงถ่ายน้ำหนักและทำให้ไถลหนักขึ้น ใช้การเคลื่อนไหวที่นุ่มนวล"
   },
-  "kilde": "Generell kjøreteknikk",
+  "kilde": "Generell kjøreteknikk (ikke regelverk), tema overstyring",
   "bildebrief": "Bil som slingrer bakpå i en sving"
  },
  {
@@ -2459,25 +2459,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Gi mer gass for å trekke bilen rundt",
-     "en": "Add power to pull the car round",
-     "th": "เร่งเพื่อดึงรถให้เลี้ยว"
+     "no": "Gi mer gass for å trekke bilen rundt svingen med kraft",
+     "en": "Add power to pull the car round the bend with force",
+     "th": "เร่งเพื่อดึงรถเลี้ยวผ่านโค้งอย่างแรง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Svinge mer på rattet så fort som mulig",
-     "en": "Turn the wheel more, as quickly as possible",
-     "th": "หักพวงมาลัยเพิ่มให้เร็วที่สุด"
+     "no": "Svinge mer på rattet så fort som mulig for å rekke svingen",
+     "en": "Turn the wheel more, as quickly as possible, to make the bend",
+     "th": "หักพวงมาลัยเพิ่มให้เร็วที่สุดเพื่อให้ผ่านโค้งทัน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bremse hardt midt i svingen",
-     "en": "Brake hard in the middle of the bend",
-     "th": "เบรกแรงกลางโค้ง"
+     "no": "Bremse hardt midt i svingen for å stoppe glidningen",
+     "en": "Brake hard in the middle of the bend to stop the slide",
+     "th": "เบรกแรงกลางโค้งเพื่อหยุดการไถล"
     }
    }
   ],
@@ -2487,7 +2487,7 @@
    "en": "The front wheels have lost grip because the speed is too high for the conditions. More steering and power do not help, while lifting off moves weight forward and restores grip.",
    "th": "ล้อหน้าเสียการยึดเกาะเพราะความเร็วสูงเกินไปสำหรับสภาพถนน การหักเพิ่มหรือเร่งเพิ่มไม่ช่วย การปล่อยคันเร่งจะถ่ายน้ำหนักไปข้างหน้าและทำให้ยึดเกาะกลับมา"
   },
-  "kilde": "Generell kjøreteknikk",
+  "kilde": "Generell kjøreteknikk (ikke regelverk), tema understyring",
   "bildebrief": "Bil som fortsetter rett frem i en sving"
  },
  {
@@ -2512,25 +2512,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Bare et lite felt i frontruten foran føreren",
-     "en": "Only a small patch of the windscreen in front of the driver",
-     "th": "เฉพาะช่องเล็ก ๆ ที่กระจกหน้าตรงหน้าผู้ขับ"
+     "no": "Bare et lite felt i frontruten rett foran føreren, så lenge du kjører sakte",
+     "en": "Only a small patch of the windscreen right in front of the driver, as long as you drive slowly",
+     "th": "เฉพาะช่องเล็ก ๆ ที่กระจกหน้าตรงหน้าผู้ขับ ตราบที่ขับช้า"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kun frontruten, siden bak ikke har noe å si",
-     "en": "Only the windscreen, since the rear does not matter",
-     "th": "เฉพาะกระจกหน้า เพราะด้านหลังไม่สำคัญ"
+     "no": "Kun frontruten, siden sikten bakover og til sidene ikke har noe å si",
+     "en": "Only the windscreen, since visibility to the rear and sides does not matter",
+     "th": "เฉพาะกระจกหน้า เพราะทัศนวิสัยด้านหลังและด้านข้างไม่สำคัญ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bare ruten på førersiden",
-     "en": "Only the driver's side window",
-     "th": "เฉพาะกระจกฝั่งคนขับ"
+     "no": "Bare frontruten og ruten på førersiden, siden de andre sjelden brukes",
+     "en": "Only the windscreen and the driver's side window, since the others are seldom used",
+     "th": "เฉพาะกระจกหน้าและกระจกฝั่งคนขับ เพราะบานอื่นแทบไม่ได้ใช้"
     }
    }
   ],
@@ -2540,7 +2540,7 @@
    "en": "The driver is responsible for good visibility in all directions and for visible lights. Driving with a small cleared patch is illegal and dangerous because you cannot see pedestrians, cyclists or cars from the side.",
    "th": "ผู้ขับมีหน้าที่ทำให้ทัศนวิสัยดีทุกทิศทางและไฟมองเห็นได้ การขับโดยเปิดช่องเล็ก ๆ ผิดกฎหมายและอันตราย เพราะมองไม่เห็นคนเดินเท้า จักรยาน หรือรถด้านข้าง"
   },
-  "kilde": "Trafikkreglene / Vegtrafikkloven § 3",
+  "kilde": "Trafikkreglene, tema sikt og frie ruter (paragraf ikke verifisert)",
   "bildebrief": "Bil dekket av frost og snø før avreise"
  },
  {
@@ -2551,7 +2551,7 @@
   "question": {
    "no": "Hvordan påvirker en tilhenger vanligvis bilens bremseevne og hva bør du gjøre?",
    "en": "How does a trailer usually affect the car's braking ability and what should you do?",
-   "th": "โดยทั่วไปรถพ่วงส่งผลต่อการเบรกของรถอย่างไร และควรทำอย่างไร"
+   "th": "โดยทั่วไปรถพ่วง (tilhenger) ส่งผลต่อการเบรกของรถอย่างไร และควรทำอย่างไร"
   },
   "options": [
    {
@@ -2559,31 +2559,31 @@
     "text": {
      "no": "Stopplengden blir lengre, så du bør holde større avstand og lavere fart",
      "en": "The stopping distance gets longer, so you should keep a larger gap and lower speed",
-     "th": "ระยะหยุดรถยาวขึ้น จึงควรเว้นระยะมากขึ้นและขับช้าลง"
+     "th": "ระยะหยุดรถ (stopplengde) ยาวขึ้น จึงควรเว้นระยะมากขึ้นและขับช้าลง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Stopplengden blir kortere fordi bilen blir tyngre",
-     "en": "The stopping distance gets shorter because the car is heavier",
-     "th": "ระยะหยุดสั้นลงเพราะรถหนักขึ้น"
+     "no": "Stopplengden blir kortere fordi bilen med tilhenger blir tyngre og får bedre grep",
+     "en": "The stopping distance gets shorter because the car and trailer are heavier and grip better",
+     "th": "ระยะหยุดสั้นลงเพราะรถพร้อมรถพ่วง (tilhenger) หนักขึ้นและเกาะถนนดีขึ้น"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Det er ingen endring så lenge tilhengeren er tom",
-     "en": "There is no change as long as the trailer is empty",
-     "th": "ไม่เปลี่ยนแปลงถ้ารถพ่วงว่าง"
+     "no": "Det blir ingen endring så lenge tilhengeren er tom eller lett lastet",
+     "en": "There is no change as long as the trailer is empty or lightly loaded",
+     "th": "ไม่เปลี่ยนแปลงตราบที่รถพ่วง (tilhenger) ว่างหรือบรรทุกเบา"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Stopplengden endres bare på vått føre",
-     "en": "The stopping distance only changes on wet roads",
-     "th": "ระยะหยุดเปลี่ยนเฉพาะบนถนนเปียก"
+     "no": "Stopplengden endres bare på vått føre og ikke på tørr asfalt",
+     "en": "The stopping distance only changes on wet roads and not on dry asphalt",
+     "th": "ระยะหยุดเปลี่ยนเฉพาะบนถนนเปียก ไม่เปลี่ยนบนยางมะตอยแห้ง"
     }
    }
   ],
@@ -2591,9 +2591,9 @@
   "explanation": {
    "no": "Mer masse betyr mer bevegelsesenergi som må bremses bort, og tilhengeren kan skyve på bilen. Hold derfor større avstand, jevn fart og begynn å bremse tidligere.",
    "en": "More mass means more kinetic energy to shed, and the trailer can push on the car. Keep a bigger gap, a steady speed and begin braking earlier.",
-   "th": "มวลที่เพิ่มหมายถึงพลังงานจลน์ที่ต้องเบรกมากขึ้น และรถพ่วงอาจดันรถ จึงควรเว้นระยะมากขึ้น ขับความเร็วสม่ำเสมอ และเริ่มเบรกเร็วขึ้น"
+   "th": "มวลที่เพิ่มหมายถึงพลังงานจลน์ที่ต้องเบรกมากขึ้น และรถพ่วง (tilhenger) อาจดันรถ จึงควรเว้นระยะมากขึ้น ขับความเร็วสม่ำเสมอ และเริ่มเบรกเร็วขึ้น"
   },
-  "kilde": "Trafikkreglene / Vegtrafikkloven § 3",
+  "kilde": "Vegtrafikkloven § 3 (generell aktsomhetsplikt) og generell kjøreteknikk",
   "bildebrief": "Bil med tilhenger som følger en lastebil"
  },
  {
@@ -2610,33 +2610,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Den blir kortere fordi batteriet yter dårligere og bilen bruker strøm til oppvarming",
-     "en": "It gets shorter because the battery performs worse and the car uses power for heating",
-     "th": "สั้นลงเพราะแบตเตอรี่ทำงานได้แย่ลงและรถใช้ไฟฟ้าทำความร้อน"
+     "no": "Den blir kortere fordi batteriet yter dårligere og kupeen må varmes opp",
+     "en": "It gets shorter because the battery performs worse and the cabin must be heated",
+     "th": "สั้นลงเพราะแบตเตอรี่ทำงานได้แย่ลงและต้องทำความร้อนในห้องโดยสาร"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Den blir lengre fordi motoren kjøles bedre",
-     "en": "It gets longer because the motor cools better",
-     "th": "ยาวขึ้นเพราะมอเตอร์เย็นได้ดีขึ้น"
+     "no": "Den blir lengre fordi motoren kjøles bedre og batteriet lades jevnere",
+     "en": "It gets longer because the motor cools better and the battery charges more evenly",
+     "th": "ยาวขึ้นเพราะมอเตอร์เย็นได้ดีขึ้นและแบตเตอรี่ชาร์จได้สม่ำเสมอกว่า"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Den er alltid den samme uansett temperatur",
-     "en": "It is always the same whatever the temperature",
-     "th": "เท่าเดิมเสมอไม่ว่าอุณหภูมิเท่าใด"
+     "no": "Den er alltid den samme uansett hvor kaldt det er ute og hvor lenge du kjører",
+     "en": "It is always the same however cold it is outside and however long you drive",
+     "th": "เท่าเดิมเสมอไม่ว่าข้างนอกจะหนาวเพียงใดและขับนานเท่าใด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den påvirkes bare av dekktype og ikke av temperatur",
-     "en": "It is only affected by tyre type and not by temperature",
-     "th": "ได้รับผลจากชนิดยางเท่านั้นไม่เกี่ยวกับอุณหภูมิ"
+     "no": "Den påvirkes bare av dekktype og kjørestil, ikke av utetemperaturen",
+     "en": "It is only affected by tyre type and driving style, not by the outside temperature",
+     "th": "ได้รับผลจากชนิดยางและสไตล์การขับเท่านั้น ไม่เกี่ยวกับอุณหภูมิภายนอก"
     }
    }
   ],
@@ -2646,7 +2646,7 @@
    "en": "The battery chemistry works more slowly in cold, and cabin heating uses a lot of power. Plan charging early on long winter trips and do not rely on the full stated range.",
    "th": "เคมีในแบตเตอรี่ทำงานช้าลงเมื่อหนาว และการทำความร้อนในห้องโดยสารใช้ไฟมาก ควรวางแผนชาร์จตั้งแต่เนิ่น ๆ ในการเดินทางไกลหน้าหนาว และอย่าเชื่อระยะทางเต็มตามที่ระบุ"
   },
-  "kilde": "Bilens instruksjonsbok",
+  "kilde": "Bilens instruksjonsbok, tema elbil i kulde (ikke regelverk)",
   "bildebrief": "Elbil med snø og frost som lader"
  }
 ]

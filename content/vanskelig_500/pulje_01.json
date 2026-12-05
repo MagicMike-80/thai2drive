@@ -15,15 +15,15 @@
     "text": {
      "no": "Bil 2 har forkjørsrett fordi den kommer fra høyre, selv om den svinger foran deg",
      "en": "Car 2 has right of way because it comes from the right, even though it turns in front of you",
-     "th": "รถ 2 ได้สิทธิไปก่อนเพราะมาจากทางขวา แม้จะเลี้ยวผ่านหน้าคุณ"
+     "th": "รถ 2 ได้สิทธิไปก่อน (forkjørsrett) เพราะมาจากทางขวา แม้จะเลี้ยวผ่านหน้าคุณ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du har forkjørsrett fordi bil 2 skal krysse kjørebanen din",
-     "en": "You have right of way because car 2 is going to cross your lane",
-     "th": "คุณได้สิทธิไปก่อนเพราะรถ 2 จะตัดผ่านเลนของคุณ"
+     "no": "Du har forkjørsrett fordi bil 2 skal krysse kjørebanen din og dermed må gi deg plass",
+     "en": "You have right of way because car 2 will cross your lane and therefore has to give you room",
+     "th": "คุณได้สิทธิไปก่อน (forkjørsrett) เพราะรถ 2 จะตัดผ่านเลนของคุณ จึงต้องหลีกทางให้"
     }
    },
    {
@@ -31,15 +31,15 @@
     "text": {
      "no": "Bil 2 må vike fordi den som svinger til venstre alltid har vikeplikt",
      "en": "Car 2 must yield because a vehicle turning left always has to give way",
-     "th": "รถ 2 ต้องให้ทางเพราะรถที่เลี้ยวซ้ายต้องให้ทางเสมอ"
+     "th": "รถ 2 ต้องให้ทาง (vikeplikt) เพราะรถที่เลี้ยวซ้ายต้องให้ทางเสมอ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den som kommer først frem til krysset har forkjørsrett",
-     "en": "Whoever reaches the intersection first has right of way",
-     "th": "ใครถึงสี่แยกก่อนก็ได้สิทธิไปก่อน"
+     "no": "Den som kommer først frem til krysset har forkjørsrett, uansett hvor bilene kommer fra",
+     "en": "Whoever reaches the intersection first has right of way, no matter where the cars come from",
+     "th": "ใครถึงสี่แยกก่อนก็ได้สิทธิไปก่อน (forkjørsrett) ไม่ว่ารถจะมาจากทิศทางไหน"
     }
    }
   ],
@@ -49,7 +49,7 @@
    "en": "The right-hand rule applies to everyone coming from the right, wherever they are going. A left-turning driver only yields to oncoming traffic, not to traffic from the right. So you must yield to car 2.",
    "th": "กฎทางขวา (høyreregelen) ใช้กับรถทุกคันที่มาจากทางขวา ไม่ว่าจะไปทางไหน รถที่เลี้ยวซ้ายต้องให้ทางเฉพาะรถที่สวนมา ไม่ใช่รถจากทางขวา ดังนั้นคุณต้องให้ทางรถ 2 (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 6 (høyreregelen)",
+  "kilde": "Trafikkreglene, tema Høyreregelen (paragraf ikke verifisert)",
   "bildebrief": "Uskiltet firearmet kryss sett ovenfra, tre biler nær krysset"
  },
  {
@@ -60,39 +60,39 @@
   "question": {
    "no": "Du (bil 1) skal svinge til venstre i et uskiltet kryss. Bil 2 møter deg og skal rett frem. Bil 3 kommer fra høyre. Hvem må du vike for?",
    "en": "You (car 1) will turn left in an unsigned intersection. Car 2 is oncoming and goes straight. Car 3 comes from your right. Who must you yield to?",
-   "th": "คุณ (รถ 1) จะเลี้ยวซ้ายในสี่แยกที่ไม่มีป้าย รถ 2 สวนมาและขับตรง รถ 3 มาจากทางขวา คุณต้องให้ทางใคร"
+   "th": "คุณ (รถ 1) จะเลี้ยวซ้ายในสี่แยกที่ไม่มีป้าย รถ 2 สวนมาและขับตรง รถ 3 มาจากทางขวา คุณต้องให้ทาง (vikeplikt) ใคร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Både bil 2 og bil 3",
-     "en": "Both car 2 and car 3",
-     "th": "ทั้งรถ 2 และรถ 3"
+     "no": "Både bil 2 og bil 3, siden den ene kommer fra høyre og den andre møter deg",
+     "en": "Both car 2 and car 3, since one comes from your right and the other meets you head-on",
+     "th": "ทั้งรถ 2 และรถ 3 เพราะคันหนึ่งมาจากทางขวาและอีกคันสวนมา"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bare bil 2, fordi den møter deg",
-     "en": "Only car 2, because it is oncoming",
-     "th": "เฉพาะรถ 2 เพราะสวนทางมา"
+     "no": "Bare bil 2, fordi den møter deg og du krysser kjørebanen dens når du svinger",
+     "en": "Only car 2, because it meets you and you cross its lane when you turn",
+     "th": "เฉพาะรถ 2 เพราะสวนมาและคุณตัดเลนของมันเมื่อเลี้ยว"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bare bil 3, fordi den kommer fra høyre",
-     "en": "Only car 3, because it comes from the right",
-     "th": "เฉพาะรถ 3 เพราะมาจากทางขวา"
+     "no": "Bare bil 3, fordi den kommer fra høyre og er den eneste som har forkjørsrett over deg",
+     "en": "Only car 3, because it comes from the right and is the only one with right of way over you",
+     "th": "เฉพาะรถ 3 เพราะมาจากทางขวาและเป็นคันเดียวที่ได้สิทธิไปก่อน (forkjørsrett) เหนือคุณ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Verken bil 2 eller bil 3, fordi du allerede er i krysset",
-     "en": "Neither car 2 nor car 3, because you are already in the intersection",
-     "th": "ไม่ต้องให้ใคร เพราะคุณอยู่ในสี่แยกแล้ว"
+     "no": "Verken bil 2 eller bil 3, fordi du allerede har kommet inn i krysset før dem",
+     "en": "Neither car 2 nor car 3, because you have already entered the intersection before them",
+     "th": "ไม่ต้องให้ทาง (vikeplikt) ใครเลย เพราะคุณเข้าไปในสี่แยกก่อนรถทั้งสองคันแล้ว"
     }
    }
   ],
@@ -100,9 +100,9 @@
   "explanation": {
    "no": "Høyreregelen gjør at du viker for bil 3 fra høyre. I tillegg skal den som svinger til venstre vike for møtende trafikk, altså bil 2. Du har dermed to vikeplikter samtidig.",
    "en": "The right-hand rule means you yield to car 3 from the right. In addition, a driver turning left must yield to oncoming traffic, which is car 2. So you have two duties to yield at the same time.",
-   "th": "ตามกฎทางขวาคุณต้องให้ทางรถ 3 ที่มาจากทางขวา และรถที่เลี้ยวซ้ายต้องให้ทางรถที่สวนมา คือรถ 2 ดังนั้นคุณมีหน้าที่ให้ทาง (vikeplikt) สองทางพร้อมกัน"
+   "th": "ตามกฎทางขวา (høyreregelen) คุณต้องให้ทางรถ 3 ที่มาจากทางขวา และรถที่เลี้ยวซ้ายต้องให้ทางรถที่สวนมา คือรถ 2 ดังนั้นคุณมีหน้าที่ให้ทาง (vikeplikt) สองทางพร้อมกัน"
   },
-  "kilde": "Trafikkreglene § 6 og § 7",
+  "kilde": "Trafikkreglene, tema Venstresving i uskiltet kryss (paragraf ikke verifisert)",
   "bildebrief": "Uskiltet kryss, bil i midten skal svinge venstre, en bil møter og en kommer fra høyre"
  },
  {
@@ -113,39 +113,39 @@
   "question": {
    "no": "I et uskiltet T-kryss kommer bil 1 fra stikkveien og skal svinge til venstre. Bil 2 kommer fra høyre på den gjennomgående veien. Hvem har vikeplikt?",
    "en": "In an unsigned T-junction, car 1 comes from the side road and will turn left. Car 2 comes from the right on the through road. Who must yield?",
-   "th": "ในสามแยกรูปตัว T ที่ไม่มีป้าย รถ 1 มาจากถนนแยกและจะเลี้ยวซ้าย รถ 2 มาจากทางขวาบนถนนสายหลัก ใครต้องให้ทาง"
+   "th": "ในสามแยกรูปตัว T ที่ไม่มีป้าย รถ 1 มาจากถนนแยก (sidevei) และจะเลี้ยวซ้าย รถ 2 มาจากทางขวาบนถนนสายหลัก ใครต้องให้ทาง (vikeplikt)"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Bil 1, fordi bil 2 kommer fra høyre",
-     "en": "Car 1, because car 2 comes from the right",
-     "th": "รถ 1 เพราะรถ 2 มาจากทางขวา"
+     "no": "Bil 1, fordi bil 2 kommer fra høyre og ingen skilt gir noen forkjørsrett",
+     "en": "Car 1, because car 2 comes from the right and no sign gives anyone right of way",
+     "th": "รถ 1 เพราะรถ 2 มาจากทางขวาและไม่มีป้ายใดให้สิทธิไปก่อน (forkjørsrett) แก่ใคร"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bil 2, fordi den gjennomgående veien har forkjørsrett",
-     "en": "Car 2, because the through road has right of way",
-     "th": "รถ 2 เพราะถนนสายหลักมีสิทธิไปก่อน"
+     "no": "Bil 2, fordi den gjennomgående veien alltid har forkjørsrett over stikkveien",
+     "en": "Car 2, because the through road always has right of way over the side road",
+     "th": "รถ 2 เพราะถนนสายหลักมีสิทธิไปก่อน (forkjørsrett) เหนือถนนแยก (sidevei) เสมอ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bil 2, fordi bil 1 kommer fra den minste veien",
-     "en": "Car 2, because car 1 comes from the smaller road",
-     "th": "รถ 2 เพราะรถ 1 มาจากถนนที่เล็กกว่า"
+     "no": "Bil 2, fordi bil 1 kommer fra den minste veien og må gi plass til hovedveien",
+     "en": "Car 2, because car 1 comes from the smallest road and has to make way for the main road",
+     "th": "รถ 2 เพราะรถ 1 มาจากถนนที่เล็กที่สุดและต้องหลีกทางให้ถนนสายหลัก"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bil 1, fordi den skal svinge til venstre over bil 2 sin vei",
-     "en": "Car 1, because it turns left across the path of car 2",
-     "th": "รถ 1 เพราะเลี้ยวซ้ายตัดทางรถ 2"
+     "no": "Ingen har vikeplikt, siden bilene kommer fra hver sin vei og ikke krysser hverandre",
+     "en": "Nobody has to yield, since the cars come from different roads and do not cross each other",
+     "th": "ไม่มีใครมีหน้าที่ให้ทาง (vikeplikt) เพราะรถมาจากถนนคนละสาย และเส้นทางไม่ตัดกัน"
     }
    }
   ],
@@ -153,9 +153,9 @@
   "explanation": {
    "no": "Uten skilt har ikke den gjennomgående veien forkjørsrett. Høyreregelen gjelder også i T-kryss. Bil 1 har bil 2 på sin høyre side og må vike.",
    "en": "Without signs, a through road does not automatically have right of way. The right-hand rule also applies in T-junctions. Car 1 has car 2 on its right side and must yield.",
-   "th": "ถ้าไม่มีป้าย ถนนสายหลักไม่ได้มีสิทธิไปก่อนโดยอัตโนมัติ กฎทางขวา (høyreregelen) ใช้ในสามแยกตัว T ด้วย รถ 1 มีรถ 2 อยู่ทางขวาจึงต้องให้ทาง"
+   "th": "ถ้าไม่มีป้าย ถนนสายหลักไม่ได้มีสิทธิไปก่อน (forkjørsrett) โดยอัตโนมัติ กฎทางขวา (høyreregelen) ใช้ในสามแยกตัว T ด้วย รถ 1 มีรถ 2 อยู่ทางขวาจึงต้องให้ทาง (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 6 (høyreregelen)",
+  "kilde": "Trafikkreglene, tema Uskiltet T-kryss (paragraf ikke verifisert)",
   "bildebrief": "T-kryss sett ovenfra: stikkvei nedenfra, gjennomgående vei i øst-vest, én bil på hver arm"
  },
  {
@@ -166,7 +166,7 @@
   "question": {
    "no": "Du kjører rett frem på en gjennomgående vei og kommer til et uskiltet T-kryss. En bil står i stikkveien på din høyre side og vil kjøre ut. Hva gjelder?",
    "en": "You drive straight on a through road and reach an unsigned T-junction. A car in the side road on your right wants to pull out. What applies?",
-   "th": "คุณขับตรงบนถนนสายหลักและมาถึงสามแยกตัว T ที่ไม่มีป้าย มีรถอยู่ในถนนแยกทางขวามือของคุณและต้องการออกมา ข้อใดถูกต้อง"
+   "th": "คุณขับตรงบนถนนสายหลักและมาถึงสามแยกตัว T ที่ไม่มีป้าย มีรถอยู่ในถนนแยก (sidevei) ทางขวามือของคุณและต้องการออกมา ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -174,31 +174,31 @@
     "text": {
      "no": "Bilen fra stikkveien har forkjørsrett fordi den kommer fra din høyre side",
      "en": "The car from the side road has right of way because it comes from your right",
-     "th": "รถจากถนนแยกมีสิทธิไปก่อนเพราะมาจากทางขวาของคุณ"
+     "th": "รถจากถนนแยก (sidevei) มีสิทธิไปก่อน (forkjørsrett) เพราะมาจากทางขวาของคุณ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du har forkjørsrett fordi du kjører på den gjennomgående veien",
-     "en": "You have right of way because you are on the through road",
-     "th": "คุณมีสิทธิไปก่อนเพราะอยู่บนถนนสายหลัก"
+     "no": "Du har forkjørsrett fordi du kjører på den gjennomgående veien og stikkveien er mindre",
+     "en": "You have right of way because you drive on the through road and the side road is smaller",
+     "th": "คุณได้สิทธิไปก่อน (forkjørsrett) เพราะขับบนถนนสายหลัก และถนนแยก (sidevei) เล็กกว่า"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bilen fra stikkveien må vike fordi den kjører ut fra en mindre vei",
-     "en": "The car from the side road must yield because it leaves a smaller road",
-     "th": "รถจากถนนแยกต้องให้ทางเพราะออกจากถนนที่เล็กกว่า"
+     "no": "Bilen fra stikkveien må vike fordi den kjører ut fra en mindre vei inn på en større",
+     "en": "The car from the side road must yield because it drives from a smaller road onto a larger one",
+     "th": "รถจากถนนแยก (sidevei) ต้องให้ทาง (vikeplikt) เพราะขับจากถนนที่เล็กกว่าเข้าสู่ถนนที่ใหญ่กว่า"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den som har høyest fart har forkjørsrett",
-     "en": "The one with the highest speed has right of way",
-     "th": "คนที่ความเร็วสูงกว่ามีสิทธิไปก่อน"
+     "no": "Den som holder høyest fart har forkjørsrett, så den som kjører raskest går først",
+     "en": "Whoever holds the highest speed has right of way, so the fastest driver goes first",
+     "th": "คนที่ขับเร็วที่สุดมีสิทธิไปก่อน (forkjørsrett) ดังนั้นคนที่เร็วกว่าไปก่อน"
     }
    }
   ],
@@ -206,9 +206,9 @@
   "explanation": {
    "no": "Uten skilt avgjør bare høyreregelen. Bilen i stikkveien kommer fra høyre og har forkjørsrett, selv om du kjører på den lengste veien. Du må være klar til å vike.",
    "en": "Without signs, only the right-hand rule decides. The car in the side road comes from the right and has right of way, even though you are on the longer road. You must be ready to yield.",
-   "th": "ถ้าไม่มีป้าย จะใช้กฎทางขวาเท่านั้น รถในถนนแยกมาจากทางขวาจึงมีสิทธิไปก่อน แม้คุณจะขับบนถนนที่ยาวกว่า คุณต้องพร้อมให้ทาง"
+   "th": "ถ้าไม่มีป้าย จะใช้กฎทางขวา (høyreregelen) เท่านั้น รถในถนนแยก (sidevei) มาจากทางขวาจึงมีสิทธิไปก่อน (forkjørsrett) แม้คุณจะขับบนถนนที่ยาวกว่า คุณต้องพร้อมให้ทาง (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 6 (høyreregelen)",
+  "kilde": "Trafikkreglene, tema Uskiltet T-kryss, gjennomgående vei (paragraf ikke verifisert)",
   "bildebrief": "T-kryss sett ovenfra, bil på gjennomgående vei og bil fra stikkvei på hans høyre side"
  },
  {
@@ -227,31 +227,31 @@
     "text": {
      "no": "Du må vike for den møtende bilen selv om dere begge er på forkjørsveien",
      "en": "You must yield to the oncoming car even though you are both on the priority road",
-     "th": "คุณต้องให้ทางรถที่สวนมา แม้ทั้งสองคันจะอยู่บนทางเอก"
+     "th": "คุณต้องให้ทาง (vikeplikt) รถที่สวนมา แม้ทั้งสองคันจะอยู่บนทางเอก (forkjørsvei)"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Den møtende bilen må vike fordi du har forkjørsrett",
-     "en": "The oncoming car must yield because you have right of way",
-     "th": "รถที่สวนมาต้องให้ทางเพราะคุณมีสิทธิไปก่อน"
+     "no": "Den møtende bilen må vike fordi du har forkjørsrett på veien dere begge kjører på",
+     "en": "The oncoming car must yield because you have right of way on the road you both drive on",
+     "th": "รถที่สวนมาต้องให้ทาง (vikeplikt) เพราะคุณมีสิทธิไปก่อน (forkjørsrett) บนถนนที่ทั้งสองคันขับอยู่"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Den som kjører saktest må vike",
-     "en": "The slowest driver must yield",
-     "th": "คนที่ขับช้ากว่าต้องให้ทาง"
+     "no": "Den som kjører saktest av dere må vike, siden den lettest kan stanse",
+     "en": "Whichever of you drives slowest must yield, since it can stop most easily",
+     "th": "คนที่ขับช้ากว่าต้องให้ทาง (vikeplikt) เพราะหยุดได้ง่ายที่สุด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Dere kan velge selv hvem som kjører først",
-     "en": "You may agree on who goes first as you like",
-     "th": "ทั้งสองคนเลือกได้เองว่าใครไปก่อน"
+     "no": "Dere kan avtale seg imellom hvem som kjører først, hvis dere ser hverandre tydelig",
+     "en": "You can agree between yourselves who goes first, if you see each other clearly",
+     "th": "ทั้งสองคนตกลงกันเองได้ว่าใครไปก่อน ถ้ามองเห็นกันชัดเจน"
     }
    }
   ],
@@ -259,9 +259,9 @@
   "explanation": {
    "no": "Forkjørsrett gir deg ikke fortrinn fremfor møtende når du krysser kjørebanen. Den som svinger til venstre skal alltid vike for møtende som kjører rett frem eller svinger til høyre.",
    "en": "Right of way does not give you priority over oncoming traffic when you cross its lane. A driver turning left must always yield to oncoming vehicles going straight or turning right.",
-   "th": "สิทธิไปก่อนไม่ได้ทำให้คุณมาก่อนรถที่สวนมาเมื่อคุณตัดเลนของเขา รถที่เลี้ยวซ้ายต้องให้ทางรถสวนที่ขับตรงหรือเลี้ยวขวาเสมอ (vikeplikt)"
+   "th": "สิทธิไปก่อน (forkjørsrett) ไม่ได้ทำให้คุณมาก่อนรถที่สวนมาเมื่อคุณตัดเลนของเขา รถที่เลี้ยวซ้ายต้องให้ทางรถสวนที่ขับตรงหรือเลี้ยวขวาเสมอ (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 7 (vikeplikt ved svinging)",
+  "kilde": "Trafikkreglene, tema Venstresving mot møtende (paragraf ikke verifisert)",
   "bildebrief": "Kryss med forkjørsvei, bil på vei til å svinge venstre med møtende bil"
  },
  {
@@ -278,33 +278,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Bilene har ikke vikeplikt for hverandre fordi kjørebanene deres ikke krysser",
-     "en": "The cars do not have to yield to each other because their paths do not cross",
-     "th": "รถทั้งสองไม่ต้องให้ทางกันเพราะเส้นทางไม่ตัดกัน"
+     "no": "Ingen må vike, fordi kjørebanene deres ikke krysser hverandre",
+     "en": "Neither has to yield, because their paths do not cross each other",
+     "th": "ไม่มีใครต้องให้ทาง (vikeplikt) เพราะเส้นทางของทั้งสองไม่ตัดกัน"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bil 2 må vike fordi den svinger",
-     "en": "Car 2 must yield because it turns",
-     "th": "รถ 2 ต้องให้ทางเพราะเลี้ยว"
+     "no": "Bil 2 må vike fordi den er den som svinger, og svingende skal vike for rett frem",
+     "en": "Car 2 must yield because it is the one turning, and turning traffic yields to traffic going straight",
+     "th": "รถ 2 ต้องให้ทาง (vikeplikt) เพราะเป็นฝ่ายเลี้ยว และรถที่เลี้ยวต้องให้ทางรถที่ขับตรง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bil 1 må vike fordi bil 2 kommer fra høyre sett fra bil 2",
-     "en": "Car 1 must yield because car 2 sees car 1 on its left",
-     "th": "รถ 1 ต้องให้ทางเพราะรถ 2 เห็นรถ 1 อยู่ทางซ้าย"
+     "no": "Bil 1 må vike fordi bil 2 skal svinge til høyre, og høyresvingende har forkjørsrett",
+     "en": "Car 1 must yield because car 2 turns right, and a right-turning car has right of way",
+     "th": "รถ 1 ต้องให้ทาง (vikeplikt) เพราะรถ 2 เลี้ยวขวา และรถที่เลี้ยวขวามีสิทธิไปก่อน (forkjørsrett)"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den med størst bil må vike",
-     "en": "The larger vehicle must yield",
-     "th": "รถที่ใหญ่กว่าต้องให้ทาง"
+     "no": "Den med størst bil må vike, siden den tar mest plass i krysset",
+     "en": "The one with the biggest car must yield, since it takes up the most space in the intersection",
+     "th": "รถที่ใหญ่กว่าต้องให้ทาง (vikeplikt) เพราะใช้พื้นที่ในสี่แยกมากที่สุด"
     }
    }
   ],
@@ -312,9 +312,9 @@
   "explanation": {
    "no": "Vikeplikt oppstår bare når kjørebanene krysser eller møtes. Bil 2 svinger inn til sin høyre side og kommer ikke i veien for bil 1. Begge kan kjøre samtidig hvis ingen andre påvirker dem.",
    "en": "A duty to yield only arises when paths cross or merge. Car 2 turns to its right and does not get in the way of car 1. Both can drive at the same time if no one else is involved.",
-   "th": "หน้าที่ให้ทางเกิดขึ้นเมื่อเส้นทางตัดกันหรือมาบรรจบกันเท่านั้น รถ 2 เลี้ยวไปทางขวาของตัวเองและไม่ขวางรถ 1 ทั้งสองไปพร้อมกันได้ถ้าไม่มีรถอื่นเกี่ยวข้อง"
+   "th": "หน้าที่ให้ทาง (vikeplikt) เกิดขึ้นเมื่อเส้นทางตัดกันหรือมาบรรจบกันเท่านั้น รถ 2 เลี้ยวไปทางขวาของตัวเองและไม่ขวางรถ 1 ทั้งสองไปพร้อมกันได้ถ้าไม่มีรถอื่นเกี่ยวข้อง"
   },
-  "kilde": "Trafikkreglene § 6 og § 7",
+  "kilde": "Trafikkreglene, tema Kjørebaner som ikke krysser (paragraf ikke verifisert)",
   "bildebrief": "Kryss sett ovenfra, to møtende biler, den ene svinger til høyre"
  },
  {
@@ -325,7 +325,7 @@
   "question": {
    "no": "Du kjører på en forkjørsvei og skal svinge til høyre inn i en sidevei. En gående er på vei over sideveien like foran deg, uten gangfelt. Hva gjelder?",
    "en": "You drive on a priority road and will turn right into a side road. A pedestrian is crossing the side road just ahead of you, with no pedestrian crossing. What applies?",
-   "th": "คุณขับบนทางเอกและจะเลี้ยวขวาเข้าถนนแยก มีคนเดินเท้ากำลังข้ามถนนแยกอยู่ตรงหน้าโดยไม่มีทางม้าลาย ข้อใดถูกต้อง"
+   "th": "คุณขับบนทางเอก (forkjørsvei) และจะเลี้ยวขวาเข้าถนนแยก (sidevei) มีคนเดินเท้ากำลังข้ามถนนแยกอยู่ตรงหน้าโดยไม่มีทางม้าลาย (gangfelt) ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -333,31 +333,31 @@
     "text": {
      "no": "Du må vike for den gående, selv om du har forkjørsrett på veien du svinger fra",
      "en": "You must yield to the pedestrian, even though you have right of way on the road you turn from",
-     "th": "คุณต้องให้ทางคนเดินเท้า แม้จะมีสิทธิไปก่อนบนถนนที่เลี้ยวออกมา"
+     "th": "คุณต้องให้ทาง (vikeplikt) คนเดินเท้า แม้จะมีสิทธิไปก่อน (forkjørsrett) บนถนนที่เลี้ยวออกมา"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Den gående må vike fordi han krysser utenfor gangfelt",
-     "en": "The pedestrian must yield because he crosses outside a crossing",
-     "th": "คนเดินเท้าต้องให้ทางเพราะข้ามนอกทางม้าลาย"
+     "no": "Den gående må vike fordi han krysser utenfor gangfelt og ikke har rett til å gå",
+     "en": "The pedestrian must yield because he crosses outside a crossing and has no right to walk there",
+     "th": "คนเดินเท้าต้องให้ทาง (vikeplikt) เพราะข้ามนอกทางม้าลาย (gangfelt) และไม่มีสิทธิเดิน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du har forkjørsrett fordi du kommer fra forkjørsveien",
-     "en": "You have right of way because you come from the priority road",
-     "th": "คุณมีสิทธิไปก่อนเพราะมาจากทางเอก"
+     "no": "Du har forkjørsrett fordi du kommer fra forkjørsveien og gående er underordnet",
+     "en": "You have right of way because you come from the priority road and pedestrians are subordinate",
+     "th": "คุณมีสิทธิไปก่อน (forkjørsrett) เพราะมาจากทางเอก (forkjørsvei) และคนเดินเท้าเป็นรองรถ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du kan kjøre først hvis du blinker i god tid",
-     "en": "You may go first if you signal in good time",
-     "th": "คุณไปก่อนได้ถ้าให้สัญญาณไฟเลี้ยวไว้ล่วงหน้า"
+     "no": "Du kan kjøre først hvis du blinker i god tid og gående ser at du skal svinge",
+     "en": "You may go first if you signal in good time and pedestrians see that you are turning",
+     "th": "คุณไปก่อนได้ถ้าเปิดไฟเลี้ยว (blinklys) ล่วงหน้าและคนเดินเท้าเห็นว่าคุณจะเลี้ยว"
     }
    }
   ],
@@ -365,9 +365,9 @@
   "explanation": {
    "no": "Den som svinger inn i en sidevei skal vike for gående som krysser den. Det gjelder også uten gangfelt og selv om du kommer fra forkjørsvei. Forkjørsretten gjelder trafikk på veien, ikke gående i sideveien.",
    "en": "A driver turning into a side road must yield to pedestrians crossing it. This applies even without a crossing and even when you come from a priority road. Right of way concerns traffic on the road, not pedestrians in the side road.",
-   "th": "รถที่เลี้ยวเข้าถนนแยกต้องให้ทางคนเดินเท้าที่ข้ามถนนนั้น แม้ไม่มีทางม้าลายและแม้มาจากทางเอก (forkjørsvei) ก็ตาม สิทธิไปก่อนใช้กับรถบนถนน ไม่ใช่คนเดินเท้าในถนนแยก"
+   "th": "รถที่เลี้ยวเข้าถนนแยก (sidevei) ต้องให้ทาง (vikeplikt) คนเดินเท้าที่ข้ามถนนนั้น แม้ไม่มีทางม้าลาย (gangfelt) และแม้มาจากทางเอก (forkjørsvei) ก็ตาม สิทธิไปก่อน (forkjørsrett) ใช้กับรถบนถนน ไม่ใช่คนเดินเท้าในถนนแยก"
   },
-  "kilde": "Trafikkreglene § 7 (svingende skal vike for gående)",
+  "kilde": "Trafikkreglene, tema Vikeplikt mot gående ved svinging (paragraf ikke verifisert)",
   "bildebrief": "Bil på hovedvei skal svinge høyre inn i sidevei, gående krysser sideveien"
  },
  {
@@ -378,7 +378,7 @@
   "question": {
    "no": "Du har grønt lys og skal svinge til høyre i et lyskryss. Gående i gangfeltet du skal over, har også grønt. Hva gjør du?",
    "en": "You have a green light and will turn right at a signalised intersection. Pedestrians in the crossing you must cross also have green. What do you do?",
-   "th": "คุณได้ไฟเขียวและจะเลี้ยวขวาที่สี่แยกไฟจราจร คนเดินเท้าในทางม้าลายที่คุณต้องข้ามก็ได้ไฟเขียวเช่นกัน คุณทำอย่างไร"
+   "th": "คุณได้ไฟเขียวและจะเลี้ยวขวาที่สี่แยกไฟจราจร คนเดินเท้าในทางม้าลาย (gangfelt) ที่คุณต้องข้ามก็ได้ไฟเขียวเช่นกัน คุณทำอย่างไร"
   },
   "options": [
    {
@@ -392,17 +392,17 @@
    {
     "id": "B",
     "text": {
-     "no": "Jeg kjører først fordi bilister og gående ikke har grønt samtidig",
-     "en": "I go first because drivers and pedestrians never have green at the same time",
-     "th": "ฉันไปก่อนเพราะรถกับคนเดินเท้าไม่ได้ไฟเขียวพร้อมกัน"
+     "no": "Jeg kjører først fordi bilister og gående aldri har grønt samtidig i samme kryss",
+     "en": "I go first because drivers and pedestrians never have green at the same time in the same intersection",
+     "th": "ฉันไปก่อนเพราะรถกับคนเดินเท้าไม่เคยได้ไฟเขียวพร้อมกันในสี่แยกเดียวกัน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Jeg bruker horn og kjører forsiktig mellom dem",
-     "en": "I use the horn and drive carefully between them",
-     "th": "ฉันบีบแตรแล้วขับผ่านระหว่างพวกเขาอย่างระมัดระวัง"
+     "no": "Jeg bruker horn og kjører forsiktig mellom dem for å vise at jeg har grønt",
+     "en": "I use the horn and drive carefully between them to show that I have green",
+     "th": "ฉันบีบแตรและขับอย่างระมัดระวังผ่านระหว่างพวกเขา เพื่อแสดงว่าฉันได้ไฟเขียว"
     }
    },
    {
@@ -418,9 +418,9 @@
   "explanation": {
    "no": "Grønt lys til bilene betyr ikke at gående har rødt. Svingende biler må vike for gående som har grønt i gangfeltet. Du stopper og slipper dem over.",
    "en": "A green light for cars does not mean pedestrians have red. Turning vehicles must yield to pedestrians who have green in the crossing. You stop and let them cross.",
-   "th": "ไฟเขียวของรถไม่ได้แปลว่าคนเดินเท้าได้ไฟแดง รถที่เลี้ยวต้องให้ทางคนเดินเท้าที่ได้ไฟเขียวในทางม้าลาย คุณต้องหยุดและให้พวกเขาข้ามก่อน (vikeplikt)"
+   "th": "ไฟเขียวของรถไม่ได้แปลว่าคนเดินเท้าได้ไฟแดง รถที่เลี้ยวต้องให้ทางคนเดินเท้าที่ได้ไฟเขียวในทางม้าลาย (gangfelt) คุณต้องหยุดและให้พวกเขาข้ามก่อน (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 7 og regler om lyssignal",
+  "kilde": "Trafikkreglene, tema Lyskryss og gående (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med grønt lys til bilene og grønn mann til gående i gangfeltet"
  },
  {
@@ -437,33 +437,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Du må vike for den møtende bilen",
-     "en": "You must yield to the oncoming car",
-     "th": "คุณต้องให้ทางรถที่สวนมา"
+     "no": "Du må vike for den møtende bilen som kjører rett frem",
+     "en": "You must yield to the oncoming car going straight ahead",
+     "th": "คุณต้องให้ทาง (vikeplikt) รถที่สวนมาซึ่งขับตรง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Den møtende bilen må vike fordi du kom først",
-     "en": "The oncoming car must yield because you arrived first",
-     "th": "รถที่สวนมาต้องให้ทางเพราะคุณมาถึงก่อน"
+     "no": "Den møtende bilen må vike fordi du kom først inn i krysset og har grønt lys",
+     "en": "The oncoming car must yield because you entered the intersection first and have a green light",
+     "th": "รถที่สวนมาต้องให้ทาง (vikeplikt) เพราะคุณเข้าสี่แยกก่อนและได้ไฟเขียว"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Dere avgjør det med lysinnblink",
-     "en": "You settle it with flashing lights",
-     "th": "ทั้งคู่ตัดสินกันด้วยการกะพริบไฟหน้า"
+     "no": "Dere avgjør det med lysinnblink eller håndtegn, og den som blinker først går",
+     "en": "You settle it with headlight flashes or hand signals, and whoever flashes first goes",
+     "th": "ทั้งคู่ตัดสินกันด้วยการกะพริบไฟหน้าหรือส่งสัญญาณมือ ใครกะพริบก่อนไปก่อน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Ingen må vike, siden begge har grønt",
-     "en": "Neither has to yield, since both have green",
-     "th": "ไม่มีใครต้องให้ทาง เพราะทั้งคู่ได้ไฟเขียว"
+     "no": "Ingen må vike for noen, siden begge har grønt lys og kjører på samme signal",
+     "en": "Nobody has to yield to anyone, since both have a green light and drive on the same signal",
+     "th": "ไม่มีใครต้องให้ทาง (vikeplikt) ใคร เพราะทั้งคู่ได้ไฟเขียวจากสัญญาณเดียวกัน"
     }
    }
   ],
@@ -471,9 +471,9 @@
   "explanation": {
    "no": "Grønt lys fjerner ikke vikeplikten ved svinging. Den som svinger til venstre viker for møtende trafikk som kjører rett frem. Det er bare en egen grønn pil som gir deg fri sving.",
    "en": "A green light does not remove the duty to yield when turning. A driver turning left yields to oncoming traffic going straight. Only a separate green arrow gives you a free turn.",
-   "th": "ไฟเขียวไม่ได้ยกเลิกหน้าที่ให้ทางเมื่อเลี้ยว รถที่เลี้ยวซ้ายต้องให้ทางรถสวนที่ขับตรง มีเพียงลูกศรเขียวแยกเท่านั้นที่ทำให้เลี้ยวได้โดยไม่ต้องให้ทาง"
+   "th": "ไฟเขียวไม่ได้ยกเลิกหน้าที่ให้ทาง (vikeplikt) เมื่อเลี้ยว รถที่เลี้ยวซ้ายต้องให้ทาง (vikeplikt) รถสวนที่ขับตรง มีเพียงลูกศรเขียวแยกเท่านั้นที่ทำให้เลี้ยวได้โดยไม่ต้องให้ทาง"
   },
-  "kilde": "Trafikkreglene § 7 og regler om lyssignal",
+  "kilde": "Trafikkreglene, tema Venstresving i lyskryss (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med grønt, venstresvingende bil og møtende bil rett frem"
  },
  {
@@ -484,7 +484,7 @@
   "question": {
    "no": "Du skal svinge til høyre i et kryss. En syklist i sykkelfeltet til høyre for deg skal rett frem. Hva gjelder?",
    "en": "You will turn right at an intersection. A cyclist in the bike lane on your right goes straight ahead. What applies?",
-   "th": "คุณจะเลี้ยวขวาที่สี่แยก นักปั่นจักรยานในเลนจักรยานทางขวาของคุณจะขับตรง ข้อใดถูกต้อง"
+   "th": "คุณจะเลี้ยวขวาที่สี่แยก นักปั่นจักรยานในเลนจักรยาน (sykkelfelt) ทางขวาของคุณจะขับตรง ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -492,31 +492,31 @@
     "text": {
      "no": "Du må vike for syklisten fordi du krysser veien hans når du svinger",
      "en": "You must yield to the cyclist because you cross his path when you turn",
-     "th": "คุณต้องให้ทางนักปั่นเพราะคุณตัดทางเขาเมื่อเลี้ยว"
+     "th": "คุณต้องให้ทาง (vikeplikt) นักปั่นเพราะคุณตัดทางเขาเมื่อเลี้ยว"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Syklisten må vike fordi bilen er størst",
-     "en": "The cyclist must yield because the car is larger",
-     "th": "นักปั่นต้องให้ทางเพราะรถยนต์ใหญ่กว่า"
+     "no": "Syklisten må vike fordi bilen er større og tyngre enn sykkelen og tar mest plass",
+     "en": "The cyclist must yield because the car is bigger and heavier than the bike and takes up the most space",
+     "th": "นักปั่นต้องให้ทาง (vikeplikt) เพราะรถยนต์ใหญ่และหนักกว่าจักรยานและใช้พื้นที่มากกว่า"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Syklisten må vike fordi du kjører foran ham",
-     "en": "The cyclist must yield because you are ahead of him",
-     "th": "นักปั่นต้องให้ทางเพราะคุณอยู่ข้างหน้าเขา"
+     "no": "Syklisten må vike fordi du kjører foran ham og kommer først inn i svingen",
+     "en": "The cyclist must yield because you drive in front of him and reach the turn first",
+     "th": "นักปั่นต้องให้ทาง (vikeplikt) เพราะคุณขับอยู่ข้างหน้าและถึงทางเลี้ยวก่อน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den som blinker først har forkjørsrett",
-     "en": "The one who signals first has right of way",
-     "th": "คนที่ให้สัญญาณก่อนมีสิทธิไปก่อน"
+     "no": "Den som blinker først har forkjørsrett, så du går først hvis du har blinket",
+     "en": "Whoever signals first has right of way, so you go first if you have signalled",
+     "th": "ใครเปิดไฟเลี้ยว (blinklys) ก่อนมีสิทธิไปก่อน (forkjørsrett) ดังนั้นคุณไปก่อนถ้าเปิดไฟแล้ว"
     }
    }
   ],
@@ -524,9 +524,9 @@
   "explanation": {
    "no": "Den som svinger skal vike for trafikk som går rett frem og som svingen krysser. Det gjelder også syklister i sykkelfelt. Sjekk speilet og se over skulderen før du svinger.",
    "en": "A turning driver must yield to traffic going straight that the turn crosses. This also applies to cyclists in bike lanes. Check the mirror and look over your shoulder before you turn.",
-   "th": "รถที่เลี้ยวต้องให้ทางรถที่ขับตรงซึ่งทางเลี้ยวตัดผ่าน ซึ่งรวมถึงนักปั่นในเลนจักรยาน ตรวจกระจกและมองข้ามไหล่ก่อนเลี้ยว (vikeplikt)"
+   "th": "รถที่เลี้ยวต้องให้ทางรถที่ขับตรงซึ่งทางเลี้ยวตัดผ่าน ซึ่งรวมถึงนักปั่นในเลนจักรยาน (sykkelfelt) ตรวจกระจกและมองข้ามไหล่ก่อนเลี้ยว (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 7 (svingende skal vike for syklende)",
+  "kilde": "Trafikkreglene, tema Vikeplikt mot syklist i sykkelfelt (paragraf ikke verifisert)",
   "bildebrief": "Bil skal svinge til høyre, syklist i sykkelfelt til høyre for bilen"
  },
  {
@@ -545,31 +545,31 @@
     "text": {
      "no": "Syklisten har forkjørsrett etter høyreregelen, akkurat som en bil",
      "en": "The cyclist has right of way under the right-hand rule, just like a car",
-     "th": "นักปั่นมีสิทธิไปก่อนตามกฎทางขวา เหมือนรถยนต์"
+     "th": "นักปั่นมีสิทธิไปก่อน (forkjørsrett) ตามกฎทางขวา (høyreregelen) เหมือนรถยนต์"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du har forkjørsrett fordi bil er tyngre enn sykkel",
-     "en": "You have right of way because a car is heavier than a bicycle",
-     "th": "คุณมีสิทธิไปก่อนเพราะรถยนต์หนักกว่าจักรยาน"
+     "no": "Du har forkjørsrett fordi bil er tyngre enn sykkel og har lengre bremselengde",
+     "en": "You have right of way because a car is heavier than a bike and has a longer braking distance",
+     "th": "คุณมีสิทธิไปก่อน (forkjørsrett) เพราะรถยนต์หนักกว่าจักรยานและมีระยะเบรกยาวกว่า"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Syklisten må alltid vike for motorkjøretøy i kryss",
-     "en": "The cyclist must always yield to motor vehicles at intersections",
-     "th": "นักปั่นต้องให้ทางยานยนต์ในสี่แยกเสมอ"
+     "no": "Syklisten må alltid vike for motorkjøretøy som kommer inn mot et kryss",
+     "en": "The cyclist must always yield to motor vehicles approaching an intersection",
+     "th": "นักปั่นต้องให้ทาง (vikeplikt) ยานยนต์ที่เข้าใกล้สี่แยกเสมอ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Høyreregelen gjelder bare mellom motorkjøretøy",
-     "en": "The right-hand rule only applies between motor vehicles",
-     "th": "กฎทางขวาใช้เฉพาะระหว่างยานยนต์เท่านั้น"
+     "no": "Høyreregelen gjelder bare mellom motorkjøretøy, ikke for syklister",
+     "en": "The right-hand rule applies only between motor vehicles, not to cyclists",
+     "th": "กฎทางขวา (høyreregelen) ใช้เฉพาะระหว่างยานยนต์ ไม่ใช้กับนักปั่น"
     }
    }
   ],
@@ -577,9 +577,9 @@
   "explanation": {
    "no": "Høyreregelen gjelder alle kjørende, også syklister som sykler i kjørebanen. Du må vike for syklisten som kommer fra høyre. Størrelse og vekt har ingen betydning.",
    "en": "The right-hand rule applies to all road users driving, including cyclists on the carriageway. You must yield to the cyclist from the right. Size and weight do not matter.",
-   "th": "กฎทางขวาใช้กับผู้ขับขี่ทุกคน รวมถึงนักปั่นจักรยานบนผิวถนน คุณต้องให้ทางนักปั่นที่มาจากทางขวา ขนาดและน้ำหนักไม่เกี่ยว (vikeplikt)"
+   "th": "กฎทางขวา (høyreregelen) ใช้กับผู้ขับขี่ทุกคน รวมถึงนักปั่นจักรยานบนผิวถนน คุณต้องให้ทางนักปั่นที่มาจากทางขวา ขนาดและน้ำหนักไม่เกี่ยว (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 6 (høyreregelen)",
+  "kilde": "Trafikkreglene, tema Høyreregelen og syklister (paragraf ikke verifisert)",
   "bildebrief": "Uskiltet kryss, syklist på vei inn fra høyre side"
  },
  {
@@ -590,39 +590,39 @@
   "question": {
    "no": "Du kjører ut fra en privat avkjørsel og ut på en offentlig vei. Det er ingen skilt. Hvem må du vike for?",
    "en": "You drive out of a private driveway onto a public road. There are no signs. Who must you yield to?",
-   "th": "คุณขับออกจากทางเข้าบ้านส่วนตัวสู่ถนนสาธารณะ ไม่มีป้ายใด ๆ คุณต้องให้ทางใคร"
+   "th": "คุณขับออกจากทางเข้าบ้านส่วนตัวสู่ถนนสาธารณะ ไม่มีป้ายใด ๆ คุณต้องให้ทาง (vikeplikt) ใคร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "All trafikk på veien, fra både høyre og venstre",
-     "en": "All traffic on the road, from both right and left",
+     "no": "All trafikk på veien, både fra høyre og fra venstre",
+     "en": "All traffic on the road, both from the right and from the left",
      "th": "รถทุกคันบนถนน ทั้งจากทางขวาและทางซ้าย"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bare trafikk fra høyre, etter høyreregelen",
-     "en": "Only traffic from the right, under the right-hand rule",
-     "th": "เฉพาะรถจากทางขวา ตามกฎทางขวา"
+     "no": "Bare trafikk fra høyre, siden høyreregelen gjelder også når du kjører ut",
+     "en": "Only traffic from the right, since the right-hand rule also applies when you drive out",
+     "th": "เฉพาะรถจากทางขวา เพราะกฎทางขวา (høyreregelen) ใช้เมื่อขับออกด้วย"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bare trafikk som kjører fortere enn deg",
-     "en": "Only traffic that drives faster than you",
-     "th": "เฉพาะรถที่ขับเร็วกว่าคุณ"
+     "no": "Bare trafikk som kjører fortere enn deg, siden de har lengst bremselengde",
+     "en": "Only traffic driving faster than you, since it has the longest braking distance",
+     "th": "เฉพาะรถที่ขับเร็วกว่าคุณ เพราะมีระยะเบรกยาวที่สุด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Ingen, hvis veien er smalere enn avkjørselen",
-     "en": "No one, if the road is narrower than the driveway",
-     "th": "ไม่ต้องให้ใคร ถ้าถนนแคบกว่าทางเข้าบ้าน"
+     "no": "Ingen, hvis veien du kommer ut på er smalere enn avkjørselen din",
+     "en": "Nobody, if the road you are entering is narrower than your driveway",
+     "th": "ไม่ต้องให้ใคร ถ้าถนนที่คุณออกไปแคบกว่าทางเข้าบ้านของคุณ"
     }
    }
   ],
@@ -630,9 +630,9 @@
   "explanation": {
    "no": "Når du kjører ut fra et område som ikke er vei, som en privat avkjørsel, skal du vike for all trafikk på veien. Høyreregelen gjelder ikke her. Vikeplikten gjelder også gående og syklende på fortau og sykkelsti du krysser.",
    "en": "When you leave an area that is not a road, such as a private driveway, you must yield to all traffic on the road. The right-hand rule does not apply here. The duty also covers pedestrians and cyclists on the pavement and cycle path you cross.",
-   "th": "เมื่อออกจากพื้นที่ที่ไม่ใช่ถนน เช่นทางเข้าบ้านส่วนตัว คุณต้องให้ทางรถทุกคันบนถนน กฎทางขวาไม่ใช้ที่นี่ และต้องให้ทางคนเดินเท้าและนักปั่นบนทางเท้าและเลนจักรยานที่คุณตัดผ่านด้วย (vikeplikt)"
+   "th": "เมื่อออกจากพื้นที่ที่ไม่ใช่ถนน เช่นทางเข้าบ้านส่วนตัว คุณต้องให้ทางรถทุกคันบนถนน กฎทางขวา (høyreregelen) ไม่ใช้ที่นี่ และต้องให้ทางคนเดินเท้าและนักปั่นบนทางเท้า (fortau) และเลนจักรยาน (sykkelfelt) ที่คุณตัดผ่านด้วย (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 8 (vikeplikt ved kjøring ut fra område ved vei)",
+  "kilde": "Trafikkreglene, tema Kjøring ut fra privat avkjørsel (paragraf ikke verifisert)",
   "bildebrief": "Privat avkjørsel ut mot vei, bil på vei ut, bil kommer fra høyre og venstre på veien"
  },
  {
@@ -643,7 +643,7 @@
   "question": {
    "no": "Du kjører ut fra en parkeringsplass og inn på en gate uten skilt. En bil nærmer seg fra venstre og har blinklys som viser at den svinger inn på parkeringsplassen. Hva gjelder?",
    "en": "You drive out of a car park onto a street with no signs. A car approaches from your left, signalling that it will turn into the car park. What applies?",
-   "th": "คุณขับออกจากลานจอดรถสู่ถนนที่ไม่มีป้าย มีรถมาจากทางซ้ายเปิดไฟเลี้ยวว่าจะเลี้ยวเข้าลานจอดรถ ข้อใดถูกต้อง"
+   "th": "คุณขับออกจากลานจอดรถสู่ถนนที่ไม่มีป้าย มีรถมาจากทางซ้ายเปิดไฟเลี้ยว (blinklys) ว่าจะเลี้ยวเข้าลานจอดรถ ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -651,31 +651,31 @@
     "text": {
      "no": "Du må vike for den og vente til den har svingt, siden du kjører ut fra parkeringsplass",
      "en": "You must yield and wait until it has turned, since you leave a car park",
-     "th": "คุณต้องให้ทางและรอให้เขาเลี้ยวเสร็จ เพราะคุณออกจากลานจอดรถ"
+     "th": "คุณต้องให้ทาง (vikeplikt) และรอให้เขาเลี้ยวเสร็จ เพราะคุณออกจากลานจอดรถ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du har forkjørsrett siden bilen skal svinge til høyre mot deg",
-     "en": "You have right of way since the car turns to the right towards you",
-     "th": "คุณมีสิทธิไปก่อนเพราะรถจะเลี้ยวมาทางคุณ"
+     "no": "Du har forkjørsrett siden bilen skal svinge til høyre inn mot deg og må vike",
+     "en": "You have right of way since the car turns right towards you and has to yield",
+     "th": "คุณมีสิทธิไปก่อน (forkjørsrett) เพราะรถจะเลี้ยวขวาเข้าหาคุณและต้องให้ทาง (vikeplikt)"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bilen må vike siden den skal kjøre inn på privat område",
-     "en": "The car must yield since it is entering private property",
-     "th": "รถคันนั้นต้องให้ทางเพราะจะเข้าพื้นที่ส่วนตัว"
+     "no": "Bilen må vike siden den skal kjøre inn på privat område og ikke er i trafikken",
+     "en": "The car must yield since it is going onto private ground and is not in traffic",
+     "th": "รถคันนั้นต้องให้ทาง (vikeplikt) เพราะจะเข้าพื้นที่ส่วนตัวและไม่ได้อยู่ในการจราจร"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den som har kommet først til parkeringsinnkjørselen går først",
-     "en": "The one who reaches the car park entrance first goes first",
-     "th": "คนที่ถึงทางเข้าลานจอดรถก่อนไปก่อน"
+     "no": "Den som kommer først til parkeringsinnkjørselen får lov å kjøre først av dere",
+     "en": "Whoever reaches the parking entrance first is allowed to go first of you two",
+     "th": "ใครถึงทางเข้าลานจอดรถก่อนก็ได้ไปก่อนระหว่างคุณสองคน"
     }
    }
   ],
@@ -685,7 +685,7 @@
    "en": "A driver leaving a car park must yield to traffic on the road. The car on the street is part of that traffic, also when it turns into the car park. So you wait until it is out of your way.",
    "th": "ผู้ที่ออกจากลานจอดรถต้องให้ทางรถบนถนน รถบนถนนคือรถที่อยู่ในการจราจร แม้จะเลี้ยวเข้าลานจอดรถก็ตาม คุณจึงต้องรอจนเขาพ้นทางของคุณ (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 8",
+  "kilde": "Trafikkreglene, tema Kjøring ut fra parkeringsplass (paragraf ikke verifisert)",
   "bildebrief": "Parkeringsplass ved vei med bil som kjører ut, en bil nærmer seg fra venstre i veien"
  },
  {
@@ -696,7 +696,7 @@
   "question": {
    "no": "Du kjører ut av en garasje og må krysse et fortau for å komme ut på veien. En gående og en syklist kommer langs fortauet. Når kan du kjøre?",
    "en": "You drive out of a garage and must cross a pavement to reach the road. A pedestrian and a cyclist come along the pavement. When may you drive?",
-   "th": "คุณขับออกจากโรงรถและต้องข้ามทางเท้าเพื่อออกสู่ถนน มีคนเดินเท้าและนักปั่นมาตามทางเท้า คุณขับได้เมื่อใด"
+   "th": "คุณขับออกจากโรงรถและต้องข้ามทางเท้า (fortau) เพื่อออกสู่ถนน มีคนเดินเท้าและนักปั่นมาตามทางเท้า คุณขับได้เมื่อใด"
   },
   "options": [
    {
@@ -704,31 +704,31 @@
     "text": {
      "no": "Først når begge har passert, siden jeg skal vike for dem på fortauet",
      "en": "Only after both have passed, since I must yield to them on the pavement",
-     "th": "เมื่อทั้งสองผ่านไปแล้วเท่านั้น เพราะฉันต้องให้ทางพวกเขาบนทางเท้า"
+     "th": "เมื่อทั้งสองผ่านไปแล้วเท่านั้น เพราะฉันต้องให้ทาง (vikeplikt) พวกเขาบนทางเท้า (fortau)"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Med en gang, hvis jeg kjører sakte nok",
-     "en": "Right away, if I drive slowly enough",
-     "th": "ได้ทันที ถ้าฉันขับช้าพอ"
+     "no": "Med en gang, hvis jeg kjører sakte nok og ser meg godt for før jeg kjører ut",
+     "en": "Straight away, if I drive slowly enough and look carefully before driving out",
+     "th": "ได้ทันที ถ้าฉันขับช้าพอและมองดูให้ดีก่อนขับออกไป"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Etter at den gående har passert, for syklister må vike for bil",
-     "en": "After the pedestrian has passed, since cyclists must yield to cars",
-     "th": "หลังคนเดินเท้าผ่านไป เพราะนักปั่นต้องให้ทางรถยนต์"
+     "no": "Etter at den gående har passert, for syklister må vike for bil som kjører ut",
+     "en": "After the pedestrian has passed, because cyclists have to yield to a car driving out",
+     "th": "หลังคนเดินเท้าผ่านไป เพราะนักปั่นต้องให้ทาง (vikeplikt) รถยนต์ที่ขับออกมา"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Når jeg har gitt signal med horn eller blinklys",
-     "en": "When I have signalled with the horn or indicator",
-     "th": "เมื่อฉันให้สัญญาณด้วยแตรหรือไฟเลี้ยว"
+     "no": "Når jeg har gitt signal med horn eller blinklys og de på fortauet har sett meg",
+     "en": "When I have signalled with the horn or indicator and those on the pavement have seen me",
+     "th": "เมื่อฉันให้สัญญาณด้วยแตรหรือไฟเลี้ยว (blinklys) และคนบนทางเท้า (fortau) เห็นฉันแล้ว"
     }
    }
   ],
@@ -736,9 +736,9 @@
   "explanation": {
    "no": "Kjører du ut fra en eiendom over fortau, må du vike for både gående og syklende på fortauet. Å kjøre sakte eller gi signal fritar deg ikke fra vikeplikten. Stopp før fortauet om du må.",
    "en": "When you leave a property across a pavement, you must yield to both pedestrians and cyclists on it. Driving slowly or signalling does not remove your duty. Stop before the pavement if necessary.",
-   "th": "เมื่อขับออกจากบ้านข้ามทางเท้า คุณต้องให้ทางทั้งคนเดินเท้าและนักปั่นบนทางเท้า การขับช้าหรือให้สัญญาณไม่ได้ยกเว้นหน้าที่นี้ หยุดก่อนทางเท้าถ้าจำเป็น (vikeplikt)"
+   "th": "เมื่อขับออกจากบ้านข้ามทางเท้า (fortau) คุณต้องให้ทางทั้งคนเดินเท้าและนักปั่นบนทางเท้า การขับช้าหรือให้สัญญาณไม่ได้ยกเว้นหน้าที่นี้ หยุดก่อนทางเท้าถ้าจำเป็น (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 8 og § 9 (gående)",
+  "kilde": "Trafikkreglene, tema Garasjeutkjørsel over fortau (paragraf ikke verifisert)",
   "bildebrief": "Garasje med utkjørsel over fortau, gående og syklist på fortauet"
  },
  {
@@ -749,7 +749,7 @@
   "question": {
    "no": "Du kommer til et kryss med stoppskilt. Du ser tydelig at det ikke er noen andre i krysset. Hva må du gjøre?",
    "en": "You come to an intersection with a stop sign. You can clearly see that nobody else is in the intersection. What must you do?",
-   "th": "คุณมาถึงสี่แยกที่มีป้ายหยุด คุณเห็นชัดว่าไม่มีใครอยู่ในสี่แยก คุณต้องทำอย่างไร"
+   "th": "คุณมาถึงสี่แยกที่มีป้ายหยุด (stoppskilt) คุณเห็นชัดว่าไม่มีใครอยู่ในสี่แยก คุณต้องทำอย่างไร"
   },
   "options": [
    {
@@ -757,31 +757,31 @@
     "text": {
      "no": "Stanse helt, og vike for trafikk i krysset før jeg kjører videre",
      "en": "Come to a complete stop and yield to traffic in the intersection before I continue",
-     "th": "หยุดสนิท และให้ทางรถในสี่แยกก่อนขับต่อ"
+     "th": "หยุดสนิท และให้ทาง (vikeplikt) รถในสี่แยกก่อนขับต่อ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Redusere farten og kjøre videre siden jeg ser at det er trygt",
-     "en": "Slow down and continue since I can see it is safe",
-     "th": "ลดความเร็วและขับต่อเพราะเห็นว่าปลอดภัย"
+     "no": "Redusere farten kraftig og kjøre videre når jeg ser at det er trygt",
+     "en": "Slow down a lot and drive on when I can see that it is safe",
+     "th": "ลดความเร็วลงมากและขับต่อเมื่อเห็นว่าปลอดภัย"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Stanse bare hvis det er kjøretøy innen 50 meter",
-     "en": "Stop only if there are vehicles within 50 metres",
-     "th": "หยุดเฉพาะเมื่อมีรถภายใน 50 เมตร"
+     "no": "Stanse bare hvis det er kjøretøy nærmere enn 50 meter fra krysset",
+     "en": "Stop only if there is a vehicle closer than 50 metres from the intersection",
+     "th": "หยุดเฉพาะเมื่อมีรถอยู่ใกล้สี่แยกไม่เกิน 50 เมตร"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Kjøre sakte forbi skiltet og se begge veier før jeg øker farten",
-     "en": "Drive slowly past the sign and look both ways before I speed up",
-     "th": "ขับช้าผ่านป้ายและมองทั้งสองทางก่อนเร่งความเร็ว"
+     "no": "Kjøre sakte forbi skiltet og se begge veier før jeg øker farten igjen",
+     "en": "Drive slowly past the sign and look both ways before I speed up again",
+     "th": "ขับช้า ๆ ผ่านป้ายและมองทั้งสองทางก่อนเร่งความเร็วอีกครั้ง"
     }
    }
   ],
@@ -789,9 +789,9 @@
   "explanation": {
    "no": "Stoppskilt krever alltid at kjøretøyet stanser helt, også når krysset er tomt. Først etter stans kan du vurdere trafikken og kjøre når du har vikt for alle. Å bare rulle sakte forbi er brudd på regelen.",
    "en": "A stop sign always requires the vehicle to stop completely, even when the intersection is empty. Only after stopping can you assess traffic and go once you have yielded to everyone. Just rolling slowly past breaks the rule.",
-   "th": "ป้ายหยุดบังคับให้รถหยุดสนิทเสมอ แม้สี่แยกจะว่าง หลังหยุดแล้วจึงประเมินการจราจรและไปได้เมื่อให้ทางทุกคนแล้ว การแค่ขับช้า ๆ ผ่านไปถือว่าฝ่าฝืน"
+   "th": "ป้ายหยุด (stoppskilt) บังคับให้รถหยุดสนิทเสมอ แม้สี่แยกจะว่าง หลังหยุดแล้วจึงประเมินการจราจรและไปได้เมื่อให้ทาง (vikeplikt) ทุกคนแล้ว การแค่ขับช้า ๆ ผ่านไปถือว่าฝ่าฝืน"
   },
-  "kilde": "Skiltforskriften, skilt 206 Stopp",
+  "kilde": "Skiltforskriften § 12, skilt 206 Stopp",
   "bildebrief": "Stoppskilt i kryss, ingen annen trafikk synlig"
  },
  {
@@ -802,39 +802,39 @@
   "question": {
    "no": "Du har stoppet ved et stoppskilt i en stikkvei og skal rett over et kryss med en vei. Bil 1 kommer fra venstre og bil 2 fra høyre. Hvem må du vike for?",
    "en": "You have stopped at a stop sign in a side road and will drive straight across a road. Car 1 comes from the left and car 2 from the right. Who must you yield to?",
-   "th": "คุณหยุดที่ป้ายหยุดในถนนแยกและจะขับตรงข้ามถนนอีกสาย รถ 1 มาจากทางซ้าย รถ 2 มาจากทางขวา คุณต้องให้ทางใคร"
+   "th": "คุณหยุดที่ป้ายหยุด (stoppskilt) ในถนนแยก (sidevei) และจะขับตรงข้ามถนนอีกสาย รถ 1 มาจากทางซ้าย รถ 2 มาจากทางขวา คุณต้องให้ทาง (vikeplikt) ใคร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Både bil 1 og bil 2",
-     "en": "Both car 1 and car 2",
-     "th": "ทั้งรถ 1 และรถ 2"
+     "no": "Både bil 1 og bil 2, fordi skiltet gjelder mot all trafikk",
+     "en": "Both car 1 and car 2, because the sign applies to all traffic",
+     "th": "ทั้งรถ 1 และรถ 2 เพราะป้ายใช้กับรถทุกคัน"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bare bil 2, fra høyre",
-     "en": "Only car 2, from the right",
-     "th": "เฉพาะรถ 2 ทางขวา"
+     "no": "Bare bil 2 fra høyre, siden høyreregelen gjelder som vanlig ved stoppskilt",
+     "en": "Only car 2 from the right, since the right-hand rule applies as usual at a stop sign",
+     "th": "เฉพาะรถ 2 จากทางขวา เพราะกฎทางขวา (høyreregelen) ยังใช้ตามปกติที่ป้ายหยุด (stoppskilt)"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bare bil 1, siden bil 2 har vikeplikt for den",
-     "en": "Only car 1, since car 2 has to yield to it",
-     "th": "เฉพาะรถ 1 เพราะรถ 2 ต้องให้ทางรถ 1"
+     "no": "Bare bil 1 fra venstre, siden bil 2 selv har vikeplikt for bil 1",
+     "en": "Only car 1 from the left, since car 2 itself has to yield to car 1",
+     "th": "เฉพาะรถ 1 จากทางซ้าย เพราะรถ 2 เองต้องให้ทาง (vikeplikt) รถ 1"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bil 1 og bil 2 bare hvis de har blinklys",
-     "en": "Car 1 and car 2 only if they have indicators on",
-     "th": "รถ 1 และรถ 2 เฉพาะถ้าเปิดไฟเลี้ยว"
+     "no": "Bil 1 og bil 2 bare hvis de har blinklys på og er tydelig på vei inn i krysset",
+     "en": "Car 1 and car 2 only if they have their indicators on and are clearly entering the intersection",
+     "th": "รถ 1 และรถ 2 เฉพาะเมื่อเปิดไฟเลี้ยว (blinklys) และกำลังเข้าสู่สี่แยกอย่างชัดเจน"
     }
    }
   ],
@@ -842,9 +842,9 @@
   "explanation": {
    "no": "Stoppskilt gir deg vikeplikt for all trafikk i krysset, uavhengig av retning. Høyreregelen er satt til side av skiltet. Du kjører først når ingen kommer fra noen av sidene.",
    "en": "A stop sign gives you a duty to yield to all traffic in the intersection, regardless of direction. The sign overrides the right-hand rule. You go only when nobody comes from either side.",
-   "th": "ป้ายหยุดทำให้คุณต้องให้ทางรถทุกคันในสี่แยกไม่ว่าจากทิศใด ป้ายนี้แทนที่กฎทางขวา คุณไปได้เมื่อไม่มีรถมาจากทั้งสองด้าน (vikeplikt)"
+   "th": "ป้ายหยุด (stoppskilt) ทำให้คุณต้องให้ทางรถทุกคันในสี่แยกไม่ว่าจากทิศใด ป้ายนี้แทนที่กฎทางขวา (høyreregelen) คุณไปได้เมื่อไม่มีรถมาจากทั้งสองด้าน (vikeplikt)"
   },
-  "kilde": "Skiltforskriften, skilt 206 Stopp",
+  "kilde": "Skiltforskriften § 12, skilt 206 Stopp",
   "bildebrief": "T-kryss med stoppskilt i stikkveien, bil fra høyre og fra venstre på hovedveien"
  },
  {
@@ -855,7 +855,7 @@
   "question": {
    "no": "Du kommer til et kryss med vikepliktskilt. Du har god sikt og ser at ingen kommer på hovedveien. Hva gjelder?",
    "en": "You come to an intersection with a give way sign. You have good visibility and see that nobody is coming on the main road. What applies?",
-   "th": "คุณมาถึงสี่แยกที่มีป้ายให้ทาง ทัศนวิสัยดีและเห็นว่าไม่มีรถมาบนถนนสายหลัก ข้อใดถูกต้อง"
+   "th": "คุณมาถึงสี่แยกที่มีป้ายให้ทาง (vikepliktskilt) ทัศนวิสัยดีและเห็นว่าไม่มีรถมาบนถนนสายหลัก ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -869,25 +869,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Jeg må alltid stanse helt, som ved stoppskilt",
-     "en": "I must always stop completely, as at a stop sign",
-     "th": "ต้องหยุดสนิทเสมอ เหมือนป้ายหยุด"
+     "no": "Jeg må alltid stanse helt, på samme måte som ved et stoppskilt",
+     "en": "I must always come to a full stop, just as at a stop sign",
+     "th": "ฉันต้องหยุดสนิทเสมอ เหมือนที่ป้ายหยุด (stoppskilt)"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Jeg trenger ikke redusere farten når jeg ser at det er fritt",
-     "en": "I do not have to slow down when I see it is clear",
-     "th": "ไม่ต้องลดความเร็วเมื่อเห็นว่าว่าง"
+     "no": "Jeg trenger ikke redusere farten så lenge jeg ser at det er helt fritt",
+     "en": "I do not need to reduce speed as long as I can see that it is completely clear",
+     "th": "ฉันไม่ต้องลดความเร็วตราบใดที่เห็นว่าว่างสนิท"
     }
    },
    {
     "id": "D",
     "text": {
      "no": "Jeg må stanse hvis jeg skal svinge, men ikke hvis jeg kjører rett frem",
-     "en": "I must stop if I turn, but not if I go straight",
-     "th": "ต้องหยุดถ้าเลี้ยว แต่ไม่ต้องถ้าขับตรง"
+     "en": "I must stop if I am turning, but not if I am driving straight ahead",
+     "th": "ฉันต้องหยุดถ้าจะเลี้ยว แต่ไม่ต้องถ้าขับตรง"
     }
    }
   ],
@@ -895,9 +895,9 @@
   "explanation": {
    "no": "Vikepliktskilt krever at du vike for trafikk, men ikke at du stanser når krysset er klart. Du må likevel tilpasse farten slik at du kan stanse. Stoppskilt krever alltid full stans.",
    "en": "A give way sign requires you to yield to traffic but not to stop when the intersection is clear. You must still adjust your speed so you can stop. A stop sign always requires a full stop.",
-   "th": "ป้ายให้ทางกำหนดให้ให้ทางรถอื่น แต่ไม่ต้องหยุดถ้าสี่แยกว่าง ต้องปรับความเร็วให้หยุดได้ ส่วนป้ายหยุดต้องหยุดสนิทเสมอ (vikeplikt)"
+   "th": "ป้ายให้ทาง (vikepliktskilt) กำหนดให้ให้ทางรถอื่น แต่ไม่ต้องหยุดถ้าสี่แยกว่าง ต้องปรับความเร็วให้หยุดได้ ส่วนป้ายหยุด (stoppskilt) ต้องหยุดสนิทเสมอ (vikeplikt)"
   },
-  "kilde": "Skiltforskriften, skilt 202 Vikeplikt og skilt 206 Stopp",
+  "kilde": "Skiltforskriften § 12, skilt 202 Vikeplikt og skilt 206 Stopp",
   "bildebrief": "Kryss med vikepliktskilt, god sikt, ingen biler på hovedveien"
  },
  {
@@ -908,39 +908,39 @@
   "question": {
    "no": "Du kjører på en vei med forkjørsskilt og kommer til et kryss. En bil kommer fra høyre i sideveien, der det står et vikepliktskilt. Hva gjelder?",
    "en": "You drive on a road with a priority road sign and reach an intersection. A car comes from the right in the side road, which has a give way sign. What applies?",
-   "th": "คุณขับบนถนนที่มีป้ายทางเอกและมาถึงสี่แยก มีรถมาจากทางขวาในถนนแยกซึ่งมีป้ายให้ทาง ข้อใดถูกต้อง"
+   "th": "คุณขับบนถนนที่มีป้ายทางเอก (forkjørsskilt) และมาถึงสี่แยก มีรถมาจากทางขวาในถนนแยก (sidevei) ซึ่งมีป้ายให้ทาง (vikepliktskilt) ข้อใดถูกต้อง"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Du har forkjørsrett, og bilen fra høyre skal vike for deg",
-     "en": "You have right of way, and the car from the right must yield to you",
-     "th": "คุณมีสิทธิไปก่อนและรถจากทางขวาต้องให้ทางคุณ"
+     "no": "Du har forkjørsrett, og bilen fra høyre skal vike for deg på grunn av skiltene",
+     "en": "You have right of way, and the car from the right must yield to you because of the signs",
+     "th": "คุณมีสิทธิไปก่อน (forkjørsrett) และรถจากทางขวาต้องให้ทาง (vikeplikt) คุณเพราะป้าย"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bilen fra høyre har forkjørsrett etter høyreregelen",
-     "en": "The car from the right has right of way under the right-hand rule",
-     "th": "รถจากทางขวามีสิทธิไปก่อนตามกฎทางขวา"
+     "no": "Bilen fra høyre har forkjørsrett etter høyreregelen, siden den kommer fra din høyre",
+     "en": "The car from the right has right of way under the right-hand rule, since it comes from your right",
+     "th": "รถจากทางขวามีสิทธิไปก่อน (forkjørsrett) ตามกฎทางขวา (høyreregelen) เพราะมาจากทางขวาของคุณ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du må vike fordi bilen kommer fra din høyre side",
-     "en": "You must yield because the car comes from your right",
-     "th": "คุณต้องให้ทางเพราะรถมาจากทางขวา"
+     "no": "Du må vike fordi bilen kommer fra din høyre side, selv om skiltet gir deg forkjørsrett",
+     "en": "You must yield because the car comes from your right, even though the sign gives you priority",
+     "th": "คุณต้องให้ทาง (vikeplikt) เพราะรถมาจากทางขวา แม้ป้ายจะให้สิทธิไปก่อน (forkjørsrett) แก่คุณก็ตาม"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den som kommer først til krysset går først",
-     "en": "Whoever reaches the intersection first goes first",
-     "th": "ใครถึงสี่แยกก่อนไปก่อน"
+     "no": "Den som kommer først til krysset går først, uavhengig av hva skiltene sier",
+     "en": "Whoever reaches the intersection first goes first, regardless of what the signs say",
+     "th": "ใครถึงสี่แยกก่อนไปก่อน ไม่ว่าป้ายจะบอกอะไร"
     }
    }
   ],
@@ -948,9 +948,9 @@
   "explanation": {
    "no": "Skilt går foran høyreregelen. Forkjørsskiltet gir deg forkjørsrett, og vikepliktskiltet gir bilen fra sideveien plikt til å vike, også når den kommer fra høyre.",
    "en": "Signs override the right-hand rule. The priority road sign gives you right of way, and the give way sign obliges the car in the side road to yield, even when it comes from the right.",
-   "th": "ป้ายมีผลเหนือกว่ากฎทางขวา ป้ายทางเอกให้สิทธิคุณไปก่อน และป้ายให้ทางทำให้รถจากถนนแยกต้องให้ทาง แม้จะมาจากทางขวา (forkjørsvei)"
+   "th": "ป้ายมีผลเหนือกว่ากฎทางขวา (høyreregelen) ป้ายทางเอก (forkjørsskilt) ให้สิทธิคุณไปก่อน และป้ายให้ทาง (vikepliktskilt) ทำให้รถจากถนนแยก (sidevei) ต้องให้ทาง (vikeplikt) แม้จะมาจากทางขวา (forkjørsvei)"
   },
-  "kilde": "Skiltforskriften, skilt 202 og skilt 204",
+  "kilde": "Skiltforskriften § 12, skilt 204 Forkjørsvei og skilt 202 Vikeplikt",
   "bildebrief": "Kryss der vikepliktskilt står på veien til høyre for deg, du har forkjørsvei"
  },
  {
@@ -961,7 +961,7 @@
   "question": {
    "no": "Du kjører forbi et forkjørsskilt og passerer så et nytt kryss uten egne skilt. Hva gjelder?",
    "en": "You pass a priority road sign and then come to another intersection without its own signs. What applies?",
-   "th": "คุณขับผ่านป้ายทางเอกและมาถึงสี่แยกถัดไปที่ไม่มีป้ายของตัวเอง ข้อใดถูกต้อง"
+   "th": "คุณขับผ่านป้ายทางเอก (forkjørsskilt) และมาถึงสี่แยกถัดไปที่ไม่มีป้ายของตัวเอง ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -969,31 +969,31 @@
     "text": {
      "no": "Forkjørsretten gjelder fortsatt, helt til den oppheves med skilt",
      "en": "The right of way still applies, until it is cancelled by a sign",
-     "th": "สิทธิไปก่อนยังคงอยู่จนกว่าจะมีป้ายยกเลิก"
+     "th": "สิทธิไปก่อน (forkjørsrett) ยังคงอยู่จนกว่าจะมีป้ายยกเลิก"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Forkjørsretten gjelder bare i det første krysset etter skiltet",
-     "en": "The right of way only applies at the first intersection after the sign",
-     "th": "สิทธิไปก่อนใช้เฉพาะสี่แยกแรกหลังป้าย"
+     "no": "Forkjørsretten gjelder bare i det første krysset etter skiltet og faller så bort",
+     "en": "Right of way applies only at the first intersection after the sign and then lapses",
+     "th": "สิทธิไปก่อน (forkjørsrett) ใช้เฉพาะสี่แยกแรกหลังป้ายแล้วก็หมดไป"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Forkjørsretten gjelder bare ved svinging",
-     "en": "The right of way only applies when turning",
-     "th": "สิทธิไปก่อนใช้เฉพาะตอนเลี้ยว"
+     "no": "Forkjørsretten gjelder bare så lenge du svinger i krysset du kommer til",
+     "en": "Right of way applies only as long as you turn at the intersection you reach",
+     "th": "สิทธิไปก่อน (forkjørsrett) ใช้เฉพาะเมื่อคุณเลี้ยวในสี่แยกที่ไปถึง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Høyreregelen gjelder i alle kryss uten eget skilt",
-     "en": "The right-hand rule applies at all intersections without their own sign",
-     "th": "กฎทางขวาใช้ในทุกสี่แยกที่ไม่มีป้ายของตัวเอง"
+     "no": "Høyreregelen gjelder i alle kryss uten eget skilt, også etter et forkjørsskilt",
+     "en": "The right-hand rule applies at all intersections without their own sign, even after a priority sign",
+     "th": "กฎทางขวา (høyreregelen) ใช้ในทุกสี่แยกที่ไม่มีป้ายของตัวเอง แม้หลังป้ายทางเอก (forkjørsskilt)"
     }
    }
   ],
@@ -1001,9 +1001,9 @@
   "explanation": {
    "no": "Forkjørsskiltet gjelder videre i alle kryss langs veien, helt til skilt som opphever forkjørsveien står. Du trenger ikke nytt skilt i hvert kryss. Høyreregelen gjelder først når forkjørsveien er opphevet.",
    "en": "The priority road sign remains valid at all intersections along the road until a sign cancels it. You do not need a new sign at every intersection. The right-hand rule applies only once the priority road has ended.",
-   "th": "ป้ายทางเอกมีผลต่อเนื่องในทุกสี่แยกตลอดถนนจนกว่าจะมีป้ายยกเลิก ไม่ต้องมีป้ายใหม่ทุกสี่แยก กฎทางขวาจะใช้ต่อเมื่อทางเอก (forkjørsvei) สิ้นสุดแล้ว"
+   "th": "ป้ายทางเอก (forkjørsskilt) มีผลต่อเนื่องในทุกสี่แยกตลอดถนนจนกว่าจะมีป้ายยกเลิก ไม่ต้องมีป้ายใหม่ทุกสี่แยก กฎทางขวา (høyreregelen) จะใช้ต่อเมื่อทางเอก (forkjørsvei) สิ้นสุดแล้ว"
   },
-  "kilde": "Skiltforskriften, skilt 204 Forkjørsvei og skilt 208 Opphevelse av forkjørsvei",
+  "kilde": "Skiltforskriften § 12, skilt 204 Forkjørsvei og skilt 208 Opphevelse av forkjørsvei",
   "bildebrief": "Vei med forkjørsskilt gjennom flere kryss, uten nye skilt"
  },
  {
@@ -1014,7 +1014,7 @@
   "question": {
    "no": "Du kjører på en forkjørsvei og passerer et skilt som oppheves forkjørsveien. Rett etter kommer du til et kryss uten skilt, og en bil står i sideveien til høyre. Hva gjelder?",
    "en": "You drive on a priority road and pass a sign that ends it. Right after, you reach an unsigned intersection, and a car is waiting in the side road on your right. What applies?",
-   "th": "คุณขับบนทางเอกและผ่านป้ายที่ยกเลิกทางเอก ทันทีหลังนั้นถึงสี่แยกที่ไม่มีป้าย และมีรถรออยู่ในถนนแยกทางขวา ข้อใดถูกต้อง"
+   "th": "คุณขับบนทางเอก (forkjørsvei) และผ่านป้ายที่ยกเลิกทางเอก ทันทีหลังนั้นถึงสี่แยกที่ไม่มีป้าย และมีรถรออยู่ในถนนแยก (sidevei) ทางขวา ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -1022,31 +1022,31 @@
     "text": {
      "no": "Høyreregelen gjelder, så bilen fra høyre har forkjørsrett",
      "en": "The right-hand rule applies, so the car from the right has right of way",
-     "th": "กฎทางขวาใช้ ดังนั้นรถจากทางขวามีสิทธิไปก่อน"
+     "th": "กฎทางขวา (høyreregelen) ใช้ ดังนั้นรถจากทางขวามีสิทธิไปก่อน (forkjørsrett)"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du har fortsatt forkjørsrett i hele krysset",
-     "en": "You still have right of way throughout the intersection",
-     "th": "คุณยังมีสิทธิไปก่อนตลอดสี่แยก"
+     "no": "Du har fortsatt forkjørsrett i hele krysset siden du kom fra forkjørsveien",
+     "en": "You still have right of way in the whole intersection since you came from the priority road",
+     "th": "คุณยังมีสิทธิไปก่อน (forkjørsrett) ตลอดสี่แยกเพราะมาจากทางเอก (forkjørsvei)"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bilen i sideveien må vike fordi veien din er hovedvei",
-     "en": "The car in the side road must yield because your road is the main road",
-     "th": "รถในถนนแยกต้องให้ทางเพราะถนนของคุณเป็นถนนสายหลัก"
+     "no": "Bilen i sideveien må vike fordi veien din fortsatt er å regne som hovedvei",
+     "en": "The car in the side road must yield because your road still counts as the main road",
+     "th": "รถในถนนแยก (sidevei) ต้องให้ทาง (vikeplikt) เพราะถนนของคุณยังนับเป็นถนนสายหลักอยู่"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den med høyest fartsgrense har forkjørsrett",
-     "en": "The road with the higher speed limit has right of way",
-     "th": "ถนนที่จำกัดความเร็วสูงกว่ามีสิทธิไปก่อน"
+     "no": "Veien med høyest fartsgrense har forkjørsrett, uavhengig av skilt",
+     "en": "The road with the highest speed limit has right of way, regardless of signs",
+     "th": "ถนนที่จำกัดความเร็วสูงกว่ามีสิทธิไปก่อน (forkjørsrett) ไม่ว่าจะมีป้ายหรือไม่"
     }
    }
   ],
@@ -1054,9 +1054,9 @@
   "explanation": {
    "no": "Når forkjørsveien er opphevet, gjelder vanlige regler i uskiltede kryss. Da gjelder høyreregelen, og du må vike for bilen fra høyre. Se derfor etter skiltet i god tid.",
    "en": "Once the priority road has ended, the normal rules for unsigned intersections apply. The right-hand rule then applies and you must yield to the car from the right. Watch for the sign in good time.",
-   "th": "เมื่อทางเอกสิ้นสุด กฎปกติของสี่แยกที่ไม่มีป้ายจะใช้ คือกฎทางขวา คุณต้องให้ทางรถจากทางขวา จึงควรมองหาป้ายแต่เนิ่น ๆ (forkjørsvei)"
+   "th": "เมื่อทางเอกสิ้นสุด กฎปกติของสี่แยกที่ไม่มีป้ายจะใช้ คือกฎทางขวา (høyreregelen) คุณต้องให้ทาง (vikeplikt) รถจากทางขวา จึงควรมองหาป้ายแต่เนิ่น ๆ (forkjørsvei)"
   },
-  "kilde": "Skiltforskriften, skilt 208 Opphevelse av forkjørsvei",
+  "kilde": "Skiltforskriften § 12, skilt 208 Opphevelse av forkjørsvei",
   "bildebrief": "Gult skilt med diagonalstrek, kryss rett etter"
  },
  {
@@ -1065,51 +1065,51 @@
   "category": "Right of Way",
   "difficulty": "hard",
   "question": {
-   "no": "Forkjørsveien svinger til venstre i et T-kryss. Bil 1 kommer fra sør og følger forkjørsveien. Bil 2 kommer fra sideveien i nord, møter bil 1 og skal rett frem. Bil 2 har vikepliktskilt. Hvem må vike?",
-   "en": "The priority road bends left at a T-junction. Car 1 comes from the south and follows the priority road. Car 2 comes from the side road in the north, meets car 1 and goes straight. Car 2 has a give way sign. Who must yield?",
-   "th": "ทางเอกหักเลี้ยวซ้ายที่สามแยกตัว T รถ 1 มาจากทางใต้และเดินตามทางเอก รถ 2 มาจากถนนแยกทางเหนือ สวนกับรถ 1 และจะขับตรง รถ 2 มีป้ายให้ทาง ใครต้องให้ทาง"
+   "no": "Forkjørsveien svinger til høyre i et kryss. Bil 1 følger forkjørsveien og svinger derfor til høyre. Bil 2 kommer fra sideveien til venstre for bil 1, har vikepliktskilt og skal rett frem. Hvem må vike?",
+   "en": "The priority road bends to the right at an intersection. Car 1 follows the priority road and therefore turns right. Car 2 comes from the side road on car 1's left, has a give-way sign and is going straight ahead. Who must yield?",
+   "th": "ทางเอก (forkjørsvei) หักเลี้ยวขวาที่สี่แยก รถ 1 ตามทางเอกจึงเลี้ยวขวา รถ 2 มาจากถนนแยก (sidevei) ทางซ้ายของรถ 1 มีป้ายให้ทาง (vikepliktskilt) และจะขับตรง ใครต้องให้ทาง"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Bil 2, fordi bil 1 følger forkjørsveien selv om den svinger til venstre",
-     "en": "Car 2, because car 1 follows the priority road even though it turns left",
-     "th": "รถ 2 เพราะรถ 1 เดินตามทางเอกแม้จะเลี้ยวซ้าย"
+     "no": "Bil 2, fordi vikepliktskiltet gjelder mot all trafikk på forkjørsveien",
+     "en": "Car 2, because the give-way sign applies to all traffic on the priority road",
+     "th": "รถ 2 เพราะป้ายให้ทาง (vikepliktskilt) ใช้กับรถทุกคันบนทางเอก (forkjørsvei)"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bil 1, fordi den som svinger til venstre alltid viker for møtende",
-     "en": "Car 1, because a car turning left always yields to oncoming traffic",
-     "th": "รถ 1 เพราะรถที่เลี้ยวซ้ายต้องให้ทางรถสวนเสมอ"
+     "no": "Bil 1, fordi den som svinger alltid skal vike for den som kjører rett frem",
+     "en": "Car 1, because the one turning must always yield to the one going straight",
+     "th": "รถ 1 เพราะรถที่เลี้ยวต้องให้ทาง (vikeplikt) รถที่ขับตรงเสมอ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bil 1, fordi bil 2 kjører rett frem",
-     "en": "Car 1, because car 2 goes straight ahead",
-     "th": "รถ 1 เพราะรถ 2 ขับตรง"
+     "no": "Bil 1, fordi bil 2 har kommet først inn i krysset og har allerede passert skiltet",
+     "en": "Car 1, because car 2 got into the intersection first and has already passed the sign",
+     "th": "รถ 1 เพราะรถ 2 เข้าสี่แยกก่อนและผ่านป้ายไปแล้ว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Verken bil 1 eller bil 2, fordi forkjørsveien er opphevet i svingen",
-     "en": "Neither car, because the priority road ends at the bend",
-     "th": "ไม่มีรถคันใดต้องให้ทาง เพราะทางเอกสิ้นสุดที่โค้ง"
+     "no": "Ingen må vike, siden bilene kommer fra hver sin side og ender i samme vei",
+     "en": "Nobody has to yield, since the cars come from different sides and end up in the same road",
+     "th": "ไม่มีใครต้องให้ทาง (vikeplikt) เพราะรถมาจากคนละด้านและไปจบที่ถนนเส้นเดียวกัน"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Den som følger forkjørsveien har forkjørsrett, også når veien svinger. Bil 2 kommer fra en sidevei med vikepliktskilt og må vike for bil 1. Svingeregelen for venstresvingende gjelder ikke når skilt gir forkjørsrett til svingen.",
-   "en": "A driver who follows the priority road has right of way, also when the road bends. Car 2 comes from a side road with a give way sign and must yield to car 1. The rule for left turns does not apply when signs give priority to the bend.",
-   "th": "ผู้ที่เดินตามทางเอกมีสิทธิไปก่อน แม้ถนนจะหักโค้ง รถ 2 มาจากถนนแยกที่มีป้ายให้ทางจึงต้องให้ทางรถ 1 กฎเลี้ยวซ้ายให้ทางรถสวนไม่ใช้เมื่อป้ายให้สิทธิแก่ทางโค้งนั้น (forkjørsvei)"
+   "no": "Skilt går foran de vanlige svingereglene. Bil 1 følger forkjørsveien og har forkjørsrett, også når den svinger. Bil 2 har vikepliktskilt og må vike for all trafikk på forkjørsveien.",
+   "en": "Signs override the usual turning rules. Car 1 follows the priority road and has right of way, even when it turns. Car 2 has a give-way sign and must yield to all traffic on the priority road.",
+   "th": "ป้ายมีผลเหนือกฎการเลี้ยวทั่วไป รถ 1 ตามทางเอก (forkjørsvei) จึงมีสิทธิไปก่อน (forkjørsrett) แม้จะเลี้ยว รถ 2 มีป้ายให้ทาง (vikepliktskilt) จึงต้องให้ทาง (vikeplikt) แก่รถทุกคันบนทางเอก"
   },
-  "kilde": "Skiltforskriften, skilt 204 Forkjørsvei og skilt 202 Vikeplikt; Trafikkreglene § 6",
+  "kilde": "Skiltforskriften § 12, skilt 204 Forkjørsvei og skilt 202 Vikeplikt",
   "bildebrief": "T-kryss sett ovenfra, forkjørsveien svinger fra sør mot vest, sidevei fra nord med vikepliktskilt"
  },
  {
@@ -1134,25 +1134,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Kjører videre, fordi grønt lys gjelder foran alt",
-     "en": "I continue, because a green light overrides everything",
-     "th": "ขับต่อ เพราะไฟเขียวมีผลเหนือทุกอย่าง"
+     "no": "Kjører videre, fordi grønt lys gjelder foran alt annet i krysset",
+     "en": "Drives on, because a green light overrides everything else in the intersection",
+     "th": "ขับต่อ เพราะไฟเขียวมีผลเหนือทุกอย่างในสี่แยก"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjører videre hvis ingen andre står i veien",
-     "en": "I continue if nobody else is in the way",
-     "th": "ขับต่อถ้าไม่มีใครขวางทาง"
+     "no": "Kjører videre hvis ingen andre står i veien for meg i krysset",
+     "en": "Drives on if nobody else is in my way in the intersection",
+     "th": "ขับต่อถ้าไม่มีใครขวางทางฉันอยู่ในสี่แยก"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Venter til lyset har skiftet til gult og kjører så",
-     "en": "I wait until the light turns amber and then go",
-     "th": "รอจนไฟเปลี่ยนเป็นเหลืองแล้วจึงไป"
+     "no": "Venter til lyset har skiftet til gult og kjører så videre",
+     "en": "Waits until the light has changed to yellow and then drives on",
+     "th": "รอจนไฟเปลี่ยนเป็นเหลืองแล้วจึงขับต่อ"
     }
    }
   ],
@@ -1160,9 +1160,9 @@
   "explanation": {
    "no": "Politiets tegn og anvisninger går foran trafikklys, skilt og alminnelige vikepliktregler. Du må følge dem selv om lyset er grønt. Det samme gjelder motsatt vei: følg politiet også om lyset er rødt.",
    "en": "Police signals and instructions take priority over traffic lights, signs and general rules on giving way. You must obey them even if the light is green. The same applies the other way: follow the police even if the light is red.",
-   "th": "สัญญาณและคำสั่งของตำรวจมีผลเหนือสัญญาณไฟ ป้าย และกฎการให้ทางทั่วไป ต้องทำตามแม้ไฟจะเขียว และในทางกลับกัน ต้องทำตามตำรวจแม้ไฟจะแดง"
+   "th": "สัญญาณและคำสั่งของตำรวจมีผลเหนือสัญญาณไฟ ป้าย และกฎการให้ทาง (vikeplikt) ทั่วไป ต้องทำตามแม้ไฟจะเขียว และในทางกลับกัน ต้องทำตามตำรวจแม้ไฟจะแดง"
   },
-  "kilde": "Vegtrafikkloven og Trafikkreglene, politiets anvisninger går foran",
+  "kilde": "Trafikkreglene, tema Politi i kryss og lyssignal (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med grønt lys, politi i kryss som viser stopp"
  },
  {
@@ -1173,7 +1173,7 @@
   "question": {
    "no": "Du står ved et stoppskilt og har allerede stanset. En politibetjent i krysset viser tydelig at du skal kjøre frem. Hva gjør du?",
    "en": "You are at a stop sign and have already stopped. A police officer in the intersection clearly signals that you should proceed. What do you do?",
-   "th": "คุณอยู่ที่ป้ายหยุดและหยุดแล้ว ตำรวจในสี่แยกส่งสัญญาณชัดเจนให้คุณขับไปข้างหน้า คุณทำอย่างไร"
+   "th": "คุณอยู่ที่ป้ายหยุด (stoppskilt) และหยุดแล้ว ตำรวจในสี่แยกส่งสัญญาณชัดเจนให้คุณขับไปข้างหน้า คุณทำอย่างไร"
   },
   "options": [
    {
@@ -1187,25 +1187,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Blir stående til alle andre har passert, siden skiltet krever det",
-     "en": "I stay until everyone else has passed, since the sign requires it",
-     "th": "รอจนทุกคนผ่านไปก่อน เพราะป้ายบังคับ"
+     "no": "Blir stående til alle andre har passert, siden stoppskiltet krever det av meg",
+     "en": "Stays put until everyone else has passed, since the stop sign demands it of me",
+     "th": "รออยู่จนทุกคนผ่านไป เพราะป้ายหยุด (stoppskilt) บังคับฉัน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjører først når jeg har fått bekreftelse fra bilen bak meg",
-     "en": "I only go after confirmation from the car behind me",
-     "th": "ไปเมื่อได้รับการยืนยันจากรถคันหลัง"
+     "no": "Kjører først når jeg har fått bekreftelse fra bilen bak meg på at det er klart",
+     "en": "Drives only after getting confirmation from the car behind me that it is clear",
+     "th": "ไปเมื่อได้รับการยืนยันจากรถคันหลังว่าปลอดภัยแล้ว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Stanser en gang til, fordi stoppskiltet fortsatt gjelder",
-     "en": "I stop once more, because the stop sign still applies",
-     "th": "หยุดอีกครั้ง เพราะป้ายหยุดยังมีผล"
+     "no": "Stanser en gang til, fordi stoppskiltet fortsatt gjelder selv om politiet viser",
+     "en": "Stops once more, because the stop sign still applies even though the police signal",
+     "th": "หยุดอีกครั้ง เพราะป้ายหยุด (stoppskilt) ยังมีผลแม้ตำรวจจะส่งสัญญาณ"
     }
    }
   ],
@@ -1213,9 +1213,9 @@
   "explanation": {
    "no": "Politiets anvisning går foran skilt som stoppskilt. Når politiet viser at du skal kjøre, følger du det. Du må fortsatt kjøre aktpågivende og ta hensyn til gående og andre trafikanter.",
    "en": "Police instructions take priority over signs such as the stop sign. When the police show that you should go, you follow it. You must still drive attentively and take care of pedestrians and other road users.",
-   "th": "คำสั่งของตำรวจมีผลเหนือป้าย เช่นป้ายหยุด เมื่อตำรวจให้ไป คุณต้องทำตาม แต่ยังต้องขับอย่างระมัดระวังและเผื่อคนเดินเท้าและผู้ใช้ถนนอื่น"
+   "th": "คำสั่งของตำรวจมีผลเหนือป้าย เช่นป้ายหยุด (stoppskilt) เมื่อตำรวจให้ไป คุณต้องทำตาม แต่ยังต้องขับอย่างระมัดระวังและเผื่อคนเดินเท้าและผู้ใช้ถนนอื่น"
   },
-  "kilde": "Vegtrafikkloven og Trafikkreglene, politiets anvisninger går foran",
+  "kilde": "Trafikkreglene, tema Politi og stoppskilt (paragraf ikke verifisert)",
   "bildebrief": "Kryss med stoppskilt, politi vinker bilen frem"
  },
  {
@@ -1226,7 +1226,7 @@
   "question": {
    "no": "Lyssignalene i et kryss er slukket. Du kjører på en vei med forkjørsskilt og møter en bil som kommer fra høyre i sideveien. Hva gjelder?",
    "en": "The traffic lights at an intersection are off. You drive on a road with a priority road sign and meet a car coming from the right in the side road. What applies?",
-   "th": "สัญญาณไฟจราจรที่สี่แยกดับอยู่ คุณขับบนถนนที่มีป้ายทางเอกและพบรถมาจากทางขวาในถนนแยก ข้อใดถูกต้อง"
+   "th": "สัญญาณไฟจราจรที่สี่แยกดับอยู่ คุณขับบนถนนที่มีป้ายทางเอก (forkjørsskilt) และพบรถมาจากทางขวาในถนนแยก (sidevei) ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -1234,31 +1234,31 @@
     "text": {
      "no": "Skiltene gjelder som vanlig, så jeg har forkjørsrett",
      "en": "The signs apply as usual, so I have right of way",
-     "th": "ป้ายมีผลตามปกติ ดังนั้นฉันมีสิทธิไปก่อน"
+     "th": "ป้ายมีผลตามปกติ ดังนั้นฉันมีสิทธิไปก่อน (forkjørsrett)"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Alle må stanse helt og kjøre etter tur",
-     "en": "Everyone must stop completely and go in turn",
-     "th": "ทุกคนต้องหยุดสนิทและไปทีละคัน"
+     "no": "Alle må stanse helt og kjøre etter tur, siden lyssignalet ikke virker",
+     "en": "Everyone must stop fully and go in turn, since the traffic light is not working",
+     "th": "ทุกคนต้องหยุดสนิทและไปทีละคัน เพราะสัญญาณไฟไม่ทำงาน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Høyreregelen gjelder, så bilen fra høyre går først",
-     "en": "The right-hand rule applies, so the car from the right goes first",
-     "th": "กฎทางขวาใช้ ดังนั้นรถจากทางขวาไปก่อน"
+     "no": "Høyreregelen gjelder, så bilen fra høyre i sideveien går først",
+     "en": "The right-hand rule applies, so the car from the right in the side road goes first",
+     "th": "กฎทางขวา (høyreregelen) ใช้ ดังนั้นรถจากทางขวาในถนนแยก (sidevei) ไปก่อน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bilen som kom først til krysset har forkjørsrett",
-     "en": "The car that reached the intersection first has right of way",
-     "th": "รถที่ถึงสี่แยกก่อนมีสิทธิไปก่อน"
+     "no": "Bilen som kom først til krysset har forkjørsrett, skiltene gjelder ikke nå",
+     "en": "The car that reached the intersection first has right of way; the signs do not apply now",
+     "th": "รถที่ถึงสี่แยกก่อนมีสิทธิไปก่อน (forkjørsrett) ป้ายไม่มีผลในตอนนี้"
     }
    }
   ],
@@ -1266,9 +1266,9 @@
   "explanation": {
    "no": "Når lyssignalet er slukket eller ute av drift, gjelder vikepliktskilt og forkjørsskilt som ellers. Finnes det ingen skilt, gjelder høyreregelen. Her har du forkjørsskilt og dermed forkjørsrett.",
    "en": "When the traffic signal is off or out of order, give way and priority signs apply as usual. If there are no signs, the right-hand rule applies. Here you have a priority sign and therefore right of way.",
-   "th": "เมื่อสัญญาณไฟดับหรือเสีย ป้ายให้ทางและป้ายทางเอกยังใช้ตามปกติ ถ้าไม่มีป้ายจะใช้กฎทางขวา ที่นี่คุณมีป้ายทางเอกจึงมีสิทธิไปก่อน (forkjørsvei)"
+   "th": "เมื่อสัญญาณไฟดับหรือเสีย ป้ายให้ทาง (vikepliktskilt) และป้ายทางเอก (forkjørsskilt) ยังใช้ตามปกติ ถ้าไม่มีป้ายจะใช้กฎทางขวา (høyreregelen) ที่นี่คุณมีป้ายทางเอกจึงมีสิทธิไปก่อน (forkjørsrett) (forkjørsvei)"
   },
-  "kilde": "Trafikkreglene, regler ved lyssignal ute av drift; skilt 204 Forkjørsvei",
+  "kilde": "Skiltforskriften § 12, skilt 204 Forkjørsvei; Trafikkreglene om lyssignal ute av drift (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med slukket signal og forkjørsskilt på ene veien"
  },
  {
@@ -1277,9 +1277,9 @@
   "category": "Right of Way",
   "difficulty": "hard",
   "question": {
-   "no": "Lyssignalet i et kryss viser bare blinkende gult. Det finnes ingen andre skilt i krysset. En bil kommer fra høyre. Hva gjelder?",
-   "en": "The traffic signal at an intersection only shows flashing amber. There are no other signs at the intersection. A car comes from the right. What applies?",
-   "th": "สัญญาณไฟที่สี่แยกกะพริบสีเหลืองเท่านั้น และไม่มีป้ายอื่นในสี่แยก มีรถมาจากทางขวา ข้อใดถูกต้อง"
+   "no": "Lyssignalet i et kryss er helt slukket, og det finnes ingen andre skilt i krysset. En bil kommer fra høyre. Hva gjelder?",
+   "en": "The traffic light at an intersection is completely dark, and there are no other signs at the intersection. A car comes from the right. What applies?",
+   "th": "สัญญาณไฟที่สี่แยกดับสนิท และไม่มีป้ายอื่นในสี่แยก มีรถมาจากทางขวา ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -1287,41 +1287,41 @@
     "text": {
      "no": "Høyreregelen gjelder, og bilen fra høyre har forkjørsrett",
      "en": "The right-hand rule applies, and the car from the right has right of way",
-     "th": "กฎทางขวาใช้ รถจากทางขวามีสิทธิไปก่อน"
+     "th": "กฎทางขวา (høyreregelen) ใช้ รถจากทางขวามีสิทธิไปก่อน (forkjørsrett)"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Den som kjører fortest har forkjørsrett",
-     "en": "The fastest driver has right of way",
-     "th": "คนที่ขับเร็วที่สุดมีสิทธิไปก่อน"
+     "no": "Den som kjører fortest har forkjørsrett, siden den har minst tid å miste",
+     "en": "Whoever drives fastest has right of way, since it has the least time to lose",
+     "th": "คนที่ขับเร็วที่สุดมีสิทธิไปก่อน (forkjørsrett) เพราะเสียเวลาได้น้อยที่สุด"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Den som kjører på den bredeste veien har forkjørsrett",
-     "en": "The driver on the widest road has right of way",
-     "th": "คนที่ขับบนถนนที่กว้างที่สุดมีสิทธิไปก่อน"
+     "no": "Den som kjører på den bredeste veien har forkjørsrett over smalere veier",
+     "en": "Whoever drives on the widest road has right of way over narrower roads",
+     "th": "คนที่ขับบนถนนที่กว้างที่สุดมีสิทธิไปก่อน (forkjørsrett) ถนนที่แคบกว่า"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Alle må stanse og vente til veien er helt tom",
-     "en": "Everyone must stop and wait until the road is completely empty",
-     "th": "ทุกคนต้องหยุดและรอจนถนนว่างสนิท"
+     "no": "Alle må stanse og vente til veien er helt tom før noen kjører videre",
+     "en": "Everyone must stop and wait until the road is completely empty before anyone drives on",
+     "th": "ทุกคนต้องหยุดและรอจนถนนว่างสนิทก่อนใครจะขับต่อ"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Blinkende gult regulerer ikke vikeplikten, det advarer bare. Uten skilt gjelder vanlige regler, altså høyreregelen. Kjør forsiktig og vær klar til å vike for bilen fra høyre.",
-   "en": "Flashing amber does not regulate who yields, it only warns. Without signs the normal rules apply, that is the right-hand rule. Drive carefully and be ready to yield to the car from the right.",
-   "th": "ไฟเหลืองกะพริบไม่ได้กำหนดว่าใครต้องให้ทาง เป็นเพียงการเตือน เมื่อไม่มีป้ายจะใช้กฎปกติคือกฎทางขวา ขับระวังและเตรียมให้ทางรถจากทางขวา (høyreregelen)"
+   "no": "Når lyssignalet er slukket, gjelder de vanlige reglene. Uten skilt er det høyreregelen som avgjør. Kjør forsiktig og vær klar til å vike for bilen fra høyre.",
+   "en": "When the traffic light is dark, the usual rules apply. Without signs, the right-hand rule decides. Drive carefully and be ready to yield to the car from the right.",
+   "th": "เมื่อสัญญาณไฟดับ กฎปกติจะใช้ ถ้าไม่มีป้ายจะใช้กฎทางขวา (høyreregelen) ตัดสิน ขับอย่างระมัดระวังและเตรียมให้ทาง (vikeplikt) รถจากทางขวา"
   },
-  "kilde": "Trafikkreglene § 6 og regler ved lyssignal ute av drift",
+  "kilde": "Trafikkreglene, tema Lyssignal ute av drift uten skilt (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med blinkende gult og ingen forkjørsskilt"
  },
  {
@@ -1332,7 +1332,7 @@
   "question": {
    "no": "Lyset skifter fra grønt til gult når du nærmer deg et lyskryss i 50 km/t. Du kan stanse trygt før stopplinjen. Hva skal du gjøre?",
    "en": "The light changes from green to amber as you approach a signalised intersection at 50 km/h. You can stop safely before the stop line. What should you do?",
-   "th": "ไฟเปลี่ยนจากเขียวเป็นเหลืองขณะที่คุณเข้าใกล้สี่แยกไฟจราจรด้วยความเร็ว 50 กม./ชม. คุณหยุดได้อย่างปลอดภัยก่อนเส้นหยุด คุณควรทำอย่างไร"
+   "th": "ไฟเปลี่ยนจากเขียวเป็นเหลืองขณะที่คุณเข้าใกล้สี่แยกไฟจราจรด้วยความเร็ว 50 กม./ชม. คุณหยุดได้อย่างปลอดภัยก่อนเส้นหยุด (stopplinje) คุณควรทำอย่างไร"
   },
   "options": [
    {
@@ -1346,25 +1346,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Øke farten for å komme gjennom på gult",
-     "en": "Speed up to get through on amber",
-     "th": "เร่งความเร็วเพื่อผ่านไปตอนไฟเหลือง"
+     "no": "Øke farten for å komme gjennom på gult, siden krysset da er tomt",
+     "en": "Speed up to get through on yellow, since the intersection is then empty",
+     "th": "เร่งความเร็วเพื่อผ่านตอนไฟเหลือง เพราะสี่แยกจะว่าง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjøre videre, for gult betyr at rødt kommer om to sekunder",
-     "en": "Continue, since amber means red comes in two seconds",
-     "th": "ขับต่อ เพราะไฟเหลืองหมายความว่าแดงจะมาในสองวินาที"
+     "no": "Kjøre videre, for gult betyr at rødt kommer om omtrent to sekunder",
+     "en": "Drive on, because yellow means red will come in about two seconds",
+     "th": "ขับต่อ เพราะไฟเหลืองหมายความว่าไฟแดงจะมาในราว 2 วินาที"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Kjøre videre hvis jeg har blinklys på",
-     "en": "Continue if I have my indicator on",
-     "th": "ขับต่อถ้าเปิดไฟเลี้ยวอยู่"
+     "no": "Kjøre videre hvis jeg har blinklys på for å varsle de som kjører bak meg",
+     "en": "Drive on if I have my indicator on to warn those driving behind me",
+     "th": "ขับต่อถ้าเปิดไฟเลี้ยว (blinklys) ไว้เพื่อเตือนรถที่ตามหลัง"
     }
    }
   ],
@@ -1374,7 +1374,7 @@
    "en": "Amber means you must stop if you can do so safely. You must not accelerate to make it through. If you cannot stop without dangerously hard braking, you drive carefully through.",
    "th": "ไฟเหลืองหมายความว่าต้องหยุดถ้าทำได้อย่างปลอดภัย ห้ามเร่งเพื่อให้ทันสี่แยก ถ้าหยุดไม่ได้นอกจากเบรกกะทันหันอย่างอันตราย จึงค่อยขับผ่านไปอย่างระมัดระวัง"
   },
-  "kilde": "Trafikkreglene, regler om lyssignal (gult lys)",
+  "kilde": "Trafikkreglene, tema Gult lys (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss som skifter fra grønt til gult mens bilen nærmer seg"
  },
  {
@@ -1391,33 +1391,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Lyset blir snart grønt, men jeg skal fortsatt stå stille til det er grønt",
-     "en": "The light will turn green soon, but I must stay stopped until it is green",
-     "th": "ไฟจะเป็นสีเขียวเร็ว ๆ นี้ แต่ฉันต้องหยุดจนกว่าจะเป็นสีเขียว"
+     "no": "Grønt lys kommer snart, men jeg skal stå stille til det er grønt",
+     "en": "Green is coming soon, but I must stay put until it is green",
+     "th": "ไฟเขียวจะมาเร็ว ๆ นี้ แต่ฉันต้องหยุดอยู่จนกว่าจะเป็นสีเขียว"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Jeg kan kjøre rolig frem så lenge kryssende trafikk står stille",
-     "en": "I may roll forward slowly as long as crossing traffic is standing",
-     "th": "ฉันค่อย ๆ ขับไปได้ถ้ารถที่ตัดผ่านหยุดอยู่"
+     "no": "Jeg kan kjøre rolig frem så lenge kryssende trafikk står stille og det er trygt",
+     "en": "I can roll slowly forward as long as crossing traffic is stationary and it is safe",
+     "th": "ฉันค่อย ๆ ขับไปได้ถ้ารถที่ตัดผ่านหยุดอยู่และปลอดภัย"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Jeg kan svinge til høyre uten å vike",
-     "en": "I may turn right without yielding",
-     "th": "ฉันเลี้ยวขวาได้โดยไม่ต้องให้ทาง"
+     "no": "Jeg kan svinge til høyre uten å vike for kryssende trafikk eller gående",
+     "en": "I can turn right without yielding to crossing traffic or pedestrians",
+     "th": "ฉันเลี้ยวขวาได้โดยไม่ต้องให้ทาง (vikeplikt) รถที่ตัดผ่านหรือคนเดินเท้า"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Signalet er ute av drift og vanlige regler gjelder",
-     "en": "The signal is out of order and normal rules apply",
-     "th": "สัญญาณเสียและใช้กฎปกติ"
+     "no": "Signalet er ute av drift, så vanlige vikepliktsregler og skilt gjelder nå",
+     "en": "The signal is out of order, so the normal give-way rules and signs apply now",
+     "th": "สัญญาณเสีย จึงใช้กฎการให้ทาง (vikeplikt) และป้ายตามปกติ"
     }
    }
   ],
@@ -1427,7 +1427,7 @@
    "en": "Red and amber together warn that green is coming. It is still red, so you must not go until the light is green. Start only when it is safe and crossing traffic has cleared the intersection.",
    "th": "ไฟแดงและเหลืองพร้อมกันเป็นการเตือนว่าไฟเขียวกำลังมา ยังถือเป็นไฟแดง จึงห้ามขับจนกว่าจะเขียว ออกตัวเมื่อปลอดภัยและรถที่ตัดผ่านออกจากสี่แยกแล้ว"
   },
-  "kilde": "Trafikkreglene, regler om lyssignal",
+  "kilde": "Trafikkreglene, tema Rødt og gult samtidig (paragraf ikke verifisert)",
   "bildebrief": "Trafikklys som viser rødt og gult samtidig, bil står stille"
  },
  {
@@ -1452,25 +1452,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Kjøre inn og stå i krysset til køen løser seg opp",
-     "en": "Drive in and stay in the intersection until the queue clears",
-     "th": "ขับเข้าไปและค้างอยู่ในสี่แยกจนกว่าจะหายติด"
+     "no": "Kjøre inn og stå i krysset til køen løser seg opp og det blir plass",
+     "en": "Drive in and wait in the intersection until the queue clears and there is room",
+     "th": "ขับเข้าไปและค้างอยู่ในสี่แยกจนกว่าการจราจรจะคลายและมีที่ว่าง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjøre inn hvis jeg bruker nødlys",
-     "en": "Drive in if I use the hazard lights",
-     "th": "ขับเข้าไปถ้าเปิดไฟฉุกเฉิน"
+     "no": "Kjøre inn hvis jeg setter på nødlys, siden de andre da ser at jeg står",
+     "en": "Drive in if I switch on the hazard lights, since the others then see that I am stuck",
+     "th": "ขับเข้าไปถ้าเปิดไฟฉุกเฉิน เพราะคนอื่นจะเห็นว่าฉันติดอยู่"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Kjøre inn så langt det går, siden grønt gir rett til å kjøre",
-     "en": "Drive in as far as I can, since green gives the right to go",
-     "th": "ขับเข้าไปเท่าที่ไปได้ เพราะไฟเขียวให้สิทธิไป"
+     "no": "Kjøre inn så langt det går, siden grønt lys gir rett til å kjøre i krysset",
+     "en": "Drive in as far as possible, since a green light gives the right to drive into the intersection",
+     "th": "ขับเข้าไปเท่าที่ไปได้ เพราะไฟเขียวให้สิทธิขับเข้าไปในสี่แยก"
     }
    }
   ],
@@ -1480,7 +1480,7 @@
    "en": "You must not enter an intersection if you risk being stuck and blocking crossing traffic. A green light does not give you the right to block the intersection. Wait before it until there is room.",
    "th": "ห้ามขับเข้าสี่แยกถ้าอาจติดค้างและขวางรถที่ตัดผ่าน ไฟเขียวไม่ได้ให้สิทธิขวางสี่แยก ให้รอก่อนถึงสี่แยกจนกว่าจะมีที่ว่าง"
   },
-  "kilde": "Trafikkreglene, regler om kjøring i kryss",
+  "kilde": "Trafikkreglene, tema Kø i kryss (paragraf ikke verifisert)",
   "bildebrief": "Kryss med grønt lys, kø på den andre siden av krysset"
  },
  {
@@ -1491,7 +1491,7 @@
   "question": {
    "no": "Du skal kjøre inn i en rundkjøring. En bil i rundkjøringen kommer fra venstre og blinker til høyre for å kjøre ut i avkjørselen rett foran deg. Hva gjelder?",
    "en": "You are about to enter a roundabout. A car in the roundabout comes from your left and signals right to exit at the exit right in front of you. What applies?",
-   "th": "คุณจะเข้าวงเวียน รถในวงเวียนมาจากทางซ้ายและเปิดไฟเลี้ยวขวาเพื่อออกที่ทางออกตรงหน้าคุณ ข้อใดถูกต้อง"
+   "th": "คุณจะเข้าวงเวียน (rundkjøring) รถในวงเวียนมาจากทางซ้ายและเปิดไฟเลี้ยว (blinklys) ขวาเพื่อออกที่ทางออกตรงหน้าคุณ ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -1499,31 +1499,31 @@
     "text": {
      "no": "Jeg må vike for bilen i rundkjøringen, også når den skal ut",
      "en": "I must yield to the car in the roundabout, even when it is leaving",
-     "th": "ฉันต้องให้ทางรถในวงเวียน แม้เขาจะกำลังออก"
+     "th": "ฉันต้องให้ทาง (vikeplikt) รถในวงเวียน (rundkjøring) แม้เขาจะกำลังออก"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Jeg kan kjøre inn når bilen blinker ut",
-     "en": "I may enter when the car signals to exit",
-     "th": "ฉันเข้าได้เมื่อรถเปิดไฟเลี้ยวออก"
+     "no": "Jeg kan kjøre inn så snart bilen blinker for å kjøre ut av rundkjøringen",
+     "en": "I can drive in as soon as the car signals to leave the roundabout",
+     "th": "ฉันเข้าได้ทันทีที่รถเปิดไฟเลี้ยว (blinklys) เพื่อออกจากวงเวียน (rundkjøring)"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bilen må vike, siden den svinger foran meg",
-     "en": "The car must yield, since it turns in front of me",
-     "th": "รถต้องให้ทางเพราะเลี้ยวผ่านหน้าฉัน"
+     "no": "Bilen må vike, siden den svinger ut foran meg og krysser min vei",
+     "en": "The car must yield, since it turns out in front of me and crosses my path",
+     "th": "รถต้องให้ทาง (vikeplikt) เพราะเลี้ยวออกผ่านหน้าฉันและตัดเส้นทางของฉัน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den som er størst går først",
-     "en": "The larger vehicle goes first",
-     "th": "รถที่ใหญ่กว่าไปก่อน"
+     "no": "Den som kjører den største bilen går først, siden den er vanskeligst å stanse",
+     "en": "Whoever drives the biggest car goes first, since it is hardest to stop",
+     "th": "รถที่ใหญ่ที่สุดไปก่อน เพราะหยุดยากที่สุด"
     }
    }
   ],
@@ -1531,9 +1531,9 @@
   "explanation": {
    "no": "Kjørende i rundkjøringen har forkjørsrett, og innkjørende har vikeplikt. Blinklys er bare et varsel og endrer ikke hvem som har vikeplikt. Vent til bilen faktisk har svingt ut og du ser at det er klart.",
    "en": "Drivers in the roundabout have right of way and entering drivers must yield. An indicator is only a warning and does not change who must yield. Wait until the car has actually exited and you see it is clear.",
-   "th": "ผู้ขับในวงเวียนมีสิทธิไปก่อนและผู้ที่จะเข้าต้องให้ทาง ไฟเลี้ยวเป็นแค่การเตือนและไม่เปลี่ยนว่าใครต้องให้ทาง รอจนรถออกไปจริง ๆ และเห็นว่าปลอดภัยก่อน (vikeplikt)"
+   "th": "ผู้ขับในวงเวียน (rundkjøring) มีสิทธิไปก่อน (forkjørsrett) และผู้ที่จะเข้าต้องให้ทาง ไฟเลี้ยว (blinklys) เป็นแค่การเตือนและไม่เปลี่ยนว่าใครต้องให้ทาง รอจนรถออกไปจริง ๆ และเห็นว่าปลอดภัยก่อน (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 6 og skilt 202 Vikeplikt (rundkjøring)",
+  "kilde": "Trafikkreglene, tema Rundkjøring og vikeplikt (paragraf ikke verifisert)",
   "bildebrief": "Rundkjøring med vikepliktskilt ved innkjøring og bil i sirkelen"
  },
  {
@@ -1544,7 +1544,7 @@
   "question": {
    "no": "Du skal ut av en rundkjøring. I avkjørselen er det et gangfelt, og en gående har gått ut i det. Hva gjelder?",
    "en": "You are leaving a roundabout. There is a pedestrian crossing in the exit and a pedestrian has stepped onto it. What applies?",
-   "th": "คุณจะออกจากวงเวียน ที่ทางออกมีทางม้าลายและมีคนเดินเท้าก้าวลงไปแล้ว ข้อใดถูกต้อง"
+   "th": "คุณจะออกจากวงเวียน (rundkjøring) ที่ทางออกมีทางม้าลาย (gangfelt) และมีคนเดินเท้าก้าวลงไปแล้ว ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -1552,31 +1552,31 @@
     "text": {
      "no": "Jeg må stanse og slippe den gående over, selv om jeg kjører i rundkjøringen",
      "en": "I must stop and let the pedestrian cross, even though I am in the roundabout",
-     "th": "ฉันต้องหยุดและให้คนเดินเท้าข้ามไป แม้จะอยู่ในวงเวียน"
+     "th": "ฉันต้องหยุดและให้คนเดินเท้าข้ามไป แม้จะอยู่ในวงเวียน (rundkjøring)"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Den gående må vente fordi jeg har forkjørsrett i rundkjøringen",
-     "en": "The pedestrian must wait because I have right of way in the roundabout",
-     "th": "คนเดินเท้าต้องรอเพราะฉันมีสิทธิไปก่อนในวงเวียน"
+     "no": "Den gående må vente fordi jeg har forkjørsrett i rundkjøringen og ut av den",
+     "en": "The pedestrian must wait because I have right of way in the roundabout and out of it",
+     "th": "คนเดินเท้าต้องรอเพราะฉันมีสิทธิไปก่อน (forkjørsrett) ในวงเวียน (rundkjøring) และตอนออกจากวงเวียน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Jeg kan kjøre hvis jeg kjører sakte og blinker",
-     "en": "I may go if I drive slowly and signal",
-     "th": "ฉันไปได้ถ้าขับช้าและเปิดไฟเลี้ยว"
+     "no": "Jeg kan kjøre hvis jeg kjører sakte og blinker til høyre for å varsle",
+     "en": "I can drive on if I go slowly and signal right to warn",
+     "th": "ฉันไปได้ถ้าขับช้าและเปิดไฟเลี้ยว (blinklys) ขวาเพื่อเตือน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Jeg kan kjøre hvis den gående står nærmest fortauet",
-     "en": "I may go if the pedestrian is nearest the kerb",
-     "th": "ฉันไปได้ถ้าคนเดินเท้ายืนใกล้ขอบทางมากที่สุด"
+     "no": "Jeg kan kjøre hvis den gående står nærmest fortauet og ikke har kommet langt",
+     "en": "I can drive on if the pedestrian is nearest the pavement and has not got far",
+     "th": "ฉันไปได้ถ้าคนเดินเท้ายืนใกล้ทางเท้า (fortau) ที่สุดและยังไม่ได้ข้ามไปไกล"
     }
    }
   ],
@@ -1584,9 +1584,9 @@
   "explanation": {
    "no": "Forkjørsretten i rundkjøringen gjelder mot andre kjøretøy, ikke mot gående i gangfeltet. Når du svinger ut og krysser et gangfelt, må du vike for gående som er i det. Vær forberedt på å stanse allerede i selve rundkjøringen.",
    "en": "Right of way in a roundabout applies to other vehicles, not to pedestrians in a crossing. When you exit and cross a pedestrian crossing, you must yield to pedestrians on it. Be prepared to stop even while still in the roundabout.",
-   "th": "สิทธิไปก่อนในวงเวียนใช้กับยานพาหนะอื่น ไม่ใช่คนเดินเท้าในทางม้าลาย เมื่อออกจากวงเวียนและข้ามทางม้าลาย ต้องให้ทางคนเดินเท้าที่อยู่บนนั้น เตรียมหยุดตั้งแต่ยังอยู่ในวงเวียน (vikeplikt)"
+   "th": "สิทธิไปก่อน (forkjørsrett) ในวงเวียน (rundkjøring) ใช้กับยานพาหนะอื่น ไม่ใช่คนเดินเท้าในทางม้าลาย (gangfelt) เมื่อออกจากวงเวียนและข้ามทางม้าลาย ต้องให้ทางคนเดินเท้าที่อยู่บนนั้น เตรียมหยุดตั้งแต่ยังอยู่ในวงเวียน (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 7 og § 9 (gående i gangfelt)",
+  "kilde": "Trafikkreglene, tema Utkjøring fra rundkjøring og gående (paragraf ikke verifisert)",
   "bildebrief": "Utkjøring fra rundkjøring med gangfelt, gående på vei ut i gangfeltet"
  },
  {
@@ -1597,7 +1597,7 @@
   "question": {
    "no": "Du kjører på en vei med sykkelsti til høyre og skal svinge til høyre inn i en sidevei. En syklist på sykkelstien kommer bakfra i samme retning og skal rett frem. Hva gjelder?",
    "en": "You drive on a road with a cycle path on the right and will turn right into a side road. A cyclist on the cycle path comes from behind in the same direction and goes straight. What applies?",
-   "th": "คุณขับบนถนนที่มีทางจักรยานอยู่ทางขวาและจะเลี้ยวขวาเข้าถนนแยก นักปั่นบนทางจักรยานมาจากด้านหลังทิศทางเดียวกันและจะขับตรง ข้อใดถูกต้อง"
+   "th": "คุณขับบนถนนที่มีทางจักรยาน (sykkelsti) อยู่ทางขวาและจะเลี้ยวขวาเข้าถนนแยก (sidevei) นักปั่นบนทางจักรยานมาจากด้านหลังทิศทางเดียวกันและจะขับตรง ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -1605,31 +1605,31 @@
     "text": {
      "no": "Jeg må vike for syklisten, og må sjekke bak og til siden før jeg svinger",
      "en": "I must yield to the cyclist and check behind and to the side before I turn",
-     "th": "ฉันต้องให้ทางนักปั่น และต้องตรวจด้านหลังและด้านข้างก่อนเลี้ยว"
+     "th": "ฉันต้องให้ทาง (vikeplikt) นักปั่น และต้องตรวจด้านหลังและด้านข้างก่อนเลี้ยว"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Syklisten må vike siden han kommer bakfra",
-     "en": "The cyclist must yield since he comes from behind",
-     "th": "นักปั่นต้องให้ทางเพราะมาจากด้านหลัง"
+     "no": "Syklisten må vike siden han kommer bakfra og burde se seg for",
+     "en": "The cyclist must yield since he comes from behind and should look out",
+     "th": "นักปั่นต้องให้ทาง (vikeplikt) เพราะมาจากด้านหลังและควรมองให้ดี"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Jeg har forkjørsrett fordi jeg er kommet først til krysset",
-     "en": "I have right of way because I reached the intersection first",
-     "th": "ฉันมีสิทธิไปก่อนเพราะถึงสี่แยกก่อน"
+     "no": "Jeg har forkjørsrett fordi jeg kom først til krysset og blinket i god tid",
+     "en": "I have right of way because I reached the intersection first and signalled in good time",
+     "th": "ฉันมีสิทธิไปก่อน (forkjørsrett) เพราะถึงสี่แยกก่อนและเปิดไฟเลี้ยว (blinklys) ล่วงหน้า"
     }
    },
    {
     "id": "D",
     "text": {
      "no": "Syklisten må vike fordi sykkelstien er ment for sykling, ikke kryssing",
-     "en": "The cyclist must yield because a cycle path is for cycling, not crossing",
-     "th": "นักปั่นต้องให้ทางเพราะทางจักรยานมีไว้ปั่น ไม่ใช่ข้าม"
+     "en": "The cyclist must yield because the cycle path is meant for cycling, not crossing",
+     "th": "นักปั่นต้องให้ทาง (vikeplikt) เพราะทางจักรยาน (sykkelsti) มีไว้ปั่น ไม่ใช่ให้รถข้าม"
     }
    }
   ],
@@ -1637,9 +1637,9 @@
   "explanation": {
    "no": "Den som svinger skal vike for kjørende og syklende som går rett frem og som svingen krysser. Det gjelder også syklister på sykkelsti som kommer bakfra og er lett å overse. Sjekk speil og blindsone.",
    "en": "A driver who turns must yield to vehicles and cyclists going straight that the turn crosses. This also applies to cyclists on a cycle path who come from behind and are easy to miss. Check mirrors and the blind spot.",
-   "th": "ผู้ที่เลี้ยวต้องให้ทางรถและนักปั่นที่ขับตรงซึ่งทางเลี้ยวตัดผ่าน รวมถึงนักปั่นบนทางจักรยานที่มาจากด้านหลังและมองข้ามง่าย ตรวจกระจกและจุดบอด (vikeplikt)"
+   "th": "ผู้ที่เลี้ยวต้องให้ทางรถและนักปั่นที่ขับตรงซึ่งทางเลี้ยวตัดผ่าน รวมถึงนักปั่นบนทางจักรยาน (sykkelsti) ที่มาจากด้านหลังและมองข้ามง่าย ตรวจกระจกและจุดบอด (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 7 (svingende skal vike)",
+  "kilde": "Trafikkreglene, tema Sykkelsti langs veien (paragraf ikke verifisert)",
   "bildebrief": "Bil skal svinge til høyre inn i sidevei, syklist på sykkelsti langs hovedveien kommer bakfra"
  },
  {
@@ -1650,39 +1650,39 @@
   "question": {
    "no": "Du nærmer deg et gangfelt uten lyssignal. En gående går ut i gangfeltet fra høyre side av kjørebanen. Hva gjør du?",
    "en": "You approach a pedestrian crossing without traffic lights. A pedestrian steps onto the crossing from the right side of the road. What do you do?",
-   "th": "คุณเข้าใกล้ทางม้าลายที่ไม่มีสัญญาณไฟ คนเดินเท้าก้าวลงทางม้าลายจากฝั่งขวาของถนน คุณทำอย่างไร"
+   "th": "คุณเข้าใกล้ทางม้าลาย (gangfelt) ที่ไม่มีสัญญาณไฟ คนเดินเท้าก้าวลงทางม้าลายจากฝั่งขวาของถนน คุณทำอย่างไร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Stanser og slipper den gående over",
-     "en": "I stop and let the pedestrian cross",
-     "th": "หยุดและให้คนเดินเท้าข้ามไป"
+     "no": "Stanser og slipper den gående over før jeg kjører videre",
+     "en": "Stop and let the pedestrian cross before I drive on",
+     "th": "หยุดและให้คนเดินเท้าข้ามไปก่อนแล้วจึงขับต่อ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Fortsetter, for den gående må vente til jeg har passert",
-     "en": "I continue, since the pedestrian must wait until I have passed",
-     "th": "ขับต่อ เพราะคนเดินเท้าต้องรอจนฉันผ่านไป"
+     "no": "Fortsetter, for den gående må vente til jeg har passert gangfeltet",
+     "en": "Continue, because the pedestrian must wait until I have passed the crossing",
+     "th": "ขับต่อ เพราะคนเดินเท้าต้องรอจนฉันผ่านทางม้าลาย (gangfelt) ไปก่อน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bruker hornet for å varsle og kjører forbi",
-     "en": "I use the horn to warn and drive past",
-     "th": "บีบแตรเตือนและขับผ่าน"
+     "no": "Bruker hornet for å varsle og kjører forbi mens den gående er langt ute",
+     "en": "Use the horn to warn and drive past while the pedestrian is far out",
+     "th": "บีบแตรเตือนและขับผ่านขณะที่คนเดินเท้าอยู่ไกลออกไปแล้ว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bremser bare hvis det kommer flere gående",
-     "en": "I only brake if more pedestrians come",
-     "th": "เบรกเฉพาะเมื่อมีคนเดินเท้าหลายคน"
+     "no": "Bremser bare hvis det kommer flere gående som skal over samtidig",
+     "en": "Brake only if several pedestrians are crossing at the same time",
+     "th": "เบรกเฉพาะเมื่อมีคนเดินเท้าหลายคนข้ามพร้อมกัน"
     }
    }
   ],
@@ -1690,9 +1690,9 @@
   "explanation": {
    "no": "Du har vikeplikt for gående som har gått ut i gangfeltet. Det gjelder uavhengig av hvilken side de kommer fra og hvor mange de er. Reduser farten tidlig og vær klar til å stanse.",
    "en": "You must yield to pedestrians who have stepped onto the crossing. This applies regardless of which side they come from or how many there are. Slow down early and be ready to stop.",
-   "th": "คุณต้องให้ทางคนเดินเท้าที่ก้าวลงทางม้าลายแล้ว ไม่ว่าจะมาจากฝั่งไหนหรือมีกี่คน ลดความเร็วแต่เนิ่น ๆ และเตรียมหยุด (vikeplikt)"
+   "th": "คุณต้องให้ทางคนเดินเท้าที่ก้าวลงทางม้าลาย (gangfelt) แล้ว ไม่ว่าจะมาจากฝั่งไหนหรือมีกี่คน ลดความเร็วแต่เนิ่น ๆ และเตรียมหยุด (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 9 (vikeplikt for gående i gangfelt)",
+  "kilde": "Trafikkreglene, tema Gangfelt uten lyssignal (paragraf ikke verifisert)",
   "bildebrief": "Gangfelt over vei med gående som har gått ut i feltet fra høyre"
  },
  {
@@ -1703,7 +1703,7 @@
   "question": {
    "no": "Bilen foran deg stanser før et gangfelt uten lyssignal. Du ser ingen gående, siden bilen skjuler dem. Hva gjør du?",
    "en": "The car in front of you stops before a pedestrian crossing without traffic lights. You see no pedestrians because the car hides them. What do you do?",
-   "th": "รถคันหน้าหยุดก่อนถึงทางม้าลายที่ไม่มีสัญญาณไฟ คุณไม่เห็นคนเดินเท้าเพราะรถบังอยู่ คุณทำอย่างไร"
+   "th": "รถคันหน้าหยุดก่อนถึงทางม้าลาย (gangfelt) ที่ไม่มีสัญญาณไฟ คุณไม่เห็นคนเดินเท้าเพราะรถบังอยู่ คุณทำอย่างไร"
   },
   "options": [
    {
@@ -1711,31 +1711,31 @@
     "text": {
      "no": "Blir stående bak og forbikjører ikke, for det kan være gående foran bilen",
      "en": "I stay behind and do not overtake, since there may be pedestrians in front of the car",
-     "th": "รออยู่ข้างหลังและไม่แซง เพราะอาจมีคนเดินเท้าอยู่หน้ารถ"
+     "th": "รออยู่ข้างหลังและไม่แซง (forbikjøring) เพราะอาจมีคนเดินเท้าอยู่หน้ารถ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Kjører forbi sakte på siden for å se bedre",
-     "en": "I drive past slowly on the side to see better",
-     "th": "ขับแซงช้า ๆ ทางข้างเพื่อให้เห็นดีขึ้น"
+     "no": "Kjører forbi sakte på siden for å se bedre om noen krysser foran bilen",
+     "en": "Drive past slowly on the side to see better whether anyone is crossing in front of the car",
+     "th": "ขับแซง (forbikjøring) ช้า ๆ ทางข้างเพื่อให้เห็นดีขึ้นว่ามีใครข้ามอยู่หน้ารถหรือไม่"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjører forbi hvis det er fri kjørebane i motsatt retning",
-     "en": "I drive past if the opposite lane is clear",
-     "th": "ขับแซงถ้าเลนฝั่งตรงข้ามว่าง"
+     "no": "Kjører forbi hvis kjørebanen i motsatt retning er fri og ingen gående synes",
+     "en": "Drive past if the lane in the opposite direction is clear and no pedestrians are visible",
+     "th": "ขับแซง (forbikjøring) ถ้าเลนฝั่งตรงข้ามว่างและไม่เห็นคนเดินเท้า"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Tuter for å få bilen til å kjøre",
-     "en": "I sound the horn to make the car move",
-     "th": "บีบแตรให้รถคันหน้าขับไป"
+     "no": "Tuter for å få bilen foran til å kjøre, så køen ikke blir stående for lenge",
+     "en": "Honk to make the car in front move, so the queue does not stand still for too long",
+     "th": "บีบแตรให้รถคันหน้าขับไป เพื่อไม่ให้แถวรถค้างนานเกินไป"
     }
    }
   ],
@@ -1743,9 +1743,9 @@
   "explanation": {
    "no": "Du skal ikke kjøre forbi et kjøretøy som har stanset foran et gangfelt. Kjøretøyet kan skjule gående som krysser. Bli stående til den foran kjører.",
    "en": "You must not overtake a vehicle that has stopped in front of a pedestrian crossing. The vehicle may hide pedestrians who are crossing. Stay put until the vehicle in front moves on.",
-   "th": "ห้ามแซงรถที่หยุดอยู่หน้าทางม้าลาย รถอาจบังคนเดินเท้าที่กำลังข้าม ให้รออยู่จนกว่ารถคันหน้าจะไป (forbikjøring)"
+   "th": "ห้ามแซงรถที่หยุดอยู่หน้าทางม้าลาย (gangfelt) รถอาจบังคนเดินเท้าที่กำลังข้าม ให้รออยู่จนกว่ารถคันหน้าจะไป (forbikjøring)"
   },
-  "kilde": "Trafikkreglene, forbud mot forbikjøring ved gangfelt",
+  "kilde": "Trafikkreglene, tema Forbikjøring ved gangfelt (paragraf ikke verifisert)",
   "bildebrief": "Gangfelt der første bil står stille og bil bak vurderer å kjøre forbi"
  },
  {
@@ -1756,7 +1756,7 @@
   "question": {
    "no": "Du kjører rett frem mot et uskiltet kryss. En bil kommer fra høyre og blinker til venstre, mot deg, men begynner å bremse. Hva gjelder?",
    "en": "You drive straight towards an unsigned intersection. A car comes from the right and signals left, towards you, but begins to brake. What applies?",
-   "th": "คุณขับตรงเข้าใกล้สี่แยกที่ไม่มีป้าย รถมาจากทางขวาเปิดไฟเลี้ยวซ้ายมาทางคุณ แต่เริ่มเบรก ข้อใดถูกต้อง"
+   "th": "คุณขับตรงเข้าใกล้สี่แยกที่ไม่มีป้าย รถมาจากทางขวาเปิดไฟเลี้ยว (blinklys) ซ้ายมาทางคุณ แต่เริ่มเบรก ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -1764,31 +1764,31 @@
     "text": {
      "no": "Bilen har forkjørsrett, og jeg må vike til jeg ser at den faktisk har stanset eller gitt vei",
      "en": "The car has right of way, and I must yield until I see it has actually stopped or given way",
-     "th": "รถคันนั้นมีสิทธิไปก่อน และฉันต้องให้ทางจนเห็นว่าเขาหยุดหรือให้ทางจริง ๆ"
+     "th": "รถคันนั้นมีสิทธิไปก่อน (forkjørsrett) และฉันต้องให้ทาง (vikeplikt) จนเห็นว่าเขาหยุดหรือให้ทางจริง ๆ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Jeg kan kjøre, for bremsing betyr at bilen gir meg forkjørsrett",
-     "en": "I may go, since braking means the car gives me right of way",
-     "th": "ฉันไปได้เพราะการเบรกหมายความว่ารถให้สิทธิฉัน"
+     "no": "Jeg kan kjøre, for bremsing betyr at bilen gir meg forkjørsrett i krysset nå",
+     "en": "I can go, because braking means the car is giving me right of way now",
+     "th": "ฉันไปได้ เพราะการเบรกหมายความว่ารถยอมให้สิทธิไปก่อน (forkjørsrett) แก่ฉันแล้ว"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Jeg har forkjørsrett siden bilen skal svinge til venstre",
-     "en": "I have right of way since the car is turning left",
-     "th": "ฉันมีสิทธิไปก่อนเพราะรถจะเลี้ยวซ้าย"
+     "no": "Jeg har forkjørsrett siden bilen skal svinge til venstre og dermed må vike for meg",
+     "en": "I have right of way since the car turns left and therefore must yield to me",
+     "th": "ฉันมีสิทธิไปก่อน (forkjørsrett) เพราะรถจะเลี้ยวซ้ายจึงต้องให้ทาง (vikeplikt) ฉัน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den som blinker, må alltid vike for rett frem",
-     "en": "The one signalling must always yield to straight ahead",
-     "th": "คนที่เปิดไฟเลี้ยวต้องให้ทางรถตรงเสมอ"
+     "no": "Den som blinker må alltid vike for den som kjører rett frem, uavhengig av retning",
+     "en": "Whoever signals must always yield to the one going straight, regardless of direction",
+     "th": "คนที่เปิดไฟเลี้ยว (blinklys) ต้องให้ทาง (vikeplikt) รถที่ขับตรงเสมอ ไม่ว่ามาจากทิศไหน"
     }
    }
   ],
@@ -1796,9 +1796,9 @@
   "explanation": {
    "no": "Forkjørsrett kan ikke tas for gitt ut fra bremselys eller blinklys. Bilen fra høyre har forkjørsrett, og du vikeplikt. Vent til det er tydelig at den har gitt deg plass.",
    "en": "Right of way cannot be assumed from brake lights or indicators. The car from the right has right of way and you must yield. Wait until it is clear that it has given you room.",
-   "th": "ไม่ควรสรุปว่าได้สิทธิไปก่อนจากไฟเบรกหรือไฟเลี้ยว รถจากทางขวามีสิทธิไปก่อน คุณต้องให้ทาง รอจนชัดเจนว่าเขาให้ที่คุณแล้ว (vikeplikt)"
+   "th": "ไม่ควรสรุปว่าได้สิทธิไปก่อน (forkjørsrett) จากไฟเบรกหรือไฟเลี้ยว (blinklys) รถจากทางขวามีสิทธิไปก่อน คุณต้องให้ทาง รอจนชัดเจนว่าเขาให้ที่คุณแล้ว (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 6 (høyreregelen)",
+  "kilde": "Trafikkreglene, tema Blinklys og forkjørsrett (paragraf ikke verifisert)",
   "bildebrief": "Uskiltet kryss, bil fra høyre blinker til venstre"
  },
  {
@@ -1809,7 +1809,7 @@
   "question": {
    "no": "Du skal svinge til høyre ut fra en sidevei med vikepliktskilt og inn på hovedveien. Ingen kommer fra høyre, men en bil kommer fra venstre. Hva gjelder?",
    "en": "You will turn right out of a side road with a give way sign onto the main road. Nobody comes from the right, but a car comes from the left. What applies?",
-   "th": "คุณจะเลี้ยวขวาออกจากถนนแยกที่มีป้ายให้ทางเข้าสู่ถนนสายหลัก ไม่มีรถจากทางขวา แต่มีรถมาจากทางซ้าย ข้อใดถูกต้อง"
+   "th": "คุณจะเลี้ยวขวาออกจากถนนแยก (sidevei) ที่มีป้ายให้ทาง (vikepliktskilt) เข้าสู่ถนนสายหลัก ไม่มีรถจากทางขวา แต่มีรถมาจากทางซ้าย ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -1817,31 +1817,31 @@
     "text": {
      "no": "Jeg må vike for bilen fra venstre også, selv om jeg bare skal til høyre",
      "en": "I must yield to the car from the left too, even though I only turn right",
-     "th": "ฉันต้องให้ทางรถจากทางซ้ายด้วย แม้จะเลี้ยวขวาเท่านั้น"
+     "th": "ฉันต้องให้ทาง (vikeplikt) รถจากทางซ้ายด้วย แม้จะเลี้ยวขวาเท่านั้น"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Jeg trenger bare vike for trafikk fra høyre",
-     "en": "I only have to yield to traffic from the right",
-     "th": "ฉันต้องให้ทางเฉพาะรถจากทางขวา"
+     "no": "Jeg trenger bare vike for trafikk fra høyre, siden jeg skal til høyre",
+     "en": "I only have to yield to traffic from the right, since I am turning right",
+     "th": "ฉันต้องให้ทาง (vikeplikt) เฉพาะรถจากทางขวา เพราะฉันจะเลี้ยวขวา"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bilen fra venstre må vike siden jeg kjører ut i veien foran den",
-     "en": "The car from the left must yield since I pull out in front of it",
-     "th": "รถจากทางซ้ายต้องให้ทางเพราะฉันออกไปข้างหน้าเขา"
+     "no": "Bilen fra venstre må vike siden jeg allerede kjører ut i veien foran den",
+     "en": "The car from the left must yield since I am already driving out in front of it",
+     "th": "รถจากทางซ้ายต้องให้ทาง (vikeplikt) เพราะฉันขับออกไปอยู่ข้างหน้ามันแล้ว"
     }
    },
    {
     "id": "D",
     "text": {
      "no": "Jeg har forkjørsrett fordi jeg svinger i samme retning som trafikken",
-     "en": "I have right of way because I turn in the same direction as traffic",
-     "th": "ฉันมีสิทธิไปก่อนเพราะเลี้ยวไปทางเดียวกับการจราจร"
+     "en": "I have right of way because I turn in the same direction as the traffic",
+     "th": "ฉันมีสิทธิไปก่อน (forkjørsrett) เพราะเลี้ยวไปทางเดียวกับการจราจร"
     }
    }
   ],
@@ -1849,9 +1849,9 @@
   "explanation": {
    "no": "Vikepliktskilt gjelder mot all trafikk på veien du kommer ut på, fra begge sider. Det spiller ingen rolle hvilken vei du svinger. Du må vente til du kan kjøre ut uten at bilen fra venstre må bremse eller endre kurs.",
    "en": "A give way sign applies to all traffic on the road you enter, from both sides. It does not matter which way you turn. You must wait until you can pull out without the car from the left having to brake or change course.",
-   "th": "ป้ายให้ทางใช้กับรถทุกคันบนถนนที่คุณจะเข้า จากทั้งสองด้าน ไม่ว่าจะเลี้ยวไปทางไหน ต้องรอจนออกได้โดยรถจากทางซ้ายไม่ต้องเบรกหรือเปลี่ยนเส้นทาง (vikeplikt)"
+   "th": "ป้ายให้ทาง (vikepliktskilt) ใช้กับรถทุกคันบนถนนที่คุณจะเข้า จากทั้งสองด้าน ไม่ว่าจะเลี้ยวไปทางไหน ต้องรอจนออกได้โดยรถจากทางซ้ายไม่ต้องเบรกหรือเปลี่ยนเส้นทาง (vikeplikt)"
   },
-  "kilde": "Skiltforskriften, skilt 202 Vikeplikt",
+  "kilde": "Skiltforskriften § 12, skilt 202 Vikeplikt",
   "bildebrief": "T-kryss med vikepliktskilt i sidevei, svinging til høyre, bil fra venstre på hovedveien"
  },
  {
@@ -1862,7 +1862,7 @@
   "question": {
    "no": "Du kjører mot et uskiltet kryss der hekker skjuler sideveien på høyre side. Hva er riktig?",
    "en": "You approach an unsigned intersection where hedges hide the side road on your right. What is correct?",
-   "th": "คุณขับเข้าใกล้สี่แยกที่ไม่มีป้าย ซึ่งรั้วต้นไม้บังถนนแยกทางขวา ข้อใดถูกต้อง"
+   "th": "คุณขับเข้าใกล้สี่แยกที่ไม่มีป้าย ซึ่งรั้วต้นไม้บังถนนแยก (sidevei) ทางขวา ข้อใดถูกต้อง"
   },
   "options": [
    {
@@ -1878,23 +1878,23 @@
     "text": {
      "no": "Holde farten, for jeg ser ingen, så ingen kan ha vikeplikt for meg",
      "en": "Keep my speed, since I see no one, so no one can have a duty to yield to me",
-     "th": "คงความเร็ว เพราะฉันไม่เห็นใคร จึงไม่มีใครต้องให้ทางฉัน"
+     "th": "คงความเร็ว เพราะฉันไม่เห็นใคร จึงไม่มีใครต้องให้ทาง (vikeplikt) ฉัน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bruke hornet og holde farten",
-     "en": "Use the horn and keep my speed",
-     "th": "บีบแตรและคงความเร็ว"
+     "no": "Bruke hornet og holde farten, så de som kommer fra høyre hører meg i tide",
+     "en": "Use the horn and keep my speed, so those coming from the right hear me in time",
+     "th": "บีบแตรและคงความเร็ว เพื่อให้รถจากทางขวาได้ยินทันเวลา"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Holde farten, for jeg har rett til å kjøre i fartsgrensen",
-     "en": "Keep my speed, since I have the right to drive at the speed limit",
-     "th": "คงความเร็ว เพราะฉันมีสิทธิขับตามความเร็วจำกัด"
+     "no": "Holde farten, for jeg har rett til å kjøre like fort som fartsgrensen tillater",
+     "en": "Keep my speed, because I have the right to drive as fast as the limit allows",
+     "th": "คงความเร็ว เพราะฉันมีสิทธิขับเร็วเท่าที่ความเร็วจำกัด (fartsgrense) อนุญาต"
     }
    }
   ],
@@ -1902,9 +1902,9 @@
   "explanation": {
    "no": "Fartsgrensen er en øvre grense, ikke en rett til å kjøre så fort. Du må tilpasse farten til sikten og forholdene. Her må du kunne stanse for en bil som kommer ut fra høyre og har forkjørsrett.",
    "en": "The speed limit is an upper limit, not a right to drive that fast. You must adapt your speed to visibility and conditions. Here you must be able to stop for a car coming out from the right that has right of way.",
-   "th": "ความเร็วจำกัดเป็นขีดสูงสุด ไม่ใช่สิทธิที่จะขับเร็วเท่านั้น ต้องปรับความเร็วตามทัศนวิสัยและสภาพถนน ที่นี่คุณต้องหยุดได้สำหรับรถที่ออกมาจากทางขวาซึ่งมีสิทธิไปก่อน (HAV: aktpågivende)"
+   "th": "ความเร็วจำกัด (fartsgrense) เป็นขีดสูงสุด ไม่ใช่สิทธิที่จะขับเร็วเท่านั้น ต้องปรับความเร็วตามทัศนวิสัยและสภาพถนน ที่นี่คุณต้องหยุดได้สำหรับรถที่ออกมาจากทางขวาซึ่งมีสิทธิไปก่อน (forkjørsrett) (HAV: aktpågivende)"
   },
-  "kilde": "Vegtrafikkloven § 3",
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet)",
   "bildebrief": "Uskiltet kryss i boligområde med høye hekker som skjuler sidevei på høyre side"
  },
  {
@@ -1923,31 +1923,31 @@
     "text": {
      "no": "Jeg må vike for bil 2, siden venstresvingende viker for alle møtende",
      "en": "I must yield to car 2, since a left-turning driver yields to all oncoming traffic",
-     "th": "ฉันต้องให้ทางรถ 2 เพราะรถที่เลี้ยวซ้ายต้องให้ทางรถสวนทุกคัน"
+     "th": "ฉันต้องให้ทาง (vikeplikt) รถ 2 เพราะรถที่เลี้ยวซ้ายต้องให้ทางรถสวนทุกคัน"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bil 2 må vike fordi den kommer inn i min vei",
-     "en": "Car 2 must yield because it enters my road",
-     "th": "รถ 2 ต้องให้ทางเพราะเข้ามาในถนนของฉัน"
+     "no": "Bil 2 må vike fordi den kommer inn i veien min og krysser kjørebanen min",
+     "en": "Car 2 must yield because it enters my road and crosses my lane",
+     "th": "รถ 2 ต้องให้ทาง (vikeplikt) เพราะเข้ามาในถนนของฉันและตัดเลนของฉัน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Den som kom først inn i krysset går først",
-     "en": "The one who entered the intersection first goes first",
-     "th": "คนที่เข้าสี่แยกก่อนไปก่อน"
+     "no": "Den som kom først inn i krysset går først, uansett hvem som svinger hvor",
+     "en": "Whoever entered the intersection first goes first, no matter who turns where",
+     "th": "ใครเข้าสี่แยกก่อนไปก่อน ไม่ว่าใครจะเลี้ยวไปทางไหน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Dere svinger samtidig, siden banene ikke krysser",
-     "en": "You turn at the same time, since the paths do not cross",
-     "th": "ทั้งคู่เลี้ยวพร้อมกันได้เพราะเส้นทางไม่ตัดกัน"
+     "no": "Dere kan svinge samtidig, siden banene deres bare ligger side om side",
+     "en": "You can turn at the same time, since your paths only lie side by side",
+     "th": "ทั้งคู่เลี้ยวพร้อมกันได้ เพราะเส้นทางอยู่ขนานกันเท่านั้น"
     }
    }
   ],
@@ -1957,7 +1957,7 @@
    "en": "The rules say a driver turning left must yield to oncoming traffic. This also applies when the oncoming vehicle turns right. The paths meet in the shared road, so you must wait.",
    "th": "กฎบอกว่ารถที่เลี้ยวซ้ายต้องให้ทางรถสวน รวมถึงเมื่อรถสวนเลี้ยวขวา เส้นทางมาบรรจบกันในถนนที่ใช้ร่วมกัน คุณจึงต้องรอ (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 7 (vikeplikt ved svinging)",
+  "kilde": "Trafikkreglene, tema Venstresving mot møtende høyresving (paragraf ikke verifisert)",
   "bildebrief": "Kryss ovenfra, to møtende biler: en svinger venstre, den andre høyre, begge inn i samme vei"
  },
  {
@@ -1976,31 +1976,31 @@
     "text": {
      "no": "Gir plass, og kjører til siden eller stanser uten å bryte trafikkreglene for øvrig",
      "en": "I give way, pulling to the side or stopping without otherwise breaking the traffic rules",
-     "th": "ให้ทาง โดยชิดข้างหรือหยุด โดยไม่ฝ่าฝืนกฎจราจรอื่น"
+     "th": "ให้ทาง (vikeplikt) โดยชิดข้างหรือหยุด โดยไม่ฝ่าฝืนกฎจราจรอื่น"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Fortsetter, for jeg har grønt lys",
-     "en": "I continue, since I have a green light",
-     "th": "ขับต่อ เพราะฉันได้ไฟเขียว"
+     "no": "Fortsetter, for jeg har grønt lys og ambulansen må vente på sin tur i krysset",
+     "en": "Carry on, because I have a green light and the ambulance must wait its turn in the intersection",
+     "th": "ขับต่อ เพราะฉันได้ไฟเขียวและรถพยาบาลต้องรอคิวในสี่แยก"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjører mot rødt lys ut av veien",
-     "en": "I drive through a red light to get out of the way",
-     "th": "ขับฝ่าไฟแดงเพื่อหลบ"
+     "no": "Kjører mot rødt lys for å komme ut av veien, siden ambulansen har det travelt",
+     "en": "Drive through a red light to get out of the way, since the ambulance is in a hurry",
+     "th": "ขับฝ่าไฟแดงเพื่อหลบ เพราะรถพยาบาลกำลังรีบ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Stanser midt i krysset og venter",
-     "en": "I stop in the middle of the intersection and wait",
-     "th": "หยุดกลางสี่แยกแล้วรอ"
+     "no": "Stanser midt i krysset og venter til ambulansen har kommet seg forbi meg",
+     "en": "Stop in the middle of the intersection and wait until the ambulance has passed me",
+     "th": "หยุดกลางสี่แยกและรอจนรถพยาบาลผ่านฉันไป"
     }
    }
   ],
@@ -2008,9 +2008,9 @@
   "explanation": {
    "no": "Alle skal gi plass for utrykningskjøretøy med blålys og sirene, uavhengig av lysene. Du må likevel ikke gjøre noe farlig, som å kjøre mot rødt uten å se deg for. Velg en trygg plass å stanse eller trekke til siden.",
    "en": "Everyone must give way to emergency vehicles with blue lights and siren, regardless of the lights. You must still not do anything dangerous, such as driving through red without looking. Choose a safe place to stop or pull over.",
-   "th": "ทุกคนต้องให้ทางรถฉุกเฉินที่เปิดไฟสีน้ำเงินและไซเรน ไม่ว่าสัญญาณไฟจะเป็นอย่างไร แต่ต้องไม่ทำสิ่งอันตราย เช่นฝ่าไฟแดงโดยไม่มอง เลือกที่ปลอดภัยเพื่อหยุดหรือชิดข้าง"
+   "th": "ทุกคนต้องให้ทาง (vikeplikt) รถฉุกเฉิน (utrykningskjøretøy) ที่เปิดไฟสีน้ำเงินและไซเรน ไม่ว่าสัญญาณไฟจะเป็นอย่างไร แต่ต้องไม่ทำสิ่งอันตราย เช่นฝ่าไฟแดงโดยไม่มอง เลือกที่ปลอดภัยเพื่อหยุดหรือชิดข้าง"
   },
-  "kilde": "Trafikkreglene, regler om utrykningskjøretøy",
+  "kilde": "Trafikkreglene, tema Utrykningskjøretøy i kryss (paragraf ikke verifisert)",
   "bildebrief": "Kryss med grønt lys, ambulanse med blålys og sirene nærmer seg"
  },
  {
@@ -2021,7 +2021,7 @@
   "question": {
    "no": "En bilist med vikeplikt kjører ut i et kryss. Forkjørsberettiget må bremse kraftig. Har den vikepliktige oppfylt vikeplikten?",
    "en": "A driver with a duty to yield pulls out into an intersection. The driver with right of way has to brake hard. Has the yielding driver fulfilled the duty to yield?",
-   "th": "ผู้ขับที่มีหน้าที่ให้ทางขับออกไปในสี่แยก ผู้ที่มีสิทธิไปก่อนต้องเบรกอย่างแรง ผู้ที่ต้องให้ทางทำตามหน้าที่แล้วหรือไม่"
+   "th": "ผู้ขับที่มีหน้าที่ให้ทาง (vikeplikt) ขับออกไปในสี่แยก ผู้ที่มีสิทธิไปก่อน (forkjørsrett) ต้องเบรกอย่างแรง ผู้ที่ต้องให้ทาง (vikeplikt) ทำตามหน้าที่แล้วหรือไม่"
   },
   "options": [
    {
@@ -2029,31 +2029,31 @@
     "text": {
      "no": "Nei, fordi vikeplikt innebærer at den andre ikke skal måtte bremse eller endre kurs",
      "en": "No, because a duty to yield means the other must not have to brake or change course",
-     "th": "ไม่ เพราะหน้าที่ให้ทางหมายถึงอีกฝ่ายไม่ต้องเบรกหรือเปลี่ยนเส้นทาง"
+     "th": "ไม่ เพราะหน้าที่ให้ทาง (vikeplikt) หมายถึงอีกฝ่ายไม่ต้องเบรกหรือเปลี่ยนเส้นทาง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Ja, så lenge det ikke ble kollisjon",
-     "en": "Yes, as long as there was no collision",
-     "th": "ใช่ ตราบใดที่ไม่ชน"
+     "no": "Ja, så lenge det ikke ble noen kollisjon og ingen kom til skade i krysset",
+     "en": "Yes, as long as there was no collision and nobody was hurt in the intersection",
+     "th": "ใช่ ตราบใดที่ไม่ชนและไม่มีใครบาดเจ็บในสี่แยก"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Ja, hvis den vikepliktige gav signal først",
-     "en": "Yes, if the yielding driver signalled first",
-     "th": "ใช่ ถ้าผู้ที่ต้องให้ทางให้สัญญาณก่อน"
+     "no": "Ja, hvis den vikepliktige gav signal først og kjørte ut i god tid før den andre",
+     "en": "Yes, if the yielding driver signalled first and pulled out in good time before the other",
+     "th": "ใช่ ถ้าผู้ที่ต้องให้ทาง (vikeplikt) ให้สัญญาณก่อนและขับออกไปก่อนอีกฝ่ายพอสมควร"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Nei, men bare hvis den forkjørsberettigede kjørte over fartsgrensen",
-     "en": "No, but only if the driver with right of way exceeded the speed limit",
-     "th": "ไม่ แต่เฉพาะเมื่อผู้ที่มีสิทธิไปก่อนขับเกินความเร็วจำกัด"
+     "no": "Nei, men bare hvis den forkjørsberettigede kjørte over fartsgrensen da det skjedde",
+     "en": "No, but only if the driver with right of way was over the speed limit when it happened",
+     "th": "ไม่ แต่เฉพาะเมื่อผู้ที่มีสิทธิไปก่อน (forkjørsrett) ขับเกินความเร็วจำกัด (fartsgrense) ตอนนั้น"
     }
    }
   ],
@@ -2063,7 +2063,7 @@
    "en": "To yield means letting the other continue without having to brake or change direction because of you. Avoiding a collision is not enough. If in doubt, wait.",
    "th": "การให้ทางหมายถึงปล่อยให้อีกฝ่ายไปต่อโดยไม่ต้องเบรกหรือเปลี่ยนทิศเพราะคุณ การไม่ชนไม่เพียงพอ ถ้าสงสัยให้รอ (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 6 (vikeplikt)",
+  "kilde": "Trafikkreglene, tema Hva vikeplikt betyr (paragraf ikke verifisert)",
   "bildebrief": "Kryss med bil som kommer ut fra sidevei og en annen bil på hovedveien som må bremse"
  },
  {
@@ -2074,7 +2074,7 @@
   "question": {
    "no": "Du kjører på forkjørsvei. En bil fra sideveien med vikeplikt kjører tydelig ut foran deg uten å se seg for. Hva gjør du?",
    "en": "You drive on a priority road. A car from a side road with a duty to yield clearly pulls out in front of you without looking. What do you do?",
-   "th": "คุณขับบนทางเอก รถจากถนนแยกที่ต้องให้ทางขับออกมาตรงหน้าคุณอย่างชัดเจนโดยไม่มอง คุณทำอย่างไร"
+   "th": "คุณขับบนทางเอก (forkjørsvei) รถจากถนนแยก (sidevei) ที่ต้องให้ทาง (vikeplikt) ขับออกมาตรงหน้าคุณอย่างชัดเจนโดยไม่มอง คุณทำอย่างไร"
   },
   "options": [
    {
@@ -2082,31 +2082,31 @@
     "text": {
      "no": "Bremser og unngår ulykken, for forkjørsrett fritar ikke for plikten til å unngå ulykke",
      "en": "I brake and avoid the accident, since right of way does not remove the duty to avoid an accident",
-     "th": "เบรกและหลีกเลี่ยงอุบัติเหตุ เพราะสิทธิไปก่อนไม่ได้ยกเว้นหน้าที่หลีกเลี่ยงอุบัติเหตุ"
+     "th": "เบรกและหลีกเลี่ยงอุบัติเหตุ เพราะสิทธิไปก่อน (forkjørsrett) ไม่ได้ยกเว้นหน้าที่หลีกเลี่ยงอุบัติเหตุ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Holder farten, for det er den andres feil hvis det smeller",
-     "en": "I keep my speed, since it is the other driver's fault if there is a crash",
-     "th": "คงความเร็ว เพราะถ้าชนก็เป็นความผิดของอีกฝ่าย"
+     "no": "Holder farten, for det er den andres feil hvis det smeller og jeg har forkjørsrett",
+     "en": "Keep my speed, because it is the other driver's fault if there is a crash and I have right of way",
+     "th": "คงความเร็ว เพราะถ้าชนก็เป็นความผิดของอีกฝ่าย และฉันมีสิทธิไปก่อน (forkjørsrett)"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bruker hornet og holder farten",
-     "en": "I use the horn and keep my speed",
-     "th": "บีบแตรและคงความเร็ว"
+     "no": "Bruker hornet og holder farten, så den andre bilen forstår at jeg kommer",
+     "en": "Use the horn and keep my speed, so the other car understands that I am coming",
+     "th": "บีบแตรและคงความเร็ว เพื่อให้รถอีกคันรู้ว่าฉันกำลังมา"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Øker farten for å komme forbi før bilen kommer ut",
-     "en": "I speed up to pass before the car pulls out",
-     "th": "เร่งความเร็วเพื่อผ่านก่อนรถจะออกมา"
+     "no": "Øker farten for å komme forbi før bilen rekker å kjøre helt ut i veien",
+     "en": "Speed up to get past before the car manages to drive fully out into the road",
+     "th": "เร่งความเร็วเพื่อผ่านไปก่อนที่รถจะออกมาเต็มถนน"
     }
    }
   ],
@@ -2114,9 +2114,9 @@
   "explanation": {
    "no": "Forkjørsrett gir ikke rett til å kjøre på i en åpenbar farlig situasjon. Alle trafikanter skal opptre aktpågivende og unngå ulykker, også når andre bryter reglene. Bruk bremsen i stedet for å ha rett.",
    "en": "Right of way does not give a right to drive on in an obviously dangerous situation. All road users must be attentive and avoid accidents, even when others break the rules. Use the brakes instead of insisting on being right.",
-   "th": "สิทธิไปก่อนไม่ได้ให้สิทธิขับต่อในสถานการณ์ที่อันตรายชัดเจน ผู้ใช้ถนนทุกคนต้องระมัดระวังและหลีกเลี่ยงอุบัติเหตุ แม้ผู้อื่นจะฝ่าฝืนกฎ ใช้เบรกแทนการยึดว่าตัวเองถูก (HAV: aktpågivende)"
+   "th": "สิทธิไปก่อน (forkjørsrett) ไม่ได้ให้สิทธิขับต่อในสถานการณ์ที่อันตรายชัดเจน ผู้ใช้ถนนทุกคนต้องระมัดระวังและหลีกเลี่ยงอุบัติเหตุ แม้ผู้อื่นจะฝ่าฝืนกฎ ใช้เบรกแทนการยึดว่าตัวเองถูก (HAV: aktpågivende)"
   },
-  "kilde": "Vegtrafikkloven § 3 (aktsomhet) og Trafikkreglene § 6",
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet)",
   "bildebrief": "Forkjørsvei, bil i sidevei kjører tydelig ut uten å vike"
  },
  {
@@ -2135,31 +2135,31 @@
     "text": {
      "no": "Jeg må vike og vente til bilen har passert, også om jeg har blinket",
      "en": "I must yield and wait until the car has passed, even if I have signalled",
-     "th": "ฉันต้องให้ทางและรอจนรถผ่านไป แม้จะเปิดไฟเลี้ยวแล้ว"
+     "th": "ฉันต้องให้ทาง (vikeplikt) และรอจนรถผ่านไป แม้จะเปิดไฟเลี้ยว (blinklys) แล้ว"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bilen må vike fordi jeg har blinket først",
-     "en": "The car must yield because I signalled first",
-     "th": "รถต้องให้ทางเพราะฉันให้สัญญาณก่อน"
+     "no": "Bilen må vike fordi jeg har blinket først og dermed har fortrinnsrett",
+     "en": "The car must yield because I signalled first and therefore have priority",
+     "th": "รถต้องให้ทาง (vikeplikt) เพราะฉันเปิดไฟเลี้ยว (blinklys) ก่อนจึงมีสิทธิก่อน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Jeg kan kjøre ut hvis bilen er mer enn 10 meter unna",
-     "en": "I may pull out if the car is more than 10 metres away",
-     "th": "ฉันออกได้ถ้ารถอยู่ห่างเกิน 10 เมตร"
+     "no": "Jeg kan kjøre ut hvis bilen er mer enn 10 meter unna meg når jeg starter",
+     "en": "I can pull out if the car is more than 10 metres away from me when I start",
+     "th": "ฉันออกได้ถ้ารถอยู่ห่างจากฉันเกิน 10 เมตรตอนที่ออกตัว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bilen må senke farten til jeg har kommet ut",
-     "en": "The car must slow down until I have pulled out",
-     "th": "รถต้องลดความเร็วจนกว่าฉันจะออกมา"
+     "no": "Bilen må senke farten til jeg har kommet ut i kjørefeltet og kjører videre",
+     "en": "The car must slow down until I have got out into the lane and driven on",
+     "th": "รถต้องลดความเร็วจนกว่าฉันจะออกมาอยู่ในเลนและขับต่อไป"
     }
    }
   ],
@@ -2167,9 +2167,9 @@
   "explanation": {
    "no": "Den som starter fra parkert stilling skal vike for trafikken som kjører i veien. Blinklys gir ikke forkjørsrett. Du må vente til du kan kjøre ut uten at andre må bremse.",
    "en": "A driver starting from a parked position must yield to traffic on the road. An indicator does not give right of way. You must wait until you can pull out without others having to brake.",
-   "th": "ผู้ที่ออกตัวจากที่จอดต้องให้ทางรถที่วิ่งอยู่บนถนน ไฟเลี้ยวไม่ได้ให้สิทธิไปก่อน ต้องรอจนออกได้โดยรถอื่นไม่ต้องเบรก (vikeplikt)"
+   "th": "ผู้ที่ออกตัวจากที่จอดต้องให้ทางรถที่วิ่งอยู่บนถนน ไฟเลี้ยว (blinklys) ไม่ได้ให้สิทธิไปก่อน (forkjørsrett) ต้องรอจนออกได้โดยรถอื่นไม่ต้องเบรก (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 8 (vikeplikt ved start fra parkering)",
+  "kilde": "Trafikkreglene, tema Kjøring ut fra parkert stilling (paragraf ikke verifisert)",
   "bildebrief": "Bil parkert langs vei som skal kjøre ut i kjørebanen, bil kommer bakfra"
  },
  {
@@ -2180,7 +2180,7 @@
   "question": {
    "no": "Du har fått grønt lys og skal svinge til venstre. En gående som gikk ut på grønn mann, er ennå i gangfeltet du skal krysse. Hva gjør du?",
    "en": "You have got a green light and will turn left. A pedestrian who started on a green signal is still on the crossing you will cross. What do you do?",
-   "th": "คุณได้ไฟเขียวและจะเลี้ยวซ้าย คนเดินเท้าที่เริ่มข้ามตอนไฟเขียวยังอยู่ในทางม้าลายที่คุณจะข้าม คุณทำอย่างไร"
+   "th": "คุณได้ไฟเขียวและจะเลี้ยวซ้าย คนเดินเท้าที่เริ่มข้ามตอนไฟเขียวยังอยู่ในทางม้าลาย (gangfelt) ที่คุณจะข้าม คุณทำอย่างไร"
   },
   "options": [
    {
@@ -2194,25 +2194,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Kjører bak den gående hvis det er plass",
-     "en": "I drive behind the pedestrian if there is room",
-     "th": "ขับผ่านด้านหลังคนเดินเท้าถ้ามีที่พอ"
+     "no": "Kjører bak den gående hvis det er plass til at jeg kommer forbi",
+     "en": "Drive behind the pedestrian if there is room for me to get past",
+     "th": "ขับผ่านด้านหลังคนเดินเท้าถ้ามีที่พอให้ฉันผ่านไปได้"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjører først, siden gående skulle vært ute når lyset skiftet",
-     "en": "I go first, since pedestrians should have been out by the time the light changed",
-     "th": "ฉันไปก่อน เพราะคนเดินเท้าควรออกไปแล้วเมื่อไฟเปลี่ยน"
+     "no": "Kjører først, siden gående skulle vært ute av gangfeltet når lyset skiftet",
+     "en": "Go first, since pedestrians should have been out of the crossing when the light changed",
+     "th": "ฉันไปก่อน เพราะคนเดินเท้าควรพ้นทางม้าลาย (gangfelt) แล้วเมื่อไฟเปลี่ยน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Lyser med fjernlys for å få den gående til å skynde seg",
-     "en": "I flash the main beam to make the pedestrian hurry",
-     "th": "กะพริบไฟสูงให้คนเดินเท้ารีบ"
+     "no": "Lyser med fjernlys for å få den gående til å skynde seg over",
+     "en": "Flash the high beam to make the pedestrian hurry across",
+     "th": "กะพริบไฟสูงให้คนเดินเท้ารีบข้ามไป"
     }
    }
   ],
@@ -2220,9 +2220,9 @@
   "explanation": {
    "no": "Gående som har begynt å krysse på grønt har rett til å komme seg over. Svingende biler må vike for gående i gangfeltet. Du må vente til feltet er ryddet.",
    "en": "Pedestrians who started crossing on green have the right to finish crossing. Turning vehicles must yield to pedestrians on the crossing. You must wait until the crossing is clear.",
-   "th": "คนเดินเท้าที่เริ่มข้ามตอนไฟเขียวมีสิทธิข้ามให้เสร็จ รถที่เลี้ยวต้องให้ทางคนเดินเท้าบนทางม้าลาย คุณต้องรอจนทางม้าลายว่าง (vikeplikt)"
+   "th": "คนเดินเท้าที่เริ่มข้ามตอนไฟเขียวมีสิทธิข้ามให้เสร็จ รถที่เลี้ยวต้องให้ทางคนเดินเท้าบนทางม้าลาย (gangfelt) คุณต้องรอจนทางม้าลายว่าง (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 7 og regler om lyssignal",
+  "kilde": "Trafikkreglene, tema Gående ved lysskifte (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss som skifter til grønt for bilene, gående er fortsatt i gangfeltet"
  },
  {
@@ -2239,33 +2239,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Høyreregelen gjelder like fullt, og jeg må vike",
-     "en": "The right-hand rule still applies, and I must yield",
-     "th": "กฎทางขวายังใช้เหมือนเดิม และฉันต้องให้ทาง"
+     "no": "Høyreregelen gjelder like fullt, og jeg må vike for bilen",
+     "en": "The right-hand rule applies just the same, and I must yield to the car",
+     "th": "กฎทางขวา (høyreregelen) ยังใช้เหมือนเดิม และฉันต้องให้ทาง (vikeplikt) รถคันนั้น"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Lav fartsgrense gjør at jeg kan kjøre først",
-     "en": "A low speed limit means I may go first",
-     "th": "ความเร็วจำกัดต่ำทำให้ฉันไปก่อนได้"
+     "no": "Lav fartsgrense gjør at jeg kan kjøre først, siden faren for ulykker er mindre",
+     "en": "A low speed limit means I can go first, since the risk of accidents is smaller",
+     "th": "ความเร็วจำกัด (fartsgrense) ต่ำทำให้ฉันไปก่อนได้ เพราะความเสี่ยงอุบัติเหตุน้อยกว่า"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Fartsgrensen 30 gir den som kjører saktest forkjørsrett",
-     "en": "A 30 limit gives the slowest driver right of way",
-     "th": "ความเร็วจำกัด 30 ให้สิทธิไปก่อนแก่คนที่ขับช้าที่สุด"
+     "no": "Fartsgrensen 30 gir den som kjører saktest forkjørsrett i krysset",
+     "en": "The 30 limit gives whoever drives slowest right of way in the intersection",
+     "th": "ความเร็วจำกัด (fartsgrense) 30 ให้สิทธิไปก่อน (forkjørsrett) แก่คนที่ขับช้าที่สุดในสี่แยก"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Høyreregelen gjelder ikke i boligområder",
-     "en": "The right-hand rule does not apply in residential areas",
-     "th": "กฎทางขวาไม่ใช้ในย่านที่อยู่อาศัย"
+     "no": "Høyreregelen gjelder ikke i boligområder med fartsgrense 30 km/t",
+     "en": "The right-hand rule does not apply in residential areas with a 30 km/h limit",
+     "th": "กฎทางขวา (høyreregelen) ไม่ใช้ในย่านที่อยู่อาศัยที่จำกัดความเร็ว 30 กม./ชม."
     }
    }
   ],
@@ -2273,9 +2273,9 @@
   "explanation": {
    "no": "Fartsgrensen påvirker ikke hvem som har forkjørsrett. Uten skilt gjelder høyreregelen overalt, også i 30-soner. Du må vike for bilen fra høyre.",
    "en": "The speed limit does not affect who has right of way. Without signs the right-hand rule applies everywhere, including 30 zones. You must yield to the car from the right.",
-   "th": "ความเร็วจำกัดไม่มีผลต่อว่าใครมีสิทธิไปก่อน เมื่อไม่มีป้ายกฎทางขวาใช้ทุกที่ รวมถึงเขต 30 คุณต้องให้ทางรถจากทางขวา (høyreregelen)"
+   "th": "ความเร็วจำกัด (fartsgrense) ไม่มีผลต่อว่าใครมีสิทธิไปก่อน (forkjørsrett) เมื่อไม่มีป้ายกฎทางขวาใช้ทุกที่ รวมถึงเขต 30 คุณต้องให้ทาง (vikeplikt) รถจากทางขวา (høyreregelen)"
   },
-  "kilde": "Trafikkreglene § 6 (høyreregelen)",
+  "kilde": "Trafikkreglene, tema Høyreregelen i 30-sone (paragraf ikke verifisert)",
   "bildebrief": "Boligområde med fartsgrense 30 og uskiltet kryss, bil fra høyre"
  },
  {
@@ -2286,39 +2286,39 @@
   "question": {
    "no": "Det er et stoppskilt og en hvit linje tvers over kjørebanen foran krysset. Hvor skal du stanse?",
    "en": "There is a stop sign and a white line across the road before the intersection. Where must you stop?",
-   "th": "มีป้ายหยุดและเส้นสีขาวขวางผิวถนนก่อนถึงสี่แยก คุณต้องหยุดที่ไหน"
+   "th": "มีป้ายหยุด (stoppskilt) และเส้นสีขาวขวางผิวถนนก่อนถึงสี่แยก คุณต้องหยุดที่ไหน"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Rett foran linjen, uten å kjøre over den",
-     "en": "Just before the line, without crossing it",
-     "th": "ก่อนถึงเส้นพอดี โดยไม่ล้ำเส้น"
+     "no": "Rett foran stopplinjen, uten å kjøre over den",
+     "en": "Just before the stop line, without driving over it",
+     "th": "ก่อนถึงเส้นหยุด (stopplinje) พอดี โดยไม่ล้ำเส้น"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Like bak skiltet, uavhengig av linjen",
-     "en": "Just behind the sign, regardless of the line",
-     "th": "ที่ด้านหลังป้าย โดยไม่สนเส้น"
+     "no": "Like bak skiltet, uavhengig av hvor stopplinjen ligger i krysset",
+     "en": "Just behind the sign, regardless of where the stop line is in the intersection",
+     "th": "ที่ด้านหลังป้าย ไม่ว่าเส้นหยุด (stopplinje) จะอยู่ตรงไหนของสี่แยก"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Midt på linjen, slik at jeg ser bedre",
-     "en": "On the line itself, so I can see better",
-     "th": "บนเส้นเลย เพื่อให้เห็นดีขึ้น"
+     "no": "Midt på stopplinjen, slik at jeg får best sikt ut i krysset",
+     "en": "In the middle of the stop line, so that I get the best view into the intersection",
+     "th": "บนเส้นหยุด (stopplinje) เลย เพื่อให้เห็นสี่แยกได้ดีที่สุด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Så langt frem jeg ser at det er klart, uavhengig av linjen",
-     "en": "As far forward as I see it is clear, regardless of the line",
-     "th": "ไปข้างหน้าเท่าที่เห็นว่าปลอดภัย โดยไม่สนเส้น"
+     "no": "Så langt frem at jeg ser at det er klart, uavhengig av stopplinjen",
+     "en": "As far forward as I need to see that it is clear, regardless of the stop line",
+     "th": "ไปข้างหน้าจนเห็นว่าปลอดภัย โดยไม่สนเส้นหยุด (stopplinje)"
     }
    }
   ],
@@ -2326,9 +2326,9 @@
   "explanation": {
    "no": "Stopplinjen viser hvor du skal stanse. Du skal stå foran linjen og ikke over den. Kan du ikke se godt nok derfra, kjører du forsiktig frem etter at du har stanset.",
    "en": "The stop line shows where you must stop. You stand before the line and not over it. If you cannot see well enough from there, you creep forward carefully after having stopped.",
-   "th": "เส้นหยุดแสดงว่าต้องหยุดตรงไหน ต้องหยุดก่อนเส้น ไม่ใช่ทับเส้น ถ้ามองไม่เห็นพอจากตรงนั้น ให้ค่อย ๆ ขยับไปข้างหน้าอย่างระมัดระวังหลังหยุดแล้ว"
+   "th": "เส้นหยุด (stopplinje) แสดงว่าต้องหยุดตรงไหน ต้องหยุดก่อนเส้น ไม่ใช่ทับเส้น ถ้ามองไม่เห็นพอจากตรงนั้น ให้ค่อย ๆ ขยับไปข้างหน้าอย่างระมัดระวังหลังหยุดแล้ว"
   },
-  "kilde": "Skiltforskriften, skilt 206 Stopp og vegoppmerking (stopplinje)",
+  "kilde": "Skiltforskriften § 12, skilt 206 Stopp; stopplinje (paragraf ikke verifisert)",
   "bildebrief": "Stoppskilt med tverrgående hvit stopplinje i vegbanen foran krysset"
  },
  {
@@ -2353,25 +2353,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Jeg kan svinge hvis jeg stanser først",
-     "en": "I may turn if I stop first",
-     "th": "ฉันเลี้ยวได้ถ้าหยุดก่อน"
+     "no": "Jeg kan svinge hvis jeg stanser først og ser at ingen kommer",
+     "en": "I can turn if I stop first and see that nobody is coming",
+     "th": "ฉันเลี้ยวได้ถ้าหยุดก่อนและเห็นว่าไม่มีใครมา"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Jeg kan svinge hvis jeg vikeplikter for kryssende trafikk",
-     "en": "I may turn if I yield to crossing traffic",
-     "th": "ฉันเลี้ยวได้ถ้าให้ทางรถที่ตัดผ่าน"
+     "no": "Jeg kan svinge hvis jeg viker for all kryssende trafikk og for gående",
+     "en": "I can turn if I yield to all crossing traffic and to pedestrians",
+     "th": "ฉันเลี้ยวได้ถ้าให้ทาง (vikeplikt) รถที่ตัดผ่านทุกคันและคนเดินเท้า"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Jeg kan svinge hvis ingen gående er i gangfeltet",
-     "en": "I may turn if no pedestrian is on the crossing",
-     "th": "ฉันเลี้ยวได้ถ้าไม่มีคนเดินเท้าในทางม้าลาย"
+     "no": "Jeg kan svinge hvis ingen gående er i gangfeltet og ingen biler nærmer seg",
+     "en": "I can turn if no pedestrians are in the crossing and no cars are approaching",
+     "th": "ฉันเลี้ยวได้ถ้าไม่มีคนเดินเท้าในทางม้าลาย (gangfelt) และไม่มีรถเข้ามาใกล้"
     }
    }
   ],
@@ -2381,7 +2381,7 @@
    "en": "In Norway you may not turn right on a red light. Red means stop in all directions unless a separate signal or a green arrow says otherwise. You wait until the light is green.",
    "th": "ในนอร์เวย์ห้ามเลี้ยวขวาตอนไฟแดง ไฟแดงหมายถึงหยุดทุกทิศทาง เว้นแต่มีสัญญาณแยกหรือลูกศรเขียวบอกเป็นอย่างอื่น ต้องรอไฟเขียว"
   },
-  "kilde": "Trafikkreglene, regler om lyssignal (rødt lys)",
+  "kilde": "Trafikkreglene, tema Rødt lys og høyresving (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med rødt lys, bil skal svinge høyre, ingen trafikk å se"
  },
  {
@@ -2392,7 +2392,7 @@
   "question": {
    "no": "En gående skal krysse en vei uten gangfelt, og du nærmer deg i vanlig fart. Hvem har vikeplikt?",
    "en": "A pedestrian will cross a road with no pedestrian crossing, and you approach at normal speed. Who must yield?",
-   "th": "คนเดินเท้าจะข้ามถนนที่ไม่มีทางม้าลาย และคุณเข้าใกล้ด้วยความเร็วปกติ ใครต้องให้ทาง"
+   "th": "คนเดินเท้าจะข้ามถนนที่ไม่มีทางม้าลาย (gangfelt) และคุณเข้าใกล้ด้วยความเร็วปกติ ใครต้องให้ทาง (vikeplikt)"
   },
   "options": [
    {
@@ -2406,25 +2406,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Jeg, fordi gående alltid har forkjørsrett",
-     "en": "I do, because pedestrians always have right of way",
-     "th": "ฉัน เพราะคนเดินเท้ามีสิทธิไปก่อนเสมอ"
+     "no": "Jeg, fordi gående alltid har forkjørsrett, uansett hvor de krysser veien",
+     "en": "I do, because pedestrians always have right of way, wherever they cross the road",
+     "th": "ฉัน เพราะคนเดินเท้ามีสิทธิไปก่อน (forkjørsrett) เสมอ ไม่ว่าจะข้ามถนนตรงไหน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Jeg, hvis den gående står i veikanten og venter",
-     "en": "I do, if the pedestrian stands at the roadside waiting",
-     "th": "ฉัน ถ้าคนเดินเท้ายืนรออยู่ริมถนน"
+     "no": "Jeg, hvis den gående står stille i veikanten og tydelig venter på meg",
+     "en": "I do, if the pedestrian stands still at the roadside and is clearly waiting for me",
+     "th": "ฉัน ถ้าคนเดินเท้ายืนนิ่งอยู่ริมถนนและรอฉันอย่างชัดเจน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Den som kommer først til punktet har forkjørsrett",
-     "en": "Whoever reaches the point first has right of way",
-     "th": "ใครถึงจุดนั้นก่อนมีสิทธิไปก่อน"
+     "no": "Den som kommer først til punktet der veien krysses har forkjørsrett",
+     "en": "Whoever reaches the point where the road is crossed first has right of way",
+     "th": "ใครถึงจุดที่ข้ามถนนก่อนมีสิทธิไปก่อน (forkjørsrett)"
     }
    }
   ],
@@ -2432,9 +2432,9 @@
   "explanation": {
    "no": "Gående har plikt til å vike for kjørende når de krysser utenfor gangfelt. Du skal likevel ta hensyn og redusere farten hvis du ser at noen skal over. Vikeplikten fritar ikke for aktsomhet.",
    "en": "Pedestrians must yield to vehicles when crossing outside a pedestrian crossing. You must still take care and slow down if you see someone about to cross. The duty to yield does not remove the duty of care.",
-   "th": "คนเดินเท้าต้องให้ทางยานพาหนะเมื่อข้ามนอกทางม้าลาย แต่คุณยังต้องระมัดระวังและลดความเร็วถ้าเห็นคนจะข้าม หน้าที่ให้ทางไม่ยกเว้นความระมัดระวัง (HAV)"
+   "th": "คนเดินเท้าต้องให้ทาง (vikeplikt) ยานพาหนะเมื่อข้ามนอกทางม้าลาย (gangfelt) แต่คุณยังต้องระมัดระวังและลดความเร็วถ้าเห็นคนจะข้าม หน้าที่ให้ทาง (vikeplikt) ไม่ยกเว้นความระมัดระวัง (HAV)"
   },
-  "kilde": "Trafikkreglene § 9 (gående som krysser vei)",
+  "kilde": "Trafikkreglene, tema Gående utenfor gangfelt (paragraf ikke verifisert)",
   "bildebrief": "Vei uten gangfelt, gående som krysser og bil som nærmer seg"
  },
  {
@@ -2451,33 +2451,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Jeg må vike for syklisten, som for all møtende trafikk",
-     "en": "I must yield to the cyclist, as to all oncoming traffic",
-     "th": "ฉันต้องให้ทางนักปั่นเหมือนรถสวนทุกคัน"
+     "no": "Jeg må vike for syklisten, som for all annen møtende trafikk",
+     "en": "I must yield to the cyclist, as to all other oncoming traffic",
+     "th": "ฉันต้องให้ทาง (vikeplikt) นักปั่น เหมือนรถสวนทางทุกคัน"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Syklisten må vike fordi bil har høyere fart",
-     "en": "The cyclist must yield because a car has higher speed",
-     "th": "นักปั่นต้องให้ทางเพราะรถยนต์ความเร็วสูงกว่า"
+     "no": "Syklisten må vike fordi bil har høyere fart og tyngre vekt enn sykkel",
+     "en": "The cyclist must yield because a car has higher speed and more weight than a bike",
+     "th": "นักปั่นต้องให้ทาง (vikeplikt) เพราะรถยนต์ความเร็วสูงและหนักกว่าจักรยาน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Jeg kan svinge hvis syklisten er mer enn tre meter unna",
-     "en": "I may turn if the cyclist is more than three metres away",
-     "th": "ฉันเลี้ยวได้ถ้านักปั่นอยู่ห่างเกินสามเมตร"
+     "no": "Jeg kan svinge hvis syklisten er mer enn tre meter unna meg",
+     "en": "I can turn if the cyclist is more than three metres away from me",
+     "th": "ฉันเลี้ยวได้ถ้านักปั่นอยู่ห่างจากฉันเกินสามเมตร"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Sykler vikes for bare ved gangfelt",
-     "en": "Cyclists are only yielded to at pedestrian crossings",
-     "th": "ให้ทางจักรยานเฉพาะที่ทางม้าลาย"
+     "no": "Sykler vikes det bare for når de kjører i gangfelt eller på sykkelsti",
+     "en": "You only yield to bicycles when they ride in a crossing or on a cycle path",
+     "th": "ต้องให้ทางจักรยาน (sykkelsti) เฉพาะเมื่อปั่นอยู่ในทางม้าลาย (gangfelt) หรือทางจักรยาน"
     }
    }
   ],
@@ -2487,7 +2487,7 @@
    "en": "A driver turning left must yield to oncoming traffic, and a cyclist counts as traffic just like a car. You must wait until the cyclist has passed. Assume he is coming faster than you think.",
    "th": "รถที่เลี้ยวซ้ายต้องให้ทางรถสวน และนักปั่นถือเป็นผู้ร่วมจราจรเหมือนรถยนต์ คุณต้องรอจนนักปั่นผ่านไป ประเมินไว้ว่าเขามาเร็วกว่าที่คิด (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 7 (vikeplikt ved svinging)",
+  "kilde": "Trafikkreglene, tema Venstresving mot møtende syklist (paragraf ikke verifisert)",
   "bildebrief": "Kryss, bil skal venstre, møtende syklist i kjørebanen skal rett frem"
  },
  {
@@ -2498,7 +2498,7 @@
   "question": {
    "no": "Du har stanset ved et stoppskilt. Rett foran deg i sideveien du skal svinge inn i, krysser en gående i gangfeltet. Trafikken på hovedveien er klar. Hva gjør du?",
    "en": "You have stopped at a stop sign. Right ahead in the side road you will turn into, a pedestrian is crossing on the crossing. Traffic on the main road is clear. What do you do?",
-   "th": "คุณหยุดที่ป้ายหยุดแล้ว ตรงหน้าในถนนแยกที่คุณจะเลี้ยวเข้า มีคนเดินเท้าข้ามทางม้าลาย การจราจรบนถนนสายหลักว่าง คุณทำอย่างไร"
+   "th": "คุณหยุดที่ป้ายหยุด (stoppskilt) แล้ว ตรงหน้าในถนนแยก (sidevei) ที่คุณจะเลี้ยวเข้า มีคนเดินเท้าข้ามทางม้าลาย (gangfelt) การจราจรบนถนนสายหลักว่าง คุณทำอย่างไร"
   },
   "options": [
    {
@@ -2506,31 +2506,31 @@
     "text": {
      "no": "Venter til den gående er over, for jeg skal også vike for gående",
      "en": "I wait until the pedestrian is across, since I must yield to pedestrians as well",
-     "th": "รอจนคนเดินเท้าข้ามพ้น เพราะฉันต้องให้ทางคนเดินเท้าด้วย"
+     "th": "รอจนคนเดินเท้าข้ามพ้น เพราะฉันต้องให้ทาง (vikeplikt) คนเดินเท้าด้วย"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Kjører inn siden stoppen er gjort og hovedveien er fri",
-     "en": "I drive in since I have stopped and the main road is clear",
-     "th": "ขับเข้าไปเพราะหยุดแล้วและถนนสายหลักว่าง"
+     "no": "Kjører inn siden stoppen er gjort og hovedveien er fri for trafikk",
+     "en": "Drive in since the stop is done and the main road is free of traffic",
+     "th": "ขับเข้าไปเพราะหยุดแล้วและถนนสายหลักปลอดรถ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjører inn hvis jeg passerer bak den gående",
-     "en": "I drive in if I pass behind the pedestrian",
-     "th": "ขับเข้าไปถ้าผ่านด้านหลังคนเดินเท้า"
+     "no": "Kjører inn hvis jeg passerer bak den gående, siden hun da ikke blir hindret",
+     "en": "Drive in if I pass behind the pedestrian, since she is then not obstructed",
+     "th": "ขับเข้าไปถ้าผ่านด้านหลังคนเดินเท้า เพราะเธอจะไม่ถูกขวาง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Blinker og kjører forsiktig for å vise intensjon",
-     "en": "I signal and drive carefully to show intent",
-     "th": "เปิดไฟเลี้ยวและขับช้า ๆ เพื่อแสดงเจตนา"
+     "no": "Blinker og kjører forsiktig frem for å vise den gående hva jeg har tenkt",
+     "en": "Signal and drive carefully forward to show the pedestrian what I intend",
+     "th": "เปิดไฟเลี้ยว (blinklys) และขับช้า ๆ ไปข้างหน้าเพื่อให้คนเดินเท้ารู้ว่าฉันตั้งใจจะทำอะไร"
     }
    }
   ],
@@ -2538,9 +2538,9 @@
   "explanation": {
    "no": "Stoppskiltet krever at du vike for trafikk i krysset, men du skal også vike for gående du krysser når du svinger. Å ha stanset og se at hovedveien er klar, er ikke nok. Du venter til den gående er ferdig.",
    "en": "The stop sign requires you to yield to traffic in the intersection, but you must also yield to pedestrians you cross when turning. Having stopped and seeing the main road clear is not enough. You wait until the pedestrian has finished.",
-   "th": "ป้ายหยุดให้คุณให้ทางรถในสี่แยก แต่ต้องให้ทางคนเดินเท้าที่ตัดผ่านเมื่อเลี้ยวด้วย การหยุดแล้วและถนนสายหลักว่างยังไม่พอ ต้องรอจนคนเดินเท้าข้ามเสร็จ (vikeplikt)"
+   "th": "ป้ายหยุด (stoppskilt) ให้คุณให้ทางรถในสี่แยก แต่ต้องให้ทางคนเดินเท้าที่ตัดผ่านเมื่อเลี้ยวด้วย การหยุดแล้วและถนนสายหลักว่างยังไม่พอ ต้องรอจนคนเดินเท้าข้ามเสร็จ (vikeplikt)"
   },
-  "kilde": "Skiltforskriften, skilt 206 Stopp; Trafikkreglene § 9",
+  "kilde": "Skiltforskriften § 12, skilt 206 Stopp; Trafikkreglene om gående (paragraf ikke verifisert)",
   "bildebrief": "Kryss med stoppskilt og gangfelt like foran stopplinjen, gående i feltet"
  },
  {
@@ -2551,7 +2551,7 @@
   "question": {
    "no": "I et uskiltet T-kryss kommer bil 1 fra stikkveien og skal svinge til venstre. Bil 2 kommer fra vest og skal svinge til venstre inn i stikkveien. Bil 3 kommer fra øst og skal rett frem. Hvem kan kjøre først?",
    "en": "In an unsigned T-junction, car 1 comes from the side road and will turn left. Car 2 comes from the west and will turn left into the side road. Car 3 comes from the east and goes straight. Who can go first?",
-   "th": "ในสามแยกตัว T ที่ไม่มีป้าย รถ 1 มาจากถนนแยกและจะเลี้ยวซ้าย รถ 2 มาจากทางตะวันตกและจะเลี้ยวซ้ายเข้าถนนแยก รถ 3 มาจากทางตะวันออกและจะขับตรง ใครไปก่อนได้"
+   "th": "ในสามแยกตัว T ที่ไม่มีป้าย รถ 1 มาจากถนนแยก (sidevei) และจะเลี้ยวซ้าย รถ 2 มาจากทางตะวันตกและจะเลี้ยวซ้ายเข้าถนนแยก รถ 3 มาจากทางตะวันออกและจะขับตรง ใครไปก่อนได้"
   },
   "options": [
    {
@@ -2565,25 +2565,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Bil 1, fordi den kommer fra stikkveien",
-     "en": "Car 1, because it comes from the side road",
-     "th": "รถ 1 เพราะมาจากถนนแยก"
+     "no": "Bil 1, fordi den kommer fra stikkveien og ingen står i veien for den",
+     "en": "Car 1, because it comes from the side road and nobody is in its way",
+     "th": "รถ 1 เพราะมาจากถนนแยก (sidevei) และไม่มีใครขวางอยู่"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bil 2, fordi den kommer fra vest og har bil 1 til høyre",
+     "no": "Bil 2, fordi den kommer fra vest og har bil 1 til høyre for seg",
      "en": "Car 2, because it comes from the west and has car 1 on its right",
-     "th": "รถ 2 เพราะมาจากทางตะวันตกและมีรถ 1 อยู่ทางขวา"
+     "th": "รถ 2 เพราะมาจากทางตะวันตกและมีรถ 1 อยู่ทางขวาของตัวเอง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bil 2 og bil 3 samtidig, for bil 2 har forkjørsrett etter høyreregelen",
-     "en": "Car 2 and car 3 at the same time, since car 2 has right of way under the right-hand rule",
-     "th": "รถ 2 และรถ 3 พร้อมกัน เพราะรถ 2 มีสิทธิไปก่อนตามกฎทางขวา"
+     "no": "Bil 2 og bil 3 samtidig, for bil 2 har forkjørsrett etter høyreregelen fra bil 1",
+     "en": "Car 2 and car 3 at the same time, because car 2 has right of way from car 1 under the right-hand rule",
+     "th": "รถ 2 และรถ 3 พร้อมกัน เพราะรถ 2 มีสิทธิไปก่อน (forkjørsrett) ตามกฎทางขวา (høyreregelen) เหนือรถ 1"
     }
    }
   ],
@@ -2593,7 +2593,7 @@
    "en": "Car 3 has no one to yield to from the right and goes straight. Car 1 must yield to car 3 from the right. Car 2 must yield to both car 1 from the right and oncoming car 3 because it turns left.",
    "th": "รถ 3 ไม่มีใครต้องให้ทางจากทางขวาและขับตรง รถ 1 ต้องให้ทางรถ 3 ที่มาจากทางขวา รถ 2 ต้องให้ทางทั้งรถ 1 จากทางขวาและรถ 3 ที่สวนมา เพราะเลี้ยวซ้าย (vikeplikt)"
   },
-  "kilde": "Trafikkreglene § 6 og § 7",
+  "kilde": "Trafikkreglene, tema T-kryss med tre biler (paragraf ikke verifisert)",
   "bildebrief": "T-kryss uten skilt sett ovenfra, tre biler fra hver sin arm"
  },
  {
@@ -2618,25 +2618,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Bil 2, fordi bil 1 kommer fra venstre for bil 2",
-     "en": "Car 2, because car 1 comes from the left of car 2",
-     "th": "รถ 2 เพราะรถ 1 มาจากทางซ้ายของรถ 2"
+     "no": "Bil 2, fordi bil 1 kommer fra venstre for bil 2 og må derfor vike",
+     "en": "Car 2, because car 1 comes from car 2's left and must therefore yield",
+     "th": "รถ 2 เพราะรถ 1 มาจากทางซ้ายของรถ 2 จึงต้องให้ทาง (vikeplikt)"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bil 3, fordi den møter bil 1 og har dermed forkjørsrett",
-     "en": "Car 3, because it meets car 1 and therefore has right of way",
-     "th": "รถ 3 เพราะสวนกับรถ 1 จึงมีสิทธิไปก่อน"
+     "no": "Bil 3, fordi den møter bil 1 og har dermed forkjørsrett over den",
+     "en": "Car 3, because it meets car 1 and therefore has right of way over it",
+     "th": "รถ 3 เพราะสวนกับรถ 1 จึงมีสิทธิไปก่อน (forkjørsrett) เหนือรถ 1"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Alle tre samtidig, siden de skal i ulike retninger",
-     "en": "All three at the same time, since they go in different directions",
-     "th": "ทั้งสามคันพร้อมกัน เพราะไปคนละทิศ"
+     "no": "Alle tre samtidig, siden de skal i ulike retninger og kjørebanene er adskilt",
+     "en": "All three at the same time, since they are going in different directions and the lanes are separate",
+     "th": "ทั้งสามคันพร้อมกัน เพราะไปคนละทิศและเลนแยกจากกัน"
     }
    }
   ],
@@ -2644,9 +2644,9 @@
   "explanation": {
    "no": "Bil 1 har ingen fra høyre, så bil 1 går først. Bil 2 har bil 1 på høyre side og må vike. Bil 3 har bil 2 fra høyre og må i tillegg vike for møtende bil 1 fordi den svinger til venstre.",
    "en": "Car 1 has no one from the right, so car 1 goes first. Car 2 has car 1 on its right and must yield. Car 3 has car 2 from the right and must also yield to oncoming car 1 because it turns left.",
-   "th": "รถ 1 ไม่มีรถจากทางขวา จึงไปก่อน รถ 2 มีรถ 1 อยู่ทางขวาจึงต้องให้ทาง รถ 3 มีรถ 2 มาจากทางขวา และต้องให้ทางรถ 1 ที่สวนมาด้วยเพราะเลี้ยวซ้าย (høyreregelen)"
+   "th": "รถ 1 ไม่มีรถจากทางขวา จึงไปก่อน รถ 2 มีรถ 1 อยู่ทางขวาจึงต้องให้ทาง (vikeplikt) รถ 3 มีรถ 2 มาจากทางขวา และต้องให้ทางรถ 1 ที่สวนมาด้วยเพราะเลี้ยวซ้าย (høyreregelen)"
   },
-  "kilde": "Trafikkreglene § 6 og § 7",
+  "kilde": "Trafikkreglene, tema Fire biler i uskiltet kryss (paragraf ikke verifisert)",
   "bildebrief": "Uskiltet firearmet kryss ovenfra med fire biler fra hver sin retning"
  }
 ]
