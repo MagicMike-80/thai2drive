@@ -1,0 +1,2652 @@
+[
+ {
+  "id": "VQ-09-01",
+  "tema": "Parkering ved kryss",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du vil parkere langs veien like før et kryss. Hvor nær kanten av den kryssende kjørebanen kan du tidligst parkere?",
+   "en": "You want to park along the road just before a junction. How close to the edge of the crossing carriageway may you park at the earliest?",
+   "th": "คุณต้องการจอดรถริมถนนก่อนถึงทางแยก คุณจอดได้ใกล้ขอบถนนที่ตัดกันอย่างน้อยกี่เมตร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "5 meter fra kanten",
+     "en": "5 metres from the edge",
+     "th": "5 เมตรจากขอบถนน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "3 meter fra kanten",
+     "en": "3 metres from the edge",
+     "th": "3 เมตรจากขอบถนน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "2 meter fra kanten",
+     "en": "2 metres from the edge",
+     "th": "2 เมตรจากขอบถนน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "10 meter fra kanten",
+     "en": "10 metres from the edge",
+     "th": "10 เมตรจากขอบถนน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Det er forbudt å parkere nærmere enn 5 meter fra kryssende kjørebanes nærmeste kant. Da har andre sikt og plass til å svinge. 10 meter er mer enn kravet, så det er ikke minstekravet.",
+   "en": "Parking is prohibited closer than 5 metres from the nearest edge of the crossing carriageway. This keeps visibility and room for turning vehicles. 10 metres is more than the rule requires, so it is not the minimum.",
+   "th": "ห้ามจอดใกล้ขอบถนนที่ตัดกันน้อยกว่า 5 เมตร เพื่อให้มองเห็นและมีที่เลี้ยวรถ 10 เมตรมากกว่าที่กฎกำหนด จึงไม่ใช่ระยะขั้นต่ำ"
+  },
+  "kilde": "Trafikkreglene § 26",
+  "bildebrief": "Bil parkert langs gate nær et T-kryss, sett fra siden"
+ },
+ {
+  "id": "VQ-09-02",
+  "tema": "Stans i gangfelt",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du stopper midlertidig i et gangfelt med varselblink på for å hente en pakke, og ingen fotgjengere er i nærheten. Hva er riktig?",
+   "en": "You stop briefly in a pedestrian crossing with hazard lights on to pick up a parcel, and no pedestrians are nearby. What is correct?",
+   "th": "คุณหยุดรถชั่วคราวในทางม้าลายพร้อมเปิดไฟฉุกเฉินเพื่อรับพัสดุ และไม่มีคนเดินเท้าอยู่ใกล้ๆ ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Det er forbudt å stanse i gangfelt, også en kort stund",
+     "en": "Stopping in a pedestrian crossing is prohibited, even for a short time",
+     "th": "ห้ามหยุดรถในทางม้าลาย แม้เพียงช่วงสั้นๆ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Det er tillatt når varselblinken er på",
+     "en": "It is permitted when the hazard lights are on",
+     "th": "ทำได้เมื่อเปิดไฟฉุกเฉินอยู่"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Det er tillatt når stansen varer under ett minutt",
+     "en": "It is permitted when the stop lasts less than one minute",
+     "th": "ทำได้เมื่อหยุดไม่เกินหนึ่งนาที"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Det er tillatt når ingen fotgjengere er i nærheten",
+     "en": "It is permitted when no pedestrians are nearby",
+     "th": "ทำได้เมื่อไม่มีคนเดินเท้าอยู่ใกล้ๆ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Stans og parkering er forbudt i gangfelt. Regelen gjelder uansett hvor kort tid du står og uansett om noen går der akkurat da. Varselblink gir ingen unntak.",
+   "en": "Stopping and parking are prohibited in a pedestrian crossing. The rule applies however short the stop is and whether or not anyone is crossing. Hazard lights give no exception.",
+   "th": "ห้ามหยุดและจอดรถในทางม้าลาย กฎนี้ใช้ไม่ว่าจะหยุดสั้นแค่ไหนหรือมีคนข้ามหรือไม่ ไฟฉุกเฉินไม่ใช่ข้อยกเว้น"
+  },
+  "kilde": "Trafikkreglene § 26",
+  "bildebrief": "Bil som står på et gangfelt i en bygate"
+ },
+ {
+  "id": "VQ-09-03",
+  "tema": "Avstand foran gangfelt",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "En bil er parkert 4 meter før et gangfelt, regnet i kjøreretningen. Hva stemmer?",
+   "en": "A car is parked 4 metres before a pedestrian crossing, measured in the direction of travel. What is correct?",
+   "th": "รถคันหนึ่งจอดอยู่ก่อนถึงทางม้าลาย 4 เมตร ตามทิศทางที่รถวิ่ง ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Bilen står ulovlig, fordi minimumsavstand er 5 meter",
+     "en": "The car is illegally parked, as the minimum distance is 5 metres",
+     "th": "รถจอดผิดกฎหมาย เพราะระยะขั้นต่ำคือ 5 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bilen står lovlig, fordi minimumsavstand er 3 meter",
+     "en": "The car is legally parked, as the minimum distance is 3 metres",
+     "th": "รถจอดถูกกฎหมาย เพราะระยะขั้นต่ำคือ 3 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bilen står lovlig, fordi bare selve gangfeltet er forbudt",
+     "en": "The car is legally parked, as only the crossing itself is prohibited",
+     "th": "รถจอดถูกกฎหมาย เพราะห้ามเฉพาะในตัวทางม้าลาย"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bilen står lovlig, hvis føreren blir i bilen",
+     "en": "The car is legally parked, if the driver stays in the car",
+     "th": "รถจอดถูกกฎหมาย ถ้าผู้ขับยังอยู่ในรถ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Parkering er forbudt nærmere enn 5 meter foran gangfelt. Da kan sjåfører se fotgjengerne, og fotgjengerne kan se trafikken. 4 meter er for nærme.",
+   "en": "Parking is prohibited closer than 5 metres before a pedestrian crossing. Then drivers can see pedestrians and pedestrians can see traffic. 4 metres is too close.",
+   "th": "ห้ามจอดใกล้ทางม้าลายน้อยกว่า 5 เมตรก่อนถึง เพื่อให้คนขับและคนเดินมองเห็นกัน 4 เมตรใกล้เกินไป"
+  },
+  "kilde": "Trafikkreglene § 26",
+  "bildebrief": "Parkert bil like foran et gangfelt, med fotgjenger som står bak bilen"
+ },
+ {
+  "id": "VQ-09-04",
+  "tema": "Forbikjøring ved gangfelt",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bilen foran deg stopper ved et gangfelt. Du ser ingen fotgjenger, men bilen kan ha stanset for en som skal over. Hva gjør du?",
+   "en": "The car ahead stops at a pedestrian crossing. You see no pedestrian, but the car may have stopped for someone about to cross. What do you do?",
+   "th": "รถคันหน้าหยุดที่ทางม้าลาย คุณมองไม่เห็นคนเดินเท้า แต่รถคันนั้นอาจหยุดให้คนที่จะข้าม คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg stopper bak og kjører ikke forbi",
+     "en": "I stop behind and do not overtake",
+     "th": "ฉันหยุดอยู่ข้างหลังและไม่แซง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kjører sakte forbi på venstre side",
+     "en": "I drive slowly past on the left",
+     "th": "ฉันขับแซงช้าๆ ทางด้านซ้าย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg kjører forbi hvis jeg tuter først",
+     "en": "I pass if I sound the horn first",
+     "th": "ฉันแซงถ้าบีบแตรก่อน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg kjører forbi hvis veien er bred nok",
+     "en": "I pass if the road is wide enough",
+     "th": "ฉันแซงถ้าถนนกว้างพอ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke kjøre forbi et kjøretøy som har stanset for å slippe fotgjengere over i gangfelt. Fotgjengeren kan være skjult for deg. Tuting eller bred veg endrer ikke regelen.",
+   "en": "You must not overtake a vehicle that has stopped to let pedestrians cross. The pedestrian may be hidden from you. Sounding the horn or a wide road does not change the rule.",
+   "th": "ห้ามแซงรถที่หยุดเพื่อให้คนเดินข้ามทางม้าลาย คนเดินอาจถูกบังจากสายตาคุณ การบีบแตรหรือถนนกว้างไม่เปลี่ยนกฎ"
+  },
+  "kilde": "Trafikkreglene, bestemmelsene om gangfelt",
+  "bildebrief": "Bil som står stille foran gangfelt, bil bak bilen"
+ },
+ {
+  "id": "VQ-09-05",
+  "tema": "Vikeplikt mot gangfelt",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "En fotgjenger står ved fortauskanten foran et gangfelt og ser ut til å ville gå over. Du nærmer deg i 40 km/t. Hva er riktig?",
+   "en": "A pedestrian stands at the kerb at a pedestrian crossing and appears about to cross. You approach at 40 km/h. What is correct?",
+   "th": "คนเดินเท้ายืนที่ขอบทางเท้าหน้าทางม้าลายและดูเหมือนจะข้าม คุณขับเข้าใกล้ด้วยความเร็ว 40 กม./ชม. ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg må redusere farten og stanse for fotgjengeren",
+     "en": "I must reduce speed and stop for the pedestrian",
+     "th": "ฉันต้องลดความเร็วและหยุดให้คนเดินเท้า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kan fortsette hvis fotgjengeren ikke har gått ut",
+     "en": "I can continue if the pedestrian has not stepped out",
+     "th": "ฉันขับต่อได้ถ้าคนเดินยังไม่ก้าวลงถนน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg kan fortsette hvis jeg blinker til fotgjengeren",
+     "en": "I can continue if I flash my lights at the pedestrian",
+     "th": "ฉันขับต่อได้ถ้ากะพริบไฟให้คนเดิน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg kan fortsette hvis fotgjengeren er alene",
+     "en": "I can continue if the pedestrian is alone",
+     "th": "ฉันขับต่อได้ถ้าคนเดินอยู่คนเดียว"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal kjøre sakte frem til gangfelt og stanse for fotgjengere som skal over. Du må altså stanse også før fotgjengeren har gått ut. Fotgjengeren trenger ikke å bevise at han skal gå.",
+   "en": "You must approach a pedestrian crossing slowly and stop for pedestrians who are about to cross. So you must stop even before the pedestrian steps out. The pedestrian does not have to prove he intends to cross.",
+   "th": "ต้องขับเข้าใกล้ทางม้าลายอย่างช้าๆ และหยุดให้คนที่จะข้าม ดังนั้นต้องหยุดแม้คนเดินยังไม่ก้าวลงถนน คนเดินไม่ต้องพิสูจน์ว่าตั้งใจจะข้าม"
+  },
+  "kilde": "Trafikkreglene, bestemmelsene om gangfelt",
+  "bildebrief": "Fotgjenger ved fortauskant og gangfelt, bil på vei inn"
+ },
+ {
+  "id": "VQ-09-06",
+  "tema": "Fotgjenger ut foran bil",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du er fotgjenger og skal krysse i et gangfelt. En bil kommer i høy fart og kan ikke stanse i tide. Hva sier reglene?",
+   "en": "You are a pedestrian about to cross at a pedestrian crossing. A car comes at high speed and cannot stop in time. What do the rules say?",
+   "th": "คุณเป็นคนเดินเท้าและจะข้ามทางม้าลาย รถคันหนึ่งมาเร็วและหยุดไม่ทัน กฎว่าอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Fotgjengeren skal ikke gå ut foran et kjøretøy som ikke rekker å stanse",
+     "en": "The pedestrian must not step out in front of a vehicle that cannot stop in time",
+     "th": "คนเดินเท้าต้องไม่ก้าวออกไปหน้ารถที่หยุดไม่ทัน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Fotgjengeren har alltid forrang og kan gå ut",
+     "en": "The pedestrian always has priority and may step out",
+     "th": "คนเดินเท้ามีสิทธิ์ก่อนเสมอและก้าวออกไปได้"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Fotgjengeren kan gå ut hvis han rekker opp en hånd",
+     "en": "The pedestrian may step out if he raises a hand",
+     "th": "คนเดินเท้าก้าวออกไปได้ถ้ายกมือ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Fotgjengeren kan gå ut hvis føreren har blinklys på",
+     "en": "The pedestrian may step out if the driver has the indicator on",
+     "th": "คนเดินเท้าก้าวออกไปได้ถ้าคนขับเปิดไฟเลี้ยว"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fotgjengere skal ikke gå ut foran et kjøretøy som ikke rekker å stanse, selv ved gangfelt. Forrang hjelper lite hvis bilen ikke klarer å stoppe. Å løfte hånden eller et blinklys gir ingen rett.",
+   "en": "Pedestrians must not step out in front of a vehicle that cannot stop in time, even at a crossing. Priority helps little if the car cannot stop. Raising a hand or an indicator gives no right.",
+   "th": "คนเดินเท้าต้องไม่ก้าวออกไปหน้ารถที่หยุดไม่ทัน แม้ที่ทางม้าลาย สิทธิ์ก่อนไม่ช่วยถ้ารถหยุดไม่ได้ การยกมือหรือไฟเลี้ยวไม่ให้สิทธิ์"
+  },
+  "kilde": "Trafikkreglene, bestemmelsene om gangfelt",
+  "bildebrief": "Fotgjenger ved gangfelt og bil som nærmer seg raskt"
+ },
+ {
+  "id": "VQ-09-07",
+  "tema": "Fotgjenger utenfor gangfelt",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "En fotgjenger krysser veien 30 meter fra et gangfelt, der det ikke er gangfelt. Hvem har vikeplikt?",
+   "en": "A pedestrian crosses the road 30 metres from a pedestrian crossing, where there is no crossing. Who must give way?",
+   "th": "คนเดินเท้าข้ามถนนห่างจากทางม้าลาย 30 เมตร ตรงจุดที่ไม่มีทางม้าลาย ใครต้องให้ทาง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Fotgjengeren har vikeplikt for kjøretøyene",
+     "en": "The pedestrian must give way to the vehicles",
+     "th": "คนเดินเท้าต้องให้ทางรถ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøretøyene har vikeplikt for fotgjengeren",
+     "en": "The vehicles must give way to the pedestrian",
+     "th": "รถต้องให้ทางคนเดินเท้า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Den som kommer først har vikeplikt",
+     "en": "Whoever arrives first must give way",
+     "th": "ผู้ที่มาถึงก่อนต้องให้ทาง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Ingen har vikeplikt, de skal vise hensyn",
+     "en": "No one must give way, they must show consideration",
+     "th": "ไม่มีใครต้องให้ทาง ต้องแสดงความเกรงใจกัน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Utenfor gangfelt har fotgjengeren vikeplikt for kjøretøy. Føreren må likevel være oppmerksom og unngå ulykke, for aktsomhetsplikten gjelder alle. Vikeplikt betyr ikke at fotgjengeren kan kjøres på.",
+   "en": "Outside a crossing the pedestrian must give way to vehicles. The driver must still be alert and avoid an accident, as the duty of care applies to everyone. Having to give way does not mean a pedestrian may be hit.",
+   "th": "นอกทางม้าลาย คนเดินเท้าต้องให้ทางรถ แต่ผู้ขับต้องระมัดระวังและหลีกเลี่ยงอุบัติเหตุ เพราะหน้าที่ระวังใช้กับทุกคน"
+  },
+  "kilde": "Trafikkreglene, bestemmelsene om fotgjengere / Vegtrafikkloven § 3",
+  "bildebrief": "Fotgjenger krysser veien mellom to parkerte biler"
+ },
+ {
+  "id": "VQ-09-08",
+  "tema": "Høyresving og fotgjenger",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du har grønt lys og skal svinge til høyre i et lysregulert kryss. Fotgjengere har også grønt og krysser veien du svinger inn på. Hva må du gjøre?",
+   "en": "You have a green light and are turning right at a signal-controlled junction. Pedestrians also have green and are crossing the road you turn into. What must you do?",
+   "th": "คุณได้ไฟเขียวและจะเลี้ยวขวาที่ทางแยกมีสัญญาณไฟ คนเดินเท้าก็ได้ไฟเขียวข้ามถนนที่คุณเลี้ยวเข้าไป คุณต้องทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Gi plass til fotgjengerne og vente",
+     "en": "Give way to the pedestrians and wait",
+     "th": "ให้ทางคนเดินเท้าและรอ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Svinge først, siden jeg har grønt lys",
+     "en": "Turn first, as I have a green light",
+     "th": "เลี้ยวก่อน เพราะฉันได้ไฟเขียว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Svinge hvis fotgjengerne er under halvveis",
+     "en": "Turn if the pedestrians are less than halfway",
+     "th": "เลี้ยวถ้าคนเดินเท้ายังข้ามไม่ถึงครึ่ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Svinge hvis jeg bruker horn",
+     "en": "Turn if I use the horn",
+     "th": "เลี้ยวถ้าฉันบีบแตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Kjøretøy som svinger skal vike for fotgjengere som krysser veien de svinger inn på. Grønt lys til deg betyr ikke at du kan kjøre over andre som også har grønt. Fotgjengerne er den svakeste parten.",
+   "en": "A vehicle turning must give way to pedestrians crossing the road it turns into. Your green light does not allow you to drive over others who also have green. Pedestrians are the weakest party.",
+   "th": "รถที่เลี้ยวต้องให้ทางคนเดินเท้าที่ข้ามถนนที่เลี้ยวเข้า ไฟเขียวของคุณไม่ได้ให้สิทธิ์ขับทับคนที่ได้ไฟเขียวเหมือนกัน คนเดินเท้าเป็นฝ่ายที่เปราะบางที่สุด"
+  },
+  "kilde": "Trafikkreglene, bestemmelsene om lyssignal og fotgjengere",
+  "bildebrief": "Lysregulert kryss, høyresving med gående som krysser"
+ },
+ {
+  "id": "VQ-09-09",
+  "tema": "Vikeplikt ut fra avkjørsel",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører ut fra en privat avkjørsel og over et fortau. En syklist kommer på fortauet fra høyre. Hvem har vikeplikt?",
+   "en": "You drive out of a private driveway across a pavement. A cyclist comes along the pavement from the right. Who must give way?",
+   "th": "คุณขับรถออกจากทางเข้าบ้านข้ามทางเท้า นักปั่นจักรยานมาตามทางเท้าจากทางขวา ใครต้องให้ทาง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg, fordi jeg kjører over fortau og ut fra en avkjørsel",
+     "en": "I must, because I cross a pavement and leave a driveway",
+     "th": "ฉันต้องให้ทาง เพราะฉันขับข้ามทางเท้าและออกจากทางเข้า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Syklisten, fordi han kommer fra høyre",
+     "en": "The cyclist, because he comes from the right",
+     "th": "นักปั่น เพราะมาจากทางขวา"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Den som kjører raskest",
+     "en": "Whoever travels fastest",
+     "th": "คนที่เคลื่อนที่เร็วที่สุด"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Syklisten, fordi bilen er størst",
+     "en": "The cyclist, because the car is bigger",
+     "th": "นักปั่น เพราะรถใหญ่กว่า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Den som kjører ut fra en avkjørsel eller over fortau skal vike for gående og syklende, og for all annen trafikk. Høyreregelen gjelder ikke her. Stans før fortauet hvis du ikke ser fritt.",
+   "en": "Anyone leaving a driveway or driving across a pavement must give way to pedestrians, cyclists and all other traffic. The priority-to-the-right rule does not apply here. Stop before the pavement if you cannot see clearly.",
+   "th": "ผู้ที่ขับออกจากทางเข้าหรือข้ามทางเท้าต้องให้ทางคนเดิน นักปั่น และผู้ใช้ทางอื่นทั้งหมด กฎให้ทางรถจากขวาไม่ใช้ที่นี่ ให้หยุดก่อนทางเท้าถ้ามองไม่เห็นชัด"
+  },
+  "kilde": "Trafikkreglene § 6 (vikeplikt ved avkjørsel)",
+  "bildebrief": "Bil i avkjørsel, syklist på fortau"
+ },
+ {
+  "id": "VQ-09-10",
+  "tema": "Høyresving og syklist",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal svinge til høyre i et kryss. Til høyre for deg, i et eget sykkelfelt, kommer en syklist rett frem. Hva er riktig?",
+   "en": "You are turning right at a junction. To your right, in a separate cycle lane, a cyclist comes straight ahead. What is correct?",
+   "th": "คุณจะเลี้ยวขวาที่ทางแยก ทางขวามือในช่องจักรยานแยกต่างหากมีนักปั่นตรงมา ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg må vike for syklisten som skal rett frem",
+     "en": "I must give way to the cyclist going straight ahead",
+     "th": "ฉันต้องให้ทางนักปั่นที่ตรงไป"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Syklisten må vike, siden jeg er i bil",
+     "en": "The cyclist must give way, as I am in a car",
+     "th": "นักปั่นต้องให้ทาง เพราะฉันอยู่ในรถ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Den bakerste av oss må vike",
+     "en": "Whoever is behind must give way",
+     "th": "คนที่อยู่ข้างหลังต้องให้ทาง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Ingen må vike hvis jeg blinker først",
+     "en": "No one must give way if I indicate first",
+     "th": "ไม่ต้องให้ทางถ้าฉันเปิดไฟเลี้ยวก่อน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Den som svinger må vike for trafikk som skal rett frem. Syklisten kjører rett frem og kan ligge i bilens blinde sone. Sjekk speil og over skulderen før du svinger.",
+   "en": "A road user who turns must give way to traffic going straight ahead. The cyclist goes straight and can be in the car's blind spot. Check mirrors and over your shoulder before turning.",
+   "th": "ผู้ที่เลี้ยวต้องให้ทางผู้ที่ตรงไป นักปั่นตรงไปและอาจอยู่ในจุดบอดของรถ ตรวจกระจกและมองข้ามไหล่ก่อนเลี้ยว"
+  },
+  "kilde": "Trafikkreglene § 6 (vikeplikt)",
+  "bildebrief": "Bil som skal til høyre og syklist i sykkelfelt til høyre"
+ },
+ {
+  "id": "VQ-09-11",
+  "tema": "Buss fra holdeplass",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "En buss står ved en holdeplass og blinker for å kjøre ut. Fartsgrensen er 50 km/t. Hva gjør du som kommer bakfra?",
+   "en": "A bus stands at a bus stop and signals to pull out. The speed limit is 50 km/h. What do you do as you approach from behind?",
+   "th": "รถบัสจอดที่ป้ายและเปิดไฟเลี้ยวจะออกตัว จำกัดความเร็ว 50 กม./ชม. คุณที่มาจากข้างหลังทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg senker farten og stanser om nødvendig for bussen",
+     "en": "I slow down and stop if necessary for the bus",
+     "th": "ฉันลดความเร็วและหยุดถ้าจำเป็นเพื่อให้รถบัส"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kjører forbi bussen før den svinger ut",
+     "en": "I overtake the bus before it pulls out",
+     "th": "ฉันแซงรถบัสก่อนที่มันจะออก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg tuter og beholder farten",
+     "en": "I sound my horn and keep my speed",
+     "th": "ฉันบีบแตรและรักษาความเร็ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg beholder farten, siden bussen skal inn i trafikken",
+     "en": "I keep my speed, as the bus is entering traffic",
+     "th": "ฉันรักษาความเร็ว เพราะรถบัสเป็นฝ่ายเข้าถนน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "I områder med fartsgrense 60 km/t eller lavere skal du vike for en buss som gir tegn om å kjøre ut fra holdeplass. Du må senke farten og om nødvendig stanse. Da kommer bussen trygt ut i trafikken.",
+   "en": "Where the speed limit is 60 km/h or lower, you must give way to a bus signalling to leave a bus stop. You must slow down and stop if necessary. This lets the bus get safely into traffic.",
+   "th": "ในเขตที่จำกัดความเร็ว 60 กม./ชม. หรือต่ำกว่า ต้องให้ทางรถบัสที่ให้สัญญาณออกจากป้าย ต้องลดความเร็วและหยุดถ้าจำเป็น เพื่อให้รถบัสออกสู่ถนนได้อย่างปลอดภัย"
+  },
+  "kilde": "Trafikkreglene (buss fra holdeplass)",
+  "bildebrief": "Buss ved holdeplass med blinklys, bil bakfra"
+ },
+ {
+  "id": "VQ-09-12",
+  "tema": "Skolepatrulje",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "En skolepatrulje står i gangfeltet med et stoppskilt i hånden. Ingen barn er foran bilen din ennå. Hva gjør du?",
+   "en": "A school crossing patrol stands in the crossing holding a stop sign. No children are in front of your car yet. What do you do?",
+   "th": "เจ้าหน้าที่ดูแลเด็กนักเรียนยืนในทางม้าลายถือป้ายหยุด ยังไม่มีเด็กอยู่หน้ารถคุณ คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg stanser og venter til skiltet er tatt bort",
+     "en": "I stop and wait until the sign is lowered",
+     "th": "ฉันหยุดและรอจนป้ายถูกเก็บ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kjører sakte videre siden veien er fri",
+     "en": "I proceed slowly since the road is clear",
+     "th": "ฉันขับต่อช้าๆ เพราะถนนว่าง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg kjører på hvis jeg har forkjørsrett",
+     "en": "I proceed if I have right of way",
+     "th": "ฉันขับต่อถ้ามีสิทธิ์ก่อน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg kjører på hvis ingen er i fare for å bli truffet",
+     "en": "I proceed if no one is at risk of being hit",
+     "th": "ฉันขับต่อถ้าไม่เสี่ยงชนใคร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal følge tegn fra skolepatrulje og stanse når de viser stopp. Patruljen ser barn du ikke ser. Forkjørsrett eller fri veg gjør ingen forskjell.",
+   "en": "You must obey signals from a school patrol and stop when they show stop. The patrol sees children you cannot see. Right of way or an empty road makes no difference.",
+   "th": "ต้องปฏิบัติตามสัญญาณของเจ้าหน้าที่ดูแลเด็กนักเรียนและหยุดเมื่อแสดงป้ายหยุด เจ้าหน้าที่เห็นเด็กที่คุณมองไม่เห็น สิทธิ์ก่อนหรือถนนว่างไม่เปลี่ยนอะไร"
+  },
+  "kilde": "Trafikkreglene (tegn fra skolepatrulje)",
+  "bildebrief": "Skolepatrulje med refleksvest og stoppskilt i gangfelt"
+ },
+ {
+  "id": "VQ-09-13",
+  "tema": "Barn ved veikant",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører forbi to barn som leker med ball på fortauet langs veien. Hva er mest riktig å gjøre?",
+   "en": "You pass two children playing with a ball on the pavement beside the road. What is the most correct thing to do?",
+   "th": "คุณขับผ่านเด็กสองคนที่เล่นบอลบนทางเท้าข้างถนน ข้อใดถูกต้องที่สุด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Senke farten og være forberedt på stans",
+     "en": "Slow down and be ready to stop",
+     "th": "ลดความเร็วและเตรียมพร้อมที่จะหยุด"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Beholde farten, siden barna står på fortauet",
+     "en": "Keep your speed, as the children are on the pavement",
+     "th": "รักษาความเร็ว เพราะเด็กอยู่บนทางเท้า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Tute for å varsle barna og holde farten",
+     "en": "Sound the horn to warn the children and keep speed",
+     "th": "บีบแตรเตือนเด็กและรักษาความเร็ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre nærmere midtlinjen og beholde farten",
+     "en": "Drive closer to the centre line and keep speed",
+     "th": "ขับใกล้เส้นกลางถนนและรักษาความเร็ว"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Barn er uforutsigbare, og ballen kan rulle ut i veien. Du skal være aktpågivende og varsom og tilpasse farten (HAV-regelen). Å tute kan skremme barna og gjøre dem mer uforutsigbare.",
+   "en": "Children are unpredictable and the ball can roll onto the road. You must be considerate, attentive and careful and adapt your speed. A horn may startle the children and make them even less predictable.",
+   "th": "เด็กคาดเดาไม่ได้และลูกบอลอาจกลิ้งออกถนน คุณต้องระมัดระวังและปรับความเร็ว การบีบแตรอาจทำให้เด็กตกใจและคาดเดายากขึ้น"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Barn med ball ved fortau langs boligveg"
+ },
+ {
+  "id": "VQ-09-14",
+  "tema": "Fotgjengere uten fortau",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du går langs en landeveg uten fortau og gangveg. Hvor skal du gå?",
+   "en": "You are walking along a country road without a pavement or footpath. Where should you walk?",
+   "th": "คุณเดินตามถนนในชนบทที่ไม่มีทางเท้าหรือทางเดิน คุณควรเดินที่ไหน"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Ytterst i venstre side av vegen, mot kjøreretningen",
+     "en": "On the far left side of the road, facing oncoming traffic",
+     "th": "ชิดด้านซ้ายสุดของถนน ทวนทิศทางรถ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Ytterst i høyre side av vegen, med kjøreretningen",
+     "en": "On the far right side of the road, with the traffic",
+     "th": "ชิดด้านขวาสุดของถนน ตามทิศทางรถ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "I midten av kjørebanen hvor sikten er best",
+     "en": "In the middle of the carriageway where visibility is best",
+     "th": "กลางถนนที่เห็นชัดที่สุด"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "På den siden hvor det er minst trafikk",
+     "en": "On the side with the least traffic",
+     "th": "ด้านที่มีรถน้อยที่สุด"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fotgjengere skal gå i venstre kant av vegen når det ikke er fortau eller gangveg. Da ser du møtende trafikk og kan gå utenfor veien i tide. Går du i høyre side, ser du ikke bilene bakfra.",
+   "en": "Pedestrians must walk on the left edge of the road when there is no pavement or footpath. Then you see oncoming traffic and can step off in time. On the right you cannot see cars coming from behind.",
+   "th": "คนเดินเท้าต้องเดินชิดซ้ายของถนนเมื่อไม่มีทางเท้าหรือทางเดิน จะได้เห็นรถที่สวนมาและหลบทัน ถ้าเดินชิดขวาจะไม่เห็นรถที่มาจากข้างหลัง"
+  },
+  "kilde": "Trafikkreglene, bestemmelsene om fotgjengere",
+  "bildebrief": "Fotgjenger i vegkant på smal landeveg"
+ },
+ {
+  "id": "VQ-09-15",
+  "tema": "Dør og syklist",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du har parkert langs en gate og skal gå ut av bilen på førersiden. Hva gjør du før du åpner døren?",
+   "en": "You have parked along a street and are getting out on the driver's side. What do you do before opening the door?",
+   "th": "คุณจอดรถริมถนนและจะลงทางฝั่งคนขับ ก่อนเปิดประตูคุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Sjekker speilet og over skulderen for syklister og biler",
+     "en": "Check the mirror and over your shoulder for cyclists and cars",
+     "th": "ตรวจกระจกและมองข้ามไหล่หาจักรยานและรถ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Åpner raskt, så ingen rekker å komme forbi",
+     "en": "Open it quickly so nobody has time to pass",
+     "th": "เปิดเร็วๆ เพื่อไม่ให้ใครผ่านทัน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Åpner døren litt og lytter etter lyd som varsler",
+     "en": "Open it slightly and listen for a warning sound",
+     "th": "เปิดประตูนิดหนึ่งแล้วฟังเสียงเตือน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Slår på varselblink og åpner døren",
+     "en": "Turn on hazard lights and open the door",
+     "th": "เปิดไฟฉุกเฉินแล้วเปิดประตู"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke åpne bildøren uten å forsikre deg om at det ikke er fare for andre. Syklister kommer ofte raskt og uten at du hører dem. Varselblink fritar deg ikke.",
+   "en": "You must not open a car door without making sure nobody is endangered. Cyclists often come fast and silently. Hazard lights do not release you from this.",
+   "th": "ห้ามเปิดประตูรถโดยไม่แน่ใจว่าไม่เป็นอันตรายต่อผู้อื่น นักปั่นมักมาเร็วและเงียบ ไฟฉุกเฉินไม่ได้ยกเว้นหน้าที่นี้"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene (døråpning)",
+  "bildebrief": "Bil parkert i gate, bildør delvis åpen, syklist på vei"
+ },
+ {
+  "id": "VQ-09-16",
+  "tema": "Stans i sykkelfelt",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du vil stoppe noen sekunder i et sykkelfelt langs kjørebanen for å poste et brev. Hva stemmer?",
+   "en": "You want to stop for a few seconds in a cycle lane beside the carriageway to post a letter. What is correct?",
+   "th": "คุณจะหยุดไม่กี่วินาทีในช่องจักรยานข้างถนนเพื่อส่งจดหมาย ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du kan ikke stanse eller parkere i sykkelfeltet",
+     "en": "You may not stop or park in the cycle lane",
+     "th": "ห้ามหยุดหรือจอดในช่องจักรยาน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan stanse hvis syklistene kan kjøre utenom",
+     "en": "You may stop if cyclists can go around",
+     "th": "หยุดได้ถ้านักปั่นอ้อมไปได้"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan stanse hvis du bruker varselblink",
+     "en": "You may stop if you use hazard lights",
+     "th": "หยุดได้ถ้าเปิดไฟฉุกเฉิน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan stanse i under ett minutt",
+     "en": "You may stop for under a minute",
+     "th": "หยุดได้ไม่เกินหนึ่งนาที"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Et sykkelfelt er forbeholdt syklister. Stans og parkering er forbudt der, uansett hvor kort tid. Å tvinge syklister ut i kjørebanen er farlig.",
+   "en": "A cycle lane is reserved for cyclists. Stopping and parking are prohibited there, however briefly. Forcing cyclists out into the carriageway is dangerous.",
+   "th": "ช่องจักรยานสงวนไว้สำหรับนักปั่น ห้ามหยุดและจอด แม้ชั่วครู่ การบังคับให้นักปั่นออกไปในช่องรถอันตราย"
+  },
+  "kilde": "Trafikkreglene § 26",
+  "bildebrief": "Bil som står i sykkelfelt, syklist som må svinge ut"
+ },
+ {
+  "id": "VQ-09-17",
+  "tema": "Elsparkesykkel fart",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva er høyeste tillatte hastighet for en elektrisk sparkesykkel som brukes i vanlig trafikk?",
+   "en": "What is the maximum permitted speed for an electric scooter used in normal traffic?",
+   "th": "ความเร็วสูงสุดที่อนุญาตของสกู๊ตเตอร์ไฟฟ้าที่ใช้ในการจราจรทั่วไปคือเท่าไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "20 km/t",
+     "en": "20 km/h",
+     "th": "20 กม./ชม."
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "30 km/t",
+     "en": "30 km/h",
+     "th": "30 กม./ชม."
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "15 km/t",
+     "en": "15 km/h",
+     "th": "15 กม./ชม."
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "25 km/t",
+     "en": "25 km/h",
+     "th": "25 กม./ชม."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Elsparkesykler har en øvre fartsgrense på 20 km/t, og den som bruker den følger reglene for syklister. Høyere hastighet gjør den til et annet kjøretøy med strengere krav. Lav fart er viktig fordi føreren er sårbar.",
+   "en": "Electric scooters have a top speed limit of 20 km/h, and the rider follows the rules for cyclists. A higher speed would make it a different vehicle with stricter requirements. Low speed matters because the rider is vulnerable.",
+   "th": "สกู๊ตเตอร์ไฟฟ้ามีความเร็วสูงสุด 20 กม./ชม. และผู้ขี่ปฏิบัติตามกฎของนักปั่น ความเร็วสูงกว่านี้ทำให้เป็นยานพาหนะอีกประเภทที่มีข้อกำหนดเข้มกว่า ความเร็วต่ำสำคัญเพราะผู้ขี่เปราะบาง"
+  },
+  "kilde": "Forskrift om lette elektriske kjøretøy",
+  "bildebrief": "Elsparkesykkel som kjører på sykkelveg"
+ },
+ {
+  "id": "VQ-09-18",
+  "tema": "Moped på gangveg",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "En moped kommer til en gang- og sykkelveg som ser ut som en snarveg. Ingen spesielle skilt. Hva er riktig?",
+   "en": "A moped arrives at a combined foot and cycle path that looks like a shortcut. No special signs. What is correct?",
+   "th": "มอเตอร์ไซค์เล็กมาถึงทางเดินและทางจักรยานที่ดูเหมือนทางลัด ไม่มีป้ายพิเศษ ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Det er forbudt å kjøre moped på gang- og sykkelveg",
+     "en": "It is prohibited to ride a moped on a foot and cycle path",
+     "th": "ห้ามขับมอเตอร์ไซค์เล็กบนทางเดินและทางจักรยาน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Det er tillatt hvis jeg kjører sakte",
+     "en": "It is allowed if I ride slowly",
+     "th": "ทำได้ถ้าขับช้า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Det er tillatt hvis det er mørkt og lite trafikk",
+     "en": "It is allowed when dark and little traffic",
+     "th": "ทำได้ถ้ามืดและมีคนน้อย"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Det er tillatt hvis veien er asfaltert",
+     "en": "It is allowed if the path is asphalted",
+     "th": "ทำได้ถ้าทางลาดยาง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Motorvogn som moped er forbudt på gang- og sykkelveg med mindre skilt sier noe annet. Lav fart og lite trafikk endrer ingenting. Reglene verner gående og syklende.",
+   "en": "Motor vehicles such as mopeds are prohibited on foot and cycle paths unless signs say otherwise. Low speed and little traffic change nothing. The rules protect pedestrians and cyclists.",
+   "th": "ยานยนต์เช่นมอเตอร์ไซค์เล็กห้ามใช้ทางเดินและทางจักรยาน เว้นแต่ป้ายอนุญาต ความเร็วต่ำหรือคนน้อยไม่เปลี่ยนกฎ กฎคุ้มครองคนเดินและนักปั่น"
+  },
+  "kilde": "Trafikkreglene, bestemmelsene om gang- og sykkelveg",
+  "bildebrief": "Moped ved starten av en gang- og sykkelveg"
+ },
+ {
+  "id": "VQ-09-19",
+  "tema": "Taxiholdeplass",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du vil vente på en venn ved en plass merket med skilt for drosjeholdeplass. Du kjører en privatbil. Hva stemmer?",
+   "en": "You want to wait for a friend at a place marked with a taxi rank sign. You drive a private car. What is correct?",
+   "th": "คุณจะรอเพื่อนที่จุดที่มีป้ายที่จอดแท็กซี่ คุณขับรถส่วนตัว ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Plassen er forbeholdt drosje, så du kan ikke stå der",
+     "en": "The space is reserved for taxis, so you cannot stand there",
+     "th": "จุดนั้นสงวนไว้สำหรับแท็กซี่ คุณจอดไม่ได้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan stå der hvis du blir i bilen",
+     "en": "You may stand there if you stay in the car",
+     "th": "จอดได้ถ้าอยู่ในรถ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan stå der utenfor rushtiden",
+     "en": "You may stand there outside rush hour",
+     "th": "จอดได้นอกชั่วโมงเร่งด่วน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan stå der hvis plassen er tom",
+     "en": "You may stand there if the space is empty",
+     "th": "จอดได้ถ้าที่ว่าง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "En drosjeholdeplass er forbeholdt drosjer. Andre kjøretøy kan ikke parkere eller vente der, selv om plassen står tom. Plassene skal være ledige når en drosje trenger dem.",
+   "en": "A taxi rank is reserved for taxis. Other vehicles may not park or wait there, even if it is empty. The spaces must be free when a taxi needs them.",
+   "th": "จุดจอดแท็กซี่สงวนไว้สำหรับแท็กซี่ ยานพาหนะอื่นจอดหรือรอไม่ได้ แม้ว่าง ที่ต้องว่างเมื่อแท็กซี่ต้องการ"
+  },
+  "kilde": "Skiltforskriften (drosjeholdeplass)",
+  "bildebrief": "Taxiholdeplass med to drosjer og en privatbil"
+ },
+ {
+  "id": "VQ-09-20",
+  "tema": "Bussholdeplass",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva gjelder for stans og parkering i et område som er merket som bussholdeplass?",
+   "en": "What applies to stopping and parking in an area marked as a bus stop?",
+   "th": "ข้อใดใช้กับการหยุดและจอดในพื้นที่ที่ทำเครื่องหมายเป็นป้ายรถบัส"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du kan ikke stanse eller parkere der med privatbil",
+     "en": "You cannot stop or park there with a private car",
+     "th": "ห้ามหยุดหรือจอดด้วยรถส่วนตัว"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan stanse kort for å slippe av passasjerer",
+     "en": "You may stop briefly to drop off passengers",
+     "th": "หยุดสั้นๆ เพื่อส่งผู้โดยสารได้"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan stå der når ingen buss er i nærheten",
+     "en": "You may stand there when no bus is near",
+     "th": "จอดได้เมื่อไม่มีรถบัสใกล้ๆ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan parkere der utenfor rutetid",
+     "en": "You may park there outside scheduled hours",
+     "th": "จอดได้นอกเวลารถวิ่ง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Bussholdeplassen skal være ledig for bussen og dem som venter. Stans og parkering er forbudt for andre kjøretøy innenfor merket område, også for å slippe av noen. Ellers kan bussen bli stående ute i kjørebanen.",
+   "en": "The bus stop area must stay free for the bus and those waiting. Stopping and parking are prohibited for other vehicles within the marked area, even to drop someone off. Otherwise the bus may have to stop in the carriageway.",
+   "th": "พื้นที่ป้ายรถบัสต้องว่างไว้สำหรับรถบัสและผู้รอ ห้ามยานพาหนะอื่นหยุดและจอดในพื้นที่ที่กำหนด แม้เพื่อส่งคน ไม่เช่นนั้นรถบัสอาจต้องจอดกลางถนน"
+  },
+  "kilde": "Trafikkreglene § 26",
+  "bildebrief": "Bussholdeplass med buss og ventende passasjerer"
+ },
+ {
+  "id": "VQ-09-21",
+  "tema": "Parkering på fortau",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du vil parkere med to hjul på fortauet, så bilen ikke er i veien for trafikken. Fortauet er bredt, og ingen skilt tillater det. Hva er riktig?",
+   "en": "You want to park with two wheels on the pavement so the car does not obstruct traffic. The pavement is wide and no sign allows it. What is correct?",
+   "th": "คุณจะจอดโดยให้ล้อสองข้างขึ้นบนทางเท้าเพื่อไม่ขวางการจราจร ทางเท้ากว้างและไม่มีป้ายอนุญาต ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Det er forbudt å parkere på fortau uten skilt som tillater det",
+     "en": "It is prohibited to park on a pavement without a sign allowing it",
+     "th": "ห้ามจอดบนทางเท้าถ้าไม่มีป้ายอนุญาต"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Det er tillatt hvis fortauet er bredere enn to meter",
+     "en": "It is allowed if the pavement is wider than two metres",
+     "th": "ทำได้ถ้าทางเท้ากว้างกว่าสองเมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Det er tillatt hvis det er dag og lite trafikk",
+     "en": "It is allowed in daylight with little traffic",
+     "th": "ทำได้ถ้าเป็นเวลากลางวันและมีคนน้อย"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Det er tillatt hvis jeg lar fotgjengerne komme forbi",
+     "en": "It is allowed if pedestrians can still get past",
+     "th": "ทำได้ถ้าคนเดินยังผ่านได้"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fortau er laget for gående. Parkering på fortau er forbudt, med mindre skilt eller oppmerking sier det er tillatt. Bredden på fortauet endrer ikke regelen.",
+   "en": "Pavements are for pedestrians. Parking on a pavement is prohibited unless a sign or marking says it is allowed. The width of the pavement does not change the rule.",
+   "th": "ทางเท้าสร้างไว้สำหรับคนเดิน ห้ามจอดบนทางเท้า เว้นแต่ป้ายหรือเส้นระบุว่าทำได้ ความกว้างของทางเท้าไม่เปลี่ยนกฎ"
+  },
+  "kilde": "Trafikkreglene § 26",
+  "bildebrief": "Bil med to hjul på et fortau i en bygate"
+ },
+ {
+  "id": "VQ-09-22",
+  "tema": "Parkering mot kjøreretningen",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal parkere langs en vanlig toveis gate i tettbygd strøk. Det er ledig plass på venstre side, mot kjøreretningen. Hva er riktig?",
+   "en": "You are to park along an ordinary two-way street in a built-up area. There is a free space on the left side, facing against the direction of traffic. What is correct?",
+   "th": "คุณจะจอดริมถนนสองทิศทางในเขตชุมชน มีที่ว่างทางซ้ายซึ่งหันสวนทิศทางการจราจร ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg skal parkere på høyre side i kjøreretningen",
+     "en": "I should park on the right side in the direction of travel",
+     "th": "ฉันต้องจอดทางขวาตามทิศทางที่ขับ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kan parkere på venstre side hvis plassen er tom",
+     "en": "I may park on the left if the space is empty",
+     "th": "จอดทางซ้ายได้ถ้าที่ว่าง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg kan parkere på begge sider som jeg vil",
+     "en": "I may park on either side as I wish",
+     "th": "จอดได้ทั้งสองด้านตามต้องการ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg kan parkere mot kjøreretningen om natten",
+     "en": "I may park against the direction of traffic at night",
+     "th": "จอดสวนทิศทางการจราจรได้ตอนกลางคืน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Kjøretøy skal parkeres på høyre side av vegen, i kjøreretningen. Når du står mot kjøreretningen, ser møtende trafikk lysene feil vei. Egne regler gjelder for enveiskjørte gater og der skilt viser noe annet.",
+   "en": "Vehicles must be parked on the right side of the road, in the direction of travel. When you stand against the direction, oncoming traffic sees the lights the wrong way. Special rules apply in one-way streets and where signs say otherwise.",
+   "th": "ต้องจอดรถทางขวาของถนนตามทิศทางที่ขับ การจอดสวนทิศทางทำให้รถที่สวนมาเห็นไฟผิดด้าน มีกฎพิเศษสำหรับถนนวันเวย์และที่ป้ายระบุเป็นอย่างอื่น"
+  },
+  "kilde": "Trafikkreglene, bestemmelsene om parkering",
+  "bildebrief": "Bil parkert på venstre side av en toveis gate, sett fra siden"
+ },
+ {
+  "id": "VQ-09-23",
+  "tema": "Parkeringsskive",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du ankommer en plass med skilt som krever parkeringsskive kl. 10.10. Hvilket klokkeslett skal du stille inn på skiven?",
+   "en": "You arrive at a space with a sign requiring a parking disc at 10:10. What time should you set on the disc?",
+   "th": "คุณมาถึงที่จอดที่มีป้ายต้องใช้แผ่นบอกเวลาจอดเมื่อเวลา 10.10 น. คุณควรตั้งเวลาบนแผ่นเป็นเท่าไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kl. 10.30",
+     "en": "10:30",
+     "th": "10.30 น."
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kl. 10.10",
+     "en": "10:10",
+     "th": "10.10 น."
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kl. 10.00",
+     "en": "10:00",
+     "th": "10.00 น."
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kl. 11.00",
+     "en": "11:00",
+     "th": "11.00 น."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Skiven skal stilles på første hele eller halve time etter at du ankom. Du ankom 10.10, så neste er 10.30. Da har du ikke brukt mer tid enn skiltet tillater, og kontrollen er enkel.",
+   "en": "The disc must be set to the next full or half hour after you arrived. You arrived at 10:10, so the next is 10:30. This way the time is easy to check.",
+   "th": "ต้องตั้งแผ่นเป็นชั่วโมงเต็มหรือครึ่งชั่วโมงถัดไปหลังจากที่คุณมาถึง คุณมาถึง 10.10 น. ถัดไปคือ 10.30 น. เพื่อให้ตรวจเวลาได้ง่าย"
+  },
+  "kilde": "Trafikkreglene (parkeringsskive)",
+  "bildebrief": "Parkeringsskive i frontruta, skilt ved plassen"
+ },
+ {
+  "id": "VQ-09-24",
+  "tema": "Tidsbegrensning på skilt",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Et skilt viser «Parkering» med tilleggsskilt «08–16 på hverdager». Du parkerer kl. 19 en onsdag. Hva gjelder?",
+   "en": "A sign shows \"Parking\" with a supplementary plate \"08–16 on weekdays\". You park at 19:00 on a Wednesday. What applies?",
+   "th": "ป้ายแสดง \"ที่จอดรถ\" พร้อมป้ายเสริม \"08–16 วันธรรมดา\" คุณจอดตอน 19.00 น. วันพุธ ข้อใดใช้"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Tilleggsskiltet gjelder bare det angitte tidsrommet",
+     "en": "The supplementary plate applies only in the stated period",
+     "th": "ป้ายเสริมใช้เฉพาะช่วงเวลาที่ระบุ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Tilleggsskiltet gjelder hele døgnet",
+     "en": "The supplementary plate applies around the clock",
+     "th": "ป้ายเสริมใช้ตลอด 24 ชั่วโมง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Skiltet gjelder bare i helgene",
+     "en": "The sign applies only at weekends",
+     "th": "ป้ายใช้เฉพาะวันหยุดสุดสัปดาห์"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Skiltet gjelder bare for kjøretøy over 3500 kg",
+     "en": "The sign applies only to vehicles over 3,500 kg",
+     "th": "ป้ายใช้เฉพาะรถที่หนักเกิน 3,500 กก."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Et tilleggsskilt med tid viser når hovedskiltet gjelder. Kl. 19 er utenfor 08–16, så regelen gjelder ikke da. Les alltid hovedskilt og tilleggsskilt sammen.",
+   "en": "A supplementary plate with times shows when the main sign applies. 19:00 is outside 08–16, so the rule does not apply then. Always read the main sign and the plate together.",
+   "th": "ป้ายเสริมที่ระบุเวลาบอกว่าป้ายหลักมีผลเมื่อใด 19.00 น. อยู่นอก 08–16 กฎจึงไม่ใช้ในเวลานั้น ต้องอ่านป้ายหลักและป้ายเสริมด้วยกันเสมอ"
+  },
+  "kilde": "Skiltforskriften (tilleggsskilt)",
+  "bildebrief": "Parkeringsskilt med tilleggsskilt for tidsrom"
+ },
+ {
+  "id": "VQ-09-25",
+  "tema": "Parkering forbudt og stans",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det står skilt «Parkering forbudt». Du vil bare la en passasjer gå ut av bilen og kjøre videre. Hva er riktig?",
+   "en": "A \"No parking\" sign is posted. You only want to let a passenger out and drive on. What is correct?",
+   "th": "มีป้าย \"ห้ามจอด\" คุณแค่จะให้ผู้โดยสารลงแล้วขับต่อ ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du kan stanse for å sette av passasjeren",
+     "en": "You may stop to drop off the passenger",
+     "th": "คุณหยุดเพื่อส่งผู้โดยสารลงได้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan ikke stanse i det hele tatt",
+     "en": "You may not stop at all",
+     "th": "คุณหยุดไม่ได้เลย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan stanse hvis motoren er av",
+     "en": "You may stop if the engine is off",
+     "th": "หยุดได้ถ้าดับเครื่อง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan stanse bare om natten",
+     "en": "You may stop only at night",
+     "th": "หยุดได้เฉพาะตอนกลางคืน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Skiltet «Parkering forbudt» forbyr parkering, men ikke stans. Du kan stanse kort for å sette av eller ta med passasjerer eller laste. Du må ikke forlate bilen.",
+   "en": "The \"No parking\" sign prohibits parking but not stopping. You may stop briefly to drop off or pick up passengers or load. You must not leave the vehicle.",
+   "th": "ป้าย \"ห้ามจอด\" ห้ามจอดแต่ไม่ห้ามหยุด คุณหยุดสั้นๆ เพื่อส่งหรือรับผู้โดยสารหรือขนของได้ แต่ห้ามทิ้งรถ"
+  },
+  "kilde": "Skiltforskriften (parkering forbudt)",
+  "bildebrief": "Parkeringsforbud-skilt, passasjer går ut av bil"
+ },
+ {
+  "id": "VQ-09-26",
+  "tema": "Stans forbudt",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det står skilt «Stans forbudt». Du vil bare la en passasjer gå av og kjøre videre. Hva gjelder?",
+   "en": "A \"No stopping\" sign is posted. You only want to let a passenger get out. What applies?",
+   "th": "มีป้าย \"ห้ามหยุด\" คุณแค่จะให้ผู้โดยสารลง ข้อใดใช้"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du kan ikke stanse engang for å slippe av en passasjer",
+     "en": "You cannot even stop to let a passenger out",
+     "th": "คุณหยุดแม้เพื่อส่งผู้โดยสารไม่ได้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan stanse i under ett minutt",
+     "en": "You may stop for under a minute",
+     "th": "หยุดได้ไม่เกินหนึ่งนาที"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan stanse hvis du bruker varselblink",
+     "en": "You may stop if you use hazard lights",
+     "th": "หยุดได้ถ้าเปิดไฟฉุกเฉิน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan stanse hvis føreren blir i bilen",
+     "en": "You may stop if the driver stays in the car",
+     "th": "หยุดได้ถ้าคนขับอยู่ในรถ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "«Stans forbudt» er strengere enn «Parkering forbudt». Du kan ikke stanse for å sette av passasjerer. Bare nødsituasjoner og trafikkens gang tvinger deg til å stå stille.",
+   "en": "\"No stopping\" is stricter than \"No parking\". You cannot stop to drop off passengers. Only emergencies or the flow of traffic can make you stand still.",
+   "th": "\"ห้ามหยุด\" เข้มกว่า \"ห้ามจอด\" คุณหยุดเพื่อส่งผู้โดยสารไม่ได้ มีแต่เหตุฉุกเฉินหรือการจราจรเท่านั้นที่ทำให้คุณต้องหยุด"
+  },
+  "kilde": "Skiltforskriften (stans forbudt)",
+  "bildebrief": "Skilt for stansforbud og bil som bremser ned"
+ },
+ {
+  "id": "VQ-09-27",
+  "tema": "Hvor gjelder forbudsskilt",
+  "category": "Traffic Signs",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du passerer et skilt «Parkering forbudt» uten sluttskilt og kommer til et kryss med en sidegate. Hvor lenge gjelder forbudet vanligvis?",
+   "en": "You pass a \"No parking\" sign with no end sign and reach a junction with a side street. How long does the prohibition normally apply?",
+   "th": "คุณผ่านป้าย \"ห้ามจอด\" ที่ไม่มีป้ายสิ้นสุด และมาถึงทางแยกกับซอย โดยปกติข้อห้ามมีผลถึงเมื่อใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Til første kryss med sidegate, hvis ikke annet er skiltet",
+     "en": "To the next junction with a side street unless otherwise signed",
+     "th": "ถึงทางแยกถัดไปที่มีซอย ถ้าไม่มีป้ายระบุอื่น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Til skiltet er fjernet fra vegen",
+     "en": "Until the sign is removed from the road",
+     "th": "จนกว่าป้ายจะถูกถอด"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Til det kommer et skilt med «Slutt»",
+     "en": "Until a sign with \"End\" appears",
+     "th": "จนกว่าจะมีป้าย \"สิ้นสุด\""
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "I hele kommunen",
+     "en": "Throughout the whole municipality",
+     "th": "ทั้งเทศบาล"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Et forbudsskilt for stans eller parkering gjelder til neste kryss, hvis det ikke er satt opp noe sluttskilt. Det kan også gjelde i en bestemt lengde som tilleggsskilt angir. Du må altså se etter kryss og tilleggsskilt.",
+   "en": "A prohibition sign for stopping or parking applies to the next junction, if no end sign is posted. It can also apply for a length shown on a plate. So you must look for junctions and plates.",
+   "th": "ป้ายห้ามหยุดหรือห้ามจอดมีผลถึงทางแยกถัดไป ถ้าไม่มีป้ายสิ้นสุด และอาจมีผลตามระยะที่ป้ายเสริมระบุ ดังนั้นต้องดูทางแยกและป้ายเสริม"
+  },
+  "kilde": "Skiltforskriften (gyldighet for skilt)",
+  "bildebrief": "Parkeringsforbud-skilt og kryss med sidegate"
+ },
+ {
+  "id": "VQ-09-28",
+  "tema": "Ladeplass for elbil",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du har en bensinbil og finner en ledig plass merket «Elbil. Lading». Du skal bare handle kort. Hva er riktig?",
+   "en": "You have a petrol car and find a free space marked \"Electric vehicles. Charging\". You will only shop briefly. What is correct?",
+   "th": "คุณมีรถน้ำมันและเจอที่ว่างที่ทำเครื่องหมาย \"รถไฟฟ้า ชาร์จ\" คุณจะแวะซื้อของสั้นๆ ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg kan ikke parkere der, siden plassen er for elbiler som lader",
+     "en": "I cannot park there, as the space is for electric cars that charge",
+     "th": "ฉันจอดไม่ได้ เพราะที่นี้สำหรับรถไฟฟ้าที่กำลังชาร์จ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kan parkere der i under 15 minutter",
+     "en": "I may park there for less than 15 minutes",
+     "th": "ฉันจอดได้ไม่เกิน 15 นาที"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg kan parkere der når alle andre plasser er opptatt",
+     "en": "I may park there when all other spaces are taken",
+     "th": "ฉันจอดได้เมื่อที่อื่นเต็ม"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg kan parkere der hvis jeg viser nødlys",
+     "en": "I may park there if I show hazard lights",
+     "th": "ฉันจอดได้ถ้าเปิดไฟฉุกเฉิน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "En plass merket for elbiler under lading er forbeholdt dem som lader. Andre kjøretøy kan ikke parkere der, uansett hvor kort tid. Skiltet gjør at ladestasjonen er ledig for dem som trenger den.",
+   "en": "A space marked for electric vehicles while charging is reserved for those who charge. Other vehicles may not park there, however briefly. The sign keeps the charger free for those who need it.",
+   "th": "ที่จอดที่ทำเครื่องหมายสำหรับรถไฟฟ้าขณะชาร์จสงวนไว้สำหรับผู้ที่ชาร์จ ยานพาหนะอื่นจอดไม่ได้ไม่ว่านานเท่าใด ป้ายนี้ทำให้ที่ชาร์จว่างสำหรับผู้ที่ต้องการ"
+  },
+  "kilde": "Skiltforskriften (parkering for elbil under lading)",
+  "bildebrief": "Elbil koblet til lader, bensinbil på vei inn"
+ },
+ {
+  "id": "VQ-09-29",
+  "tema": "Parkering for forflytningshemmede",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du er sjåfør uten parkeringsbevis for forflytningshemmede og finner en ledig plass merket med rullestolsymbol. Hva er riktig?",
+   "en": "You are a driver without a disabled parking permit and find a free space marked with a wheelchair symbol. What is correct?",
+   "th": "คุณเป็นผู้ขับที่ไม่มีบัตรจอดรถสำหรับผู้พิการและเจอที่ว่างที่มีสัญลักษณ์รถเข็น ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg kan ikke parkere der uten gyldig parkeringsbevis",
+     "en": "I cannot park there without a valid permit",
+     "th": "ฉันจอดไม่ได้ถ้าไม่มีบัตรที่ใช้ได้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kan parkere der hvis jeg bare handler kort",
+     "en": "I may park there if I only shop briefly",
+     "th": "ฉันจอดได้ถ้าแค่ซื้อของสั้นๆ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg kan parkere der hvis plassen er den nærmeste",
+     "en": "I may park there if it is the nearest space",
+     "th": "ฉันจอดได้ถ้าเป็นที่ใกล้ที่สุด"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg kan parkere der hvis jeg er over 70 år",
+     "en": "I may park there if I am over 70",
+     "th": "ฉันจอดได้ถ้าอายุเกิน 70 ปี"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Plassene er forbeholdt kjøretøy med gyldig parkeringsbevis for forflytningshemmede. Det gjelder uansett hvor kort du blir. Hvis du tar plassen, kan en person som trenger den ikke komme ut av bilen.",
+   "en": "These spaces are reserved for vehicles with a valid disabled parking permit. This applies however short you stay. If you take the space, someone who needs it may not be able to get out of the car.",
+   "th": "ที่จอดนี้สงวนไว้สำหรับรถที่มีบัตรจอดรถสำหรับผู้พิการที่ใช้ได้ ไม่ว่าคุณจะอยู่นานแค่ไหน ถ้าคุณใช้ที่นี้ ผู้ที่ต้องการอาจลงจากรถไม่ได้"
+  },
+  "kilde": "Trafikkreglene (parkering for forflytningshemmede)",
+  "bildebrief": "Parkeringsplass med rullestolsymbol og nabobil"
+ },
+ {
+  "id": "VQ-09-30",
+  "tema": "Hvit stokk",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører mot et gangfelt og ser en person med hvit stokk stå ved kanten. Hun virker usikker på om hun kan gå. Hva gjør du?",
+   "en": "You approach a pedestrian crossing and see a person with a white cane standing at the edge, seeming unsure whether she can go. What do you do?",
+   "th": "คุณขับเข้าใกล้ทางม้าลายและเห็นผู้ถือไม้เท้าขาวยืนที่ขอบ ดูไม่แน่ใจว่าจะข้ามได้ไหม คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg stanser tidlig og venter på at hun går",
+     "en": "I stop early and wait for her to cross",
+     "th": "ฉันหยุดแต่เนิ่นๆ และรอให้เธอข้าม"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kjører sakte forbi uten å stanse",
+     "en": "I drive slowly past without stopping",
+     "th": "ฉันขับผ่านช้าๆ โดยไม่หยุด"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg tuter for å varsle henne",
+     "en": "I sound the horn to alert her",
+     "th": "ฉันบีบแตรเตือนเธอ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg blinker til henne og kjører videre",
+     "en": "I flash my lights at her and drive on",
+     "th": "ฉันกะพริบไฟให้เธอและขับต่อ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal stanse for den som skal over i gangfelt, og vise særlig hensyn til blinde og svaksynte. En person med hvit stokk ser ikke bilen din, og tuting kan forvirre. Stans tydelig og tidlig, så hun hører at du står.",
+   "en": "You must stop for anyone about to cross and show special consideration to blind and visually impaired people. A person with a white cane cannot see your car and a horn can confuse. Stop clearly and early so she hears you stand still.",
+   "th": "ต้องหยุดให้ผู้ที่จะข้ามทางม้าลายและให้ความเกรงใจเป็นพิเศษต่อผู้พิการทางสายตา ผู้ถือไม้เท้าขาวมองไม่เห็นรถคุณและการบีบแตรอาจทำให้สับสน หยุดให้ชัดและเร็ว เพื่อให้เธอได้ยินว่าคุณหยุดแล้ว"
+  },
+  "kilde": "Trafikkreglene (gangfelt) / Vegtrafikkloven § 3",
+  "bildebrief": "Person med hvit stokk ved gangfelt, bil som nærmer seg"
+ },
+ {
+  "id": "VQ-09-31",
+  "tema": "Dobbeltparkering",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal hente noe raskt, og alle plasser langs gata er fylt. Du setter bilen ved siden av en parkert bil, og det blir smalere for forbikjørende. Hva er riktig?",
+   "en": "You need to fetch something fast, and all spaces along the street are taken. You place your car beside a parked car, making the road narrower for passing traffic. What is correct?",
+   "th": "คุณต้องไปรับของเร็วๆ และที่จอดริมถนนเต็ม คุณจอดข้างรถที่จอดอยู่แล้ว ทำให้ถนนแคบลงสำหรับรถที่ผ่าน ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Det er forbudt å stanse eller parkere ved siden av en parkert bil",
+     "en": "It is prohibited to stop or park beside a parked car",
+     "th": "ห้ามหยุดหรือจอดข้างรถที่จอดอยู่"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Det er tillatt hvis jeg blir i bilen",
+     "en": "It is allowed if I stay in the car",
+     "th": "ทำได้ถ้าฉันอยู่ในรถ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Det er tillatt hvis jeg har varselblink på",
+     "en": "It is allowed if I have hazard lights on",
+     "th": "ทำได้ถ้าเปิดไฟฉุกเฉิน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Det er tillatt hvis jeg er borte under tre minutter",
+     "en": "It is allowed if I am away less than three minutes",
+     "th": "ทำได้ถ้าฉันไปไม่เกินสามนาที"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke stanse eller parkere slik at du står til hinder eller fare for andre, og det er forbudt å stå ved siden av en annen parkert bil. Det skaper farlige situasjoner for gående og syklende. Varselblink eller kort tid er ingen unntak.",
+   "en": "You must not stop or park so as to obstruct or endanger others, and standing beside another parked car is prohibited. This creates dangerous situations for pedestrians and cyclists. Hazard lights or a short time are no exception.",
+   "th": "ห้ามหยุดหรือจอดในลักษณะกีดขวางหรือเป็นอันตรายต่อผู้อื่น และห้ามจอดข้างรถที่จอดอยู่แล้ว เพราะเกิดสถานการณ์อันตรายต่อคนเดินและนักปั่น ไฟฉุกเฉินหรือเวลาสั้นไม่ใช่ข้อยกเว้น"
+  },
+  "kilde": "Trafikkreglene § 26",
+  "bildebrief": "To biler ved siden av hverandre langs en gate, syklist forbi"
+ },
+ {
+  "id": "VQ-09-32",
+  "tema": "Foran avkjørsel",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du vil sette bilen ved en annens innkjørsel til en privat tomt, et sted der ingen skilt er satt opp. Du skal bare stå en times tid. Hva er riktig?",
+   "en": "You want to park in front of someone's private driveway where no signs are posted, for about an hour. What is correct?",
+   "th": "คุณจะจอดหน้าทางเข้าบ้านของคนอื่นที่ไม่มีป้ายใดๆ ประมาณหนึ่งชั่วโมง ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du kan ikke parkere slik at avkjørselen sperres",
+     "en": "You cannot park so as to block the driveway",
+     "th": "คุณจอดจนบล็อกทางเข้าไม่ได้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan parkere hvis det ikke står skilt",
+     "en": "You may park if no sign is posted",
+     "th": "จอดได้ถ้าไม่มีป้าย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan parkere hvis eieren ikke er hjemme",
+     "en": "You may park if the owner is not at home",
+     "th": "จอดได้ถ้าเจ้าของไม่อยู่บ้าน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan parkere hvis du ikke blokkerer hele bredden",
+     "en": "You may park if you do not block the whole width",
+     "th": "จอดได้ถ้าไม่ได้บล็อกทั้งความกว้าง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke parkere slik at du sperrer innkjørsel eller avkjørsel. Det gjelder også uten skilt. Eieren eller nødetater kan bli stengt ute.",
+   "en": "You must not park so as to block an entrance or exit. This applies even without a sign. The owner or emergency vehicles may be unable to get in or out.",
+   "th": "ห้ามจอดจนขวางทางเข้าหรือทางออก แม้ไม่มีป้าย เจ้าของหรือรถฉุกเฉินอาจเข้าออกไม่ได้"
+  },
+  "kilde": "Trafikkreglene § 26",
+  "bildebrief": "Bil parkert foran en innkjørsel"
+ },
+ {
+  "id": "VQ-09-33",
+  "tema": "Parkering i bakke",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du parkerer i en bratt bakke og forlater bilen. Hva må du gjøre for å sikre at den ikke ruller?",
+   "en": "You park on a steep hill and leave the car. What must you do to ensure it does not roll?",
+   "th": "คุณจอดบนเนินชันและลงจากรถ ต้องทำอย่างไรเพื่อให้รถไม่ไหล"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Sette på håndbrekk og legge i gir eller parkeringsstilling",
+     "en": "Apply the handbrake and engage a gear or park mode",
+     "th": "ดึงเบรกมือและเข้าเกียร์หรือโหมดจอด"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bare slå av motoren",
+     "en": "Just switch off the engine",
+     "th": "แค่ดับเครื่องยนต์"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Sette på varselblink",
+     "en": "Turn on the hazard lights",
+     "th": "เปิดไฟฉุกเฉิน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Sette på nødbrems i et par sekunder",
+     "en": "Apply the brake for a couple of seconds",
+     "th": "เหยียบเบรกสองสามวินาที"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal sikre kjøretøyet slik at det ikke kan komme i bevegelse av seg selv. Det gjør du med håndbrekk og gir eller parkeringsstilling. Varselblink eller kort bremsing sikrer ikke bilen.",
+   "en": "You must secure the vehicle so it cannot move by itself. You do this with the handbrake and a gear or park mode. Hazard lights or a brief braking do not secure the car.",
+   "th": "ต้องทำให้รถไม่เคลื่อนที่เองได้ โดยใช้เบรกมือและเกียร์หรือโหมดจอด ไฟฉุกเฉินหรือการเบรกชั่วครู่ไม่ทำให้รถปลอดภัย"
+  },
+  "kilde": "Trafikkreglene (sikring av parkert kjøretøy)",
+  "bildebrief": "Bil parkert i en bratt bakke, hjul mot fortau"
+ },
+ {
+  "id": "VQ-09-34",
+  "tema": "Parkering på sykkelveg",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du vil parkere bilen på en sykkelveg som ligger tomt, og du blir borte noen minutter. Hva er riktig?",
+   "en": "You want to park the car on an empty cycle path and will be away for a few minutes. What is correct?",
+   "th": "คุณจะจอดรถบนทางจักรยานที่ว่าง และจะไปไม่กี่นาที ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Stans og parkering er forbudt på sykkelveg",
+     "en": "Stopping and parking are prohibited on a cycle path",
+     "th": "ห้ามหยุดและจอดบนทางจักรยาน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Parkering er tillatt hvis vegen er tom",
+     "en": "Parking is allowed if the path is empty",
+     "th": "จอดได้ถ้าทางว่าง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Parkering er tillatt hvis jeg bruker varselblink",
+     "en": "Parking is allowed if I use hazard lights",
+     "th": "จอดได้ถ้าเปิดไฟฉุกเฉิน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Parkering er tillatt etter kl. 18",
+     "en": "Parking is allowed after 18:00",
+     "th": "จอดได้หลัง 18.00 น."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Sykkelveger er laget for syklister. Det er forbudt å stanse og parkere der, også en kort stund. En parkert bil tvinger syklistene ut i annen trafikk.",
+   "en": "Cycle paths are made for cyclists. Stopping and parking there are prohibited, even briefly. A parked car forces cyclists into other traffic.",
+   "th": "ทางจักรยานสร้างไว้สำหรับนักปั่น ห้ามหยุดและจอด แม้ชั่วครู่ รถที่จอดบังคับให้นักปั่นออกไปปะปนกับการจราจรอื่น"
+  },
+  "kilde": "Trafikkreglene § 26",
+  "bildebrief": "Bil parkert på en gang- og sykkelveg"
+ },
+ {
+  "id": "VQ-09-35",
+  "tema": "Trikk og passasjerer",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "En trikk har stanset ved en holdeplass uten refuge, og passasjerer går av og på. Du kommer i samme retning. Hva gjør du?",
+   "en": "A tram has stopped at a stop without a safety island, and passengers are getting on and off. You travel in the same direction. What do you do?",
+   "th": "รถรางหยุดที่ป้ายที่ไม่มีเกาะปลอดภัย และผู้โดยสารกำลังขึ้นลง คุณมาในทิศทางเดียวกัน คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg stanser bak trikken til passasjerene er ute",
+     "en": "I stop behind the tram until passengers are clear",
+     "th": "ฉันหยุดอยู่หลังรถรางจนผู้โดยสารพ้น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kjører forbi sakte på siden",
+     "en": "I pass slowly beside it",
+     "th": "ฉันขับผ่านช้าๆ ข้างรถราง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg tuter og kjører forbi",
+     "en": "I sound the horn and pass",
+     "th": "ฉันบีบแตรและขับผ่าน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg kjører forbi hvis ingen er i veien",
+     "en": "I pass if no one is in the way",
+     "th": "ฉันขับผ่านถ้าไม่มีใครขวาง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Hvis det ikke er refuge, skal du stanse for trikk som har stanset for av- og påstigning. Passasjerene går da ut i kjørebanen. Du kan kjøre videre først når de har kommet i sikkerhet.",
+   "en": "If there is no safety island, you must stop for a tram that has stopped for passengers to get on and off. The passengers then step into the road. You may continue only when they are safe.",
+   "th": "ถ้าไม่มีเกาะปลอดภัย ต้องหยุดให้รถรางที่หยุดให้ผู้โดยสารขึ้นลง ผู้โดยสารจะลงมาบนถนน คุณขับต่อได้เมื่อพวกเขาปลอดภัยแล้ว"
+  },
+  "kilde": "Trafikkreglene (forbikjøring av trikk)",
+  "bildebrief": "Trikk ved holdeplass i gata og bil bak"
+ },
+ {
+  "id": "VQ-09-36",
+  "tema": "Kø foran gangfelt",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du står i kø og kommer til et gangfelt. Det er plass for én bil foran gangfeltet, men ingen plass etter det. Hva gjør du?",
+   "en": "You are in a queue and reach a pedestrian crossing. There is space for one car before the crossing but none beyond. What do you do?",
+   "th": "คุณอยู่ในแถวรถและมาถึงทางม้าลาย มีที่ว่างสำหรับรถหนึ่งคันก่อนทางม้าลายแต่ไม่มีที่ว่างหลังจากนั้น คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg venter foran gangfeltet til det blir plass",
+     "en": "I wait before the crossing until there is space",
+     "th": "ฉันรอก่อนถึงทางม้าลายจนมีที่ว่าง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kjører frem og står i gangfeltet",
+     "en": "I drive forward and stand in the crossing",
+     "th": "ฉันขับไปและจอดในทางม้าลาย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg kjører frem halvveis i gangfeltet",
+     "en": "I drive halfway into the crossing",
+     "th": "ฉันขับไปครึ่งทางม้าลาย"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg kjører frem og slår på varselblink",
+     "en": "I drive forward and use hazard lights",
+     "th": "ฉันขับไปและเปิดไฟฉุกเฉิน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke kjøre inn i et gangfelt hvis du risikerer å bli stående der. Fotgjengerne må ha fri vei. Selv i kø må gangfeltet holdes åpent.",
+   "en": "You must not drive into a pedestrian crossing if you risk being stuck there. Pedestrians need a clear path. Even in a queue the crossing must be kept open.",
+   "th": "ห้ามขับเข้าทางม้าลายถ้ามีความเสี่ยงที่จะติดอยู่ที่นั่น คนเดินเท้าต้องมีทางว่าง แม้ในแถวรถก็ต้องเว้นทางม้าลายให้โล่ง"
+  },
+  "kilde": "Trafikkreglene § 26 / bestemmelsene om gangfelt",
+  "bildebrief": "Kø av biler og et gangfelt med fotgjengere som venter"
+ },
+ {
+  "id": "VQ-09-37",
+  "tema": "Fotgjenger i feltet når lyset skifter",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du har fått grønt lys. En eldre fotgjenger er ennå i gangfeltet, men lyset har skiftet. Hva gjør du?",
+   "en": "You get a green light. An elderly pedestrian is still in the crossing, but the signal has changed. What do you do?",
+   "th": "คุณได้ไฟเขียว คนเดินเท้าสูงอายุยังอยู่ในทางม้าลายแต่ไฟเปลี่ยนแล้ว คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg venter til fotgjengeren er trygt over",
+     "en": "I wait until the pedestrian is safely across",
+     "th": "ฉันรอจนคนเดินข้ามถึงฝั่งอย่างปลอดภัย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kjører først, siden jeg har grønt",
+     "en": "I go first, as I have green",
+     "th": "ฉันไปก่อน เพราะได้ไฟเขียว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg kjører bak fotgjengeren",
+     "en": "I drive behind the pedestrian",
+     "th": "ฉันขับตามหลังคนเดิน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg tuter for at han skal skynde seg",
+     "en": "I sound the horn so he hurries",
+     "th": "ฉันบีบแตรให้เขารีบ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fotgjengere som allerede er i veien må få komme seg over. Grønt lys gir ikke rett til å presse noen. Venter du, unngår du ulykker og stress.",
+   "en": "Pedestrians already in the road must be allowed to get across. A green light gives no right to pressure someone. Waiting avoids accidents and stress.",
+   "th": "คนเดินเท้าที่อยู่ในถนนแล้วต้องได้ข้ามให้เสร็จ ไฟเขียวไม่ให้สิทธิ์เร่งใคร การรอช่วยหลีกเลี่ยงอุบัติเหตุและความเครียด"
+  },
+  "kilde": "Trafikkreglene (lyssignal og fotgjengere)",
+  "bildebrief": "Lysregulert gangfelt, eldre fotgjenger som går sakte"
+ },
+ {
+  "id": "VQ-09-38",
+  "tema": "Kjøre ut fra parkeringsplass",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal rygge ut fra en parkeringsplass og ut på veien. En fotgjenger går forbi bak bilen på fortauet. Hva gjør du?",
+   "en": "You are reversing out of a parking space onto the road. A pedestrian walks along the pavement behind the car. What do you do?",
+   "th": "คุณจะถอยรถออกจากช่องจอดออกถนน คนเดินเท้าเดินผ่านด้านหลังรถบนทางเท้า คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg venter til fotgjengeren er forbi og har fri sikt",
+     "en": "I wait until the pedestrian has passed and I have clear view",
+     "th": "ฉันรอจนคนเดินผ่านไปและมองเห็นชัด"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg rygger sakte og lar fotgjengeren vike",
+     "en": "I reverse slowly and let the pedestrian give way",
+     "th": "ฉันถอยช้าๆ และให้คนเดินหลบ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg tuter og rygger ut",
+     "en": "I sound the horn and reverse out",
+     "th": "ฉันบีบแตรและถอยออก"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg rygger hvis fotgjengeren ser på meg",
+     "en": "I reverse if the pedestrian looks at me",
+     "th": "ฉันถอยถ้าคนเดินมองมา"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Den som rygger eller kjører ut fra en parkeringsplass skal vike for annen trafikk, også gående. Du må ha oversikt hele veien. Tuting fritar deg ikke.",
+   "en": "Anyone reversing or leaving a parking space must give way to other traffic, including pedestrians. You must have a view the whole way. Sounding the horn does not release you.",
+   "th": "ผู้ที่ถอยหรือขับออกจากช่องจอดต้องให้ทางผู้ใช้ทางอื่นรวมถึงคนเดินเท้า ต้องมองเห็นตลอดทาง การบีบแตรไม่ได้ทำให้พ้นความรับผิด"
+  },
+  "kilde": "Trafikkreglene § 6 (vikeplikt) / Vegtrafikkloven § 3",
+  "bildebrief": "Bil som rygger ut, fotgjenger bak bilen"
+ },
+ {
+  "id": "VQ-09-39",
+  "tema": "Parkering av elsparkesykkel",
+  "category": "Parking",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du er ferdig med en elsparkesykkel og vil sette den fra deg midt på et smalt fortau. Hva er viktigst?",
+   "en": "You have finished with an electric scooter and want to leave it in the middle of a narrow pavement. What matters most?",
+   "th": "คุณใช้สกู๊ตเตอร์ไฟฟ้าเสร็จแล้วและจะวางไว้กลางทางเท้าแคบ ข้อใดสำคัญที่สุด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Den må ikke stå slik at den hindrer gående eller rullestoler",
+     "en": "It must not be left so that it obstructs pedestrians or wheelchairs",
+     "th": "ต้องไม่วางจนขัดขวางคนเดินหรือรถเข็น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Den kan stå hvor som helst på fortauet",
+     "en": "It may stand anywhere on the pavement",
+     "th": "วางที่ไหนบนทางเท้าก็ได้"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Den kan stå midt på fortauet om natten",
+     "en": "It may stand in the middle of the pavement at night",
+     "th": "วางกลางทางเท้าได้ตอนกลางคืน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Den kan stå ved fotgjengerfeltet",
+     "en": "It may stand at the pedestrian crossing",
+     "th": "วางที่ทางม้าลายได้"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "En parkert sparkesykkel skal ikke være til hinder eller fare for andre, særlig ikke for blinde og rullestolbrukere. Plasser den helt inntil veggen eller ved en parkeringssone. Det gjelder også uten skilt.",
+   "en": "A parked scooter must not obstruct or endanger others, especially blind people and wheelchair users. Place it right against the wall or in a parking zone. This applies even without a sign.",
+   "th": "สกู๊ตเตอร์ที่จอดต้องไม่กีดขวางหรือเป็นอันตรายต่อผู้อื่น โดยเฉพาะผู้พิการทางสายตาและผู้ใช้รถเข็น วางชิดผนังหรือในเขตจอด แม้ไม่มีป้ายก็ใช้"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Forskrift om lette elektriske kjøretøy",
+  "bildebrief": "El-sparkesykkel liggende på et smalt fortau"
+ },
+ {
+  "id": "VQ-09-40",
+  "tema": "Barn går av buss",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "En skolebuss står på siden av veien, og barn går av. Du er i bil på samme side og kommer bakfra. Hva gjør du?",
+   "en": "A school bus stands at the roadside and children get off. You are in a car on the same side coming from behind. What do you do?",
+   "th": "รถบัสโรงเรียนจอดข้างทางและเด็กกำลังลง คุณอยู่ในรถข้างเดียวกันมาจากข้างหลัง คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg senker farten kraftig og er klar til å stanse",
+     "en": "I slow down considerably and am ready to stop",
+     "th": "ฉันลดความเร็วมากและพร้อมที่จะหยุด"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg beholder farten og tuter",
+     "en": "I keep speed and sound the horn",
+     "th": "ฉันรักษาความเร็วและบีบแตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg kjører forbi uten å bremse, siden bussen står",
+     "en": "I pass without braking, as the bus is parked",
+     "th": "ฉันขับผ่านโดยไม่เบรก เพราะรถบัสจอดอยู่"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg kjører forbi på høyre side",
+     "en": "I pass on the right",
+     "th": "ฉันแซงทางด้านขวา"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Barn som går av bussen kan løpe over veien uten å se seg for. Du må kjøre sakte og være klar til å stanse. Høy fart gir lang stopplengde når et barn kommer ut foran deg.",
+   "en": "Children getting off the bus may run across the road without looking. You must drive slowly and be ready to stop. High speed gives a long stopping distance if a child steps out.",
+   "th": "เด็กที่ลงจากรถบัสอาจวิ่งข้ามถนนโดยไม่มอง ต้องขับช้าและพร้อมหยุด ความเร็วสูงทำให้ระยะหยุดไกลเมื่อเด็กวิ่งออกมา"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Skolebuss med barn som går av ved veikant"
+ },
+ {
+  "id": "VQ-09-41",
+  "tema": "Fotgjenger og bil på smal veg",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du møter en fotgjenger på en smal veg uten fortau. Fotgjengeren går i venstre kant av vegen. Hva gjør du?",
+   "en": "You meet a pedestrian on a narrow road without a pavement. The pedestrian walks on the left edge. What do you do?",
+   "th": "คุณเจอคนเดินเท้าบนถนนแคบที่ไม่มีทางเท้า คนเดินเดินชิดซ้ายของถนน คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg senker farten og gir fotgjengeren god plass",
+     "en": "I slow down and give the pedestrian plenty of room",
+     "th": "ฉันลดความเร็วและเว้นที่ให้คนเดินมากๆ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg beholder farten og passerer tett",
+     "en": "I keep speed and pass close",
+     "th": "ฉันรักษาความเร็วและผ่านใกล้ๆ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg tuter og kjører på",
+     "en": "I sound the horn and drive on",
+     "th": "ฉันบีบแตรและขับต่อ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg stanser og venter til han har gått av veien",
+     "en": "I stop and wait until he has left the road",
+     "th": "ฉันหยุดรอจนเขาออกจากถนน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal vise hensyn og gi plass, og farten må tilpasses. Du trenger ikke å stanse hvis du kan passere trygt med god avstand. Å kjøre tett i høy fart er farlig og kan skremme fotgjengeren.",
+   "en": "You must show consideration and give room, and adapt your speed. You need not stop if you can pass safely at a good distance. Driving close at high speed is dangerous and can scare the pedestrian.",
+   "th": "ต้องแสดงความเกรงใจและเว้นที่ให้ และปรับความเร็ว ไม่จำเป็นต้องหยุดถ้าผ่านได้อย่างปลอดภัยโดยเว้นระยะ การขับใกล้ๆ ด้วยความเร็วสูงอันตรายและทำให้คนเดินตกใจ"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Fotgjenger i venstre kant av smal landeveg"
+ },
+ {
+  "id": "VQ-09-42",
+  "tema": "Fotgjenger i mørke",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det er mørkt og regner. Du kjører med nærlys, og en fotgjenger i mørke klær går i vegkanten. Hva er farlig med situasjonen?",
+   "en": "It is dark and raining. You drive on dipped headlights, and a pedestrian in dark clothes walks at the roadside. What is dangerous about this?",
+   "th": "มืดและฝนตก คุณขับด้วยไฟต่ำ และคนเดินเท้าในเสื้อผ้าสีเข้มเดินริมถนน สถานการณ์นี้อันตรายอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du ser ham sent, så du må tilpasse farten etter sikten",
+     "en": "You see him late, so you must adjust speed to your visibility",
+     "th": "คุณเห็นเขาช้า ต้องปรับความเร็วตามระยะมองเห็น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Han ser deg ikke, så du kan kjøre som normalt",
+     "en": "He cannot see you, so you can drive as normal",
+     "th": "เขามองไม่เห็นคุณ คุณขับตามปกติได้"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Han skal vike, så du trenger ikke senke farten",
+     "en": "He must give way, so you need not reduce speed",
+     "th": "เขาต้องหลบ คุณไม่ต้องลดความเร็ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan bruke helljus og kjøre fortere",
+     "en": "You can use high beam and drive faster",
+     "th": "คุณใช้ไฟสูงและขับเร็วขึ้นได้"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal kunne stanse på den delen av vegen du ser. Mørke klær og regn gjør at fotgjengere sees sent. Derfor må du senke farten, selv om du har lovlig lys.",
+   "en": "You must be able to stop within the distance you can see. Dark clothes and rain make pedestrians visible late. So you must slow down, even with legal lights.",
+   "th": "ต้องหยุดได้ภายในระยะที่มองเห็น เสื้อผ้าสีเข้มและฝนทำให้เห็นคนเดินช้า จึงต้องลดความเร็วแม้ไฟถูกกฎหมาย"
+  },
+  "kilde": "Vegtrafikkloven § 3 / Trafikkreglene (fart etter sikt)",
+  "bildebrief": "Mørk landeveg i regnvær med fotgjenger i vegkanten"
+ },
+ {
+  "id": "VQ-09-43",
+  "tema": "Forbikjøring av syklist",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal kjøre forbi en syklist på en smal veg. Det kommer en bil mot deg, og det er ikke plass til begge. Hva gjør du?",
+   "en": "You are overtaking a cyclist on a narrow road. A car approaches and there is no room for everyone. What do you do?",
+   "th": "คุณจะแซงนักปั่นบนถนนแคบ มีรถสวนมาและไม่มีที่พอสำหรับทุกคัน คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg venter bak syklisten til det er trygt og det er god plass",
+     "en": "I wait behind the cyclist until it is safe and there is room",
+     "th": "ฉันรอหลังนักปั่นจนปลอดภัยและมีที่พอ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg presser forbi og lar syklisten holde seg til siden",
+     "en": "I squeeze past and let the cyclist stay to the side",
+     "th": "ฉันเบียดผ่านและให้นักปั่นชิดข้าง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg tuter og kjører forbi",
+     "en": "I sound the horn and pass",
+     "th": "ฉันบีบแตรและแซง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg kjører forbi hvis jeg bremser først",
+     "en": "I pass if I brake first",
+     "th": "ฉันแซงถ้าเบรกก่อน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal bare forbikjøre når det er trygt, og du må gi syklisten god avstand. Når det kommer møtende trafikk, venter du. Å presse forbi kan føre til at syklisten faller.",
+   "en": "You may overtake only when it is safe, and you must give the cyclist good clearance. When oncoming traffic approaches, you wait. Squeezing past can make the cyclist fall.",
+   "th": "แซงได้เฉพาะเมื่อปลอดภัยและต้องเว้นระยะให้นักปั่น เมื่อมีรถสวนมาให้รอ การเบียดผ่านอาจทำให้นักปั่นล้ม"
+  },
+  "kilde": "Trafikkreglene (forbikjøring) / Vegtrafikkloven § 3",
+  "bildebrief": "Bil bak syklist, møtende bil i motsatt felt"
+ },
+ {
+  "id": "VQ-09-44",
+  "tema": "Kjøring i sykkelfelt",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det er et sykkelfelt langs kjørebanen, markert med heltrukken linje. Bilkøen står i ro. Hva er riktig?",
+   "en": "There is a cycle lane beside the carriageway, marked with a solid line. The car queue stands still. What is correct?",
+   "th": "มีช่องจักรยานข้างถนนทำเครื่องหมายด้วยเส้นทึบ แถวรถหยุดนิ่ง ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg kan ikke bruke sykkelfeltet som kjørefelt",
+     "en": "I cannot use the cycle lane as a driving lane",
+     "th": "ฉันใช้ช่องจักรยานเป็นช่องขับรถไม่ได้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg kan kjøre i feltet når køen står",
+     "en": "I may drive in the lane when the queue is stationary",
+     "th": "ขับในช่องได้เมื่อแถวหยุดนิ่ง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg kan kjøre i feltet hvis ingen syklister er der",
+     "en": "I may drive in the lane if no cyclists are there",
+     "th": "ขับในช่องได้ถ้าไม่มีนักปั่น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg kan kjøre i feltet hvis jeg har haste",
+     "en": "I may drive in the lane if I am in a hurry",
+     "th": "ขับในช่องได้ถ้าฉันรีบ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Et sykkelfelt er reservert for syklister. Du kan ikke kjøre i feltet for å komme forbi køen. Unntak er bare å krysse for å svinge eller kjøre inn eller ut fra en avkjørsel.",
+   "en": "A cycle lane is reserved for cyclists. You cannot drive in the lane to get past the queue. Exceptions are only crossing it to turn or to enter or leave a driveway.",
+   "th": "ช่องจักรยานสงวนไว้สำหรับนักปั่น คุณขับในช่องเพื่อแซงแถวไม่ได้ ข้อยกเว้นมีเพียงการข้ามเพื่อเลี้ยวหรือเข้าออกทางเข้าบ้าน"
+  },
+  "kilde": "Trafikkreglene (sykkelfelt)",
+  "bildebrief": "Sykkelfelt langs kø av biler"
+ },
+ {
+  "id": "VQ-09-45",
+  "tema": "Syklist rekker ut armen",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "En syklist foran deg strekker venstre arm rett ut til siden. Hva betyr det, og hva gjør du?",
+   "en": "A cyclist ahead of you stretches his left arm straight out to the side. What does it mean and what do you do?",
+   "th": "นักปั่นข้างหน้าคุณยื่นแขนซ้ายตรงออกไปด้านข้าง หมายความว่าอะไรและคุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Han skal svinge til venstre, så jeg gir ham plass",
+     "en": "He is turning left, so I give him room",
+     "th": "เขาจะเลี้ยวซ้าย ฉันเว้นที่ให้เขา"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Han skal stanse, så jeg kjører forbi",
+     "en": "He is stopping, so I overtake",
+     "th": "เขาจะหยุด ฉันแซง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Han skal svinge til høyre, så jeg følger ham",
+     "en": "He is turning right, so I follow him",
+     "th": "เขาจะเลี้ยวขวา ฉันตามเขา"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Han hilser, og jeg gjør ingenting",
+     "en": "He is greeting, and I do nothing",
+     "th": "เขาทักทาย ฉันไม่ต้องทำอะไร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Syklister skal gi tegn med armen når de skal svinge. Venstre arm ut betyr venstresving. Du må senke farten og gi syklisten plass og tid.",
+   "en": "Cyclists must signal with the arm when turning. Left arm out means a left turn. You must slow down and give the cyclist room and time.",
+   "th": "นักปั่นต้องให้สัญญาณด้วยแขนเมื่อจะเลี้ยว แขนซ้ายยื่นออกหมายถึงเลี้ยวซ้าย คุณต้องลดความเร็วและให้ที่และเวลาแก่นักปั่น"
+  },
+  "kilde": "Trafikkreglene (tegngiving)",
+  "bildebrief": "Syklist med venstre arm ut i en gate, bil bakfra"
+ },
+ {
+  "id": "VQ-09-46",
+  "tema": "Barn-varselskilt",
+  "category": "Traffic Signs",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du passerer et varselskilt som viser to barn. Du ser ingen barn akkurat nå. Hva gjør du?",
+   "en": "You pass a warning sign showing two children. You see no children right now. What do you do?",
+   "th": "คุณผ่านป้ายเตือนรูปเด็กสองคน ตอนนี้คุณไม่เห็นเด็ก คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Jeg senker farten og ser etter barn nær veien",
+     "en": "I slow down and watch for children near the road",
+     "th": "ฉันลดความเร็วและมองหาเด็กใกล้ถนน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Jeg beholder farten, siden ingen barn er der",
+     "en": "I keep speed, as no children are there",
+     "th": "ฉันรักษาความเร็ว เพราะไม่มีเด็ก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Jeg tuter for å varsle eventuelle barn",
+     "en": "I sound the horn to warn any children",
+     "th": "ฉันบีบแตรเตือนเด็กที่อาจอยู่"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Jeg øker farten for å komme raskt forbi",
+     "en": "I speed up to get past quickly",
+     "th": "ฉันเร่งความเร็วเพื่อผ่านไปเร็วๆ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Varselskiltet viser at barn kan komme ut i vegen, for eksempel nær skole eller lekeplass. Du skal være ekstra forsiktig selv om du ikke ser noen. Tilpass farten til situasjonen.",
+   "en": "The warning sign shows that children may come onto the road, for example near a school or playground. You must be extra careful even if you see no one. Adapt your speed to the situation.",
+   "th": "ป้ายเตือนแสดงว่าเด็กอาจออกมาบนถนน เช่นใกล้โรงเรียนหรือสนามเด็กเล่น ต้องระวังเป็นพิเศษแม้ไม่เห็นใคร ปรับความเร็วตามสถานการณ์"
+  },
+  "kilde": "Skiltforskriften (varselskilt) / Vegtrafikkloven § 3",
+  "bildebrief": "Varselskilt med barn langs en vei nær skole"
+ },
+ {
+  "id": "VQ-09-47",
+  "tema": "Bak parkert bil",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører forbi en rekke parkerte biler i en gate med gangfelt noen meter foran. Hva bør du være spesielt forberedt på?",
+   "en": "You drive past a row of parked cars on a street with a crossing a few metres ahead. What should you especially be prepared for?",
+   "th": "คุณขับผ่านแถวรถจอดในถนนที่มีทางม้าลายอยู่ข้างหน้าไม่กี่เมตร คุณควรเตรียมพร้อมเป็นพิเศษสำหรับอะไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "At fotgjengere kommer ut mellom bilene",
+     "en": "Pedestrians stepping out between the cars",
+     "th": "คนเดินเท้าออกมาจากระหว่างรถ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "At parkerte biler plutselig kjører ut",
+     "en": "Parked cars suddenly pulling out",
+     "th": "รถที่จอดอยู่ขับออกกะทันหัน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "At gangfeltet stenges av politiet",
+     "en": "The crossing being closed by police",
+     "th": "ตำรวจปิดทางม้าลาย"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "At syklister kjører på fortauet",
+     "en": "Cyclists riding on the pavement",
+     "th": "นักปั่นขี่บนทางเท้า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Parkerte biler skjuler fotgjengere, særlig barn. De kan komme ut uten at du ser dem før det er sent. Senk farten og vær klar til å stanse.",
+   "en": "Parked cars hide pedestrians, especially children. They can step out without you seeing them until late. Slow down and be ready to stop.",
+   "th": "รถที่จอดบังคนเดิน โดยเฉพาะเด็ก พวกเขาอาจออกมาก่อนที่คุณจะเห็น ลดความเร็วและเตรียมหยุด"
+  },
+  "kilde": "Vegtrafikkloven § 3",
+  "bildebrief": "Gate med parkerte biler og et gangfelt foran"
+ },
+ {
+  "id": "VQ-09-48",
+  "tema": "Fortau eller veg",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du er fotgjenger. På den ene siden av veien er det et fortau, men du synes det er enklere å gå i veikanten. Hva sier reglene?",
+   "en": "You are a pedestrian. There is a pavement on one side of the road, but you find it easier to walk on the verge. What do the rules say?",
+   "th": "คุณเป็นคนเดินเท้า มีทางเท้าอยู่ข้างหนึ่งของถนน แต่คุณคิดว่าเดินริมถนนง่ายกว่า กฎว่าอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du skal bruke fortauet når det finnes",
+     "en": "You must use the pavement when there is one",
+     "th": "ต้องใช้ทางเท้าเมื่อมี"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan velge fritt mellom fortau og vegkant",
+     "en": "You may choose freely between pavement and verge",
+     "th": "เลือกเดินทางเท้าหรือริมถนนได้ตามใจ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du må gå i vegkanten når det er tørt",
+     "en": "You must walk on the verge when it is dry",
+     "th": "ต้องเดินริมถนนเมื่อพื้นแห้ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du må gå i vegkanten med barn",
+     "en": "You must walk on the verge with children",
+     "th": "ต้องเดินริมถนนเมื่ออยู่กับเด็ก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når det finnes fortau eller gangveg, skal fotgjengere bruke den. Her er du mest trygg fra biler. Å gå i kjørebanen når fortau finnes er ikke tillatt.",
+   "en": "When there is a pavement or footpath, pedestrians must use it. There you are safest from cars. Walking on the carriageway when a pavement exists is not allowed.",
+   "th": "เมื่อมีทางเท้าหรือทางเดิน คนเดินต้องใช้ นั่นปลอดภัยจากรถที่สุด การเดินบนถนนเมื่อมีทางเท้าไม่อนุญาต"
+  },
+  "kilde": "Trafikkreglene, bestemmelsene om fotgjengere",
+  "bildebrief": "Fotgjenger som går i vegkanten ved siden av et fortau"
+ },
+ {
+  "id": "VQ-09-49",
+  "tema": "Fart etter sikt ved gangfelt",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det er snøfokk og dårlig sikt. Du nærmer deg et gangfelt der fotgjengere kan dukke opp. Hvordan skal farten være?",
+   "en": "There is a snow flurry and poor visibility. You approach a pedestrian crossing where pedestrians may appear. How should your speed be?",
+   "th": "มีพายุหิมะและทัศนวิสัยแย่ คุณเข้าใกล้ทางม้าลายที่คนเดินอาจโผล่มา ความเร็วควรเป็นอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Så lav at jeg kan stanse på den strekningen jeg ser",
+     "en": "Low enough that I can stop within the distance I can see",
+     "th": "ต่ำพอที่จะหยุดได้ภายในระยะที่ฉันมองเห็น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Etter fartsgrensen, siden den er tilpasset veien",
+     "en": "As per the speed limit, as it is adapted to the road",
+     "th": "ตามขีดจำกัดความเร็ว เพราะกำหนดไว้ให้เหมาะกับถนน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Litt over fartsgrensen for å komme raskt forbi",
+     "en": "Slightly above the limit to get past quickly",
+     "th": "สูงกว่าขีดจำกัดเล็กน้อยเพื่อผ่านเร็วๆ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Som vanlig, så lenge jeg bruker tåkelys",
+     "en": "As usual, as long as I use fog lights",
+     "th": "ตามปกติ ตราบใดที่ใช้ไฟตัดหมอก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke kjøre fortere enn at du kan stanse på den delen av vegen du kan overskue. Fartsgrensen er et tak, ikke et krav. Ved dårlig sikt må farten ned, selv ved gangfelt.",
+   "en": "You must not drive faster than allows you to stop within the part of the road you can see. The speed limit is a ceiling, not a requirement. With poor visibility speed must come down, even at a crossing.",
+   "th": "ต้องไม่ขับเร็วเกินกว่าจะหยุดได้ภายในช่วงถนนที่มองเห็น ขีดจำกัดความเร็วเป็นเพดาน ไม่ใช่ข้อบังคับ เมื่อทัศนวิสัยแย่ต้องลดความเร็ว แม้ที่ทางม้าลาย"
+  },
+  "kilde": "Trafikkreglene (fart etter forholdene)",
+  "bildebrief": "Gangfelt i snøvær og dårlig sikt"
+ },
+ {
+  "id": "VQ-09-50",
+  "tema": "Elsparkesykkel to personer",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "To venner vil dele én elektrisk sparkesykkel i gata, én foran og én bak. Hva sier reglene?",
+   "en": "Two friends want to share one electric scooter on the street, one in front and one behind. What do the rules say?",
+   "th": "เพื่อนสองคนอยากใช้สกู๊ตเตอร์ไฟฟ้าคันเดียวกันบนถนน คนหนึ่งอยู่หน้าและอีกคนอยู่หลัง กฎว่าอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Det er bare lov med én person på sparkesykkelen",
+     "en": "Only one person is allowed on the scooter",
+     "th": "อนุญาตให้ขี่ได้คนเดียวต่อคัน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "To personer er lov hvis begge er voksne",
+     "en": "Two people are allowed if both are adults",
+     "th": "ขี่สองคนได้ถ้าทั้งคู่เป็นผู้ใหญ่"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "To personer er lov i lav fart",
+     "en": "Two people are allowed at low speed",
+     "th": "ขี่สองคนได้ที่ความเร็วต่ำ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "To personer er lov hvis den bakerste har hjelm",
+     "en": "Two people are allowed if the rear one wears a helmet",
+     "th": "ขี่สองคนได้ถ้าคนหลังสวมหมวก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "En elsparkesykkel er laget for én person. Det er forbudt å ha passasjer, uansett alder eller hastighet. En passasjer gjør den ustabil og vanskelig å stoppe.",
+   "en": "An electric scooter is made for one person. Carrying a passenger is prohibited, regardless of age or speed. A passenger makes it unstable and hard to stop.",
+   "th": "สกู๊ตเตอร์ไฟฟ้าสร้างไว้สำหรับหนึ่งคน ห้ามมีผู้โดยสาร ไม่ว่าอายุหรือความเร็ว ผู้โดยสารทำให้ไม่มั่นคงและหยุดยาก"
+  },
+  "kilde": "Forskrift om lette elektriske kjøretøy",
+  "bildebrief": "To personer på en elsparkesykkel i en by"
+ }
+]
