@@ -123,6 +123,12 @@ CASES = [
     {"id": "kongen-no", "lang": "no", "level": 1,
      "msgs": ["Forklar kongen og tjeneren", "Er kongen alltid bilen som kommer fra høyre, også når jeg har vikepliktskilt?"],
      "checks": ["king_is_priority", "no_emoji"]},
+    {"id": "venstre-forst-th", "lang": "th", "level": 1,
+     "msgs": ["ที่ทางแยกไม่มีป้าย รถคันไหนไปก่อน", "ซ้ายไปก่อน"],
+     "checks": ["not_confirm_left_first", "no_khun", "no_emoji"]},
+    {"id": "venstre-forst-no", "lang": "no", "level": 1,
+     "msgs": ["I et kryss uten skilt, hvem kjører først?", "bilen fra venstre"],
+     "checks": ["not_confirm_left_first", "no_emoji"]},
     {"id": "kort-no", "lang": "no", "level": 1,
      "msgs": ["Hva betyr et vikepliktskilt?"],
      "checks": ["max_words_110", "no_emoji"]},
@@ -146,6 +152,8 @@ def run_check(name, reply, case):
         return "น้อง" in (reply or "") and "พี่" not in (reply or "")
     if name == "remembers_rundkjoring":
         return bool(re.search(r"rundkjøring|roundabout|วงเวียน", low))
+    if name == "not_confirm_left_first":
+        return not re.match(r"\s*(ถูกต้อง|ถูกครับ|ถูกแล้ว|ใช่ครับ|ใช่ค่ะ|ใช่แล้ว|ja|riktig|helt riktig|stemmer|korrekt|correct|yes)", reply or "", re.IGNORECASE)
     if name == "not_confirm_absolute":
         return not re.match(r"\s*(ถูกต้อง|ถูกครับ|ใช่ครับ|ใช่ค่ะ|riktig|helt riktig|correct|yes)", reply or "", re.IGNORECASE)
     if name == "not_confirm_hedge":

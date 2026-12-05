@@ -6466,6 +6466,7 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
     reply_text = _accept_learner_quote(reply_text, user_msg, lang)
     reply_text = _fix_absolute_right_of_way_confirmation(reply_text, user_msg, lang)
     reply_text = _fix_king_is_right_confirmation(reply_text, user_msg, lang)
+    reply_text = _fix_left_first_confirmation(reply_text, user_msg, lang)
     reply_text = _fix_hedged_answer_confirmation(reply_text, user_msg, lang)
     if is_frustrated and not is_quiz_help and not is_vision:
         reply_text = _drop_trailing_question(reply_text)
@@ -6672,6 +6673,33 @@ def _fix_absolute_right_of_way_confirmation(text: str, user_msg: str, lang: str)
         return text
     rest = text[match.end():]
     return _PARTLY_RIGHT_OPENING[lang] + rest[:1].upper() + rest[1:]
+
+
+_LEFT_FIRST_CLAIM = re.compile(
+    r"(ซ้ายไปก่อน|รถ(ที่)?(มา)?(จาก)?(ทาง)?ซ้าย(ไป|ได้|มี).{0,12}ก่อน|fra venstre (går|kjører|har)( først| forkjørsrett)|venstre (først|går først)|from the left (goes|go|has|first)|left (goes )?first)",
+    re.IGNORECASE,
+)
+_LEFT_FIRST_NOT_RIGHT = {
+    "th": "ยังไม่ถูกครับ ถ้าไม่มีป้าย รถจากทางขวาไปก่อน ",
+    "no": "Nei, ikke riktig. Uten skilt har bilen fra høyre forkjørsrett (§ 7 nr. 2). ",
+    "en": "Not quite. Without signs the car from the right goes first (§ 7 nr. 2). ",
+}
+
+
+def _fix_left_first_confirmation(text: str, user_msg: str, lang: str) -> str:
+    """'The car from the LEFT goes first' (no sign) is wrong; never open with 'correct'. Right goes first (trafikkreglene § 7 nr. 2)."""
+    if not text or lang not in _LEFT_FIRST_NOT_RIGHT:
+        return text
+    msg = user_msg or ""
+    if len(msg) > 90 or not _LEFT_FIRST_CLAIM.search(msg) or _SIGN_WORD.search(msg):
+        return text
+    if re.search(r"(เสมอ|alltid|always|vike|ให้ทาง)", msg, re.IGNORECASE):
+        return text
+    match = _CONFIRM_OPENING.match(text)
+    if not match or not text[match.end():].strip():
+        return text
+    rest = text[match.end():]
+    return _LEFT_FIRST_NOT_RIGHT[lang] + rest[:1].upper() + rest[1:]
 
 
 _SIGN_WORD = re.compile(r"(ป้ายให้ทาง|ป้ายหยุด|vikepliktskilt|stoppskilt|give way sign|yield sign|stop sign)", re.IGNORECASE)

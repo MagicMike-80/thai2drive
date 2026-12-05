@@ -1,0 +1,18 @@
+{
+ "passed": 2,
+ "total": 2,
+ "cases": [
+  {
+   "id": "minne-no",
+   "reply": "Ja, det husker jeg – du skrev at du sliter med rundkjøring.\n\nJeg vet ikke mer enn det, så si gjerne hva som er vanskeligst: å vite når du kan kjøre inn, eller hvilket felt du skal velge?",
+   "turns": [
+    "Rundkjøring er en av de tingene der plasseringen avgjør alt. Du har vikeplikt for alle som allerede er inne i sirkelen, og du skal alltid blinke til høyre når du kjører ut.\n\nHuskeregel: karusellen – du hopper ikke på før setet er ledig, og du gir signal når du skal av.\n\nHva er det som blir vanskeligst for deg: å vite når du kan kjøre inn, eller hvilket felt du skal velge?",
+    "Ja, det husker jeg – du skrev at du sliter med rundkjøring.\n\nJeg vet ikke mer enn det, så si gjerne hva som er vanskeligst: å vite når du kan kjøre inn, eller hvilket felt du skal velge?"
+   ],
+   "checks": {
+    "remembers_rundkjoring": true,
+    "no_denial": true
+   }
+  }
+ ]
+}
