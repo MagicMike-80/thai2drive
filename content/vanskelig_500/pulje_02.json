@@ -2223,7 +2223,7 @@
    "th": "เมื่อรถคันหนึ่งหยุด คันอื่นอาจยังผ่านมา เช่น นักปั่นหรือรถในช่องถัดไป คุณต้องมองให้ดีและให้ทางทุกคัน และต้องระวังคนเดินเท้าและนักปั่นรอบรถ"
   },
   "kilde": "Trafikkreglene om snuing og rygging",
-  "bildebrief": "Bil som rygger fra fickparkering, annen bil som slipper den ut"
+  "bildebrief": "Bil som rygger fra parallellparkering, annen bil som slipper den ut"
  },
  {
   "id": "VQ-02-43",
@@ -2595,5 +2595,58 @@
   },
   "kilde": "Vegtrafikkloven § 3, trafikkopplæringen om føreforhold",
   "bildebrief": "To biler på snødekt veg, avstandsmarkering"
+ },
+ {
+  "id": "VQ-02-50",
+  "tema": "Avstand til kjøretøyet foran",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva består stopplengden av?",
+   "en": "What does the stopping distance consist of?",
+   "th": "ระยะหยุดรถประกอบด้วยอะไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Reaksjonsstrekningen pluss bremselengden",
+     "en": "The reaction distance plus the braking distance",
+     "th": "ระยะตอบสนองบวกระยะเบรก"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bare bremselengden fra du trykker på pedalen",
+     "en": "Only the braking distance from when you press the pedal",
+     "th": "เฉพาะระยะเบรกนับจากเหยียบเบรก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Reaksjonsstrekningen ganger bremselengden",
+     "en": "The reaction distance multiplied by the braking distance",
+     "th": "ระยะตอบสนองคูณระยะเบรก"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bare strekningen du rekker før du ser faren",
+     "en": "Only the distance you travel before you see the danger",
+     "th": "เฉพาะระยะที่วิ่งไปก่อนเห็นอันตราย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Stopplengden er det du kjører mens du oppdager faren og reagerer, pluss det du kjører mens bilen bremser ned. Begge deler må med i vurderingen av avstand til bilen foran. Avstanden din bør alltid være lengre enn stopplengden.",
+   "en": "The stopping distance is what you travel while you notice the danger and react, plus what you travel while the car brakes. Both parts must be included when judging distance to the car ahead. Your distance should always be longer than the stopping distance.",
+   "th": "ระยะหยุดคือระยะที่วิ่งขณะที่คุณสังเกตเห็นอันตรายและตอบสนอง บวกระยะที่วิ่งขณะรถเบรก ต้องนับทั้งสองส่วนเมื่อประเมินระยะห่างจากรถข้างหน้า ระยะห่างของคุณควรยาวกว่าระยะหยุดเสมอ"
+  },
+  "kilde": "Trafikkopplæringen om stopplengde",
+  "bildebrief": "Skisse av bil med reaksjonsstrekning og bremselengde i to farger"
  }
 ]
