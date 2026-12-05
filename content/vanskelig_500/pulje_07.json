@@ -288,7 +288,7 @@
     "text": {
      "no": "Bremselengden blir alltid kortere enn i en bil uten ABS",
      "en": "The braking distance is always shorter than in a car without ABS",
-     "th": "ระยะเบรก (bremselengde) สั้นกว่ารถที่ไม่มี ABS (ABS-bremser) เสมอ"
+     "th": "ระยะเบรก (bremselengde) สั้นกว่ารถที่ไม่มี ABS เสมอ"
     }
    },
    {
@@ -378,7 +378,7 @@
   "question": {
    "no": "Hva gjør antispinn (traction control) når et drivhjul begynner å spinne på glatt underlag?",
    "en": "What does traction control do when a driven wheel starts to spin on a slippery surface?",
-   "th": "ระบบกันล้อหมุนฟรี (antispinn) (traction control) ทำอะไรเมื่อล้อขับเคลื่อนเริ่มหมุนฟรีบนพื้นลื่น"
+   "th": "ระบบกันล้อหมุนฟรี (antispinn หรือ traction control) ทำอะไรเมื่อล้อขับเคลื่อนเริ่มหมุนฟรีบนพื้นลื่น"
   },
   "options": [
    {
@@ -590,7 +590,7 @@
   "question": {
    "no": "Du dobler farten fra 40 til 80 km/t. Omtrent hvor mye lengre blir selve bremselengden (uten reaksjonstid)?",
    "en": "You double speed from 40 to 80 km/h. Roughly how much longer does the braking distance itself become (without reaction time)?",
-   "th": "คุณเพิ่มความเร็วจาก 40 เป็น 80 กม./ชม. ระยะเบรก (bremselengde) จริง (ไม่รวมระยะตอบสนอง (reaksjonslengde) ) จะยาวขึ้นประมาณกี่เท่า"
+   "th": "คุณเพิ่มความเร็วจาก 40 เป็น 80 กม./ชม. ระยะเบรก (bremselengde) จริง ไม่รวมระยะตอบสนอง (reaksjonslengde) จะยาวขึ้นประมาณกี่เท่า"
   },
   "options": [
    {
@@ -802,7 +802,7 @@
   "question": {
    "no": "Lampen for dekktrykk (TPMS) begynner å lyse. Hva betyr det vanligvis?",
    "en": "The tyre pressure light (TPMS) comes on. What does it usually mean?",
-   "th": "ไฟเตือนแรงดันลมยาง (lufttrykk) (TPMS (dekktrykkvarsler) ) ติด โดยทั่วไปหมายความว่าอย่างไร"
+   "th": "ไฟเตือนแรงดันลมยาง (lufttrykk) หรือ TPMS (dekktrykkvarsler) ติด โดยทั่วไปหมายความว่าอย่างไร"
   },
   "options": [
    {
@@ -924,7 +924,7 @@
     "text": {
      "no": "Bare når du møter en bil som selv har fjernlys på",
      "en": "Only when you meet a car that has its own main beam on",
-     "th": "เฉพาะเมื่อสวนกับรถที่เปิดไฟสูง (fjernlys) อยู่เอง"
+     "th": "เฉพาะเมื่อสวนกับรถที่เปิดไฟสูงอยู่เอง"
     }
    },
    {
@@ -940,7 +940,7 @@
     "text": {
      "no": "Aldri, så lenge veien er mørk er fjernlys alltid lov",
      "en": "Never; as long as the road is dark, main beam is always allowed",
-     "th": "ไม่ต้องเปลี่ยนเลย ตราบใดที่ถนนมืด ไฟสูง (fjernlys) ใช้ได้เสมอ"
+     "th": "ไม่ต้องเปลี่ยนเลย ตราบใดที่ถนนมืด ไฟสูงใช้ได้เสมอ"
     }
    }
   ],
@@ -1340,7 +1340,7 @@
     "text": {
      "no": "En tilhenger med tillatt totalvekt på inntil 750 kg",
      "en": "A trailer with a maximum permitted weight of up to 750 kg",
-     "th": "รถพ่วง (tilhenger) ที่มีน้ำหนักรวมสูงสุดที่อนุญาตไม่เกิน 750 กก."
+     "th": "รถพ่วงที่มีน้ำหนักรวมสูงสุดที่อนุญาตไม่เกิน 750 กก."
     }
    },
    {
@@ -1348,7 +1348,7 @@
     "text": {
      "no": "En tilhenger med tillatt totalvekt på inntil 1000 kg",
      "en": "A trailer with a maximum permitted weight of up to 1000 kg",
-     "th": "รถพ่วง (tilhenger) ที่มีน้ำหนักรวมสูงสุดที่อนุญาตไม่เกิน 1000 กก."
+     "th": "รถพ่วงที่มีน้ำหนักรวมสูงสุดที่อนุญาตไม่เกิน 1000 กก."
     }
    },
    {
@@ -1356,7 +1356,7 @@
     "text": {
      "no": "En tilhenger med tillatt totalvekt på inntil 1500 kg",
      "en": "A trailer with a maximum permitted weight of up to 1500 kg",
-     "th": "รถพ่วง (tilhenger) ที่มีน้ำหนักรวมสูงสุดที่อนุญาตไม่เกิน 1500 กก."
+     "th": "รถพ่วงที่มีน้ำหนักรวมสูงสุดที่อนุญาตไม่เกิน 1500 กก."
     }
    },
    {
@@ -1364,7 +1364,7 @@
     "text": {
      "no": "Enhver tilhenger så lenge bilen er sterk nok til å trekke den",
      "en": "Any trailer as long as the car is strong enough to pull it",
-     "th": "รถพ่วง (tilhenger) ใดก็ได้ตราบที่รถแรงพอจะลาก"
+     "th": "รถพ่วงใดก็ได้ตราบที่รถแรงพอจะลาก"
     }
    }
   ],
@@ -1409,7 +1409,7 @@
     "text": {
      "no": "3500 kg, som er grensen for selve tilhengeren",
      "en": "3500 kg, which is the limit for the trailer itself",
-     "th": "3500 กก. ซึ่งเป็นขีดจำกัดของตัวรถพ่วง (tilhenger) เอง"
+     "th": "3500 กก. ซึ่งเป็นขีดจำกัดของตัวรถพ่วงเอง"
     }
    },
    {
@@ -1462,7 +1462,7 @@
     "text": {
      "no": "På tilhengerens dekk, ved siden av lasteindeksen",
      "en": "On the trailer's tyres, next to the load index",
-     "th": "บนยางของรถพ่วง (tilhenger) ข้างค่าดัชนีน้ำหนักบรรทุก"
+     "th": "บนยางของรถพ่วง ข้างค่าดัชนีน้ำหนักบรรทุก"
     }
    },
    {
@@ -1507,7 +1507,7 @@
     "text": {
      "no": "Bremse kraftig for å stoppe hele kombinasjonen så fort som mulig",
      "en": "Brake hard to stop the whole combination as quickly as possible",
-     "th": "เบรกแรงเพื่อหยุดรถและรถพ่วง (tilhenger) ทั้งชุดให้เร็วที่สุด"
+     "th": "เบรกแรงเพื่อหยุดรถและรถพ่วงทั้งชุดให้เร็วที่สุด"
     }
    },
    {
@@ -1515,7 +1515,7 @@
     "text": {
      "no": "Gi mer gass for å trekke tilhengeren rett ut av slingringen",
      "en": "Accelerate to pull the trailer straight out of the sway",
-     "th": "เร่งความเร็วเพื่อดึงรถพ่วง (tilhenger) ให้ตรงออกจากการแกว่ง"
+     "th": "เร่งความเร็วเพื่อดึงรถพ่วงให้ตรงออกจากการแกว่ง"
     }
    },
    {
@@ -1552,7 +1552,7 @@
     "text": {
      "no": "Å aktivere tilhengerens bremser hvis den løsner fra bilen",
      "en": "To apply the trailer's brakes if it breaks away from the car",
-     "th": "ให้เบรกรถพ่วง (tilhenger) ทำงานหากหลุดจากรถ"
+     "th": "ให้เบรกรถพ่วงทำงานหากหลุดจากรถ"
     }
    },
    {
@@ -1560,7 +1560,7 @@
     "text": {
      "no": "Å lade tilhengerens batteri mens du kjører, via bilens elanlegg",
      "en": "To charge the trailer's battery while driving, via the car's electrical system",
-     "th": "ชาร์จแบตเตอรี่ของรถพ่วง (tilhenger) ขณะขับผ่านระบบไฟของรถ"
+     "th": "ชาร์จแบตเตอรี่ของรถพ่วงขณะขับผ่านระบบไฟของรถ"
     }
    },
    {
@@ -1568,7 +1568,7 @@
     "text": {
      "no": "Å holde lysene på tilhengeren tent når den står parkert",
      "en": "To keep the trailer's lights on when it is parked",
-     "th": "ให้ไฟรถพ่วง (tilhenger) ติดอยู่เมื่อจอด"
+     "th": "ให้ไฟรถพ่วงติดอยู่เมื่อจอด"
     }
    },
    {
@@ -1605,7 +1605,7 @@
     "text": {
      "no": "Tilhengeren kan slingre og bilens styring kan kjennes lett",
      "en": "The trailer may sway and the car's steering may feel light",
-     "th": "รถพ่วง (tilhenger) อาจแกว่งและพวงมาลัยรถอาจรู้สึกเบา"
+     "th": "รถพ่วงอาจแกว่งและพวงมาลัยรถอาจรู้สึกเบา"
     }
    },
    {
@@ -1621,7 +1621,7 @@
     "text": {
      "no": "Tilhengerens dekk holder lenger fordi de belastes jevnere",
      "en": "The trailer's tyres last longer because they are loaded more evenly",
-     "th": "ยางรถพ่วง (tilhenger) ใช้ได้นานขึ้นเพราะรับน้ำหนักสม่ำเสมอกว่า"
+     "th": "ยางรถพ่วงใช้ได้นานขึ้นเพราะรับน้ำหนักสม่ำเสมอกว่า"
     }
    },
    {
@@ -1629,7 +1629,7 @@
     "text": {
      "no": "Bremselengden blir alltid kortere fordi tilhengeren er lettere",
      "en": "The braking distance is always shorter because the trailer is lighter",
-     "th": "ระยะเบรก (bremselengde) สั้นลงเสมอเพราะรถพ่วง (tilhenger) เบากว่า"
+     "th": "ระยะเบรก (bremselengde) สั้นลงเสมอเพราะรถพ่วงเบากว่า"
     }
    }
   ],
@@ -1976,7 +1976,7 @@
     "text": {
      "no": "Kollisjonsputen er et supplement og virker best sammen med bruk av setebelte",
      "en": "The airbag is a supplement and works best together with a worn seat belt",
-     "th": "ถุงลม (kollisjonspute) เป็นอุปกรณ์เสริมและทำงานได้ดีที่สุดเมื่อคาดเข็มขัด (setebelte) ด้วย"
+     "th": "ถุงลมเป็นอุปกรณ์เสริมและทำงานได้ดีที่สุดเมื่อคาดเข็มขัดด้วย"
     }
    },
    {
@@ -1984,7 +1984,7 @@
     "text": {
      "no": "Kollisjonsputen gjør setebeltet unødvendig fordi den beskytter hele kroppen",
      "en": "The airbag makes the seat belt unnecessary because it protects the whole body",
-     "th": "ถุงลม (kollisjonspute) ทำให้ไม่จำเป็นต้องคาดเข็มขัด (setebelte) เพราะปกป้องทั้งร่างกาย"
+     "th": "ถุงลมทำให้ไม่จำเป็นต้องคาดเข็มขัดเพราะปกป้องทั้งร่างกาย"
     }
    },
    {
@@ -1992,7 +1992,7 @@
     "text": {
      "no": "Setebeltet trengs bare i biler som ikke har kollisjonspute",
      "en": "The seat belt is only needed in cars that have no airbag",
-     "th": "ต้องคาดเข็มขัด (setebelte) เฉพาะในรถที่ไม่มีถุงลม (kollisjonspute)"
+     "th": "ต้องคาดเข็มขัดเฉพาะในรถที่ไม่มีถุงลม"
     }
    },
    {
@@ -2000,7 +2000,7 @@
     "text": {
      "no": "Kollisjonsputen utløses bare ved svært lave hastigheter",
      "en": "The airbag only deploys at very low speeds",
-     "th": "ถุงลม (kollisjonspute) ทำงานเฉพาะที่ความเร็วต่ำมากเท่านั้น"
+     "th": "ถุงลมทำงานเฉพาะที่ความเร็วต่ำมากเท่านั้น"
     }
    }
   ],
@@ -2029,7 +2029,7 @@
     "text": {
      "no": "Det er farlig, så kollisjonsputen må kobles ut eller setet plasseres bak",
      "en": "It is dangerous, so the airbag must be switched off or the seat placed in the rear",
-     "th": "อันตราย จึงต้องปิดถุงลม (kollisjonspute) หรือวางที่นั่งไว้ด้านหลัง"
+     "th": "อันตราย จึงต้องปิดถุงลมหรือวางที่นั่งไว้ด้านหลัง"
     }
    },
    {
@@ -2037,7 +2037,7 @@
     "text": {
      "no": "Det er trygt siden kollisjonsputen beskytter barnet mot støt",
      "en": "It is safe since the airbag protects the child from impact",
-     "th": "ปลอดภัยเพราะถุงลม (kollisjonspute) ช่วยปกป้องเด็กจากแรงกระแทก"
+     "th": "ปลอดภัยเพราะถุงลมช่วยปกป้องเด็กจากแรงกระแทก"
     }
    },
    {
@@ -2567,7 +2567,7 @@
     "text": {
      "no": "Stopplengden blir kortere fordi bilen med tilhenger blir tyngre og får bedre grep",
      "en": "The stopping distance gets shorter because the car and trailer are heavier and grip better",
-     "th": "ระยะหยุดสั้นลงเพราะรถพร้อมรถพ่วง (tilhenger) หนักขึ้นและเกาะถนนดีขึ้น"
+     "th": "ระยะหยุดสั้นลงเพราะรถพร้อมรถพ่วงหนักขึ้นและเกาะถนนดีขึ้น"
     }
    },
    {
@@ -2575,7 +2575,7 @@
     "text": {
      "no": "Det blir ingen endring så lenge tilhengeren er tom eller lett lastet",
      "en": "There is no change as long as the trailer is empty or lightly loaded",
-     "th": "ไม่เปลี่ยนแปลงตราบที่รถพ่วง (tilhenger) ว่างหรือบรรทุกเบา"
+     "th": "ไม่เปลี่ยนแปลงตราบที่รถพ่วงว่างหรือบรรทุกเบา"
     }
    },
    {

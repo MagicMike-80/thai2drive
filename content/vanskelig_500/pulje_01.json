@@ -13,9 +13,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Bil 2 har forkjørsrett fordi den kommer fra høyre, selv om den svinger foran deg",
-     "en": "Car 2 has right of way because it comes from the right, even though it turns in front of you",
-     "th": "รถ 2 ได้สิทธิไปก่อน (forkjørsrett) เพราะมาจากทางขวา แม้จะเลี้ยวผ่านหน้าคุณ"
+     "no": "Bil 2 har forkjørsrett fordi den kommer fra høyre, selv om den svinger til venstre foran deg",
+     "en": "Car 2 has right of way because it comes from the right, even though it turns left in front of you",
+     "th": "รถ 2 ได้สิทธิไปก่อน (forkjørsrett) เพราะมาจากทางขวา แม้จะเลี้ยวซ้ายผ่านหน้าคุณ"
     }
    },
    {
@@ -331,9 +331,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Du må vike for den gående, selv om du har forkjørsrett på veien du svinger fra",
-     "en": "You must yield to the pedestrian, even though you have right of way on the road you turn from",
-     "th": "คุณต้องให้ทาง (vikeplikt) คนเดินเท้า แม้จะมีสิทธิไปก่อน (forkjørsrett) บนถนนที่เลี้ยวออกมา"
+     "no": "Du må vike for den gående, selv om du har forkjørsrett på veien du svinger fra, og må stanse",
+     "en": "You must yield to the pedestrian, even though you have right of way on the road you turn from, and must stop",
+     "th": "คุณต้องให้ทาง (vikeplikt) คนเดินเท้า แม้จะมีสิทธิไปก่อนบนถนนที่เลี้ยวออกมา และต้องหยุดรถ"
     }
    },
    {
@@ -1303,7 +1303,7 @@
     "text": {
      "no": "Den som kjører på den bredeste veien har forkjørsrett over smalere veier",
      "en": "Whoever drives on the widest road has right of way over narrower roads",
-     "th": "คนที่ขับบนถนนที่กว้างที่สุดมีสิทธิไปก่อน (forkjørsrett) ถนนที่แคบกว่า"
+     "th": "คนที่ขับบนถนนที่กว้างที่สุดมีสิทธิไปก่อน (forkjørsrett) เหนือถนนที่แคบกว่า"
     }
    },
    {
@@ -1550,9 +1550,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Jeg må stanse og slippe den gående over, selv om jeg kjører i rundkjøringen",
-     "en": "I must stop and let the pedestrian cross, even though I am in the roundabout",
-     "th": "ฉันต้องหยุดและให้คนเดินเท้าข้ามไป แม้จะอยู่ในวงเวียน (rundkjøring)"
+     "no": "Jeg må stanse og slippe den gående over, selv om jeg allerede kjører i rundkjøringen",
+     "en": "I must stop and let the pedestrian cross, even though I am already driving in the roundabout",
+     "th": "ฉันต้องหยุดและให้คนเดินเท้าข้ามไป แม้จะขับอยู่ในวงเวียน (rundkjøring) แล้ว"
     }
    },
    {
@@ -1603,9 +1603,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Jeg må vike for syklisten, og må sjekke bak og til siden før jeg svinger",
-     "en": "I must yield to the cyclist and check behind and to the side before I turn",
-     "th": "ฉันต้องให้ทาง (vikeplikt) นักปั่น และต้องตรวจด้านหลังและด้านข้างก่อนเลี้ยว"
+     "no": "Jeg må vike for syklisten, og må sjekke speilet, bak og til siden før jeg svinger",
+     "en": "I must yield to the cyclist, and must check the mirror, behind and to the side before I turn",
+     "th": "ฉันต้องให้ทางนักปั่น และต้องตรวจกระจก ด้านหลังและด้านข้างก่อนเลี้ยว"
     }
    },
    {
@@ -1709,9 +1709,9 @@
    {
     "id": "A",
     "text": {
-     "no": "Blir stående bak og forbikjører ikke, for det kan være gående foran bilen",
-     "en": "I stay behind and do not overtake, since there may be pedestrians in front of the car",
-     "th": "รออยู่ข้างหลังและไม่แซง (forbikjøring) เพราะอาจมีคนเดินเท้าอยู่หน้ารถ"
+     "no": "Blir stående bak og forbikjører ikke, for det kan være gående skjult foran bilen",
+     "en": "Stay behind and do not overtake, because there may be pedestrians hidden in front of the car",
+     "th": "รออยู่ข้างหลังและไม่แซง (forbikjøring) เพราะอาจมีคนเดินเท้าถูกรถบังอยู่ข้างหน้า"
     }
    },
    {
@@ -1815,8 +1815,8 @@
    {
     "id": "A",
     "text": {
-     "no": "Jeg må vike for bilen fra venstre også, selv om jeg bare skal til høyre",
-     "en": "I must yield to the car from the left too, even though I only turn right",
+     "no": "Jeg må vike for bilen fra venstre også, selv om jeg bare skal svinge til høyre",
+     "en": "I must yield to the car from the left too, even though I am only turning right",
      "th": "ฉันต้องให้ทาง (vikeplikt) รถจากทางซ้ายด้วย แม้จะเลี้ยวขวาเท่านั้น"
     }
    },
@@ -1868,8 +1868,8 @@
    {
     "id": "A",
     "text": {
-     "no": "Redusere farten slik at jeg kan stanse for trafikk fra høyre jeg ikke ser ennå",
-     "en": "Reduce speed so I can stop for traffic from the right that I cannot yet see",
+     "no": "Redusere farten slik at jeg kan stanse for trafikk fra høyre som jeg ikke ser ennå",
+     "en": "Reduce speed so that I can stop for traffic from the right that I cannot see yet",
      "th": "ลดความเร็วเพื่อให้หยุดได้สำหรับรถจากทางขวาที่ยังมองไม่เห็น"
     }
    },
