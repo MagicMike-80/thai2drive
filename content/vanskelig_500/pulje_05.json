@@ -7,7 +7,7 @@
   "question": {
    "no": "Det er dobbel heltrukket gul linje midt i vegen. Hva gjelder?",
    "en": "There is a double solid yellow line in the middle of the road. What applies?",
-   "th": "มีเส้นเหลืองทึบคู่กลางถนน ข้อใดถูกต้อง?"
+   "th": "มีเส้นเหลืองทึบคู่ (sperrelinje) กลางถนน ข้อใดถูกต้อง?"
   },
   "options": [
    {
@@ -15,31 +15,31 @@
     "text": {
      "no": "Du skal ikke kjøre over linjene, uansett hvilken side du kjører på",
      "en": "You must not cross the lines, whichever side you are on",
-     "th": "ห้ามขับข้ามเส้น ไม่ว่าจะขับอยู่ฝั่งใด"
+     "th": "ห้ามขับข้ามเส้น (sperrelinje) ไม่ว่าจะขับอยู่ฝั่งใด"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du kan kjøre over når det ikke kommer møtende trafikk",
-     "en": "You may cross when no oncoming traffic is coming",
-     "th": "ข้ามเส้นได้เมื่อไม่มีรถสวนมา"
+     "no": "Du kan kjøre over når det ikke kommer møtende trafikk og du har god oversikt",
+     "en": "You may cross when there is no oncoming traffic and you have a clear view",
+     "th": "ข้ามเส้นได้เมื่อไม่มีรถสวนมาและมองเห็นทางข้างหน้าได้ชัดเจน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du kan kjøre over hvis du blinker i god tid",
-     "en": "You may cross if you signal in good time",
-     "th": "ข้ามเส้นได้ถ้าให้สัญญาณไฟเลี้ยวไว้ล่วงหน้า"
+     "no": "Du kan kjøre over hvis du blinker i god tid før du skifter kjørefelt",
+     "en": "You may cross if you signal well in advance before changing lanes",
+     "th": "ข้ามเส้นได้ถ้าให้สัญญาณไฟเลี้ยวไว้ล่วงหน้านานพอก่อนเปลี่ยนเลน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du kan kjøre over hvis farten er under 50 km/t",
-     "en": "You may cross if your speed is below 50 km/h",
-     "th": "ข้ามเส้นได้ถ้าความเร็วต่ำกว่า 50 กม./ชม."
+     "no": "Du kan kjøre over hvis farten din er lavere enn femti kilometer i timen",
+     "en": "You may cross if your speed is lower than fifty kilometres per hour",
+     "th": "ข้ามเส้นได้ถ้าความเร็วของคุณต่ำกว่าห้าสิบกิโลเมตรต่อชั่วโมง"
     }
    }
   ],
@@ -49,7 +49,7 @@
    "en": "A solid yellow line is a barrier line. It applies in both directions, and it does not matter whether there is oncoming traffic. Speed and signalling do not change the ban.",
    "th": "เส้นเหลืองทึบคือเส้นห้ามข้าม (sperrelinje) ใช้กับทั้งสองทิศทาง ไม่ว่าจะมีรถสวนมาหรือไม่ ความเร็วและการให้สัญญาณไม่ทำให้ข้อห้ามเปลี่ยน"
   },
-  "kilde": "Skiltforskriften (vegoppmerking, sperrelinje)",
+  "kilde": "Skiltforskriften, tema vegoppmerking, sperrelinje (paragraf ikke verifisert)",
   "bildebrief": "Landeveg sett bakfra med to parallelle gule heltrukne linjer midt i vegen"
  },
  {
@@ -60,7 +60,7 @@
   "question": {
    "no": "Midt i vegen er det en heltrukket og en stiplet gul linje ved siden av hverandre. Den stiplede linjen er på din side. Hva gjelder?",
    "en": "The road has a solid and a dashed yellow line side by side. The dashed line is on your side. What applies?",
-   "th": "กลางถนนมีเส้นเหลืองทึบและเส้นประอยู่ติดกัน เส้นประอยู่ฝั่งของคุณ ข้อใดถูกต้อง?"
+   "th": "กลางถนนมีเส้นเหลืองทึบ (sperrelinje) และเส้นประอยู่ติดกัน เส้นประอยู่ฝั่งของคุณ ข้อใดถูกต้อง?"
   },
   "options": [
    {
@@ -68,31 +68,31 @@
     "text": {
      "no": "Du kan kjøre over linjene når det er trygt, for eksempel for å forbikjøre",
      "en": "You may cross the lines when it is safe, for example to overtake",
-     "th": "คุณข้ามเส้นได้เมื่อปลอดภัย เช่น เพื่อแซง"
+     "th": "คุณข้ามเส้นได้เมื่อปลอดภัย เช่น เพื่อแซง (forbikjøring)"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du må ikke kjøre over, fordi en av linjene er heltrukket",
-     "en": "You must not cross, because one of the lines is solid",
-     "th": "ห้ามข้าม เพราะมีเส้นหนึ่งเป็นเส้นทึบ"
+     "no": "Du må ikke kjøre over, siden den ene av de to linjene er heltrukket",
+     "en": "You must not cross, since one of the two lines is solid",
+     "th": "ห้ามข้าม เพราะหนึ่งในสองเส้นเป็นเส้นทึบ (sperrelinje)"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du kan bare kjøre over for å svinge til høyre",
-     "en": "You may only cross in order to turn right",
-     "th": "ข้ามได้เฉพาะเพื่อเลี้ยวขวา"
+     "no": "Du kan bare kjøre over for å svinge av til høyre ved neste kryss",
+     "en": "You may only cross in order to turn off to the right at the next junction",
+     "th": "ข้ามได้เฉพาะเมื่อจะเลี้ยวออกไปทางขวาที่ทางแยก (kryss) ถัดไป"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du kan bare kjøre over hvis du har tung last",
-     "en": "You may only cross if you carry a heavy load",
-     "th": "ข้ามได้เฉพาะเมื่อบรรทุกของหนัก"
+     "no": "Du kan bare kjøre over hvis du kjører et tungt lastet kjøretøy",
+     "en": "You may only cross if you are driving a heavily loaded vehicle",
+     "th": "ข้ามได้เฉพาะเมื่อขับรถที่บรรทุกของหนัก"
     }
    }
   ],
@@ -102,7 +102,7 @@
    "en": "The line on your side decides. If it is dashed, you may cross when it is safe. Drivers coming towards you have the solid line on their side and must not cross.",
    "th": "เส้นที่อยู่ฝั่งของคุณเป็นตัวตัดสิน ถ้าเป็นเส้นประ คุณข้ามได้เมื่อปลอดภัย ส่วนรถที่สวนมามีเส้นทึบอยู่ฝั่งตน จึงห้ามข้าม"
   },
-  "kilde": "Skiltforskriften (vegoppmerking, sperrelinje med stiplet linje)",
+  "kilde": "Skiltforskriften, tema vegoppmerking, sperrelinje med stiplet linje (paragraf ikke verifisert)",
   "bildebrief": "Veg der midtlinja har en heltrukket og en stiplet gul linje side om side"
  },
  {
@@ -113,7 +113,7 @@
   "question": {
    "no": "Midtlinja på landeveien går over til lange gule streker med korte mellomrom. Hva varsler det?",
    "en": "The centre line on a country road changes to long yellow dashes with short gaps. What does it warn of?",
-   "th": "เส้นกลางถนนเปลี่ยนเป็นขีดเหลืองยาวและช่องว่างสั้น เตือนอะไร?"
+   "th": "เส้นกลางถนน (midtlinje) เปลี่ยนเป็นขีดเหลืองยาวและช่องว่างสั้น เตือนอะไร?"
   },
   "options": [
    {
@@ -121,31 +121,31 @@
     "text": {
      "no": "At det snart kommer sperrelinje der du ikke kan kjøre over",
      "en": "A barrier line is coming up where you may not cross",
-     "th": "ข้างหน้าจะมีเส้นห้ามข้าม ซึ่งคุณข้ามไม่ได้"
+     "th": "ข้างหน้าจะมีเส้นห้ามข้าม (sperrelinje) ซึ่งคุณข้ามไม่ได้"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "At forbikjøringsforbudet er opphevet",
-     "en": "The overtaking ban has ended",
-     "th": "ยกเลิกข้อห้ามแซงแล้ว"
+     "no": "At forbudet mot forbikjøring er opphevet på resten av strekningen",
+     "en": "That the ban on overtaking is lifted for the rest of the stretch",
+     "th": "ข้อห้ามแซง (forbikjøring) ถูกยกเลิกตลอดช่วงที่เหลือ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "At vegen blir smalere og har ett kjørefelt",
-     "en": "The road narrows to a single lane",
-     "th": "ถนนแคบลงเหลือเลนเดียว"
+     "no": "At vegen snart blir smalere og bare har ett kjørefelt igjen",
+     "en": "That the road soon narrows and has only one lane left",
+     "th": "ถนนจะแคบลงในไม่ช้าและเหลือเพียงเลนเดียว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "At det kommer gangfelt uten skilt",
-     "en": "A pedestrian crossing is coming with no sign",
-     "th": "จะมีทางม้าลายโดยไม่มีป้าย"
+     "no": "At det snart kommer et gangfelt som ikke er skiltet",
+     "en": "That a pedestrian crossing without a sign is coming soon",
+     "th": "จะมีทางม้าลาย (gangfelt) ที่ไม่มีป้ายอยู่ข้างหน้า"
     }
    }
   ],
@@ -153,9 +153,9 @@
   "explanation": {
    "no": "Varsellinjen har lengre streker enn mellomrom. Den forteller at sperrelinje følger, så du bør fullføre eller avbryte en forbikjøring i god tid.",
    "en": "A warning line has longer dashes than gaps. It tells you a barrier line follows, so you should finish or abort an overtaking in good time.",
-   "th": "เส้นเตือนมีขีดยาวกว่าช่องว่าง บอกว่าข้างหน้าเป็นเส้นห้ามข้าม จึงควรแซงให้เสร็จหรือยกเลิกการแซงตั้งแต่เนิ่นๆ"
+   "th": "เส้นเตือน (varsellinje) มีขีดยาวกว่าช่องว่าง บอกว่าข้างหน้าเป็นเส้นห้ามข้าม (sperrelinje) จึงควรแซง (forbikjøring) ให้เสร็จหรือยกเลิกการแซงตั้งแต่เนิ่นๆ"
   },
-  "kilde": "Skiltforskriften (vegoppmerking, varsellinje)",
+  "kilde": "Skiltforskriften, tema vegoppmerking, varsellinje (paragraf ikke verifisert)",
   "bildebrief": "Landeveg med midtlinje der de gule strekene blir lengre og mellomrommene kortere"
  },
  {
@@ -174,7 +174,7 @@
     "text": {
      "no": "Du har vikeplikt for bilen i feltet du skal inn i",
      "en": "You must give way to the car in the lane you are entering",
-     "th": "คุณต้องให้ทางรถในเลนที่คุณจะเข้าไป"
+     "th": "คุณต้องให้ทาง (vikeplikt) รถในเลนที่คุณจะเข้าไป"
     }
    },
    {
@@ -182,7 +182,7 @@
     "text": {
      "no": "Bilen i venstre felt har vikeplikt, fordi du blinker",
      "en": "The car in the left lane must give way, because you signal",
-     "th": "รถในเลนซ้ายต้องให้ทาง เพราะคุณให้สัญญาณ"
+     "th": "รถในเลนซ้ายต้องให้ทาง (vikeplikt) เพราะคุณให้สัญญาณ"
     }
    },
    {
@@ -190,7 +190,7 @@
     "text": {
      "no": "Den som kjører raskest har forkjørsrett",
      "en": "The fastest driver has priority",
-     "th": "คนที่ขับเร็วที่สุดมีสิทธิไปก่อน"
+     "th": "คนที่ขับเร็วที่สุดมีสิทธิไปก่อน (forkjørsrett)"
     }
    },
    {
@@ -198,7 +198,7 @@
     "text": {
      "no": "Dere deler og kjører om hverandre uten vikeplikt",
      "en": "You take turns, with no duty to give way",
-     "th": "ผลัดกันไปโดยไม่มีหน้าที่ต้องให้ทาง"
+     "th": "ผลัดกันไปโดยไม่มีหน้าที่ต้องให้ทาง (vikeplikt)"
     }
    }
   ],
@@ -208,7 +208,7 @@
    "en": "The driver changing lane must not hinder others. A dashed line lets you cross, but you must give way to traffic in the lane you are entering.",
    "th": "ผู้เปลี่ยนเลนต้องไม่กีดขวางผู้อื่น เส้นประให้ข้ามได้ แต่ต้องให้ทางรถในเลนที่จะเข้าไป (vikeplikt)"
   },
-  "kilde": "Trafikkreglene (kjørefeltskifte) / Skiltforskriften",
+  "kilde": "Trafikkreglene, tema kjørefeltskifte (paragraf ikke verifisert)",
   "bildebrief": "Firefelts veg med hvit stiplet linje mellom to felt i samme retning og en bil i nabofeltet"
  },
  {
@@ -261,7 +261,7 @@
    "en": "An arrow on the road shows the direction the lane is for. A single arrow to the right means all drivers in the lane must turn right.",
    "th": "ลูกศรบนพื้นถนนบอกทิศทางของเลน ลูกศรชี้ขวาอย่างเดียวหมายความว่าทุกคันในเลนต้องเลี้ยวขวา"
   },
-  "kilde": "Skiltforskriften (vegoppmerking, pil i kjørefelt)",
+  "kilde": "Skiltforskriften, tema vegoppmerking, pil i kjørefelt (paragraf ikke verifisert)",
   "bildebrief": "Kjørefelt rett før kryss med hvit pil på vegbanen som peker bare til høyre"
  },
  {
@@ -272,7 +272,7 @@
   "question": {
    "no": "Foran et stoppskilt er det en hvit heltrukket linje tvers over vegen. Hvor skal du stoppe?",
    "en": "There is a white solid line across the road at a stop sign. Where must you stop?",
-   "th": "หน้าป้ายหยุดมีเส้นขาวทึบขวางถนน ต้องหยุดตรงไหน?"
+   "th": "หน้าป้ายหยุด (stoppskilt) มีเส้นขาวทึบ (stopplinje)ขวางถนน ต้องหยุดตรงไหน?"
   },
   "options": [
    {
@@ -312,9 +312,9 @@
   "explanation": {
    "no": "Stopplinjen viser hvor du skal stanse. Du skal stoppe helt foran linjen og ikke kjøre videre før du kan gjøre det trygt.",
    "en": "The stop line shows where to stop. You must stop fully before the line and not continue until it is safe.",
-   "th": "เส้นหยุดบอกจุดที่ต้องหยุด ต้องหยุดสนิทก่อนถึงเส้น และไม่ออกตัวต่อจนกว่าจะปลอดภัย"
+   "th": "เส้นหยุด (stopplinje) บอกจุดที่ต้องหยุด ต้องหยุดสนิทก่อนถึงเส้น และไม่ออกตัวต่อจนกว่าจะปลอดภัย"
   },
-  "kilde": "Trafikkreglene (stopp og vikeplikt) / Skiltforskriften",
+  "kilde": "Trafikkreglene, tema stopp og vikeplikt, stopplinje (paragraf ikke verifisert)",
   "bildebrief": "Kryss med hvit heltrukket tverrlinje foran stoppskilt"
  },
  {
@@ -325,7 +325,7 @@
   "question": {
    "no": "Du kjører mot et kryss og ser hvite trekanter (haitenner) malt tvers over ditt kjørefelt. Hva betyr det?",
    "en": "You approach a junction and see white triangles (shark teeth) painted across your lane. What does it mean?",
-   "th": "คุณขับเข้าใกล้ทางแยกและเห็นสามเหลี่ยมสีขาว (ฟันฉลาม) ทาขวางเลนของคุณ หมายความว่าอะไร?"
+   "th": "คุณขับเข้าใกล้ทางแยก (kryss) และเห็นสามเหลี่ยมสีขาว ฟันฉลาม (haitenner) ทาขวางเลนของคุณ หมายความว่าอะไร?"
   },
   "options": [
    {
@@ -333,7 +333,7 @@
     "text": {
      "no": "At du har vikeplikt i krysset",
      "en": "You have a duty to give way at the junction",
-     "th": "คุณมีหน้าที่ให้ทาง (vikeplikt) ที่ทางแยก"
+     "th": "คุณมีหน้าที่ให้ทาง (vikeplikt) ที่ทางแยก (kryss)"
     }
    },
    {
@@ -341,7 +341,7 @@
     "text": {
      "no": "At du har forkjørsrett i krysset",
      "en": "You have priority at the junction",
-     "th": "คุณมีสิทธิไปก่อนที่ทางแยก"
+     "th": "คุณมีสิทธิไปก่อน (forkjørsrett) ที่ทางแยก (kryss)"
     }
    },
    {
@@ -365,9 +365,9 @@
   "explanation": {
    "no": "Vikelinja (haitenner) forsterker vikeplikten, som skiltet også viser. Du må se etter trafikk på vegen du skal inn på, men ikke stoppe hvis vegen er fri.",
    "en": "The give-way line (shark teeth) reinforces the duty to give way. You must check traffic on the road you enter, but need not stop if it is clear.",
-   "th": "เส้นฟันฉลามย้ำหน้าที่ให้ทาง ต้องดูรถบนถนนที่จะเข้า แต่ไม่ต้องหยุดถ้าถนนว่าง"
+   "th": "เส้นฟันฉลาม (vikelinje) ย้ำหน้าที่ให้ทาง (vikeplikt) ต้องดูรถบนถนนที่จะเข้า แต่ไม่ต้องหยุดถ้าถนนว่าง"
   },
-  "kilde": "Trafikkreglene (vikeplikt) / Skiltforskriften (vikelinje)",
+  "kilde": "Skiltforskriften, tema vegoppmerking, vikelinje (haitenner) (paragraf ikke verifisert)",
   "bildebrief": "Sidevei der hvit trekantlinje (haitenner) er malt på vegbanen"
  },
  {
@@ -378,7 +378,7 @@
   "question": {
    "no": "Hva gjelder for forbikjøring like før et gangfelt?",
    "en": "What applies to overtaking just before a pedestrian crossing?",
-   "th": "ข้อใดถูกต้องเกี่ยวกับการแซงก่อนถึงทางม้าลาย?"
+   "th": "ข้อใดถูกต้องเกี่ยวกับการแซง (forbikjøring) ก่อนถึงทางม้าลาย (gangfelt)?"
   },
   "options": [
    {
@@ -386,7 +386,7 @@
     "text": {
      "no": "Det er forbudt å forbikjøre like før og i gangfeltet",
      "en": "Overtaking is prohibited just before and in the crossing",
-     "th": "ห้ามแซงก่อนถึงและในทางม้าลาย"
+     "th": "ห้ามแซง (forbikjøring) ก่อนถึงและในทางม้าลาย (gangfelt)"
     }
    },
    {
@@ -394,7 +394,7 @@
     "text": {
      "no": "Det er lov hvis ingen fotgjengere er å se",
      "en": "It is allowed if no pedestrians are visible",
-     "th": "แซงได้ถ้าไม่เห็นคนเดินเท้า"
+     "th": "แซง (forbikjøring) ได้ถ้าไม่เห็นคนเดินเท้า"
     }
    },
    {
@@ -402,7 +402,7 @@
     "text": {
      "no": "Det er lov hvis du kjører saktere enn 30 km/t",
      "en": "It is allowed if you drive slower than 30 km/h",
-     "th": "แซงได้ถ้าขับช้ากว่า 30 กม./ชม."
+     "th": "แซง (forbikjøring) ได้ถ้าขับช้ากว่า 30 กม./ชม."
     }
    },
    {
@@ -410,7 +410,7 @@
     "text": {
      "no": "Det er lov når kjøretøyet foran er stanset",
      "en": "It is allowed when the vehicle ahead has stopped",
-     "th": "แซงได้เมื่อรถคันหน้าหยุดอยู่"
+     "th": "แซง (forbikjøring) ได้เมื่อรถคันหน้าหยุดอยู่"
     }
    }
   ],
@@ -418,9 +418,9 @@
   "explanation": {
    "no": "Fotgjengere kan skjules av kjøretøyet foran, og du ser dem for sent. Derfor er forbikjøring forbudt like før og i gangfelt, også uten fotgjengere i sikte.",
    "en": "Pedestrians can be hidden by the vehicle ahead, so you see them too late. Overtaking is therefore banned just before and in a crossing, even with nobody in sight.",
-   "th": "คนเดินเท้าอาจถูกรถคันหน้าบัง ทำให้เห็นช้า จึงห้ามแซงก่อนถึงและในทางม้าลาย แม้ไม่เห็นใครเลยก็ตาม"
+   "th": "คนเดินเท้าอาจถูกรถคันหน้าบัง ทำให้เห็นช้า จึงห้ามแซง (forbikjøring) ก่อนถึงและในทางม้าลาย (gangfelt) แม้ไม่เห็นใครเลยก็ตาม"
   },
-  "kilde": "Trafikkreglene (forbikjøring)",
+  "kilde": "Trafikkreglene, tema forbikjøring ved gangfelt (paragraf ikke verifisert)",
   "bildebrief": "Gangfelt med bil som nærmer seg bakfra en annen bil som kjører sakte"
  },
  {
@@ -431,7 +431,7 @@
   "question": {
    "no": "Du nærmer deg en planovergang. Hva gjelder for forbikjøring?",
    "en": "You approach a level crossing. What applies to overtaking?",
-   "th": "คุณใกล้ทางรถไฟตัดผ่าน ข้อใดถูกต้องเกี่ยวกับการแซง?"
+   "th": "คุณใกล้ทางรถไฟตัดผ่าน (planovergang) ข้อใดถูกต้องเกี่ยวกับการแซง (forbikjøring)?"
   },
   "options": [
    {
@@ -439,7 +439,7 @@
     "text": {
      "no": "Forbikjøring er forbudt like før og på planovergangen",
      "en": "Overtaking is prohibited just before and on the crossing",
-     "th": "ห้ามแซงก่อนถึงและบนทางรถไฟตัดผ่าน"
+     "th": "ห้ามแซง (forbikjøring) ก่อนถึงและบนทางรถไฟตัดผ่าน (planovergang)"
     }
    },
    {
@@ -447,7 +447,7 @@
     "text": {
      "no": "Forbikjøring er lov hvis det ikke er tog i sikte",
      "en": "Overtaking is allowed if no train is in sight",
-     "th": "แซงได้ถ้าไม่เห็นรถไฟ"
+     "th": "แซง (forbikjøring) ได้ถ้าไม่เห็นรถไฟ"
     }
    },
    {
@@ -455,15 +455,15 @@
     "text": {
      "no": "Forbikjøring er lov hvis du er raskt over",
      "en": "Overtaking is allowed if you cross quickly",
-     "th": "แซงได้ถ้าข้ามไปอย่างรวดเร็ว"
+     "th": "แซง (forbikjøring) ได้ถ้าข้ามไปอย่างรวดเร็ว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Forbikjøring er lov av traktor og sykkel",
-     "en": "Overtaking is allowed for tractors and bicycles",
-     "th": "แซงได้เฉพาะรถแทรกเตอร์และจักรยาน"
+     "no": "Forbikjøring er lov hvis du holder under 20 km/t hele veien",
+     "en": "Overtaking is allowed if you stay below 20 km/h all the way",
+     "th": "แซง (forbikjøring) ได้ถ้าคุณขับต่ำกว่า 20 กม./ชม. ตลอดทาง"
     }
    }
   ],
@@ -471,9 +471,9 @@
   "explanation": {
    "no": "Ved planovergang er det ekstra farlig å være på feil side av vegen, og sikten kan være dårlig. Derfor er det forbudt å forbikjøre like før og på overgangen.",
    "en": "At a level crossing it is extra dangerous to be on the wrong side, and visibility can be poor. Overtaking just before and on the crossing is therefore banned.",
-   "th": "ที่ทางรถไฟตัดผ่านอันตรายมากถ้าอยู่ผิดฝั่งถนน และทัศนวิสัยอาจแย่ จึงห้ามแซงก่อนถึงและบนทางข้าม"
+   "th": "ที่ทางรถไฟตัดผ่าน (planovergang) อันตรายมากถ้าอยู่ผิดฝั่งถนน และทัศนวิสัยอาจแย่ จึงห้ามแซง (forbikjøring) ก่อนถึงและบนทางข้าม"
   },
-  "kilde": "Trafikkreglene (planovergang, forbikjøring)",
+  "kilde": "Trafikkreglene, tema forbikjøring ved planovergang (paragraf ikke verifisert)",
   "bildebrief": "Landeveg frem mot planovergang med andreaskors"
  },
  {
@@ -482,52 +482,52 @@
   "category": "Traffic Rules",
   "difficulty": "hard",
   "question": {
-   "no": "I et kryss er det malt et gult rutenett (gule kryssende linjer) på kjørebanen. Hva gjelder?",
-   "en": "A junction has a yellow grid (crossing yellow lines) painted on the carriageway. What applies?",
-   "th": "ที่ทางแยกมีตารางเส้นสีเหลืองทาบนผิวถนน ข้อใดถูกต้อง?"
+   "no": "Du kjører på en smal veg uten midtlinje. På din side står en bil parkert, og en bil kommer mot deg. Hvem skal vike?",
+   "en": "You are driving on a narrow road with no centre line. A car is parked on your side, and another car is coming towards you. Who must give way?",
+   "th": "คุณขับบนถนนแคบที่ไม่มีเส้นกลางถนน (midtlinje) มีรถจอดอยู่ฝั่งของคุณ และมีรถอีกคันสวนมา ใครต้องให้ทาง (vikeplikt)?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Du skal ikke stanse innenfor merket",
-     "en": "You must not stop within the marking",
-     "th": "ห้ามหยุดรถภายในบริเวณที่ทาเครื่องหมาย"
+     "no": "Du, fordi det er du som har hindringen på din side av vegen",
+     "en": "You, because you are the one with the obstruction on your side of the road",
+     "th": "คุณ เพราะคุณเป็นฝ่ายที่มีสิ่งกีดขวางอยู่ฝั่งของตน"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du kan parkere der i inntil fem minutter",
-     "en": "You may park there for up to five minutes",
-     "th": "จอดได้ไม่เกินห้านาที"
+     "no": "Den møtende føreren, fordi han har best oversikt over situasjonen",
+     "en": "The oncoming driver, because he has the best overview of the situation",
+     "th": "คนขับที่สวนมา เพราะเขามองเห็นสถานการณ์ได้ดีที่สุด"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Merket gjelder bare for lastebiler",
-     "en": "The marking applies only to lorries",
-     "th": "ใช้กับรถบรรทุกเท่านั้น"
+     "no": "Den som kjører med høyest fart, fordi han trenger lengst bremselengde",
+     "en": "The one driving fastest, because he needs the longest braking distance",
+     "th": "คนที่ขับเร็วที่สุด เพราะต้องใช้ระยะเบรกยาวที่สุด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du må stanse for å slippe ut fotgjengere",
-     "en": "You must stop to let pedestrians out",
-     "th": "ต้องหยุดเพื่อให้คนเดินเท้าออกมา"
+     "no": "Den som blinker først, fordi det viser at han vil forbi",
+     "en": "Whoever signals first, because it shows that he intends to pass",
+     "th": "คนที่ให้สัญญาณก่อน เพราะแสดงว่าเขาต้องการผ่าน"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Det gule rutenettet markerer et område som skal holdes åpent. Du skal ikke bli stående der, for da blokkerer du krysset.",
-   "en": "The yellow grid marks an area that must be kept clear. You must not stand there, because you would block the junction.",
-   "th": "ตารางสีเหลืองระบุพื้นที่ที่ต้องเว้นให้โล่ง ห้ามหยุดค้างอยู่ เพราะจะกีดขวางทางแยก"
+   "no": "Når vegen er så smal at to biler ikke kan møtes, må den som har hindring på sin side vente og la møtende passere. Det er hindringen som avgjør, ikke fart eller hvem som kom først.",
+   "en": "When the road is so narrow that two cars cannot pass each other, the driver with an obstruction on his side must wait and let the oncoming car through. The obstruction decides, not speed or who arrived first.",
+   "th": "เมื่อถนนแคบจนรถสองคันผ่านกันไม่ได้ ฝ่ายที่มีสิ่งกีดขวางอยู่ฝั่งของตนต้องรอและให้รถที่สวนมาผ่านไปก่อน สิ่งกีดขวางเป็นตัวตัดสิน ไม่ใช่ความเร็วหรือใครมาถึงก่อน"
   },
-  "kilde": "Trafikkreglene (stans og parkering) / Skiltforskriften (gul rutemerking)",
-  "bildebrief": "Kryss i by med gult rutenett malt midt i krysset"
+  "kilde": "Trafikkreglene, tema møte på smal veg, hindring på egen side (paragraf ikke verifisert)",
+  "bildebrief": "Smal boliggate uten midtlinje, parkert bil ved høyre vegkant og en møtende bil litt lenger fremme"
  },
  {
   "id": "VQ-05-11",
@@ -551,25 +551,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Kjøre midt i vegen siden linjene mangler",
-     "en": "Drive in the middle of the road since the lines are missing",
-     "th": "ขับกลางถนนเพราะไม่มีเส้น"
+     "no": "Kjøre midt i vegen, siden det ikke er noen linjer å følge",
+     "en": "Drive in the middle of the road, since there are no lines to follow",
+     "th": "ขับกลางถนน เพราะไม่มีเส้นให้ตาม"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Ignorere skiltene til linjene vises igjen",
-     "en": "Ignore the signs until the lines appear again",
-     "th": "ไม่ต้องสนใจป้ายจนกว่าเส้นจะโผล่"
+     "no": "Ignorere skiltene til linjene blir synlige igjen i snøen",
+     "en": "Ignore the signs until the lines become visible again in the snow",
+     "th": "ไม่ต้องสนใจป้ายจนกว่าเส้นจะมองเห็นได้อีกครั้งในหิมะ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Kjøre på venstre side for bedre sikt",
-     "en": "Drive on the left side for better view",
-     "th": "ขับชิดซ้ายเพื่อมองเห็นดีขึ้น"
+     "no": "Kjøre på venstre side av vegen for å få bedre sikt fremover",
+     "en": "Drive on the left-hand side of the road to get a better view ahead",
+     "th": "ขับชิดซ้ายของถนนเพื่อให้มองเห็นข้างหน้าดีขึ้น"
     }
    }
   ],
@@ -579,7 +579,7 @@
    "en": "You must always keep to the right and adapt your speed to conditions. Signs apply even if the markings are not visible.",
    "th": "ต้องขับชิดขวา (ทางฝั่งของตน) เสมอ และปรับความเร็วตามสภาพ ป้ายยังมีผลแม้มองไม่เห็นเส้น"
   },
-  "kilde": "Skiltforskriften (vegoppmerking, kantlinje)",
+  "kilde": "Skiltforskriften, tema vegoppmerking (paragraf ikke verifisert)",
   "bildebrief": "Landeveg i mørket der snø dekker midtlinja og skilt viser forkjørsvei"
  },
  {
@@ -590,7 +590,7 @@
   "question": {
    "no": "I et lyskryss er det malt en sykkelboks mellom to stopplinjer. Rødt lys. Hvor skal en bilfører stanse?",
    "en": "At a signal-controlled junction a bicycle box is painted between two stop lines. The light is red. Where must a driver stop?",
-   "th": "ที่สี่แยกไฟจราจรมีช่องจักรยานระหว่างเส้นหยุดสองเส้น ไฟแดง คนขับรถยนต์ต้องหยุดตรงไหน?"
+   "th": "ที่สี่แยกไฟจราจรมีช่องจักรยาน (sykkelboks) ระหว่างเส้นหยุด (stopplinje) สองเส้น ไฟแดง คนขับรถยนต์ต้องหยุดตรงไหน?"
   },
   "options": [
    {
@@ -598,31 +598,31 @@
     "text": {
      "no": "Bak den første stopplinjen, foran sykkelboksen",
      "en": "Behind the first stop line, before the bicycle box",
-     "th": "หลังเส้นหยุดเส้นแรก ก่อนถึงช่องจักรยาน"
+     "th": "หลังเส้นหยุด (stopplinje) เส้นแรก ก่อนถึงช่องจักรยาน (sykkelboks)"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Inne i sykkelboksen så langt frem som mulig",
-     "en": "Inside the box as far forward as possible",
-     "th": "ในช่องจักรยานให้ชิดด้านหน้าที่สุด"
+     "no": "Inne i sykkelboksen så langt frem som mulig, foran de andre bilene",
+     "en": "Inside the bike box as far forward as possible, ahead of the other cars",
+     "th": "ในช่องจักรยาน (sykkelboks) ให้ชิดด้านหน้าที่สุด หน้ารถคันอื่นๆ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Ved den andre stopplinjen",
-     "en": "At the second stop line",
-     "th": "ที่เส้นหยุดเส้นที่สอง"
+     "no": "Ved den andre stopplinjen, helt fremme ved selve lyskrysset",
+     "en": "At the second stop line, right up at the signal itself",
+     "th": "ที่เส้นหยุด (stopplinje) เส้นที่สอง ใกล้สัญญาณไฟมากที่สุด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Hvor som helst så lenge rutene er frie",
-     "en": "Anywhere as long as the lanes are free",
-     "th": "ที่ไหนก็ได้ตราบที่เลนว่าง"
+     "no": "Hvor som helst, så lenge det ikke står syklister i boksen",
+     "en": "Anywhere you like, as long as there are no cyclists in the box",
+     "th": "ที่ไหนก็ได้ ตราบที่ไม่มีนักปั่นจักรยานอยู่ในช่อง"
     }
    }
   ],
@@ -630,9 +630,9 @@
   "explanation": {
    "no": "Sykkelboksen er reservert for syklister, slik at de står synlig foran bilene. Bilene skal stoppe bak den første linjen.",
    "en": "The bicycle box is reserved for cyclists so they stand visibly in front of cars. Cars must stop behind the first line.",
-   "th": "ช่องจักรยานสงวนไว้ให้ผู้ปั่นจักรยาน เพื่อให้เห็นชัดอยู่หน้ารถ รถยนต์ต้องหยุดหลังเส้นแรก"
+   "th": "ช่องจักรยาน (sykkelboks) สงวนไว้ให้ผู้ปั่นจักรยาน เพื่อให้เห็นชัดอยู่หน้ารถ รถยนต์ต้องหยุดหลังเส้นแรก"
   },
-  "kilde": "Trafikkreglene (lyssignal) / Skiltforskriften (sykkelboks)",
+  "kilde": "Skiltforskriften, tema vegoppmerking, sykkelboks (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med sykkelboks malt mellom to stopplinjer"
  },
  {
@@ -643,39 +643,39 @@
   "question": {
    "no": "Du står i kø og blir stående rett i et gangfelt uten fotgjengere. Er det lov?",
    "en": "You stand in a queue and end up directly on a pedestrian crossing with no pedestrians. Is that allowed?",
-   "th": "คุณติดแถวและหยุดอยู่บนทางม้าลายพอดี ไม่มีคนข้าม ได้หรือไม่?"
+   "th": "คุณติดแถวและหยุดอยู่บนทางม้าลาย (gangfelt) พอดี ไม่มีคนข้าม ได้หรือไม่?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Nei, du skal ikke stanse i gangfeltet, men bli stående foran det",
-     "en": "No, you must not stop in the crossing but remain before it",
-     "th": "ไม่ได้ ต้องไม่หยุดบนทางม้าลาย ให้รออยู่ก่อนถึง"
+     "no": "Nei, du skal bli stående foran gangfeltet og ikke inne i det",
+     "en": "No, you must stay in front of the crossing and not on it",
+     "th": "ไม่ได้ ต้องรออยู่ก่อนถึงทางม้าลาย (gangfelt) และห้ามหยุดบนทางม้าลาย"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Ja, så lenge ingen fotgjengere venter",
-     "en": "Yes, as long as no pedestrians are waiting",
-     "th": "ได้ ตราบใดที่ไม่มีคนรอข้าม"
+     "no": "Ja, det er lov så lenge ingen fotgjengere står og venter ved fortauskanten",
+     "en": "Yes, it is allowed as long as no pedestrians are waiting at the kerb",
+     "th": "ได้ ตราบใดที่ไม่มีคนเดินเท้ายืนรออยู่ริมทางเท้า"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Ja, hvis du har varselblink på",
-     "en": "Yes, if you have hazard lights on",
-     "th": "ได้ ถ้าเปิดไฟฉุกเฉิน"
+     "no": "Ja, hvis du har satt på varselblink for å vise at du står i kø",
+     "en": "Yes, if you have switched on your hazard lights to show you are in a queue",
+     "th": "ได้ ถ้าเปิดไฟฉุกเฉิน (varselblink) เพื่อบอกว่าติดอยู่ในแถว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Ja, i inntil ett minutt",
-     "en": "Yes, for up to one minute",
-     "th": "ได้ ไม่เกินหนึ่งนาที"
+     "no": "Ja, men bare i inntil ett minutt mens køen står helt stille",
+     "en": "Yes, but only for up to one minute while the queue is completely stationary",
+     "th": "ได้ แต่ไม่เกินหนึ่งนาทีเมื่อแถวรถหยุดนิ่งสนิท"
     }
    }
   ],
@@ -683,9 +683,9 @@
   "explanation": {
    "no": "Du skal ikke stanse i gangfelt, og du bør ikke kjøre inn i det hvis du blir stående der. Da blokkerer du de gående.",
    "en": "You must not stop in a pedestrian crossing, and you should not drive into it if you will end up standing there. That blocks pedestrians.",
-   "th": "ห้ามหยุดบนทางม้าลาย และไม่ควรขับเข้าไปถ้าจะต้องค้างอยู่ เพราะจะกีดขวางคนเดินเท้า"
+   "th": "ห้ามหยุดบนทางม้าลาย (gangfelt) และไม่ควรขับเข้าไปถ้าจะต้องค้างอยู่ เพราะจะกีดขวางคนเดินเท้า"
   },
-  "kilde": "Trafikkreglene (stans og parkering)",
+  "kilde": "Trafikkreglene, tema stans og parkering i gangfelt (paragraf ikke verifisert)",
   "bildebrief": "Gangfelt der en bil står stille i kø"
  },
  {
@@ -696,39 +696,39 @@
   "question": {
    "no": "Midtlinja er gul og stiplet. Bilen foran kjører sakte. Hva gjelder for forbikjøring?",
    "en": "The centre line is yellow and dashed. The car ahead drives slowly. What applies to overtaking?",
-   "th": "เส้นกลางเป็นสีเหลืองประ รถคันหน้าขับช้า ข้อใดถูกต้องเกี่ยวกับการแซง?"
+   "th": "เส้นกลาง (midtlinje) เป็นสีเหลืองประ รถคันหน้าขับช้า ข้อใดถูกต้องเกี่ยวกับการแซง (forbikjøring)?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Linjen forbyr det ikke, men du må ha god sikt og kunne gjøre det trygt",
-     "en": "The line does not forbid it, but you need good view and must do it safely",
-     "th": "เส้นไม่ห้าม แต่ต้องมองเห็นดีและแซงอย่างปลอดภัย"
+     "no": "Linja forbyr det ikke, men det krever god sikt og trygg avstand",
+     "en": "The line does not forbid it, but you need a clear view and a safe gap",
+     "th": "เส้นไม่ห้าม แต่ต้องมองเห็นชัดและมีช่องว่างปลอดภัยพอ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du kan forbikjøre uansett sikt",
-     "en": "You may overtake regardless of view",
-     "th": "แซงได้ไม่ว่าจะมองเห็นหรือไม่"
+     "no": "Du kan forbikjøre uansett sikt, siden linjen er stiplet og ikke heltrukket",
+     "en": "You may overtake whatever the visibility, since the line is dashed rather than solid",
+     "th": "แซง (forbikjøring) ได้ไม่ว่าทัศนวิสัยจะเป็นอย่างไร เพราะเส้นเป็นเส้นประไม่ใช่เส้นทึบ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Det er forbudt fordi linjen er gul",
-     "en": "It is forbidden because the line is yellow",
-     "th": "ห้ามเพราะเส้นเป็นสีเหลือง"
+     "no": "Det er forbudt, fordi gule linjer alltid betyr at forbikjøring er forbudt",
+     "en": "It is forbidden, because yellow lines always mean that overtaking is banned",
+     "th": "ห้ามแซง (forbikjøring) เพราะเส้นสีเหลืองหมายถึงห้ามแซงเสมอ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du kan bare forbikjøre hvis den andre bilen blinker høyre",
-     "en": "You may only overtake if the other car signals right",
-     "th": "แซงได้เฉพาะเมื่อรถอีกคันเปิดไฟเลี้ยวขวา"
+     "no": "Du kan bare forbikjøre hvis den andre bilen først blinker til høyre",
+     "en": "You may only overtake if the other car first signals to the right",
+     "th": "แซง (forbikjøring) ได้เฉพาะเมื่อรถอีกคันให้สัญญาณเลี้ยวขวาก่อน"
     }
    }
   ],
@@ -736,9 +736,9 @@
   "explanation": {
    "no": "Gul stiplet midtlinje er ikke en sperrelinje. Du kan krysse for å forbikjøre, men bare når sikten er god og du ikke hindrer eller setter andre i fare.",
    "en": "A dashed yellow centre line is not a barrier line. You may cross to overtake, but only with good view and without hindering or endangering others.",
-   "th": "เส้นกลางสีเหลืองประไม่ใช่เส้นห้ามข้าม ข้ามเพื่อแซงได้ แต่ต้องมองเห็นดีและไม่กีดขวางหรือทำให้ผู้อื่นเสี่ยงอันตราย"
+   "th": "เส้นกลาง (midtlinje) สีเหลืองประไม่ใช่เส้นห้ามข้าม (sperrelinje) ข้ามเพื่อแซง (forbikjøring) ได้ แต่ต้องมองเห็นดีและไม่กีดขวางหรือทำให้ผู้อื่นเสี่ยงอันตราย"
   },
-  "kilde": "Skiltforskriften (vegoppmerking, midtlinje)",
+  "kilde": "Skiltforskriften, tema vegoppmerking, gul midtlinje (paragraf ikke verifisert)",
   "bildebrief": "Svingete landeveg med gul stiplet midtlinje og bil foran som kjører sakte"
  },
  {
@@ -789,9 +789,9 @@
   "explanation": {
    "no": "Rødt lys betyr stopp for alle som ikke har egen grønn pil. I Norge er det ikke lov å svinge til høyre mot rødt, selv om det er tomt.",
    "en": "A red light means stop for everyone who has no green arrow of their own. In Norway you may not turn right on red, even if it is empty.",
-   "th": "ไฟแดงหมายถึงหยุดสำหรับทุกคนที่ไม่มีลูกศรเขียวของตนเอง ในนอร์เวย์ห้ามเลี้ยวขวาตอนไฟแดง แม้ถนนจะว่าง"
+   "th": "ไฟแดงหมายถึงหยุดสำหรับทุกคนที่ไม่มีลูกศรเขียว (grønn pil)ของตนเอง ในนอร์เวย์ห้ามเลี้ยวขวาตอนไฟแดง แม้ถนนจะว่าง"
   },
-  "kilde": "Trafikkreglene (lyssignaler)",
+  "kilde": "Trafikkreglene, tema lyssignaler (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med rødt lys og bil som vil svinge til høyre"
  },
  {
@@ -816,25 +816,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Alltid stoppe, også om det blir brå bremsing",
-     "en": "Always stop, even if braking hard",
-     "th": "หยุดเสมอ แม้ต้องเบรกกะทันหัน"
+     "no": "Alltid stoppe, selv om det betyr at du må bremse brått og hardt",
+     "en": "Always stop, even if it means braking suddenly and hard",
+     "th": "หยุดเสมอ แม้ต้องเบรกกะทันหันและแรง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Alltid kjøre gjennom før det blir rødt",
-     "en": "Always drive through before it turns red",
-     "th": "ขับผ่านเสมอก่อนไฟเป็นสีแดง"
+     "no": "Alltid kjøre gjennom så lenge lyset ikke har blitt rødt ennå",
+     "en": "Always drive through as long as the light has not turned red yet",
+     "th": "ขับผ่านเสมอตราบใดที่ไฟยังไม่เป็นสีแดง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Øke farten for å komme over",
-     "en": "Speed up to get across",
-     "th": "เร่งความเร็วเพื่อผ่านไป"
+     "no": "Øke farten for å komme over før lyset skifter til rødt",
+     "en": "Speed up to get across before the light turns red",
+     "th": "เร่งความเร็วเพื่อข้ามให้ทันก่อนไฟเปลี่ยนเป็นสีแดง"
     }
    }
   ],
@@ -844,7 +844,7 @@
    "en": "Yellow means stop, but not if you cannot do so safely. If you are so close that you would need to brake hard, it is safer to drive through.",
    "th": "ไฟเหลืองหมายถึงให้หยุด แต่ไม่ต้องถ้าหยุดไม่ปลอดภัย หากอยู่ใกล้จนต้องเบรกแรง การขับผ่านปลอดภัยกว่า"
   },
-  "kilde": "Trafikkreglene (lyssignaler, gult lys)",
+  "kilde": "Trafikkreglene, tema lyssignaler, gult lys (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss der lyset skifter til gult når du er nær stopplinjen i 50-sone"
  },
  {
@@ -861,33 +861,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Du skal fortsatt stå stille. Det blir snart grønt",
-     "en": "You must still wait. It will soon turn green",
-     "th": "ยังต้องรออยู่ เดี๋ยวจะเป็นไฟเขียว"
+     "no": "Du skal fortsatt stå stille, grønt lys kommer snart",
+     "en": "You must keep standing still; green is coming soon",
+     "th": "ต้องหยุดรอต่อไป ไฟเขียวจะมาในไม่ช้า"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du kan kjøre forsiktig ut i krysset",
-     "en": "You may drive carefully into the junction",
-     "th": "ขับเข้าทางแยกอย่างระมัดระวังได้"
+     "no": "Du kan kjøre forsiktig ut i krysset siden det snart blir grønt",
+     "en": "You may drive carefully into the junction since it will turn green soon",
+     "th": "ขับเข้าทางแยก (kryss) อย่างระมัดระวังได้ เพราะอีกไม่นานจะเป็นไฟเขียว"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du kan kjøre hvis ingen møter",
-     "en": "You may go if nobody is coming",
-     "th": "ไปได้ถ้าไม่มีรถสวน"
+     "no": "Du kan kjøre hvis ingen møter og ingen kommer fra siden",
+     "en": "You may go if nobody is coming from the other direction or the side",
+     "th": "ไปได้ถ้าไม่มีรถสวนและไม่มีรถมาจากด้านข้าง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Lyset er ute av drift og du følger skiltene",
-     "en": "The signal is out of order and you follow signs",
-     "th": "สัญญาณเสียและคุณทำตามป้าย"
+     "no": "Lyset er ute av drift og du følger skiltene i stedet",
+     "en": "The signal is out of order and you follow the signs instead",
+     "th": "สัญญาณเสียและให้ทำตามป้ายแทน"
     }
    }
   ],
@@ -897,7 +897,7 @@
    "en": "Red and yellow together mean green is coming, but you still have red and must not drive until it turns green.",
    "th": "แดงกับเหลืองพร้อมกันหมายถึงอีกไม่นานจะเป็นเขียว แต่ยังถือเป็นไฟแดง ห้ามออกตัวจนกว่าจะเขียว"
   },
-  "kilde": "Trafikkreglene (lyssignaler)",
+  "kilde": "Trafikkreglene, tema lyssignaler, rødt og gult samtidig (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss der rødt og gult lys lyser samtidig"
  },
  {
@@ -924,7 +924,7 @@
     "text": {
      "no": "Du har forkjørsrett fordi du har grønt",
      "en": "You have priority because you have green",
-     "th": "คุณมีสิทธิไปก่อนเพราะไฟเขียว"
+     "th": "คุณมีสิทธิไปก่อน (forkjørsrett) เพราะไฟเขียว"
     }
    },
    {
@@ -950,7 +950,7 @@
    "en": "When you turn at a signal, you must give way to pedestrians crossing the road you enter, even if you have green.",
    "th": "เมื่อเลี้ยวที่สัญญาณไฟ คุณต้องให้ทางคนเดินเท้าที่ข้ามถนนที่คุณจะเข้า แม้คุณจะมีไฟเขียว (vikeplikt)"
   },
-  "kilde": "Trafikkreglene (vikeplikt for gående)",
+  "kilde": "Trafikkreglene, tema lyssignaler, vikeplikt for gående (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med grønt for deg og samtidig grønt for fotgjengere som krysser vegen du skal inn i"
  },
  {
@@ -961,7 +961,7 @@
   "question": {
    "no": "Du har grønt og skal svinge til venstre. Møtende bil kjører rett frem, også på grønt. Hvem har vikeplikt?",
    "en": "You have green and will turn left. An oncoming car drives straight ahead, also on green. Who must give way?",
-   "th": "คุณมีไฟเขียวและจะเลี้ยวซ้าย รถที่สวนมาตรงไปด้วยไฟเขียวเช่นกัน ใครต้องให้ทาง?"
+   "th": "คุณมีไฟเขียวและจะเลี้ยวซ้าย รถที่สวนมาตรงไปด้วยไฟเขียวเช่นกัน ใครต้องให้ทาง (vikeplikt)?"
   },
   "options": [
    {
@@ -1001,9 +1001,9 @@
   "explanation": {
    "no": "Venstresving krysser møtende kjørebane, og du har vikeplikt for møtende trafikk selv om begge har grønt. Du må vente på en lucke.",
    "en": "A left turn crosses the oncoming lane, so you must give way to oncoming traffic even if both have green. You must wait for a gap.",
-   "th": "การเลี้ยวซ้ายตัดผ่านเลนสวน คุณต้องให้ทางรถสวน แม้ทั้งคู่มีไฟเขียว ต้องรอช่องว่าง"
+   "th": "การเลี้ยวซ้ายตัดผ่านเลนสวน คุณต้องให้ทาง (vikeplikt) รถสวน แม้ทั้งคู่มีไฟเขียว ต้องรอช่องว่าง"
   },
-  "kilde": "Trafikkreglene (vikeplikt ved venstresving)",
+  "kilde": "Trafikkreglene, tema lyssignaler, venstresving (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss uten egen venstresvingsfase, møtende bil kjører rett frem på grønt"
  },
  {
@@ -1014,7 +1014,7 @@
   "question": {
    "no": "Du står i et felt der hovedlyset er rødt, men en grønn pil peker til høyre. Hva kan du gjøre?",
    "en": "In your lane the main light is red, but a green arrow points to the right. What may you do?",
-   "th": "ในเลนของคุณไฟหลักเป็นสีแดง แต่มีลูกศรเขียวชี้ไปทางขวา ทำอะไรได้?"
+   "th": "ในเลนของคุณไฟหลักเป็นสีแดง แต่มีลูกศรเขียว (grønn pil)ชี้ไปทางขวา ทำอะไรได้?"
   },
   "options": [
    {
@@ -1056,7 +1056,7 @@
    "en": "A green arrow applies only to the direction it points. The red main light still applies to every other direction.",
    "th": "ลูกศรเขียวใช้กับทิศที่ชี้เท่านั้น ไฟแดงหลักยังใช้กับทิศทางอื่นทั้งหมด"
   },
-  "kilde": "Trafikkreglene (lyssignaler, pil)",
+  "kilde": "Trafikkreglene, tema lyssignaler, grønn pil (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss der lyset er rødt, men en grønn pil lyser mot høyre"
  },
  {
@@ -1067,7 +1067,7 @@
   "question": {
    "no": "Lyssignalet i et kryss blinker gult, og du har vikepliktskilt. Hva gjelder?",
    "en": "The traffic light at a junction flashes yellow, and you have a give-way sign. What applies?",
-   "th": "สัญญาณไฟที่ทางแยกกะพริบสีเหลือง และคุณมีป้ายให้ทาง ข้อใดถูกต้อง?"
+   "th": "สัญญาณไฟที่ทางแยก (kryss) กะพริบสีเหลือง และคุณมีป้ายให้ทาง (vikepliktskilt) ข้อใดถูกต้อง?"
   },
   "options": [
    {
@@ -1075,7 +1075,7 @@
     "text": {
      "no": "Skiltene gjelder, så du har vikeplikt",
      "en": "The signs apply, so you must give way",
-     "th": "ป้ายมีผล คุณจึงต้องให้ทาง"
+     "th": "ป้ายมีผล คุณจึงต้องให้ทาง (vikeplikt)"
     }
    },
    {
@@ -1083,7 +1083,7 @@
     "text": {
      "no": "Du har forkjørsrett fordi lyset blinker",
      "en": "You have priority because the light flashes",
-     "th": "คุณมีสิทธิไปก่อนเพราะไฟกะพริบ"
+     "th": "คุณมีสิทธิไปก่อน (forkjørsrett) เพราะไฟกะพริบ"
     }
    },
    {
@@ -1099,7 +1099,7 @@
     "text": {
      "no": "Høyreregelen gjelder uansett skilt",
      "en": "The priority-to-the-right rule applies despite signs",
-     "th": "กฎให้ทางรถทางขวามีผลโดยไม่สนป้าย"
+     "th": "กฎให้ทาง (vikeplikt) รถทางขวามีผลโดยไม่สนป้าย"
     }
    }
   ],
@@ -1107,9 +1107,9 @@
   "explanation": {
    "no": "Blinkende gult betyr ikke grønt. Det betyr at du kjører forsiktig og følger skilt og vanlige vikepliktsregler, og vikepliktskiltet gjelder dermed.",
    "en": "Flashing yellow does not mean green. It means drive carefully and follow signs and the normal give-way rules, so your give-way sign applies.",
-   "th": "ไฟเหลืองกะพริบไม่ใช่ไฟเขียว ให้ขับอย่างระมัดระวังและทำตามป้ายกับกฎให้ทางปกติ ดังนั้นป้ายให้ทางมีผล"
+   "th": "ไฟเหลืองกะพริบไม่ใช่ไฟเขียว ให้ขับอย่างระมัดระวังและทำตามป้ายกับกฎให้ทางปกติ ดังนั้นป้ายให้ทาง (vikepliktskilt) มีผล"
   },
-  "kilde": "Trafikkreglene (lyssignal ute av drift, blinkende gult)",
+  "kilde": "Trafikkreglene, tema lyssignaler, blinkende gult (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss der lyset blinker gult og skilt viser vikeplikt for deg"
  },
  {
@@ -1120,39 +1120,39 @@
   "question": {
    "no": "Du har grønt, men det er kø på andre siden, og du vil bli stående midt i krysset. Hva gjør du?",
    "en": "You have green, but there is a queue on the far side and you would be left standing in the junction. What do you do?",
-   "th": "คุณมีไฟเขียว แต่มีรถติดอยู่อีกฝั่ง และคุณจะค้างกลางทางแยก ควรทำอย่างไร?"
+   "th": "คุณมีไฟเขียว แต่มีรถติดอยู่อีกฝั่ง และคุณจะค้างกลางทางแยก (kryss) ควรทำอย่างไร?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Du venter foran krysset til det er plass på andre siden",
-     "en": "You wait before the junction until there is room on the other side",
-     "th": "รอก่อนถึงทางแยกจนกว่าจะมีที่ว่างอีกฝั่ง"
+     "no": "Du venter foran krysset til det er plass videre",
+     "en": "You wait before the junction until there is room beyond it",
+     "th": "รออยู่ก่อนถึงทางแยก (kryss) จนกว่าจะมีที่ว่างต่อไป"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du kjører inn, siden du har grønt",
-     "en": "You drive in, since you have green",
-     "th": "ขับเข้าไปเพราะมีไฟเขียว"
+     "no": "Du kjører inn, siden grønt lys gir deg rett til å kjøre videre",
+     "en": "You drive in, since a green light gives you the right to proceed",
+     "th": "ขับเข้าไป เพราะไฟเขียวให้สิทธิขับต่อไปได้"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du kjører inn og bruker varselblink",
-     "en": "You drive in and use hazard lights",
-     "th": "ขับเข้าไปและเปิดไฟฉุกเฉิน"
+     "no": "Du kjører inn og setter på varselblink hvis du blir stående",
+     "en": "You drive in and switch on your hazard lights if you get stuck",
+     "th": "ขับเข้าไปและเปิดไฟฉุกเฉิน (varselblink) ถ้าติดค้าง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du kjører inn halvveis og stopper",
-     "en": "You drive in halfway and stop",
-     "th": "ขับเข้าไปครึ่งทางแล้วหยุด"
+     "no": "Du kjører inn halvveis og stopper midt i krysset til det løsner",
+     "en": "You drive halfway in and stop in the middle until the queue clears",
+     "th": "ขับเข้าไปครึ่งทางแล้วหยุดกลางทางแยก (kryss) จนกว่ารถจะเคลื่อน"
     }
    }
   ],
@@ -1160,9 +1160,9 @@
   "explanation": {
    "no": "Du skal ikke kjøre inn i et kryss hvis du risikerer å bli stående og sperre for kryssende trafikk. Grønt lys gir deg ikke rett til å blokkere.",
    "en": "You must not enter a junction if you risk standing there and blocking crossing traffic. Green does not give you a right to block.",
-   "th": "ห้ามขับเข้าทางแยกถ้าเสี่ยงจะค้างและขวางรถที่ตัดผ่าน ไฟเขียวไม่ได้ให้สิทธิขวางทาง"
+   "th": "ห้ามขับเข้าทางแยก (kryss) ถ้าเสี่ยงจะค้างและขวางรถที่ตัดผ่าน ไฟเขียวไม่ได้ให้สิทธิขวางทาง"
   },
-  "kilde": "Trafikkreglene (kryss, kø)",
+  "kilde": "Trafikkreglene, tema kryss og kø (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med grønt lys, men kø på andre siden av krysset"
  },
  {
@@ -1173,7 +1173,7 @@
   "question": {
    "no": "Over kjørefeltet ditt henger det et lyssignal som viser et rødt kryss. Hva gjelder?",
    "en": "Above your lane hangs a signal showing a red cross. What applies?",
-   "th": "เหนือเลนของคุณมีสัญญาณรูปกากบาทสีแดง ข้อใดถูกต้อง?"
+   "th": "เหนือเลนของคุณมีสัญญาณรูปกากบาทสีแดง (rødt kryss) ข้อใดถูกต้อง?"
   },
   "options": [
    {
@@ -1197,7 +1197,7 @@
     "text": {
      "no": "Feltet er bare for utrykningskjøretøy og buss",
      "en": "The lane is only for emergency vehicles and buses",
-     "th": "เลนนี้สำหรับรถฉุกเฉินและรถบัสเท่านั้น"
+     "th": "เลนนี้สำหรับรถฉุกเฉิน (utrykningskjøretøy) และรถบัสเท่านั้น"
     }
    },
    {
@@ -1215,7 +1215,7 @@
    "en": "A red cross above a lane means the lane is closed. You must change to a lane with a green arrow or one that is open, in good time.",
    "th": "กากบาทแดงเหนือเลนหมายถึงเลนถูกปิด ต้องเปลี่ยนไปเลนที่มีลูกศรเขียวหรือเปิดอยู่ และทำตั้งแต่เนิ่นๆ"
   },
-  "kilde": "Skiltforskriften (felt-lyssignal)",
+  "kilde": "Skiltforskriften, tema lyssignal for kjørefelt (paragraf ikke verifisert)",
   "bildebrief": "Motorveg med lyssignal over feltet som viser et rødt kryss"
  },
  {
@@ -1226,7 +1226,7 @@
   "question": {
    "no": "Det er grønt lys i kryssretningen din, men du har også et vikepliktskilt der. Hva gjelder?",
    "en": "Your direction has a green light, but there is also a give-way sign. What applies?",
-   "th": "ทิศทางของคุณมีไฟเขียว แต่มีป้ายให้ทางด้วย ข้อใดถูกต้อง?"
+   "th": "ทิศทางของคุณมีไฟเขียว แต่มีป้ายให้ทาง (vikepliktskilt) ด้วย ข้อใดถูกต้อง?"
   },
   "options": [
    {
@@ -1240,25 +1240,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Skiltet gjelder foran lyset, så du må vike",
-     "en": "The sign takes precedence over the light, so you must yield",
-     "th": "ป้ายมีผลเหนือไฟ คุณจึงต้องให้ทาง"
+     "no": "Skiltet gjelder foran lyset, så du må vike for kryssende trafikk",
+     "en": "The sign takes precedence over the signal, so you must give way to crossing traffic",
+     "th": "ป้ายมีผลเหนือสัญญาณไฟ คุณจึงต้องให้ทาง (vikeplikt) รถที่ตัดผ่าน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du må stoppe helt og se deg for",
-     "en": "You must stop completely and look",
-     "th": "ต้องหยุดสนิทและมองก่อน"
+     "no": "Du må stoppe helt og se deg for, selv om lyset er grønt",
+     "en": "You must come to a full stop and look, even though the light is green",
+     "th": "ต้องหยุดสนิทและมองให้ดี แม้ไฟจะเป็นสีเขียว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du kan bare kjøre rett frem",
-     "en": "You may only drive straight ahead",
-     "th": "ไปได้เฉพาะตรงไป"
+     "no": "Du kan bare kjøre rett frem, siden skiltet begrenser lyset",
+     "en": "You may only drive straight ahead, since the sign restricts the signal",
+     "th": "ไปได้เฉพาะตรงไป เพราะป้ายจำกัดสัญญาณไฟ"
     }
    }
   ],
@@ -1266,9 +1266,9 @@
   "explanation": {
    "no": "Lyssignaler går foran skilt. Når lyset er grønt, gjelder det foran vikepliktskiltet, men du må fortsatt vise aktsomhet og gi vei til dem som er i krysset.",
    "en": "Signals take precedence over signs. When the light is green it overrides the give-way sign, but you must still be careful and give way to those already in the junction.",
-   "th": "สัญญาณไฟมีผลเหนือป้าย เมื่อไฟเขียวจะมีผลเหนือป้ายให้ทาง แต่ยังต้องระวังและให้ทางรถที่อยู่ในทางแยกแล้ว"
+   "th": "สัญญาณไฟมีผลเหนือป้าย เมื่อไฟเขียวจะมีผลเหนือป้ายให้ทาง (vikepliktskilt) แต่ยังต้องระวังและให้ทางรถที่อยู่ในทางแยก (kryss) แล้ว"
   },
-  "kilde": "Trafikkreglene (rangering av signaler)",
+  "kilde": "Trafikkreglene, tema rangering av signaler og skilt (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss med vikepliktskilt og grønt lys til din retning"
  },
  {
@@ -1279,7 +1279,7 @@
   "question": {
    "no": "Politiet viser stopp-tegn for deg i et kryss, men lyset er grønt. Hva gjør du?",
    "en": "The police show you a stop signal at a junction, but the light is green. What do you do?",
-   "th": "ตำรวจให้สัญญาณหยุดคุณที่ทางแยก แต่ไฟเป็นสีเขียว คุณทำอย่างไร?"
+   "th": "ตำรวจให้สัญญาณหยุดคุณที่ทางแยก (kryss) แต่ไฟเป็นสีเขียว คุณทำอย่างไร?"
   },
   "options": [
    {
@@ -1293,25 +1293,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Kjører, for grønt lys gjelder",
-     "en": "Go, since the green light applies",
-     "th": "ไป เพราะไฟเขียวมีผล"
+     "no": "Kjører, for grønt lys gjelder foran politiets tegn",
+     "en": "You drive, because the green light takes precedence over the police signal",
+     "th": "ไป เพราะไฟเขียวมีผลเหนือสัญญาณของตำรวจ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjører sakte forbi politiet",
-     "en": "Drive slowly past the police",
-     "th": "ขับผ่านตำรวจอย่างช้าๆ"
+     "no": "Kjører sakte forbi politiet uten å stanse helt",
+     "en": "You drive slowly past the police officer without stopping fully",
+     "th": "ขับผ่านตำรวจอย่างช้าๆ โดยไม่ต้องหยุดสนิท"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Stopper bare hvis andre biler stopper",
-     "en": "Stop only if other cars stop",
-     "th": "หยุดเมื่อรถคันอื่นหยุดเท่านั้น"
+     "no": "Stopper bare hvis andre biler foran deg stopper",
+     "en": "You stop only if other cars ahead of you stop",
+     "th": "หยุดเมื่อรถคันอื่นข้างหน้าหยุดเท่านั้น"
     }
    }
   ],
@@ -1321,7 +1321,7 @@
    "en": "Signals from the police take precedence over traffic lights and signs. You follow the police instruction whatever the light shows.",
    "th": "สัญญาณจากตำรวจมีผลเหนือสัญญาณไฟและป้าย ต้องทำตามตำรวจไม่ว่าไฟจะแสดงอะไร"
   },
-  "kilde": "Trafikkreglene (politiets tegn)",
+  "kilde": "Trafikkreglene, tema politiets tegn (paragraf ikke verifisert)",
   "bildebrief": "Politibetjent som dirigerer trafikken i et lyskryss mens lyset er grønt"
  },
  {
@@ -1374,7 +1374,7 @@
    "en": "When the police tell you to stop, you must stop. Choose a place that is safe and does not block other traffic, and signal right.",
    "th": "เมื่อตำรวจสั่งให้หยุด ต้องหยุด เลือกที่ปลอดภัยและไม่ขวางรถอื่น และให้สัญญาณไฟเลี้ยวขวา"
   },
-  "kilde": "Trafikkreglene (politiets tegn)",
+  "kilde": "Trafikkreglene, tema politiets tegn (paragraf ikke verifisert)",
   "bildebrief": "Politibil med blålys bak personbil på landeveg"
  },
  {
@@ -1385,7 +1385,7 @@
   "question": {
    "no": "En trafikkbetjent i refleksvest viser deg å kjøre rett frem, men et skilt viser vikeplikt. Hva gjelder?",
    "en": "A traffic officer in a reflective vest tells you to drive straight on, but a sign shows give way. What applies?",
-   "th": "เจ้าหน้าที่จราจรในเสื้อสะท้อนแสงสั่งให้คุณขับตรง แต่ป้ายแสดงให้ทาง ข้อใดถูกต้อง?"
+   "th": "เจ้าหน้าที่จราจร (trafikkbetjent) ในเสื้อสะท้อนแสงสั่งให้คุณขับตรง แต่ป้ายแสดงให้ทาง (vikeplikt) ข้อใดถูกต้อง?"
   },
   "options": [
    {
@@ -1393,7 +1393,7 @@
     "text": {
      "no": "Du følger trafikkbetjentens anvisning",
      "en": "You follow the traffic officer's instruction",
-     "th": "ทำตามคำสั่งของเจ้าหน้าที่จราจร"
+     "th": "ทำตามคำสั่งของเจ้าหน้าที่จราจร (trafikkbetjent)"
     }
    },
    {
@@ -1425,9 +1425,9 @@
   "explanation": {
    "no": "Anvisning fra politi og trafikkbetjent går foran både lyssignaler, skilt og oppmerking. Du må likevel kjøre aktsomt.",
    "en": "Instructions from police and traffic officers take precedence over signals, signs and markings. You must still drive carefully.",
-   "th": "คำสั่งจากตำรวจและเจ้าหน้าที่จราจรมีผลเหนือสัญญาณ ป้าย และเส้นทั้งหมด แต่ยังต้องขับอย่างระมัดระวัง"
+   "th": "คำสั่งจากตำรวจและเจ้าหน้าที่จราจร (trafikkbetjent) มีผลเหนือสัญญาณ ป้าย และเส้นทั้งหมด แต่ยังต้องขับอย่างระมัดระวัง"
   },
-  "kilde": "Trafikkreglene (anvisning fra trafikkbetjent)",
+  "kilde": "Trafikkreglene, tema anvisning fra trafikkbetjent (paragraf ikke verifisert)",
   "bildebrief": "Trafikkbetjent i refleksvest som dirigerer trafikken forbi en ulykke, mens vikepliktskilt står ved siden av"
  },
  {
@@ -1438,39 +1438,39 @@
   "question": {
    "no": "Politiet står i krysset og viser stopp til trafikken fra siden. Du kommer rett frem og får ikke noe tegn. Hva gjelder?",
    "en": "The police stand in the junction and show stop to the side traffic. You come straight ahead and get no signal. What applies?",
-   "th": "ตำรวจยืนอยู่ในทางแยกและให้รถทางข้างหยุด คุณมาจากทางตรงและไม่ได้รับสัญญาณใดๆ ข้อใดถูกต้อง?"
+   "th": "ตำรวจยืนอยู่ในทางแยก (kryss) และให้รถทางข้างหยุด คุณมาจากทางตรงและไม่ได้รับสัญญาณใดๆ ข้อใดถูกต้อง?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Du følger vanlige regler og skilt, men kjører med ekstra aktsomhet",
-     "en": "You follow the normal rules and signs, but drive with extra care",
-     "th": "ทำตามกฎและป้ายปกติ แต่ขับด้วยความระมัดระวังเป็นพิเศษ"
+     "no": "Du følger vanlige regler og skilt, men er ekstra aktsom",
+     "en": "You follow the normal rules and signs, but take extra care",
+     "th": "ทำตามกฎและป้ายปกติ แต่ระวังเป็นพิเศษ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du kan kjøre fritt uten å følge noen regler",
-     "en": "You may drive freely without following any rules",
-     "th": "ขับได้อย่างอิสระโดยไม่ต้องทำตามกฎ"
+     "no": "Du kan kjøre fritt uten å bry deg om skilt og regler, siden politiet styrer",
+     "en": "You may drive freely without regard to signs and rules, since the police are in control",
+     "th": "ขับได้อย่างอิสระโดยไม่สนป้ายและกฎ เพราะตำรวจควบคุมอยู่"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du må stoppe til politiet ser på deg",
-     "en": "You must stop until the police look at you",
-     "th": "ต้องหยุดจนกว่าตำรวจจะมองมา"
+     "no": "Du må stoppe og vente til politiet har sett på deg og gitt deg tegn",
+     "en": "You must stop and wait until the police have looked at you and given a signal",
+     "th": "ต้องหยุดรอจนกว่าตำรวจจะมองมาและให้สัญญาณแก่คุณ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du må vente på tegn fra politiet",
-     "en": "You must wait for a signal from the police",
-     "th": "ต้องรอสัญญาณจากตำรวจ"
+     "no": "Du må vente på tegn fra politiet før du kjører videre i krysset",
+     "en": "You must wait for a signal from the police before you drive on through the junction",
+     "th": "ต้องรอสัญญาณจากตำรวจก่อนจึงขับผ่านทางแยก (kryss) ต่อไป"
     }
    }
   ],
@@ -1480,7 +1480,7 @@
    "en": "With no signal to you, the normal rules, signs and signals apply. But be ready for the police to change their signal and follow it at once.",
    "th": "เมื่อไม่มีสัญญาณถึงคุณ ให้ใช้กฎ ป้ายและไฟตามปกติ แต่ต้องพร้อมทำตามทันทีถ้าตำรวจเปลี่ยนสัญญาณ"
   },
-  "kilde": "Trafikkreglene (politiets tegn)",
+  "kilde": "Trafikkreglene, tema politiets tegn (paragraf ikke verifisert)",
   "bildebrief": "Politi som står i krysset og viser tegn til trafikken fra siden, ikke til deg som kommer rett frem"
  },
  {
@@ -1491,7 +1491,7 @@
   "question": {
    "no": "Ved veiarbeid viser en flaggvakt med stoppskilt at du skal stanse. Det er ingen annen trafikk. Hva gjør du?",
    "en": "At road works a flagger shows a stop sign for you. There is no other traffic. What do you do?",
-   "th": "ที่งานซ่อมถนน เจ้าหน้าที่ถือป้ายหยุดสั่งให้คุณหยุด ไม่มีรถอื่น คุณทำอย่างไร?"
+   "th": "ที่งานซ่อมถนน เจ้าหน้าที่ควบคุมการจราจร (flaggvakt) ถือป้ายหยุดสั่งให้คุณหยุด ไม่มีรถอื่น คุณทำอย่างไร?"
   },
   "options": [
    {
@@ -1533,7 +1533,7 @@
    "en": "Instructions from people regulating traffic at road works must be followed, and you must not go before you receive a signal.",
    "th": "ต้องทำตามคำสั่งของผู้ควบคุมการจราจรที่งานซ่อมถนน และห้ามไปก่อนได้รับสัญญาณ"
   },
-  "kilde": "Trafikkreglene (veiarbeid, anvisning)",
+  "kilde": "Trafikkreglene, tema anvisning ved veiarbeid (paragraf ikke verifisert)",
   "bildebrief": "Veiarbeid på landeveg der arbeider viser deg stopp med skilt"
  },
  {
@@ -1550,33 +1550,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Kjøre mot høyre og stanse om nødvendig, så ambulansen kommer forbi",
-     "en": "Move to the right and stop if necessary so the ambulance can pass",
+     "no": "Kjøre mot høyre og stanse om nødvendig så den slipper forbi",
+     "en": "Move to the right and stop if necessary so it can pass",
      "th": "ชิดขวาและหยุดถ้าจำเป็น เพื่อให้รถพยาบาลผ่านไปได้"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Øke farten for å komme ut av veien",
-     "en": "Speed up to get out of the way",
-     "th": "เร่งความเร็วเพื่อหนีให้พ้นทาง"
+     "no": "Øke farten for å komme deg ut av veien så fort som mulig",
+     "en": "Speed up to get out of its way as quickly as possible",
+     "th": "เร่งความเร็วเพื่อหนีให้พ้นทางโดยเร็วที่สุด"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Fortsette uendret fordi du har fartsgrensen",
-     "en": "Continue unchanged because you keep to the speed limit",
-     "th": "ขับเหมือนเดิมเพราะอยู่ในขีดจำกัดความเร็ว"
+     "no": "Fortsette uendret, siden du holder fartsgrensen og kjører lovlig",
+     "en": "Carry on unchanged, since you are keeping to the speed limit and driving lawfully",
+     "th": "ขับต่อเหมือนเดิม เพราะคุณขับไม่เกินขีดจำกัดความเร็วและถูกกฎหมาย"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Stanse midt i vegen og vente",
-     "en": "Stop in the middle of the road and wait",
-     "th": "หยุดกลางถนนและรอ"
+     "no": "Stanse midt i vegen og vente til ambulansen har kjørt forbi",
+     "en": "Stop in the middle of the road and wait until the ambulance has passed",
+     "th": "หยุดกลางถนนและรอจนรถพยาบาลขับผ่านไปแล้ว"
     }
    }
   ],
@@ -1584,9 +1584,9 @@
   "explanation": {
    "no": "Du skal gi fri vei for utrykningskjøretøy med blålys og sirene. Kjør mot høyre, og stans hvis det trengs, slik at de kommer forbi.",
    "en": "You must give way to emergency vehicles with blue lights and siren. Move right and stop if needed so they can pass.",
-   "th": "ต้องเปิดทางให้รถฉุกเฉินที่เปิดไฟสีน้ำเงินและไซเรน ชิดขวาและหยุดถ้าจำเป็นเพื่อให้ผ่านไปได้"
+   "th": "ต้องเปิดทาง (gi fri vei) ให้รถฉุกเฉิน (utrykningskjøretøy) ที่เปิดไฟสีน้ำเงินและไซเรน ชิดขวาและหยุดถ้าจำเป็นเพื่อให้ผ่านไปได้"
   },
-  "kilde": "Trafikkreglene (utrykningskjøretøy)",
+  "kilde": "Trafikkreglene, tema utrykningskjøretøy (paragraf ikke verifisert)",
   "bildebrief": "Smal veg der ambulanse med blålys og sirene nærmer seg bakfra"
  },
  {
@@ -1604,32 +1604,32 @@
     "id": "A",
     "text": {
      "no": "Gi fri vei også for møtende, og stanse om det trengs",
-     "en": "Give way also to oncoming vehicles and stop if needed",
-     "th": "ต้องเปิดทางแม้ให้รถสวนทาง และหยุดถ้าจำเป็น"
+     "en": "Give way also to oncoming traffic, and stop if needed",
+     "th": "เปิดทาง (gi fri vei) ให้แม้รถที่สวนมา และหยุดถ้าจำเป็น"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Fortsette siden den er i motsatt felt",
-     "en": "Continue since it is in the opposite lane",
-     "th": "ขับต่อเพราะอยู่คนละเลน"
+     "no": "Fortsette siden brannbilen kjører i motsatt felt og ikke er i veien",
+     "en": "Carry on, since the fire engine is in the opposite lane and not in your way",
+     "th": "ขับต่อ เพราะรถดับเพลิงอยู่ในเลนตรงข้ามและไม่ได้ขวางทาง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bare stanse hvis den kommer bakfra",
-     "en": "Stop only if it comes from behind",
-     "th": "หยุดเฉพาะเมื่อมาจากด้านหลัง"
+     "no": "Bare stanse hvis brannbilen kommer bakfra og vil forbi deg",
+     "en": "Stop only if the fire engine is coming from behind and wants to pass you",
+     "th": "หยุดเฉพาะเมื่อรถดับเพลิงมาจากด้านหลังและต้องการแซง (forbikjøring) คุณ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Blinke og vente til den har sett deg",
-     "en": "Signal and wait until it has seen you",
-     "th": "ให้สัญญาณและรอจนมันเห็นคุณ"
+     "no": "Blinke og vente til brannbilen har sett deg før du kjører",
+     "en": "Flash your lights and wait until the fire engine has seen you before you drive on",
+     "th": "ให้สัญญาณไฟและรอจนรถดับเพลิงเห็นคุณก่อนจึงขับต่อ"
     }
    }
   ],
@@ -1637,9 +1637,9 @@
   "explanation": {
    "no": "Reglene om å gi fri vei gjelder alle trafikanter, også de som møter utrykningskjøretøyet. Er vegen smal, må du kanskje stanse helt.",
    "en": "The duty to give way applies to all road users, including those meeting the emergency vehicle. If the road is narrow you may need to stop completely.",
-   "th": "หน้าที่เปิดทางใช้กับผู้ใช้ถนนทุกคน รวมถึงผู้ที่สวนทางด้วย ถ้าถนนแคบอาจต้องหยุดสนิท"
+   "th": "หน้าที่เปิดทาง (gi fri vei) ใช้กับผู้ใช้ถนนทุกคน รวมถึงผู้ที่สวนทางด้วย ถ้าถนนแคบอาจต้องหยุดสนิท"
   },
-  "kilde": "Trafikkreglene (utrykningskjøretøy)",
+  "kilde": "Trafikkreglene, tema utrykningskjøretøy (paragraf ikke verifisert)",
   "bildebrief": "To-felts veg med møtende brannbil med blålys og sirene"
  },
  {
@@ -1650,39 +1650,39 @@
   "question": {
    "no": "Du kjører midt i et lyskryss på grønt. En ambulanse med sirene kommer bakfra. Hva er best?",
    "en": "You are in the middle of a signalled junction on green. An ambulance with siren comes from behind. What is best?",
-   "th": "คุณอยู่กลางทางแยกไฟจราจรด้วยไฟเขียว รถพยาบาลที่มีไซเรนมาจากด้านหลัง อะไรดีที่สุด?"
+   "th": "คุณอยู่กลางทางแยก (kryss) ไฟจราจรด้วยไฟเขียว รถพยาบาลที่มีไซเรนมาจากด้านหลัง อะไรดีที่สุด?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Kjøre ut av krysset og så stanse til siden",
-     "en": "Drive out of the junction and then pull over",
-     "th": "ขับออกจากทางแยกก่อนแล้วจึงชิดข้างทางหยุด"
+     "no": "Kjøre ut av krysset og stanse trygt til siden",
+     "en": "Drive out of the junction and then stop safely at the side",
+     "th": "ขับออกจากทางแยก (kryss) ก่อนแล้วจึงหยุดชิดข้างอย่างปลอดภัย"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Stanse umiddelbart der du er",
-     "en": "Stop immediately where you are",
-     "th": "หยุดทันทีตรงที่อยู่"
+     "no": "Stanse umiddelbart der du er, midt i krysset, og vente",
+     "en": "Stop immediately where you are, in the middle of the junction, and wait",
+     "th": "หยุดทันทีตรงที่อยู่ กลางทางแยก (kryss) แล้วรอ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjøre mot rødt for å gjøre plass",
-     "en": "Drive against red to make room",
-     "th": "ขับฝ่าไฟแดงเพื่อเปิดทาง"
+     "no": "Svinge brått til venstre foran møtende trafikk for å gjøre plass",
+     "en": "Turn sharply left in front of oncoming traffic to make room",
+     "th": "เลี้ยวซ้ายอย่างกะทันหันตัดหน้ารถสวนเพื่อเปิดที่ว่าง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Rygge for å gi plass",
-     "en": "Reverse to make room",
-     "th": "ถอยหลังเพื่อให้ที่"
+     "no": "Rygge tilbake over stopplinjen for å gi ambulansen plass",
+     "en": "Reverse back over the stop line to give the ambulance room",
+     "th": "ถอยหลังข้ามเส้นหยุด (stopplinje) เพื่อให้รถพยาบาลมีที่ผ่าน"
     }
    }
   ],
@@ -1690,9 +1690,9 @@
   "explanation": {
    "no": "Du skal gi fri vei, men ikke ved å sperre selv. Å bli stående i krysset hindrer ambulansen og kryssende trafikk. Kjør ut og stans trygt.",
    "en": "You must give way, but not by blocking yourself. Staying in the junction hinders the ambulance and crossing traffic. Drive out and stop safely.",
-   "th": "ต้องเปิดทาง แต่ไม่ใช่ด้วยการขวางเอง การค้างในทางแยกกีดขวางรถพยาบาลและรถที่ตัดผ่าน ให้ขับออกแล้วหยุดอย่างปลอดภัย"
+   "th": "ต้องเปิดทาง (gi fri vei) แต่ไม่ใช่ด้วยการขวางเอง การค้างในทางแยก (kryss) กีดขวางรถพยาบาลและรถที่ตัดผ่าน ให้ขับออกแล้วหยุดอย่างปลอดภัย"
   },
-  "kilde": "Trafikkreglene (utrykningskjøretøy, kryss)",
+  "kilde": "Trafikkreglene, tema utrykningskjøretøy i kryss (paragraf ikke verifisert)",
   "bildebrief": "Du står midt i et kryss når ambulanse med sirene kommer bakfra"
  },
  {
@@ -1703,7 +1703,7 @@
   "question": {
    "no": "Du har grønt i et lyskryss. En brannbil med blålys og sirene kommer fra siden og kjører mot rødt. Hva gjør du?",
    "en": "You have green at a signalled junction. A fire engine with blue lights and siren comes from the side against red. What do you do?",
-   "th": "คุณมีไฟเขียวที่ทางแยก รถดับเพลิงที่เปิดไฟน้ำเงินและไซเรนมาจากด้านข้างและฝ่าไฟแดง คุณทำอย่างไร?"
+   "th": "คุณมีไฟเขียวที่ทางแยก (kryss) รถดับเพลิงที่เปิดไฟน้ำเงินและไซเรนมาจากด้านข้างและฝ่าไฟแดง คุณทำอย่างไร?"
   },
   "options": [
    {
@@ -1743,9 +1743,9 @@
   "explanation": {
    "no": "Utrykningskjøretøy med blålys og sirene kan få fri vei også mot rødt. Du må stoppe og gi plass, selv om du har grønt lys.",
    "en": "Emergency vehicles with blue lights and siren may be given free passage even against red. You must stop and give room, even with a green light.",
-   "th": "รถฉุกเฉินที่เปิดไฟน้ำเงินและไซเรนอาจผ่านได้แม้ไฟแดง คุณต้องหยุดให้ทางแม้มีไฟเขียว"
+   "th": "รถฉุกเฉิน (utrykningskjøretøy) ที่เปิดไฟน้ำเงินและไซเรนอาจผ่านได้แม้ไฟแดง คุณต้องหยุดให้ทาง (vikeplikt) แม้มีไฟเขียว"
   },
-  "kilde": "Trafikkreglene (utrykningskjøretøy)",
+  "kilde": "Trafikkreglene, tema utrykningskjøretøy og lyssignal (paragraf ikke verifisert)",
   "bildebrief": "Lyskryss der du har grønt, og brannbil med blålys krysser mot rødt"
  },
  {
@@ -1762,33 +1762,33 @@
    {
     "id": "A",
     "text": {
-     "no": "At du skal være ekstra oppmerksom, men du trenger ikke gi fri vei som for blålys",
-     "en": "You must take extra care, but need not give way as for blue lights",
-     "th": "ต้องระมัดระวังเป็นพิเศษ แต่ไม่ต้องเปิดทางเหมือนไฟน้ำเงิน"
+     "no": "Ekstra aktsomhet, men ingen plikt til å gi fri vei som for blålys",
+     "en": "Extra caution is needed, but there is no duty to give way as for blue lights",
+     "th": "ต้องระวังเป็นพิเศษ แต่ไม่มีหน้าที่เปิดทาง (gi fri vei) เหมือนไฟสีน้ำเงิน"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "At det er et utrykningskjøretøy som skal ha fri vei",
-     "en": "It is an emergency vehicle that must be given free passage",
-     "th": "เป็นรถฉุกเฉินที่ต้องเปิดทางให้"
+     "no": "At det er et utrykningskjøretøy som skal ha fri vei i alle situasjoner",
+     "en": "That it is an emergency vehicle that must have a clear road in every situation",
+     "th": "เป็นรถฉุกเฉิน (utrykningskjøretøy) ที่ต้องได้รับการเปิดทาง (gi fri vei) ในทุกสถานการณ์"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "At du må stanse umiddelbart",
-     "en": "You must stop immediately",
-     "th": "ต้องหยุดทันที"
+     "no": "At du må stanse umiddelbart og vente til kjøretøyet har kjørt forbi",
+     "en": "That you must stop immediately and wait until the vehicle has driven past",
+     "th": "ต้องหยุดทันทีและรอจนรถคันนั้นขับผ่านไป"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "At forbikjøring er forbudt",
-     "en": "Overtaking is prohibited",
-     "th": "ห้ามแซง"
+     "no": "At forbikjøring er forbudt så lenge det gule lyset blinker",
+     "en": "That overtaking is banned for as long as the yellow light is flashing",
+     "th": "ห้ามแซง (forbikjøring) ตลอดเวลาที่ไฟเหลืองยังกะพริบ"
     }
    }
   ],
@@ -1796,9 +1796,9 @@
   "explanation": {
    "no": "Gult blinkende lys varsler om et kjøretøy som arbeider, kjører sakte eller sperrer. Det er ikke utrykning, men du må vise aktsomhet.",
    "en": "Flashing yellow lights warn of a vehicle that is working, driving slowly or obstructing. It is not an emergency run, but you must be careful.",
-   "th": "ไฟเหลืองกะพริบเตือนว่ามีรถที่กำลังทำงาน ขับช้า หรือกีดขวาง ไม่ใช่รถฉุกเฉิน แต่ต้องระมัดระวัง"
+   "th": "ไฟเหลืองกะพริบเตือนว่ามีรถที่กำลังทำงาน ขับช้า หรือกีดขวาง ไม่ใช่รถฉุกเฉิน (utrykningskjøretøy) แต่ต้องระมัดระวัง"
   },
-  "kilde": "Trafikkreglene (kjøretøy med gult blinklys)",
+  "kilde": "Trafikkreglene, tema kjøretøy med gult blinklys (paragraf ikke verifisert)",
   "bildebrief": "Veg der bil med gult roterende lys står og jobber i kanten"
  },
  {
@@ -1815,33 +1815,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Nei, du skal ikke følge etter eller bruke den ryddede plassen for å komme frem",
-     "en": "No, you must not follow or use the cleared space to get ahead",
-     "th": "ไม่ได้ ห้ามขับตามหรือใช้ช่องที่เปิดไว้เพื่อไปเร็วขึ้น"
+     "no": "Nei, du skal ikke følge etter eller utnytte den ryddede plassen",
+     "en": "No, you must not follow it or exploit the space it has cleared",
+     "th": "ไม่ได้ ห้ามขับตามหรือฉวยโอกาสใช้ช่องที่เปิดไว้"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Ja, hvis du holder fartsgrensen",
-     "en": "Yes, if you keep to the speed limit",
-     "th": "ได้ ถ้าไม่เกินขีดจำกัดความเร็ว"
+     "no": "Ja, så lenge du holder fartsgrensen hele veien og kjører rolig etter den",
+     "en": "Yes, as long as you keep to the speed limit all the way and drive calmly behind it",
+     "th": "ได้ ตราบใดที่ไม่เกินขีดจำกัดความเร็วตลอดทางและขับอย่างสงบตามหลัง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Ja, hvis du bruker varselblink",
-     "en": "Yes, if you use hazard lights",
-     "th": "ได้ ถ้าเปิดไฟฉุกเฉิน"
+     "no": "Ja, hvis du slår på varselblink slik at andre skjønner at du følger etter",
+     "en": "Yes, if you switch on your hazard lights so that others understand you are following",
+     "th": "ได้ ถ้าเปิดไฟฉุกเฉิน (varselblink) เพื่อให้คนอื่นเข้าใจว่าคุณขับตาม"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Ja, men bare på landeveg",
-     "en": "Yes, but only on country roads",
-     "th": "ได้ แต่เฉพาะทางหลวงชนบท"
+     "no": "Ja, men bare på landeveg, der det er mindre trafikk enn inne i byen",
+     "en": "Yes, but only on country roads, where there is less traffic than in town",
+     "th": "ได้ แต่เฉพาะทางหลวงชนบท ที่การจราจรน้อยกว่าในเมือง"
     }
    }
   ],
@@ -1849,9 +1849,9 @@
   "explanation": {
    "no": "Utrykningskjøretøy trenger plass for å komme frem raskt. Å følge etter hindrer andre som skal gi fri vei, og kan gi farlige situasjoner.",
    "en": "Emergency vehicles need space to get through quickly. Following them hinders others who must give way, and can cause dangerous situations.",
-   "th": "รถฉุกเฉินต้องการพื้นที่เพื่อไปให้เร็ว การขับตามกีดขวางผู้อื่นที่ต้องเปิดทาง และอาจเกิดสถานการณ์อันตราย"
+   "th": "รถฉุกเฉิน (utrykningskjøretøy) ต้องการพื้นที่เพื่อไปให้เร็ว การขับตามกีดขวางผู้อื่นที่ต้องเปิดทาง (gi fri vei) และอาจเกิดสถานการณ์อันตราย"
   },
-  "kilde": "Trafikkreglene (utrykningskjøretøy)",
+  "kilde": "Trafikkreglene, tema utrykningskjøretøy (paragraf ikke verifisert)",
   "bildebrief": "Landeveg der personbil kjører tett etter ambulansen med blålys"
  },
  {
@@ -1860,52 +1860,52 @@
   "category": "Traffic Rules",
   "difficulty": "hard",
   "question": {
-   "no": "Du står først i rødt lys, og en ambulanse med sirene kommer bakfra. Kryssende trafikk har grønt. Hva gjør du?",
-   "en": "You stand first at a red light, and an ambulance with siren comes from behind. Crossing traffic has green. What do you do?",
-   "th": "คุณหยุดอยู่หน้าสุดตอนไฟแดง และรถพยาบาลที่มีไซเรนมาจากด้านหลัง รถทางขวางมีไฟเขียว คุณทำอย่างไร?"
+   "no": "Du hører sirene fra et utrykningskjøretøy, men ser det ikke ennå. Hva gjør du?",
+   "en": "You hear the siren of an emergency vehicle but cannot see it yet. What do you do?",
+   "th": "คุณได้ยินเสียงไซเรนของรถฉุกเฉิน (utrykningskjøretøy) แต่ยังมองไม่เห็นรถ คุณควรทำอย่างไร?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Blir stående hvis det ikke er trygt å kjøre over, og kjører bare om du kan gjøre det uten fare",
-     "en": "Stay put unless you can cross safely, and only move when it can be done without danger",
-     "th": "รออยู่ถ้ายังไม่ปลอดภัย และเคลื่อนเฉพาะเมื่อทำได้โดยไม่อันตราย"
+     "no": "Redusere farten og se deg rundt for å kunne gi fri vei",
+     "en": "Slow down and look around so that you can give way",
+     "th": "ลดความเร็วและมองรอบๆ เพื่อให้พร้อมเปิดทาง (gi fri vei)"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Kjører rett ut i krysset uten å se deg for",
-     "en": "Drive straight into the junction without looking",
-     "th": "ขับเข้าทางแยกทันทีโดยไม่ดู"
+     "no": "Øke farten for å komme deg unna før kjøretøyet kommer nærmere",
+     "en": "Speed up to get away before the vehicle comes closer",
+     "th": "เร่งความเร็วเพื่อหนีไปก่อนที่รถจะเข้ามาใกล้"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Rygger inn i bilen bak deg",
-     "en": "Reverse into the car behind",
-     "th": "ถอยชนรถคันหลัง"
+     "no": "Stanse umiddelbart der du er, selv midt i et kryss eller i en sving",
+     "en": "Stop immediately where you are, even in the middle of a junction or a bend",
+     "th": "หยุดทันทีตรงที่อยู่ แม้จะอยู่กลางทางแยก (kryss) หรือในทางโค้ง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Svinger til høyre mot rødt",
-     "en": "Turn right against red",
-     "th": "เลี้ยวขวาฝ่าไฟแดง"
+     "no": "Fortsette uendret til du har sett kjøretøyet med egne øyne",
+     "en": "Carry on unchanged until you have seen the vehicle with your own eyes",
+     "th": "ขับต่อเหมือนเดิมจนกว่าจะเห็นรถด้วยตาของตัวเอง"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Å gi fri vei betyr ikke å bryte reglene med fare. Du kan bare kjøre over rødt hvis det er trygt og du ikke setter andre i fare. Ellers blir du stående og lar ambulansen finne veien.",
-   "en": "Giving way does not mean breaking the rules dangerously. You may cross red only if safe and without endangering others. Otherwise stay and let the ambulance find its way.",
-   "th": "การเปิดทางไม่ได้แปลว่าฝ่าฝืนกฎจนอันตราย จะผ่านไฟแดงได้ก็ต่อเมื่อปลอดภัยและไม่เสี่ยงต่อผู้อื่น มิฉะนั้นให้รออยู่และปล่อยให้รถพยาบาลหาทางเอง"
+   "no": "Sirenen varsler at du snart må gi fri vei. Reduser farten, se deg godt rundt og vær klar til å flytte deg, men ikke stans i kryss eller sving der du sperrer veien.",
+   "en": "The siren warns you that you will soon have to give way. Slow down, look around and be ready to move, but do not stop in a junction or bend where you would block the way.",
+   "th": "เสียงไซเรนเตือนว่าอีกไม่นานคุณต้องเปิดทาง (gi fri vei) ให้ ลดความเร็ว มองรอบๆ และเตรียมพร้อมหลบ แต่อย่าหยุดในทางแยก (kryss) หรือทางโค้งที่จะขวางทาง"
   },
-  "kilde": "Trafikkreglene (utrykningskjøretøy ved lyssignal)",
-  "bildebrief": "Lyskryss med rødt, ambulanse bak deg med blålys og sirene, kryssende trafikk har grønt"
+  "kilde": "Trafikkreglene, tema utrykningskjøretøy (paragraf ikke verifisert)",
+  "bildebrief": "Bybilde fra førersetet i et vanlig kryss, uten utrykningskjøretøy synlig i bildet"
  },
  {
   "id": "VQ-05-37",
@@ -1915,39 +1915,39 @@
   "question": {
    "no": "Du nærmer deg en planovergang med andreaskors uten bom og lys. Hva gjelder?",
    "en": "You approach a level crossing with a St Andrew's cross without barrier or lights. What applies?",
-   "th": "คุณใกล้ทางรถไฟตัดผ่านที่มีป้ายกากบาท ไม่มีไม้กั้นและไฟ ข้อใดถูกต้อง?"
+   "th": "คุณใกล้ทางรถไฟตัดผ่าน (planovergang) ที่มีป้ายกากบาท (andreaskors) ไม่มีไม้กั้น (bom) และไฟ ข้อใดถูกต้อง?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Du har vikeplikt for tog og skal sjekke at ingen tog kommer før du kjører over",
-     "en": "You must give way to trains and check that no train is coming before you cross",
-     "th": "คุณต้องให้ทางรถไฟและตรวจดูว่าไม่มีรถไฟมาก่อนข้าม"
+     "no": "Du har vikeplikt for tog og må se etter tog før du kjører over",
+     "en": "You must give way to trains and look for trains before you cross",
+     "th": "คุณต้องให้ทาง (vikeplikt) แก่รถไฟและมองหารถไฟก่อนข้าม"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du har forkjørsrett og kan kjøre over uten å se deg for",
-     "en": "You have priority and may cross without looking",
-     "th": "คุณมีสิทธิไปก่อนและข้ามได้โดยไม่ต้องมอง"
+     "no": "Du har forkjørsrett som kjørende på vegen og kan kjøre over uten å se deg for",
+     "en": "You have right of way as a road user and may cross without looking around",
+     "th": "คุณมีสิทธิไปก่อน (forkjørsrett) ในฐานะรถบนถนน และข้ามได้โดยไม่ต้องมอง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du må alltid stoppe helt før sporet",
-     "en": "You must always stop completely before the tracks",
-     "th": "ต้องหยุดสนิทก่อนถึงรางเสมอ"
+     "no": "Du må alltid stoppe helt før sporet, også når du ser at ingen tog kommer",
+     "en": "You must always stop completely before the track, even when you can see no train coming",
+     "th": "ต้องหยุดสนิทก่อนถึงรางเสมอ แม้จะเห็นว่าไม่มีรถไฟมา"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du har vikeplikt bare hvis det kommer tog fra venstre",
-     "en": "You must give way only if a train comes from the left",
-     "th": "ต้องให้ทางเฉพาะถ้ารถไฟมาจากทางซ้าย"
+     "no": "Du har bare vikeplikt for tog som kommer fra venstre side av deg",
+     "en": "You must give way only to trains that come from your left-hand side",
+     "th": "คุณต้องให้ทาง (vikeplikt) เฉพาะรถไฟที่มาจากทางซ้ายของคุณ"
     }
    }
   ],
@@ -1955,9 +1955,9 @@
   "explanation": {
    "no": "Andreaskorset betyr at tog har forkjørsrett. Uten bom eller lys må du selv forsikre deg om at ingen tog kommer, og stanse om nødvendig.",
    "en": "The St Andrew's cross means trains have priority. Without barriers or lights you must make sure yourself that no train is coming, and stop if needed.",
-   "th": "ป้ายกากบาทหมายความว่ารถไฟมีสิทธิไปก่อน เมื่อไม่มีไม้กั้นหรือไฟ ต้องดูให้แน่ใจเองว่าไม่มีรถไฟมา และหยุดถ้าจำเป็น"
+   "th": "ป้ายกากบาท (andreaskors) หมายความว่ารถไฟมีสิทธิไปก่อน (forkjørsrett) เมื่อไม่มีไม้กั้น (bom) หรือไฟ ต้องดูให้แน่ใจเองว่าไม่มีรถไฟมา และหยุดถ้าจำเป็น"
   },
-  "kilde": "Trafikkreglene (planovergang) / Skiltforskriften (andreaskors)",
+  "kilde": "Trafikkreglene, tema planovergang, andreaskors (paragraf ikke verifisert)",
   "bildebrief": "Planovergang uten bom med andreaskors og vei i åpent landskap"
  },
  {
@@ -1968,7 +1968,7 @@
   "question": {
    "no": "Ved en planovergang blinker to røde lys vekselvis. Hva skal du gjøre?",
    "en": "At a level crossing two red lights flash alternately. What should you do?",
-   "th": "ที่ทางรถไฟตัดผ่านมีไฟแดงสองดวงกะพริบสลับกัน คุณควรทำอย่างไร?"
+   "th": "ที่ทางรถไฟตัดผ่าน (planovergang) มีไฟแดงสองดวงกะพริบสลับกัน คุณควรทำอย่างไร?"
   },
   "options": [
    {
@@ -2010,7 +2010,7 @@
    "en": "Flashing red lights mean a train is approaching and you must stop. Do not cross until the lights are out and it is safe.",
    "th": "ไฟแดงกะพริบหมายถึงมีรถไฟกำลังมา ต้องหยุด อย่าข้ามจนกว่าไฟดับและปลอดภัย"
   },
-  "kilde": "Trafikkreglene (planovergang, lyssignal)",
+  "kilde": "Trafikkreglene, tema planovergang, blinkende rødt lys (paragraf ikke verifisert)",
   "bildebrief": "Planovergang med to røde blinkende lys som avløser hverandre"
  },
  {
@@ -2027,33 +2027,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Blir stående foran overgangen til det er plass til hele bilen på andre siden",
-     "en": "Stay before the crossing until there is room for your whole car on the other side",
-     "th": "รออยู่ก่อนถึงทางข้ามจนมีที่ว่างพอสำหรับรถทั้งคันอีกฝั่ง"
+     "no": "Du venter foran planovergangen til det er plass på andre siden",
+     "en": "You wait before the crossing until there is room on the other side",
+     "th": "รออยู่ก่อนถึงทางรถไฟตัดผ่าน (planovergang) จนกว่าจะมีที่ว่างอีกฝั่ง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Kjører inn på sporet og venter der",
-     "en": "Drive onto the tracks and wait there",
-     "th": "ขับขึ้นไปบนรางและรอที่นั่น"
+     "no": "Du kjører inn på sporet og venter der til køen foran har begynt å rulle",
+     "en": "You drive onto the track and wait there until the queue ahead has started to move",
+     "th": "ขับขึ้นไปบนรางและรอที่นั่นจนกว่าแถวข้างหน้าจะเริ่มเคลื่อน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjører inn på sporet og bruker varselblink",
-     "en": "Drive onto the tracks and use hazard lights",
-     "th": "ขับขึ้นไปบนรางและเปิดไฟฉุกเฉิน"
+     "no": "Du kjører inn på sporet og bruker varselblink for å varsle toget",
+     "en": "You drive onto the track and use your hazard lights to warn the train",
+     "th": "ขับขึ้นไปบนรางและเปิดไฟฉุกเฉิน (varselblink) เพื่อเตือนรถไฟ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Kjører halvveis og stopper",
-     "en": "Drive halfway and stop",
-     "th": "ขับไปครึ่งทางแล้วหยุด"
+     "no": "Du kjører så langt du kommer og stopper med bakenden over sporet",
+     "en": "You drive as far as you can and stop with the rear of the car over the track",
+     "th": "ขับไปให้ไกลที่สุดแล้วหยุดโดยท้ายรถยังค้างอยู่บนราง"
     }
    }
   ],
@@ -2061,9 +2061,9 @@
   "explanation": {
    "no": "Du skal aldri kjøre inn på en planovergang hvis du kan bli stående på sporet. Tog kan ikke stoppe raskt, så det er svært farlig.",
    "en": "You must never drive onto a level crossing if you may end up standing on the tracks. Trains cannot stop quickly, so it is very dangerous.",
-   "th": "ห้ามขับขึ้นทางรถไฟตัดผ่านถ้าอาจต้องค้างอยู่บนราง รถไฟหยุดเร็วไม่ได้ จึงอันตรายมาก"
+   "th": "ห้ามขับขึ้นทางรถไฟตัดผ่าน (planovergang) ถ้าอาจต้องค้างอยู่บนราง รถไฟหยุดเร็วไม่ได้ จึงอันตรายมาก"
   },
-  "kilde": "Trafikkreglene (planovergang, kø)",
+  "kilde": "Trafikkreglene, tema planovergang og kø (paragraf ikke verifisert)",
   "bildebrief": "Planovergang med kø bak krysset på andre siden av sporet"
  },
  {
@@ -2074,7 +2074,7 @@
   "question": {
    "no": "Bilen din stopper på en planovergang uten at du får starte den. Hva er det første du gjør?",
    "en": "Your car stalls on a level crossing and will not start. What is the first thing you do?",
-   "th": "รถของคุณดับบนทางรถไฟตัดผ่านและสตาร์ทไม่ติด สิ่งแรกที่ควรทำคืออะไร?"
+   "th": "รถของคุณดับบนทางรถไฟตัดผ่าน (planovergang) และสตาร์ทไม่ติด สิ่งแรกที่ควรทำคืออะไร?"
   },
   "options": [
    {
@@ -2106,7 +2106,7 @@
     "text": {
      "no": "Sette på varselblink og vente",
      "en": "Put on hazard lights and wait",
-     "th": "เปิดไฟฉุกเฉินและรอ"
+     "th": "เปิดไฟฉุกเฉิน (varselblink) และรอ"
     }
    }
   ],
@@ -2116,7 +2116,7 @@
    "en": "Lives matter more than the car. Get everyone out and away from the track at once, and alert the railway or emergency number. A train may come at any moment.",
    "th": "ชีวิตสำคัญกว่ารถ ให้ทุกคนลงและออกห่างจากรางทันที แล้วแจ้งการรถไฟหรือเบอร์ฉุกเฉิน รถไฟอาจมาเมื่อไรก็ได้"
   },
-  "kilde": "Trafikkreglene (planovergang, uhell)",
+  "kilde": "Trafikkreglene, tema planovergang, stans på sporet (paragraf ikke verifisert)",
   "bildebrief": "Bil som har stoppet på planovergang, med familie inni"
  },
  {
@@ -2127,7 +2127,7 @@
   "question": {
    "no": "Bommene ved en planovergang er i ferd med å gå ned mens du nærmer deg. Hva gjør du?",
    "en": "The barriers at a level crossing are starting to come down as you approach. What do you do?",
-   "th": "ไม้กั้นที่ทางรถไฟกำลังลดลงขณะที่คุณเข้าใกล้ คุณทำอย่างไร?"
+   "th": "ไม้กั้น (bom) ที่ทางรถไฟกำลังลดลงขณะที่คุณเข้าใกล้ คุณทำอย่างไร?"
   },
   "options": [
    {
@@ -2135,7 +2135,7 @@
     "text": {
      "no": "Stanser før overgangen og kjører aldri rundt bommen",
      "en": "Stop before the crossing and never drive around the barrier",
-     "th": "หยุดก่อนถึงทางข้าม และไม่ขับอ้อมไม้กั้นเด็ดขาด"
+     "th": "หยุดก่อนถึงทางข้าม และไม่ขับอ้อมไม้กั้น (bom) เด็ดขาด"
     }
    },
    {
@@ -2151,7 +2151,7 @@
     "text": {
      "no": "Kjører rundt bommen når det er fritt",
      "en": "Drive around the barrier when it is clear",
-     "th": "ขับอ้อมไม้กั้นเมื่อไม่มีรถไฟ"
+     "th": "ขับอ้อมไม้กั้น (bom) เมื่อไม่มีรถไฟ"
     }
    },
    {
@@ -2167,9 +2167,9 @@
   "explanation": {
    "no": "Når bommene går ned eller lysene blinker, er det tog på vei. Du skal stanse og vente, og ikke gå eller kjøre rundt bommene.",
    "en": "When barriers lower or lights flash, a train is coming. You must stop and wait, and never go or drive around the barriers.",
-   "th": "เมื่อไม้กั้นลงหรือไฟกะพริบ แสดงว่ามีรถไฟมา ต้องหยุดรอ และห้ามเดินหรือขับอ้อมไม้กั้น"
+   "th": "เมื่อไม้กั้น (bom) ลงหรือไฟกะพริบ แสดงว่ามีรถไฟมา ต้องหยุดรอ และห้ามเดินหรือขับอ้อมไม้กั้น"
   },
-  "kilde": "Trafikkreglene (planovergang, bom)",
+  "kilde": "Trafikkreglene, tema planovergang, bom (paragraf ikke verifisert)",
   "bildebrief": "Planovergang der bommen er i ferd med å gå ned"
  },
  {
@@ -2180,7 +2180,7 @@
   "question": {
    "no": "Du er allerede midt på planovergangen når lysene begynner å blinke og bommen begynner å gå ned. Hva gjør du?",
    "en": "You are already in the middle of the crossing when the lights start flashing and the barrier starts to lower. What do you do?",
-   "th": "คุณอยู่กลางทางข้ามอยู่แล้วเมื่อไฟเริ่มกะพริบและไม้กั้นเริ่มลง คุณทำอย่างไร?"
+   "th": "คุณอยู่กลางทางข้ามอยู่แล้วเมื่อไฟเริ่มกะพริบและไม้กั้น (bom) เริ่มลง คุณทำอย่างไร?"
   },
   "options": [
    {
@@ -2222,7 +2222,7 @@
    "en": "If you are already on the tracks, drive off them at once. Stopping or reversing may leave you standing there when the train arrives.",
    "th": "ถ้าอยู่บนรางแล้ว ให้ขับออกจากรางทันที การหยุดหรือถอยอาจทำให้คุณค้างอยู่เมื่อรถไฟมาถึง"
   },
-  "kilde": "Trafikkreglene (planovergang, bom)",
+  "kilde": "Trafikkreglene, tema planovergang, bom og lys (paragraf ikke verifisert)",
   "bildebrief": "Bil på planovergang når bommen begynner å gå ned bak den"
  },
  {
@@ -2231,52 +2231,52 @@
   "category": "Traffic Signs",
   "difficulty": "hard",
   "question": {
-   "no": "Et skilt før en planovergang har tre røde skråstreker på stolpen. Hva viser det?",
-   "en": "A sign before a level crossing has three red slanted bars on the post. What does it show?",
-   "th": "ป้ายก่อนถึงทางรถไฟตัดผ่านมีขีดเฉียงสีแดงสามขีดบนเสา แสดงอะไร?"
+   "no": "Du nærmer deg en planovergang med andreaskors. Busker og en bygning skjuler sikten mot sporet. Hva gjør du?",
+   "en": "You approach a level crossing with a St Andrew's cross. Bushes and a building block your view of the track. What do you do?",
+   "th": "คุณขับเข้าใกล้ทางรถไฟตัดผ่าน (planovergang) ที่มีป้ายกากบาท (andreaskors) พุ่มไม้และอาคารบังการมองไปที่ราง คุณทำอย่างไร?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "At det er omtrent 240 meter igjen til planovergangen",
-     "en": "It is about 240 metres to the level crossing",
-     "th": "เหลือระยะราว 240 เมตรถึงทางข้าม"
+     "no": "Senke farten så mye at du kan stanse før sporet og se deg godt for",
+     "en": "Slow down enough to be able to stop before the track and look carefully",
+     "th": "ลดความเร็วให้พอที่จะหยุดได้ก่อนถึงราง และมองให้รอบคอบ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "At det er omtrent 80 meter igjen til planovergangen",
-     "en": "It is about 80 metres to the level crossing",
-     "th": "เหลือระยะราว 80 เมตรถึงทางข้าม"
+     "no": "Holde farten, for tog går etter rutetabell og kommer sjelden",
+     "en": "Keep your speed, since trains run to a timetable and rarely come",
+     "th": "รักษาความเร็วไว้ เพราะรถไฟวิ่งตามตารางเวลาและแทบไม่มา"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "At det er tre spor å krysse",
-     "en": "There are three tracks to cross",
-     "th": "มีรางสามรางให้ข้าม"
+     "no": "Tute med hornet for å varsle toget og kjøre over uten å bremse",
+     "en": "Sound your horn to warn the train and drive across without braking",
+     "th": "บีบแตรเตือนรถไฟและขับข้ามโดยไม่เบรก"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "At planovergangen er stengt",
-     "en": "The level crossing is closed",
-     "th": "ทางข้ามปิดอยู่"
+     "no": "Stoppe midt på sporet for å få bedre oversikt til begge sider",
+     "en": "Stop right on the track to get a better view in both directions",
+     "th": "หยุดกลางรางเพื่อให้มองเห็นทั้งสองทิศได้ดีขึ้น"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "På avstandsskilt til planovergang viser tre streker ca. 240 meter, to streker ca. 160 meter og én strek ca. 80 meter.",
-   "en": "On distance signs to level crossings three bars show about 240 metres, two about 160 metres and one about 80 metres.",
-   "th": "ป้ายบอกระยะ: สามขีดประมาณ 240 เมตร สองขีดประมาณ 160 เมตร หนึ่งขีดประมาณ 80 เมตร"
+   "no": "Andreaskorset betyr at tog har forkjørsrett. Når sikten er dårlig, må du senke farten så du kan stanse før sporet, og stanse hvis du ikke ser at det er trygt. Du skal aldri stoppe på sporet.",
+   "en": "The St Andrew's cross means trains have right of way. When your view is poor, slow down so that you can stop before the track, and stop if you cannot see that it is safe. Never stop on the track.",
+   "th": "ป้ายกากบาท (andreaskors) หมายความว่ารถไฟมีสิทธิไปก่อน (forkjørsrett) เมื่อมองเห็นไม่ชัด ต้องลดความเร็วให้หยุดได้ก่อนถึงราง และหยุดถ้าไม่เห็นว่าปลอดภัย ห้ามหยุดบนราง"
   },
-  "kilde": "Skiltforskriften (varselskilt planovergang)",
-  "bildebrief": "Veg med varselskilt som viser planovergang med 3 skråstreker før andreaskorset"
+  "kilde": "Trafikkreglene, tema planovergang, andreaskors og sikt (paragraf ikke verifisert)",
+  "bildebrief": "Planovergang med andreaskors sett fra førersetet, busker og et hus langs vegen nær sporet"
  },
  {
   "id": "VQ-05-44",
@@ -2284,52 +2284,52 @@
   "category": "Traffic Rules",
   "difficulty": "hard",
   "question": {
-   "no": "I tettbygd strøk står en buss ved holdeplassen og blinker for å kjøre ut. Hva gjelder for deg som kommer bakfra?",
-   "en": "In a built-up area a bus stands at the bus stop and signals to pull out. What applies to you coming from behind?",
-   "th": "ในเขตชุมชน รถบัสจอดที่ป้ายและให้สัญญาณจะออก คุณที่มาจากด้านหลังต้องทำอย่างไร?"
+   "no": "Det er kø i vanlig felt, og kollektivfeltet ved siden av er tomt. Skiltet viser at feltet er for buss. Kan du bruke kollektivfeltet for å komme forbi køen?",
+   "en": "There is a queue in the ordinary lane, and the bus lane beside it is empty. The sign shows that the lane is for buses. May you use the bus lane to get past the queue?",
+   "th": "ในเลนปกติมีรถติด ส่วนเลนรถบัส (kollektivfelt) ข้างๆ ว่างอยู่ ป้ายแสดงว่าเลนนี้สำหรับรถบัส คุณใช้เลนรถบัสเพื่อไปให้พ้นแถวได้ไหม?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Du skal vise hensyn og la bussen komme ut når du kan gjøre det trygt",
-     "en": "You must show consideration and let the bus out when you can do so safely",
-     "th": "ต้องแสดงน้ำใจและให้รถบัสออกเมื่อทำได้อย่างปลอดภัย"
+     "no": "Nei, feltet er bare for kjøretøyene skiltet viser",
+     "en": "No, the lane is only for the vehicles the sign shows",
+     "th": "ไม่ได้ เลนนี้ใช้ได้เฉพาะรถที่ป้ายแสดง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du har forkjørsrett fordi du kjører i vegen",
-     "en": "You have priority because you are on the road",
-     "th": "คุณมีสิทธิไปก่อนเพราะอยู่บนถนน"
+     "no": "Ja, så lenge det ikke kommer noen buss og du kjører sakte",
+     "en": "Yes, as long as no bus is coming and you drive slowly",
+     "th": "ได้ ตราบใดที่ไม่มีรถบัสมาและขับช้าๆ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du skal akselerere forbi før den kommer ut",
-     "en": "You should accelerate past before it pulls out",
-     "th": "ต้องเร่งแซงก่อนที่มันจะออก"
+     "no": "Ja, når køen i vanlig felt har stått stille i over ti minutter",
+     "en": "Yes, once the queue in the ordinary lane has stood still for over ten minutes",
+     "th": "ได้ เมื่อแถวในเลนปกติหยุดนิ่งนานเกินสิบนาที"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du skal bruke horn for å advare",
-     "en": "You should sound the horn to warn",
-     "th": "ต้องบีบแตรเตือน"
+     "no": "Ja, hvis du slår på varselblink mens du kjører i bussfeltet",
+     "en": "Yes, if you switch on your hazard lights while you drive in the bus lane",
+     "th": "ได้ ถ้าเปิดไฟฉุกเฉิน (varselblink) ขณะขับในเลนรถบัส (kollektivfelt)"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Førere skal gi rom for buss i rute som skal ut fra holdeplass i tettbygd strøk når bussen viser blinklys. Det gjør at bussen kommer jevnt frem.",
-   "en": "Drivers must make room for a bus in service leaving a bus stop in built-up areas when it shows its indicator. This keeps buses moving smoothly.",
-   "th": "ผู้ขับต้องเปิดที่ว่างให้รถบัสประจำทางที่จะออกจากป้ายในเขตชุมชนเมื่อให้สัญญาณไฟเลี้ยว เพื่อให้รถบัสเดินทางได้ราบรื่น"
+   "no": "Et kollektivfelt er forbeholdt kjøretøyene skiltet viser. Kø andre steder gir deg ikke rett til å bruke det, og at feltet er tomt endrer ikke forbudet.",
+   "en": "A bus lane is reserved for the vehicles shown on the sign. A queue elsewhere does not give you the right to use it, and the fact that the lane is empty does not change the ban.",
+   "th": "เลนรถบัส (kollektivfelt) สงวนไว้สำหรับรถที่ป้ายแสดงเท่านั้น การที่มีรถติดที่อื่นไม่ได้ให้สิทธิใช้เลนนี้ และการที่เลนว่างก็ไม่ได้เปลี่ยนข้อห้าม"
   },
-  "kilde": "Trafikkreglene (buss, holdeplass)",
-  "bildebrief": "By med bybuss ved holdeplass i 50-sone som blinker for å kjøre ut"
+  "kilde": "Skiltforskriften, tema kollektivfelt (paragraf ikke verifisert)",
+  "bildebrief": "Gate i by med tomt kollektivfelt til høyre og kø i vanlig felt til venstre"
  },
  {
   "id": "VQ-05-45",
@@ -2338,40 +2338,40 @@
   "difficulty": "hard",
   "question": {
    "no": "En skolebuss står ved vegkanten med varselblink (gule blinkende lys), og barn går av. Hva skal du gjøre?",
-   "en": "A school bus stands at the roadside with hazard lights (flashing yellow) and children get off. What should you do?",
-   "th": "รถโรงเรียนจอดข้างทางพร้อมไฟฉุกเฉิน (ไฟเหลืองกะพริบ) และเด็กกำลังลง คุณควรทำอย่างไร?"
+   "en": "A school bus is standing at the roadside with its hazard lights (yellow flashing lights) on, and children are getting off. What should you do?",
+   "th": "รถโรงเรียน (skolebuss) จอดข้างทางพร้อมไฟฉุกเฉิน (varselblink) ไฟเหลืองกะพริบ และเด็กกำลังลง คุณควรทำอย่างไร?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Kjøre sakte og være klar til å stanse, fordi barn kan krysse vegen",
-     "en": "Drive slowly and be ready to stop, because children may cross the road",
-     "th": "ขับช้าๆ และพร้อมหยุด เพราะเด็กอาจข้ามถนน"
+     "no": "Senke farten og være klar til å stanse for barna",
+     "en": "Slow down and be ready to stop for the children",
+     "th": "ลดความเร็วและพร้อมหยุดเพื่อเด็กๆ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Kjøre forbi i normal fart siden bussen står stille",
-     "en": "Pass at normal speed since the bus is stationary",
-     "th": "ขับผ่านด้วยความเร็วปกติเพราะรถบัสจอดอยู่"
+     "no": "Kjøre forbi i normal fart, siden bussen står stille og vegen er fri",
+     "en": "Drive past at normal speed, since the bus is stationary and the road is clear",
+     "th": "ขับผ่านด้วยความเร็วปกติ เพราะรถบัสจอดอยู่และถนนโล่ง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bruke horn så barna ser deg",
-     "en": "Sound the horn so the children see you",
-     "th": "บีบแตรให้เด็กเห็น"
+     "no": "Bruke hornet slik at barna ser og hører at du kommer",
+     "en": "Sound your horn so that the children see and hear you coming",
+     "th": "บีบแตรเพื่อให้เด็กเห็นและได้ยินว่าคุณกำลังมา"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Stoppe først når barna har gått ut i vegen",
-     "en": "Stop only when children have stepped onto the road",
-     "th": "หยุดเมื่อเด็กก้าวออกมาบนถนนแล้วเท่านั้น"
+     "no": "Stoppe først når et barn har gått ut i kjørebanen foran deg",
+     "en": "Stop only once a child has stepped out into the carriageway in front of you",
+     "th": "หยุดเมื่อมีเด็กก้าวออกมาบนถนนตรงหน้าคุณแล้วเท่านั้น"
     }
    }
   ],
@@ -2381,7 +2381,7 @@
    "en": "Children are unpredictable and may run out behind or in front of the bus. You must reduce speed and be ready to stop, cf. the HAV rule.",
    "th": "เด็กคาดเดาไม่ได้และอาจวิ่งออกมาข้างหลังหรือข้างหน้ารถบัส ต้องลดความเร็วและพร้อมหยุด ตามหลัก HAV"
   },
-  "kilde": "Trafikkreglene (skolebuss, varselblink)",
+  "kilde": "Vegtrafikkloven § 3 (hensynsfull og aktsom ferdsel); Trafikkreglene, tema skolebuss (paragraf ikke verifisert)",
   "bildebrief": "Landeveg med skolebuss som står stille med varselblink og barn som går av"
  },
  {
@@ -2398,33 +2398,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Redusere farten og være klar til å stanse, for sikten kan være skjult",
-     "en": "Reduce speed and be ready to stop, since the view may be hidden",
-     "th": "ลดความเร็วและพร้อมหยุด เพราะอาจมองไม่เห็น"
+     "no": "Redusere farten og være klar til å stanse",
+     "en": "Slow down and be ready to stop",
+     "th": "ลดความเร็วและพร้อมหยุด"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Kjøre som vanlig siden de ikke er i gangfelt",
-     "en": "Drive as usual since they are not in a crossing",
-     "th": "ขับตามปกติเพราะไม่ได้อยู่ในทางม้าลาย"
+     "no": "Kjøre som vanlig, siden de ikke går over i et gangfelt",
+     "en": "Drive as normal, since they are not crossing at a pedestrian crossing",
+     "th": "ขับตามปกติ เพราะพวกเขาไม่ได้ข้ามที่ทางม้าลาย (gangfelt)"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Øke farten så de ser deg",
-     "en": "Speed up so they see you",
-     "th": "เร่งความเร็วให้พวกเขาเห็นคุณ"
+     "no": "Øke farten slik at de rekker å se deg komme",
+     "en": "Speed up so that they have time to see you coming",
+     "th": "เร่งความเร็วเพื่อให้พวกเขามีเวลาเห็นคุณมา"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Blinke med lysene og kjøre på",
-     "en": "Flash lights and continue",
-     "th": "กระพริบไฟแล้วขับต่อ"
+     "no": "Blinke med lysene for å varsle dem og kjøre på",
+     "en": "Flash your lights to warn them and drive on",
+     "th": "กระพริบไฟเพื่อเตือนพวกเขาแล้วขับต่อ"
     }
    }
   ],
@@ -2434,7 +2434,7 @@
    "en": "Pedestrians in front of the bus are hidden and cannot see you. Always expect someone to step out and adapt your speed.",
    "th": "คนเดินเท้าหน้ารถบัสถูกบังและไม่เห็นคุณ ต้องคาดไว้เสมอว่ามีคนก้าวออกมา และปรับความเร็วตามนั้น"
   },
-  "kilde": "Trafikkreglene (aktsomhet, buss)",
+  "kilde": "Vegtrafikkloven § 3 (hensynsfull og aktsom ferdsel); Trafikkreglene, tema aktsomhet ved buss (paragraf ikke verifisert)",
   "bildebrief": "Trikk/buss ved holdeplass med passasjerer som krysser vegen foran bussen"
  },
  {
@@ -2443,52 +2443,52 @@
   "category": "Traffic Rules",
   "difficulty": "hard",
   "question": {
-   "no": "En buss står stille ved en holdeplass uten blinklys. Du vil forbikjøre i en 80-sone med gul stiplet linje. Hva gjelder?",
-   "en": "A bus stands still at a bus stop without indicators. You want to overtake in an 80 zone with a dashed yellow line. What applies?",
-   "th": "รถบัสจอดอยู่ที่ป้ายโดยไม่ให้สัญญาณ คุณจะแซงในโซน 80 ที่มีเส้นเหลืองประ ข้อใดถูกต้อง?"
+   "no": "En buss står stille ved en holdeplass uten blinklys. Midtlinja er gul og stiplet, og du ser en møtende bil et stykke foran. Hva gjør du?",
+   "en": "A bus is standing at a bus stop without indicating. The centre line is yellow and dashed, and you see an oncoming car some way ahead. What do you do?",
+   "th": "รถบัสจอดนิ่งอยู่ที่ป้ายโดยไม่ได้ให้สัญญาณ เส้นกลางถนน (midtlinje) เป็นสีเหลืองประ และคุณเห็นรถสวนมาข้างหน้าในระยะหนึ่ง คุณทำอย่างไร?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Du kan forbikjøre hvis det er trygt og du ser at ingen møter",
-     "en": "You may overtake if it is safe and you see nobody coming",
-     "th": "แซงได้ถ้าปลอดภัยและเห็นว่าไม่มีรถสวน"
+     "no": "Vente til møtende har passert og kjøre forbi når det er trygt",
+     "en": "Wait until the oncoming car has passed, and overtake when it is safe",
+     "th": "รอให้รถที่สวนมาผ่านไปก่อน แล้วจึงแซง (forbikjøring) เมื่อปลอดภัย"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du må vente til bussen kjører",
-     "en": "You must wait until the bus moves",
-     "th": "ต้องรอจนรถบัสเคลื่อนที่"
+     "no": "Kjøre forbi med en gang, siden bussen står stille og ikke hindrer deg",
+     "en": "Overtake straight away, since the bus is stationary and does not obstruct you",
+     "th": "แซง (forbikjøring) ทันที เพราะรถบัสจอดนิ่งและไม่ได้ขวางคุณ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Forbikjøring av buss er alltid forbudt",
-     "en": "Overtaking buses is always forbidden",
-     "th": "การแซงรถบัสห้ามเสมอ"
+     "no": "Kjøre forbi på høyre side, mellom bussen og vegkanten",
+     "en": "Pass on the right-hand side, between the bus and the kerb",
+     "th": "ขับผ่านทางด้านขวา ระหว่างรถบัสกับขอบทาง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du må først stoppe bak bussen i ett minutt",
-     "en": "You must first stop behind the bus for one minute",
-     "th": "ต้องหยุดหลังรถบัสหนึ่งนาทีก่อน"
+     "no": "Bruke hornet og kjøre forbi før den møtende bilen er kommet nær",
+     "en": "Sound the horn and overtake before the oncoming car gets close",
+     "th": "บีบแตรแล้วแซง (forbikjøring) ก่อนที่รถสวนจะเข้ามาใกล้"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Det finnes ikke egne forbud mot å forbikjøre en stillestående buss. Vanlige regler gjelder: god sikt, ingen møtende og trygg gjennomføring.",
-   "en": "There is no special ban on overtaking a stationary bus. The normal rules apply: good view, no oncoming traffic and a safe manoeuvre.",
-   "th": "ไม่มีข้อห้ามพิเศษในการแซงรถบัสที่จอดอยู่ กฎปกติใช้: มองเห็นชัด ไม่มีรถสวน และแซงอย่างปลอดภัย"
+   "no": "Du kan kjøre forbi en stillestående buss, men ikke mens det kommer møtende. Vent til vegen er fri, og kjør forbi med god sideavstand. Se også etter gående som kan komme ut foran eller bak bussen.",
+   "en": "You may pass a stationary bus, but not while there is oncoming traffic. Wait until the road is clear and pass with plenty of lateral space. Also watch for pedestrians who may step out in front of or behind the bus.",
+   "th": "คุณแซง (forbikjøring) รถบัสที่จอดนิ่งได้ แต่ไม่ใช่ขณะที่มีรถสวนมา ให้รอจนถนนว่างแล้วแซงโดยเว้นระยะด้านข้างให้มาก และระวังคนเดินเท้าที่อาจก้าวออกมาหน้าหรือหลังรถบัส"
   },
-  "kilde": "Trafikkreglene (forbikjøring av buss)",
-  "bildebrief": "Landeveg der bussen står ved holdeplass uten blinklys og du vil passere"
+  "kilde": "Trafikkreglene, tema forbikjøring (paragraf ikke verifisert)",
+  "bildebrief": "Landeveg med stillestående buss ved en holdeplass og en møtende bil langt unna"
  },
  {
   "id": "VQ-05-48",
@@ -2498,7 +2498,7 @@
   "question": {
    "no": "Hva viser et skilt der det står «Skolebuss» på bussen?",
    "en": "What does a sign saying 'School bus' on the bus show?",
-   "th": "ป้ายที่เขียนว่า 'รถโรงเรียน' บนรถบัสแสดงอะไร?"
+   "th": "ป้ายที่เขียนว่า 'รถโรงเรียน' (skolebuss) บนรถบัสแสดงอะไร?"
   },
   "options": [
    {
@@ -2514,7 +2514,7 @@
     "text": {
      "no": "At bussen har forkjørsrett i alle kryss",
      "en": "That the bus has priority at all junctions",
-     "th": "ว่ารถบัสมีสิทธิไปก่อนทุกทางแยก"
+     "th": "ว่ารถบัสมีสิทธิไปก่อน (forkjørsrett) ทุกทางแยก (kryss)"
     }
    },
    {
@@ -2522,7 +2522,7 @@
     "text": {
      "no": "At forbikjøring av bussen er forbudt",
      "en": "That overtaking the bus is prohibited",
-     "th": "ว่าห้ามแซงรถบัสคันนั้น"
+     "th": "ว่าห้ามแซง (forbikjøring) รถบัสคันนั้น"
     }
    },
    {
@@ -2538,9 +2538,9 @@
   "explanation": {
    "no": "Skolebuss-merket varsler at barn kan gå av og på og krysse vegen. Merket gir ingen forkjørsrett, men gjør at du må være ekstra aktsom.",
    "en": "The school-bus marking warns that children may board, alight and cross the road. It gives no priority, but you must be extra alert.",
-   "th": "ป้ายรถโรงเรียนเตือนว่าเด็กอาจขึ้นลงและข้ามถนน ไม่ให้สิทธิไปก่อน แต่ต้องระวังเป็นพิเศษ"
+   "th": "ป้ายรถโรงเรียน (skolebuss) เตือนว่าเด็กอาจขึ้นลงและข้ามถนน ไม่ให้สิทธิไปก่อน (forkjørsrett) แต่ต้องระวังเป็นพิเศษ"
   },
-  "kilde": "Skiltforskriften (skilt for skolebuss)",
+  "kilde": "Skiltforskriften, tema skolebuss (paragraf ikke verifisert)",
   "bildebrief": "Vegkant med blått rektangulært skilt med hvit buss og tekst «skolebuss»"
  },
  {
@@ -2549,51 +2549,51 @@
   "category": "Right of Way",
   "difficulty": "hard",
   "question": {
-   "no": "Du kjører i vanlig felt ved siden av et bussfelt. Bussen i bussfeltet blinker for å svinge ut i ditt felt. Hva gjør du?",
-   "en": "You drive in the normal lane next to a bus lane. The bus in the bus lane signals to move into your lane. What do you do?",
-   "th": "คุณขับในเลนปกติข้างเลนรถบัส รถบัสในเลนรถบัสให้สัญญาณจะเข้ามาในเลนคุณ คุณทำอย่างไร?"
+   "no": "Du kjører i vanlig felt ved siden av et bussfelt. Bussen i bussfeltet blinker for å svinge ut i ditt felt. Hva er riktig og tryggest å gjøre?",
+   "en": "You are driving in the ordinary lane beside a bus lane. The bus in the bus lane signals that it wants to move out into your lane. What is the right and safest thing to do?",
+   "th": "คุณขับในเลนปกติข้างเลนรถบัส (kollektivfelt) รถบัสในเลนรถบัสให้สัญญาณจะเข้ามาในเลนของคุณ ทำอย่างไรจึงถูกต้องและปลอดภัยที่สุด?"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Viser hensyn og lar bussen komme inn hvis det kan gjøres trygt",
-     "en": "Show consideration and let the bus in if this can be done safely",
-     "th": "แสดงน้ำใจและให้รถบัสเข้ามาถ้าทำได้อย่างปลอดภัย"
+     "no": "Vise hensyn og la bussen komme inn når det kan gjøres trygt",
+     "en": "Show consideration and let the bus in when it can be done safely",
+     "th": "แสดงน้ำใจและให้รถบัสเข้ามาเมื่อทำได้อย่างปลอดภัย"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Øker farten for å hindre den",
-     "en": "Speed up to block it",
-     "th": "เร่งความเร็วเพื่อขวางมัน"
+     "no": "Øke farten slik at bussen ikke får plass foran deg i feltet",
+     "en": "Speed up so that the bus gets no room in front of you in the lane",
+     "th": "เร่งความเร็วไม่ให้รถบัสมีที่ว่างข้างหน้าคุณในเลน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bruker forkjørsretten din og kjører som vanlig",
-     "en": "Use your priority and drive as usual",
-     "th": "ใช้สิทธิไปก่อนของคุณและขับตามปกติ"
+     "no": "Kjøre tett inntil bussens side så den ikke kommer inn i feltet",
+     "en": "Drive close alongside the bus so that it cannot enter the lane",
+     "th": "ขับชิดข้างรถบัสเพื่อไม่ให้มันเข้ามาในเลนได้"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Stanser midt i feltet",
-     "en": "Stop in the middle of the lane",
-     "th": "หยุดกลางเลน"
+     "no": "Stanse brått midt i feltet og la bussen ordne seg selv",
+     "en": "Brake suddenly in the middle of the lane and leave the bus to sort itself out",
+     "th": "เบรกกะทันหันกลางเลนและปล่อยให้รถบัสจัดการเอง"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Alle skal være hensynsfulle (HAV-regelen). En buss som skal skifte felt kan ikke alltid se alt, så du bør gi plass hvis det kan gjøres uten fare.",
-   "en": "Everyone must be considerate (the HAV rule). A bus changing lane cannot always see everything, so you should give room if this can be done safely.",
-   "th": "ทุกคนต้องแสดงน้ำใจ (กฎ HAV) รถบัสที่เปลี่ยนเลนอาจมองเห็นไม่หมด จึงควรเปิดที่ให้ถ้าทำได้อย่างปลอดภัย"
+   "no": "Alle skal være hensynsfulle (HAV-regelen). En buss som skal skifte felt kan ikke alltid se alt. Å stenge veien for den eller bremse brått skaper fare.",
+   "en": "Everyone must be considerate (the HAV rule). A bus that is changing lane cannot always see everything. Blocking its way or braking suddenly creates danger.",
+   "th": "ทุกคนต้องแสดงน้ำใจ (กฎ HAV) รถบัสที่เปลี่ยนเลนอาจมองเห็นไม่หมด การขวางทางหรือเบรกกะทันหันทำให้เกิดอันตราย"
   },
-  "kilde": "Trafikkreglene (kollektivfelt/buss)",
+  "kilde": "Vegtrafikkloven § 3 (hensynsfull og aktsom ferdsel); Trafikkreglene, tema buss og kjørefeltskifte (paragraf ikke verifisert)",
   "bildebrief": "Bussfelt langs vegen der bussen skal ut i hovedfeltet"
  },
  {
@@ -2610,33 +2610,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Fotgjengere som kommer ut mellom eller foran kjøretøyene",
-     "en": "Pedestrians who step out between or in front of the vehicles",
-     "th": "คนเดินเท้าที่ก้าวออกมาระหว่างหรือหน้ารถ"
+     "no": "Gående som kommer ut foran eller mellom kjøretøy",
+     "en": "Pedestrians stepping out in front of or between vehicles",
+     "th": "คนเดินเท้าที่ก้าวออกมาหน้าหรือระหว่างรถ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bare andre biler som kommer fra siden",
-     "en": "Only other cars coming from the side",
-     "th": "เฉพาะรถคันอื่นที่มาจากด้านข้าง"
+     "no": "Bare biler som kommer inn fra sidevegene foran deg",
+     "en": "Only cars that join from the side roads ahead of you",
+     "th": "เฉพาะรถที่เข้ามาจากถนนแยกข้างหน้าคุณ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "At bussen kjører av gårde uten å se seg for",
-     "en": "That the bus drives off without looking",
-     "th": "ว่ารถบัสขับออกไปโดยไม่ดู"
+     "no": "Støy og eksos fra bussen mens den står stille ved holdeplassen",
+     "en": "Noise and exhaust from the bus while it stands at the stop",
+     "th": "เสียงและไอเสียจากรถบัสขณะจอดนิ่งอยู่ที่ป้าย"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "At du må rygge for å gi plass",
-     "en": "That you must reverse to give room",
-     "th": "ว่าต้องถอยหลังเพื่อให้ที่"
+     "no": "At du må rygge for å gi bussen plass til å komme forbi",
+     "en": "That you have to reverse to give the bus room to get past",
+     "th": "ว่าคุณต้องถอยหลังเพื่อให้รถบัสมีที่ผ่านไปได้"
     }
    }
   ],
@@ -2646,7 +2646,7 @@
    "en": "The area around a stopped bus is where pedestrians often appear unexpectedly. Reduce speed and watch for movement between the vehicles.",
    "th": "บริเวณรอบรถบัสที่หยุดมักมีคนเดินเท้าโผล่มาโดยไม่คาดคิด ลดความเร็วและมองหาการเคลื่อนไหวระหว่างรถ"
   },
-  "kilde": "Trafikkreglene (aktsomhet ved buss)",
+  "kilde": "Vegtrafikkloven § 3 (hensynsfull og aktsom ferdsel); Trafikkreglene, tema aktsomhet ved buss (paragraf ikke verifisert)",
   "bildebrief": "Smal bygate der du møter buss som stopper for å la passasjerer gå av"
  }
 ]

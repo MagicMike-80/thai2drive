@@ -21,25 +21,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Holde farten og stole på at den andre skjønner at han har vikeplikt",
-     "en": "Keep your speed and trust that the other driver understands he must give way",
-     "th": "คงความเร็วไว้และเชื่อว่าอีกฝ่ายรู้ว่าตัวเองต้องให้ทาง (vikeplikt)"
+     "no": "Holde farten og stole på at den andre skjønner at han har vikeplikt og stopper i tide",
+     "en": "Keep your speed and trust that the other driver understands he must give way and will stop in time",
+     "th": "คงความเร็วไว้และเชื่อว่าอีกฝ่ายรู้ว่าตัวเองต้องให้ทาง (vikeplikt) และจะหยุดทันเวลา"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Holde farten, for den som har vikeplikt bærer hele ansvaret ved en kollisjon",
-     "en": "Keep your speed, since the driver who must give way carries all the blame in a collision",
-     "th": "คงความเร็วไว้ เพราะผู้ที่ต้องให้ทางรับผิดชอบทั้งหมดเมื่อเกิดการชน"
+     "no": "Holde farten, for den som har vikeplikt bærer hele ansvaret hvis det skulle bli en kollisjon",
+     "en": "Keep your speed, since the driver who must give way carries all the blame if there is a collision",
+     "th": "คงความเร็วไว้ เพราะผู้ที่ต้องให้ทาง (vikeplikt) รับผิดชอบทั้งหมดหากเกิดการชน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Gi full gass slik at du er ute av krysset før den andre rekker frem",
-     "en": "Accelerate fully so that you are out of the junction before the other car arrives",
-     "th": "เร่งเครื่องเต็มที่เพื่อให้พ้นทางแยกก่อนที่อีกฝ่ายจะมาถึง"
+     "no": "Gi full gass slik at du er ute av krysset før den andre rekker frem til krysset",
+     "en": "Accelerate fully so that you are out of the junction before the other car reaches it",
+     "th": "เร่งเครื่องเต็มที่เพื่อให้พ้นทางแยก (kryss) ก่อนที่อีกฝ่ายจะมาถึง"
     }
    }
   ],
@@ -47,7 +47,7 @@
   "explanation": {
    "no": "Forkjørsrett fritar deg ikke fra § 3. Du skal være aktpågivende og varsom og må bremse eller styre unna hvis det trengs. Kongen har rett, men må likevel ikke kjøre inn i en tjener som ikke stopper.",
    "en": "Right of way does not free you from section 3. You must be attentive and careful and brake or steer away if needed. Having the right does not mean you may drive into someone who fails to stop.",
-   "th": "สิทธิ์ไปก่อนไม่ได้ทำให้พ้นจากมาตรา 3 คุณต้องระมัดระวังและรอบคอบ และต้องเบรกหรือหักหลบถ้าจำเป็น การมีสิทธิ์ไม่ได้หมายความว่าคุณชนผู้ที่ไม่หยุดได้"
+   "th": "สิทธิ์ไปก่อน (forkjørsrett) ไม่ได้ทำให้พ้นจากมาตรา 3 คุณต้องระมัดระวังและรอบคอบ และต้องเบรกหรือหักหลบถ้าจำเป็น การมีสิทธิ์ไม่ได้หมายความว่าคุณชนผู้ที่ไม่หยุดได้"
   },
   "kilde": "Vegtrafikkloven § 3",
   "bildebrief": "Kryss sett fra forkjørsbilens side, en bil nærmer seg fra sideveien"
@@ -74,25 +74,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Bare førere av motorvogn",
-     "en": "Only drivers of motor vehicles",
-     "th": "เฉพาะผู้ขับยานยนต์"
+     "no": "Bare de som fører motorvogn på offentlig veg",
+     "en": "Only those who drive a motor vehicle on a public road",
+     "th": "เฉพาะผู้ขับยานยนต์บนถนนสาธารณะ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bare førere som har fullt førerkort",
-     "en": "Only drivers who hold a full driving licence",
-     "th": "เฉพาะผู้ขับที่มีใบขับขี่เต็มรูปแบบ"
+     "no": "Bare førere som har fullt førerkort i klasse B",
+     "en": "Only drivers who hold a full class B licence",
+     "th": "เฉพาะผู้ขับที่มีใบขับขี่ (førerkort) เต็มรูปแบบประเภท B"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bare førere som kjører yrkestrafikk",
-     "en": "Only drivers who drive professionally",
-     "th": "เฉพาะผู้ขับที่ขับรถเป็นอาชีพ"
+     "no": "Bare førere som kjører i yrkestrafikk mot betaling",
+     "en": "Only drivers who drive professionally for payment",
+     "th": "เฉพาะผู้ขับที่ขับรถเป็นอาชีพเพื่อรับค่าจ้าง"
     }
    }
   ],
@@ -113,39 +113,39 @@
   "question": {
    "no": "En liten gutt leker med ball på fortauet like ved en veg med fartsgrense 50 km/t. Hva er riktig tilpasning etter § 3?",
    "en": "A small boy is playing with a ball on the pavement right next to a road with a 50 km/h limit. What is the correct adjustment under section 3?",
-   "th": "เด็กชายตัวเล็กเล่นลูกบอลบนทางเท้าติดถนนที่จำกัดความเร็ว 50 กม./ชม. ตามมาตรา 3 ควรปรับตัวอย่างไร"
+   "th": "เด็กชายตัวเล็กเล่นลูกบอลบนทางเท้า (fortau) ติดถนนที่จำกัดความเร็ว 50 กม./ชม. ตามมาตรา 3 ควรปรับตัวอย่างไร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Redusere farten og være klar til å stanse, for barn kan løpe ut uventet",
-     "en": "Reduce speed and be ready to stop, because children can run out unexpectedly",
+     "no": "Redusere farten og være klar til å stanse, siden barn kan løpe ut",
+     "en": "Slow down and be ready to stop, since children can run out",
      "th": "ลดความเร็วและเตรียมหยุด เพราะเด็กอาจวิ่งออกมาโดยไม่คาดคิด"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Holde 50 km/t og tute tidlig slik at gutten blir oppmerksom",
-     "en": "Keep 50 km/h and honk early so the boy notices you",
-     "th": "คงความเร็ว 50 กม./ชม. และบีบแตรเร็วๆ ให้เด็กสังเกตเห็น"
+     "no": "Holde 50 km/t og tute tidlig slik at gutten blir oppmerksom på bilen",
+     "en": "Keep 50 km/h and honk early so that the boy notices your car",
+     "th": "คงความเร็ว 50 กม./ชม. และบีบแตรเร็วๆ เพื่อให้เด็กสังเกตเห็นรถ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Holde 50 km/t, for gutten står på fortauet og ikke i kjørebanen",
-     "en": "Keep 50 km/h, because the boy is on the pavement and not in the carriageway",
-     "th": "คงความเร็ว 50 กม./ชม. เพราะเด็กยืนอยู่บนทางเท้า ไม่ได้อยู่บนผิวจราจร"
+     "no": "Holde 50 km/t, for gutten står på fortauet og ikke ute i selve kjørebanen",
+     "en": "Keep 50 km/h, because the boy is on the sidewalk and not out on the roadway itself",
+     "th": "คงความเร็ว 50 กม./ชม. เพราะเด็กยืนอยู่บนทางเท้า (fortau) ไม่ได้อยู่บนผิวจราจรเอง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Holde 50 km/t og stole på at foreldrene passer på ham",
-     "en": "Keep 50 km/h and rely on the parents to watch him",
-     "th": "คงความเร็ว 50 กม./ชม. และเชื่อว่าพ่อแม่ดูแลเด็กอยู่"
+     "no": "Holde 50 km/t og stole på at foreldrene passer på ham hele tiden",
+     "en": "Keep 50 km/h and trust that his parents are watching him all the time",
+     "th": "คงความเร็ว 50 กม./ชม. และเชื่อว่าพ่อแม่คอยดูแลเด็กตลอดเวลา"
     }
    }
   ],
@@ -166,7 +166,7 @@
   "question": {
    "no": "Fra hvilken alkoholkonsentrasjon i blodet er det straffbart å føre personbil?",
    "en": "At what blood alcohol concentration does it become an offence to drive a car?",
-   "th": "ความเข้มข้นแอลกอฮอล์ในเลือดเท่าใดขึ้นไปที่ถือว่าผิดกฎหมายเมื่อขับรถยนต์ส่วนบุคคล"
+   "th": "ความเข้มข้นแอลกอฮอล์ในเลือด (promille) เท่าใดขึ้นไปที่ถือว่าผิดกฎหมายเมื่อขับรถยนต์ส่วนบุคคล"
   },
   "options": [
    {
@@ -182,7 +182,7 @@
     "text": {
      "no": "Høyere enn 0,5 promille",
      "en": "Higher than 0.5 per mille",
-     "th": "สูงกว่า 0,5 พรอมิลล์"
+     "th": "สูงกว่า 0,5 พรอมิลล์ (promille)"
     }
    },
    {
@@ -190,7 +190,7 @@
     "text": {
      "no": "Høyere enn 0,8 promille",
      "en": "Higher than 0.8 per mille",
-     "th": "สูงกว่า 0,8 พรอมิลล์"
+     "th": "สูงกว่า 0,8 พรอมิลล์ (promille)"
     }
    },
    {
@@ -198,7 +198,7 @@
     "text": {
      "no": "Høyere enn 1,0 promille",
      "en": "Higher than 1.0 per mille",
-     "th": "สูงกว่า 1,0 พรอมิลล์"
+     "th": "สูงกว่า 1,0 พรอมิลล์ (promille)"
     }
    }
   ],
@@ -206,7 +206,7 @@
   "explanation": {
    "no": "Promillegrensen i Norge er 0,2. Det er en av de strengeste i Europa. Praktisk talt betyr det at du ikke bør drikke alkohol før du skal kjøre.",
    "en": "The limit in Norway is 0.2 per mille, one of the strictest in Europe. In practice this means you should not drink any alcohol before driving.",
-   "th": "เกณฑ์ในนอร์เวย์คือ 0,2 พรอมิลล์ ซึ่งเข้มงวดที่สุดแห่งหนึ่งในยุโรป ในทางปฏิบัติคือไม่ควรดื่มแอลกอฮอล์เลยก่อนขับรถ"
+   "th": "เกณฑ์ในนอร์เวย์คือ 0,2 พรอมิลล์ (promille) ซึ่งเข้มงวดที่สุดแห่งหนึ่งในยุโรป ในทางปฏิบัติคือไม่ควรดื่มแอลกอฮอล์เลยก่อนขับรถ"
   },
   "kilde": "Vegtrafikkloven § 22",
   "bildebrief": "Bilnøkkel og ølglass på et bord"
@@ -219,7 +219,7 @@
   "question": {
    "no": "Hvilken grense gjelder for alkohol i utåndingsluft når du fører personbil?",
    "en": "Which limit applies to alcohol in exhaled air when you drive a car?",
-   "th": "เกณฑ์แอลกอฮอล์ในลมหายใจที่ใช้เมื่อขับรถยนต์ส่วนบุคคลคือข้อใด"
+   "th": "เกณฑ์แอลกอฮอล์ในลมหายใจ (utåndingsluft) ที่ใช้เมื่อขับรถยนต์ส่วนบุคคลคือข้อใด"
   },
   "options": [
    {
@@ -259,7 +259,7 @@
   "explanation": {
    "no": "Grensen i utåndingsluft er 0,10 mg per liter, som tilsvarer 0,2 promille i blod. Politiet bruker utåndingsprøve på stedet og kan følge opp med blodprøve.",
    "en": "The limit in exhaled air is 0.10 mg per litre, which matches 0.2 per mille in blood. The police use a breath test at the roadside and may follow up with a blood test.",
-   "th": "เกณฑ์ในลมหายใจคือ 0,10 มก. ต่อลิตร เทียบเท่า 0,2 พรอมิลล์ในเลือด ตำรวจใช้เครื่องเป่าที่ข้างทางและอาจตามด้วยตรวจเลือด"
+   "th": "เกณฑ์ในลมหายใจคือ 0,10 มก. ต่อลิตร เทียบเท่า 0,2 พรอมิลล์ (promille) ในเลือด ตำรวจใช้เครื่องเป่าที่ข้างทางและอาจตามด้วยตรวจเลือด"
   },
   "kilde": "Vegtrafikkloven § 22",
   "bildebrief": "Alkometer i hånd"
@@ -280,31 +280,31 @@
     "text": {
      "no": "Du kan fortsatt ha mer enn 0,2 promille, for nedbrytningen tar tid selv om du sover",
      "en": "You may still be above 0.2 per mille, because breakdown takes time even while you sleep",
-     "th": "คุณอาจยังเกิน 0,2 พรอมิลล์ เพราะร่างกายสลายแอลกอฮอล์ต้องใช้เวลา แม้คุณจะนอนหลับ"
+     "th": "คุณอาจยังเกิน 0,2 พรอมิลล์ (promille) เพราะร่างกายสลายแอลกอฮอล์ต้องใช้เวลา แม้คุณจะนอนหลับ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Åtte timers søvn gjør alltid at du har null promille",
-     "en": "Eight hours of sleep always brings you down to zero",
-     "th": "การนอนแปดชั่วโมงทำให้ค่าแอลกอฮอล์เป็นศูนย์เสมอ"
+     "no": "Åtte timers søvn gjør alltid at promillen din er helt nede på null",
+     "en": "Eight hours of sleep always brings your blood alcohol level all the way down to zero",
+     "th": "การนอนแปดชั่วโมงทำให้ค่าแอลกอฮอล์ในเลือดลดลงเหลือศูนย์เสมอ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du er trygg hvis du føler deg våken og klar i hodet",
-     "en": "You are safe if you feel awake and clear-headed",
-     "th": "คุณปลอดภัยถ้ารู้สึกตื่นตัวและหัวโปร่ง"
+     "no": "Du er trygg til å kjøre hvis du føler deg våken og klar i hodet",
+     "en": "You are safe to drive if you feel awake and clear in your head",
+     "th": "คุณปลอดภัยที่จะขับถ้ารู้สึกตื่นตัวและหัวโปร่ง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du er trygg hvis du spiser en stor frokost før du kjører",
-     "en": "You are safe if you eat a large breakfast before driving",
-     "th": "คุณปลอดภัยถ้ากินอาหารเช้าเยอะๆ ก่อนขับ"
+     "no": "Du er trygg til å kjøre hvis du spiser en stor og tung frokost først",
+     "en": "You are safe to drive if you eat a big and heavy breakfast first",
+     "th": "คุณปลอดภัยที่จะขับถ้ากินอาหารเช้าที่หนักและเยอะก่อน"
     }
    }
   ],
@@ -331,33 +331,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Tid, fordi leveren bryter ned alkoholen i et jevnt tempo",
-     "en": "Time, because the liver breaks alcohol down at a steady rate",
+     "no": "Tid, fordi leveren bryter alkoholen ned i et jevnt tempo",
+     "en": "Time, because the liver breaks down alcohol at a steady pace",
      "th": "เวลา เพราะตับสลายแอลกอฮอล์ในอัตราคงที่"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "En kald dusj og frisk luft",
-     "en": "A cold shower and fresh air",
-     "th": "การอาบน้ำเย็นและสูดอากาศบริสุทธิ์"
+     "no": "En kald dusj og en lang tur i frisk luft før du kjører",
+     "en": "A cold shower and a long walk in fresh air before you drive",
+     "th": "การอาบน้ำเย็นและเดินสูดอากาศบริสุทธิ์นานๆ ก่อนขับ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Mye svart kaffe",
-     "en": "Plenty of black coffee",
-     "th": "การดื่มกาแฟดำมากๆ"
+     "no": "Mye svart kaffe drukket i løpet av de siste timene",
+     "en": "Lots of black coffee drunk over the last few hours",
+     "th": "การดื่มกาแฟดำมากๆ ในช่วงไม่กี่ชั่วโมงที่ผ่านมา"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Mye vann og en tung middag",
-     "en": "Lots of water and a heavy meal",
-     "th": "การดื่มน้ำมากๆ และกินอาหารมื้อหนัก"
+     "no": "Mye vann og en tung middag like før du setter deg i bilen",
+     "en": "Lots of water and a heavy dinner right before you get in the car",
+     "th": "การดื่มน้ำมากๆ และกินอาหารมื้อหนักก่อนขึ้นรถไม่นาน"
     }
    }
   ],
@@ -367,7 +367,7 @@
    "en": "Coffee, a shower and food may make you feel more awake, but your blood alcohol does not change. Only time helps, and it passes slowly.",
    "th": "กาแฟ การอาบน้ำ และอาหารอาจทำให้รู้สึกตื่นขึ้น แต่ค่าแอลกอฮอล์ในเลือดไม่เปลี่ยน มีแต่เวลาเท่านั้นที่ช่วยได้ และเวลาผ่านไปช้า"
   },
-  "kilde": "Vegtrafikkloven § 22",
+  "kilde": "Vegtrafikkloven, tema alkohol (paragraf ikke verifisert)",
   "bildebrief": "Kaffekopp og dusj, personen gjør seg klar til å kjøre"
  },
  {
@@ -376,51 +376,51 @@
   "category": "Safety",
   "difficulty": "hard",
   "question": {
-   "no": "Du har 0,1 promille, men kjører slingrende og reagerer sent. Kan du bli straffet?",
-   "en": "You have 0.1 per mille, but you drive weaving and react slowly. Can you be punished?",
-   "th": "คุณมี 0,1 พรอมิลล์ แต่ขับส่ายไปมาและตอบสนองช้า คุณถูกลงโทษได้หรือไม่"
+   "no": "Du har 0,3 promille, men føler deg helt i form og kjører rolig. Hva gjelder?",
+   "en": "You have 0.3 per mille, but feel completely fit and drive calmly. What applies?",
+   "th": "คุณมี 0,3 พรอมิลล์ (promille) แต่รู้สึกพร้อมเต็มที่และขับอย่างใจเย็น ข้อใดใช้บังคับ"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Ja, det er forbudt å kjøre når evnen er nedsatt, selv under promillegrensen",
-     "en": "Yes, it is forbidden to drive when your ability is impaired, even under the limit",
-     "th": "ได้ ห้ามขับเมื่อความสามารถลดลง แม้ต่ำกว่าเกณฑ์พรอมิลล์"
+     "no": "Det er straffbart, for grensen er 0,2 promille uansett hvordan du føler deg",
+     "en": "It is a criminal offence, because the limit is 0.2 per mille however you feel",
+     "th": "ผิดกฎหมาย เพราะเกณฑ์คือ 0,2 พรอมิลล์ (promille) ไม่ว่าคุณจะรู้สึกอย่างไร"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Nei, alt under 0,2 promille er alltid lovlig",
-     "en": "No, anything under 0.2 per mille is always legal",
-     "th": "ไม่ได้ ต่ำกว่า 0,2 พรอมิลล์ถูกกฎหมายเสมอ"
+     "no": "Det er lovlig så lenge du kjører rolig og holder deg godt under fartsgrensen",
+     "en": "It is legal as long as you drive calmly and stay well below the speed limit",
+     "th": "ถูกกฎหมายตราบใดที่ขับใจเย็นและขับต่ำกว่าความเร็วจำกัดมาก"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Nei, men du får bot hvis du har passasjerer i bilen",
-     "en": "No, but you get a fine if you have passengers in the car",
-     "th": "ไม่ได้ แต่จะถูกปรับถ้ามีผู้โดยสารอยู่ในรถ"
+     "no": "Det er lovlig, men du får bot hvis du har passasjerer i bilen",
+     "en": "It is legal, but you get a fine if you have passengers in the car",
+     "th": "ถูกกฎหมาย แต่จะถูกปรับถ้ามีผู้โดยสารอยู่ในรถ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Ja, men bare hvis du er innblandet i en ulykke",
-     "en": "Yes, but only if you are involved in an accident",
-     "th": "ได้ แต่เฉพาะเมื่อคุณเกี่ยวข้องกับอุบัติเหตุ"
+     "no": "Det er straffbart bare hvis du blir innblandet i en ulykke",
+     "en": "It is an offence only if you get involved in an accident",
+     "th": "ผิดกฎหมายเฉพาะเมื่อคุณเกี่ยวข้องกับอุบัติเหตุ"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Promillegrensen er en grense for hva som alltid er straffbart, ikke en fribillett under den. Er du dårlig i stand til å kjøre, er det forbudt uansett tall.",
-   "en": "The limit says what is always an offence; it is no free pass below it. If you are not fit to drive, it is forbidden whatever the number.",
-   "th": "เกณฑ์พรอมิลล์คือระดับที่ผิดแน่นอน ไม่ได้แปลว่าต่ำกว่านั้นขับได้เสมอ ถ้าคุณไม่พร้อมขับ ก็ห้ามขับไม่ว่าตัวเลขจะเป็นเท่าใด"
+   "no": "Over 0,2 promille er alltid straffbart, uansett hvordan du kjører eller føler deg. Alkohol svekker dømmekraften før du merker det selv.",
+   "en": "Above 0.2 per mille is always an offence, however you drive or feel. Alcohol weakens your judgement before you notice it yourself.",
+   "th": "เกิน 0,2 พรอมิลล์ (promille) ผิดเสมอ ไม่ว่าจะขับหรือรู้สึกอย่างไร แอลกอฮอล์ทำให้การตัดสินใจแย่ลงก่อนที่คุณจะรู้ตัว"
   },
-  "kilde": "Vegtrafikkloven § 21 og § 22",
+  "kilde": "Vegtrafikkloven § 22",
   "bildebrief": "Bil som slingrer i kjørefeltet"
  },
  {
@@ -445,24 +445,24 @@
    {
     "id": "B",
     "text": {
-     "no": "Føreren blir mer forsiktig og velger lavere fart",
-     "en": "The driver becomes more careful and chooses a lower speed",
-     "th": "ผู้ขับระมัดระวังขึ้นและเลือกใช้ความเร็วต่ำลง"
+     "no": "Føreren blir mer forsiktig og velger bevisst lavere fart enn vanlig",
+     "en": "The driver becomes more cautious and deliberately chooses a lower speed than usual",
+     "th": "ผู้ขับระมัดระวังขึ้นและเลือกใช้ความเร็วต่ำกว่าปกติอย่างตั้งใจ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Føreren reagerer raskere, men ser dårligere om natten",
-     "en": "The driver reacts faster but sees worse at night",
+     "no": "Føreren reagerer raskere, men ser dårligere i mørket",
+     "en": "The driver reacts faster but sees worse in the dark",
      "th": "ผู้ขับตอบสนองเร็วขึ้นแต่มองเห็นตอนกลางคืนแย่ลง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Føreren får bedre konsentrasjon de første timene",
-     "en": "The driver gets better concentration in the first hours",
+     "no": "Føreren får bedre konsentrasjon i løpet av de første timene",
+     "en": "The driver gets better concentration during the first few hours",
      "th": "ผู้ขับมีสมาธิดีขึ้นในช่วงสองสามชั่วโมงแรก"
     }
    }
@@ -473,7 +473,7 @@
    "en": "Alcohol weakens judgement and gives false confidence even in small amounts. Reaction time gets longer, not shorter.",
    "th": "แอลกอฮอล์ทำให้การตัดสินใจแย่ลงและสร้างความมั่นใจเท็จแม้ดื่มน้อย เวลาตอบสนองยาวขึ้น ไม่ใช่สั้นลง"
   },
-  "kilde": "Vegtrafikkloven § 3",
+  "kilde": "Vegtrafikkloven, tema alkohol og kjøreevne (paragraf ikke verifisert)",
   "bildebrief": "Fører ved rattet med glass i bakgrunnen"
  },
  {
@@ -492,31 +492,31 @@
     "text": {
      "no": "At du tar en utåndingsprøve, og du har plikt til å gjøre det",
      "en": "That you take a breath test, and you are obliged to do so",
-     "th": "ให้คุณเป่าตรวจแอลกอฮอล์ และคุณมีหน้าที่ต้องทำ"
+     "th": "ให้คุณเป่าตรวจแอลกอฮอล์ (utåndingsprøve) และคุณมีหน้าที่ต้องทำ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "En utåndingsprøve, men bare hvis de har mistanke om rus",
-     "en": "A breath test, but only if they suspect intoxication",
-     "th": "ให้เป่าตรวจ แต่เฉพาะเมื่อสงสัยว่าเมา"
+     "no": "En utåndingsprøve, men bare hvis de har konkret mistanke om at du har drukket",
+     "en": "A breath test, but only if they have a concrete suspicion that you have been drinking",
+     "th": "ให้เป่าตรวจ แต่เฉพาะเมื่อมีเหตุสงสัยอย่างเป็นรูปธรรมว่าคุณดื่มมา"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "En utåndingsprøve, men bare hvis du har brutt en trafikkregel",
-     "en": "A breath test, but only if you have broken a traffic rule",
-     "th": "ให้เป่าตรวจ แต่เฉพาะเมื่อคุณฝ่าฝืนกฎจราจร"
+     "no": "En utåndingsprøve, men bare hvis du først har brutt en trafikkregel",
+     "en": "A breath test, but only if you have broken a traffic rule first",
+     "th": "ให้เป่าตรวจ แต่เฉพาะเมื่อคุณฝ่าฝืนกฎจราจรมาก่อน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "En utåndingsprøve, men du kan nekte hvis du ikke har drukket",
-     "en": "A breath test, but you can refuse if you have not been drinking",
-     "th": "ให้เป่าตรวจ แต่ปฏิเสธได้ถ้าไม่ได้ดื่ม"
+     "no": "En utåndingsprøve, men du kan nekte hvis du ikke har drukket noe",
+     "en": "A breath test, but you may refuse if you have not had anything to drink",
+     "th": "ให้เป่าตรวจ แต่คุณปฏิเสธได้ถ้าไม่ได้ดื่มอะไรมา"
     }
    }
   ],
@@ -526,7 +526,7 @@
    "en": "The police may check drivers without any grounds for suspicion. Refusing the test is an offence and is treated seriously.",
    "th": "ตำรวจตรวจผู้ขับได้โดยไม่ต้องมีเหตุสงสัย การปฏิเสธไม่เป่าเป็นความผิดและถือเป็นเรื่องร้ายแรง"
   },
-  "kilde": "Vegtrafikkloven kap. III (prøver)",
+  "kilde": "Vegtrafikkloven, tema politikontroll av promille (paragraf ikke verifisert)",
   "bildebrief": "Politibil og kontrollpost om natten"
  },
  {
@@ -544,32 +544,32 @@
     "id": "A",
     "text": {
      "no": "Legemidlet kan nedsette evnen til å kjøre bil, og du må vurdere om du er skikket",
-     "en": "The medicine may reduce your ability to drive, and you must judge whether you are fit",
+     "en": "The medicine may impair your ability to drive, and you must judge whether you are fit to drive",
      "th": "ยานี้อาจลดความสามารถในการขับรถ และคุณต้องประเมินว่าพร้อมขับหรือไม่"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Legemidlet er forbudt å bruke hvis du har førerkort",
-     "en": "The medicine is forbidden if you hold a driving licence",
-     "th": "ห้ามใช้ยานี้ถ้าคุณมีใบขับขี่"
+     "no": "Legemidlet er forbudt å bruke så lenge du har gyldig førerkort i Norge",
+     "en": "The medicine is banned for anyone who holds a valid driving licence in Norway",
+     "th": "ห้ามใช้ยานี้ตราบใดที่คุณมีใบขับขี่ (førerkort) ที่ยังใช้ได้ในนอร์เวย์"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Legemidlet må oppbevares kjølig og mørkt",
-     "en": "The medicine must be stored cool and dark",
-     "th": "ต้องเก็บยานี้ในที่เย็นและมืด"
+     "no": "Legemidlet må oppbevares kjølig og mørkt for at virkestoffet holder seg",
+     "en": "The medicine must be stored cool and dark so that the active ingredient lasts",
+     "th": "ต้องเก็บยานี้ในที่เย็นและมืดเพื่อให้ตัวยาคงคุณภาพ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Legemidlet kan bare kjøpes med resept fra lege",
-     "en": "The medicine can only be bought with a prescription",
-     "th": "ซื้อยานี้ได้เฉพาะเมื่อมีใบสั่งแพทย์"
+     "no": "Legemidlet kan bare kjøpes på apotek hvis du har resept fra lege",
+     "en": "The medicine can only be bought at a pharmacy with a prescription from a doctor",
+     "th": "ซื้อยานี้ที่ร้านขายยาได้เฉพาะเมื่อมีใบสั่งแพทย์"
     }
    }
   ],
@@ -579,7 +579,7 @@
    "en": "The triangle is a warning, not a ban. As the driver you must decide whether you can drive safely. If you feel drowsy or unclear, leave the car.",
    "th": "สามเหลี่ยมคือคำเตือน ไม่ใช่การห้าม ผู้ขับต้องตัดสินเองว่าขับได้อย่างปลอดภัยหรือไม่ ถ้ารู้สึกง่วงหรือมึน ให้ปล่อยรถไว้"
   },
-  "kilde": "Vegtrafikkloven § 21; legemiddelmerking",
+  "kilde": "Vegtrafikkloven, tema legemidler og kjøreevne (paragraf ikke verifisert)",
   "bildebrief": "Medisinpakning med rød trekant, uten tekst som røper svaret"
  },
  {
@@ -596,33 +596,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Ser hvordan du reagerer, og lar bilen stå hvis du merker bivirkninger",
-     "en": "Watch how you react, and leave the car if you notice side effects",
-     "th": "สังเกตว่าตัวเองมีปฏิกิริยาอย่างไร และไม่ขับถ้ารู้สึกมีผลข้างเคียง"
+     "no": "Vurderer hvordan du reagerer, og lar bilen stå ved bivirkninger",
+     "en": "Judge how you react, and leave the car at home if you notice side effects",
+     "th": "ประเมินว่าตัวเองมีปฏิกิริยาอย่างไร และไม่ขับถ้ารู้สึกมีผลข้างเคียง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Kjører som vanlig, for uten trekant er alle legemidler trygge",
-     "en": "Drive as normal, because without a triangle all medicines are safe",
-     "th": "ขับตามปกติ เพราะถ้าไม่มีสามเหลี่ยม ยาทุกชนิดปลอดภัย"
+     "no": "Kjører som vanlig, for uten rød trekant er alle legemidler trygge å bruke",
+     "en": "Drive as usual, because without the red triangle every medicine is safe to use",
+     "th": "ขับตามปกติ เพราะถ้าไม่มีสามเหลี่ยมสีแดง ยาทุกชนิดก็ปลอดภัยต่อการใช้"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjører som vanlig, men bare på korte turer i dagslys",
-     "en": "Drive as normal, but only on short trips in daylight",
-     "th": "ขับตามปกติ แต่เฉพาะระยะสั้นตอนกลางวัน"
+     "no": "Kjører som vanlig, men bare på korte turer og bare i dagslys",
+     "en": "Drive as usual, but only on short trips and only in daylight",
+     "th": "ขับตามปกติ แต่เฉพาะการเดินทางระยะสั้นตอนกลางวัน"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Dobler dosen slik at bivirkningene går fortere over",
-     "en": "Double the dose so the side effects pass sooner",
-     "th": "เพิ่มยาเป็นสองเท่าเพื่อให้ผลข้างเคียงหายเร็วขึ้น"
+     "no": "Tar dobbel dose slik at bivirkningene går fortere over før du kjører",
+     "en": "Take a double dose so that the side effects pass faster before you drive",
+     "th": "กินยาสองเท่าเพื่อให้ผลข้างเคียงหายเร็วขึ้นก่อนขับ"
     }
    }
   ],
@@ -632,7 +632,7 @@
    "en": "The triangle system is not complete. You are responsible for judging whether you can drive safely, and a symptom such as dizziness is enough to leave the car.",
    "th": "การติดสามเหลี่ยมไม่ครอบคลุมทุกกรณี คุณต้องรับผิดชอบประเมินเองว่าขับได้อย่างปลอดภัยหรือไม่ และอาการอย่างเวียนศีรษะก็พอแล้วที่จะไม่ขับ"
   },
-  "kilde": "Vegtrafikkloven § 21",
+  "kilde": "Vegtrafikkloven, tema legemidler og kjøreevne (paragraf ikke verifisert)",
   "bildebrief": "Person leser pakningsvedlegg ved kjøkkenbordet"
  },
  {
@@ -649,33 +649,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Du skal ikke kjøre, for sykdom som nedsetter evnen din gjør kjøring forbudt",
-     "en": "You must not drive, because an illness that impairs you makes driving forbidden",
-     "th": "ห้ามขับ เพราะการเจ็บป่วยที่ลดความสามารถทำให้การขับเป็นสิ่งต้องห้าม"
+     "no": "Du skal ikke kjøre, for sykdom som svekker evnen gjør kjøring forbudt",
+     "en": "You must not drive, because an illness that weakens your ability makes driving prohibited",
+     "th": "ห้ามขับ เพราะการเจ็บป่วยที่ทำให้ความสามารถลดลงทำให้การขับเป็นสิ่งต้องห้าม"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du kan kjøre hvis du kjører langsommere enn vanlig",
-     "en": "You may drive if you drive slower than usual",
-     "th": "ขับได้ถ้าขับช้ากว่าปกติ"
+     "no": "Du kan kjøre hvis du holder lavere fart enn du vanligvis ville gjort",
+     "en": "You may drive if you keep a lower speed than you normally would",
+     "th": "ขับได้ถ้าขับด้วยความเร็วต่ำกว่าที่ปกติคุณจะขับ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du kan kjøre hvis du tar febernedsettende først",
-     "en": "You may drive if you take a fever reducer first",
-     "th": "ขับได้ถ้ากินยาลดไข้ก่อน"
+     "no": "Du kan kjøre hvis du tar febernedsettende og venter en halv time først",
+     "en": "You may drive if you take a fever reducer and wait half an hour first",
+     "th": "ขับได้ถ้ากินยาลดไข้ก่อนแล้วรอครึ่งชั่วโมง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du kan kjøre så lenge du har passasjer som kan hjelpe deg",
-     "en": "You may drive as long as you have a passenger who can help",
-     "th": "ขับได้ตราบใดที่มีผู้โดยสารช่วยได้"
+     "no": "Du kan kjøre så lenge du har en passasjer som kan hjelpe deg underveis",
+     "en": "You may drive as long as you have a passenger who can help you along the way",
+     "th": "ขับได้ตราบใดที่มีผู้โดยสารคอยช่วยคุณระหว่างทาง"
     }
    }
   ],
@@ -685,7 +685,7 @@
    "en": "The law forbids driving when illness or other conditions make you unable to drive safely. Reduced attention and reaction are dangerous for everyone around you.",
    "th": "กฎหมายห้ามขับเมื่อการเจ็บป่วยหรือสภาวะอื่นทำให้ขับไม่ปลอดภัย ความตั้งใจและการตอบสนองที่ลดลงเป็นอันตรายต่อทุกคนรอบตัว"
   },
-  "kilde": "Vegtrafikkloven § 21",
+  "kilde": "Vegtrafikkloven, tema sykdom og kjøreevne (paragraf ikke verifisert)",
   "bildebrief": "Person med feber i bil om morgenen"
  },
  {
@@ -738,7 +738,7 @@
    "en": "80 km/h is about 22 metres per second. In three seconds that is about 67 metres with no steering or braking, enough to end up in the oncoming lane or the ditch.",
    "th": "80 กม./ชม. เท่ากับประมาณ 22 เมตรต่อวินาที ในสามวินาทีคือประมาณ 67 เมตรโดยไม่มีใครควบคุม พอที่จะพุ่งเข้าเลนสวนหรือตกข้างทาง"
   },
-  "kilde": "Vegtrafikkloven § 3",
+  "kilde": "Vegtrafikkloven, tema tretthet og reaksjonsavstand (paragraf ikke verifisert)",
   "bildebrief": "Bil på rett landevei, fører med tunge øyelokk"
  },
  {
@@ -763,25 +763,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Åpne vinduet og skru opp musikken",
-     "en": "Open the window and turn the music up",
-     "th": "เปิดหน้าต่างและเร่งเสียงเพลง"
+     "no": "Åpne vinduet og skru opp musikken for å holde deg våken",
+     "en": "Open the window and turn up the music to stay awake",
+     "th": "เปิดหน้าต่างและเร่งเสียงเพลงเพื่อให้ตื่นอยู่"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Drikke kaffe og fortsette til du er fremme",
-     "en": "Drink coffee and carry on until you arrive",
-     "th": "ดื่มกาแฟและขับต่อจนถึงที่หมาย"
+     "no": "Drikke kaffe og fortsette uten pause til du er fremme",
+     "en": "Drink coffee and carry on without stopping until you arrive",
+     "th": "ดื่มกาแฟและขับต่อโดยไม่หยุดพักจนถึงที่หมาย"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Kjøre litt fortere for å komme raskere frem",
-     "en": "Drive a little faster to arrive sooner",
-     "th": "ขับเร็วขึ้นเล็กน้อยเพื่อไปถึงเร็วขึ้น"
+     "no": "Kjøre litt fortere for å komme raskere frem og slippe å stoppe",
+     "en": "Drive a little faster to arrive sooner and avoid having to stop",
+     "th": "ขับเร็วขึ้นเล็กน้อยเพื่อไปถึงเร็วขึ้นและไม่ต้องหยุดพัก"
     }
    }
   ],
@@ -791,7 +791,7 @@
    "en": "Fresh air and music only help for a few minutes. The body needs rest, and a short nap often works well. Coffee acts slowly and cannot replace sleep.",
    "th": "อากาศบริสุทธิ์และเพลงช่วยได้แค่ไม่กี่นาที ร่างกายต้องการพัก และการงีบสั้นๆ มักได้ผลดี กาแฟออกฤทธิ์ช้าและแทนการนอนไม่ได้"
   },
-  "kilde": "Vegtrafikkloven § 3",
+  "kilde": "Vegtrafikkloven, tema tretthet (paragraf ikke verifisert)",
   "bildebrief": "Rasteplass langs veien på kvelden"
  },
  {
@@ -844,7 +844,7 @@
    "en": "The advice is a break about every two hours. If you wait until you feel sleepy, tiredness has already set in and your reactions are worse than you think.",
    "th": "คำแนะนำคือพักประมาณทุกสองชั่วโมง ถ้ารอจนง่วง ความเหนื่อยล้าเริ่มแล้วและการตอบสนองแย่กว่าที่คิด"
   },
-  "kilde": "Vegtrafikkloven § 3; råd fra vegmyndighetene",
+  "kilde": "Råd fra vegmyndighetene, tema pauser og tretthet (ikke lovparagraf)",
   "bildebrief": "Familiebil på rasteplass"
  },
  {
@@ -863,31 +863,31 @@
     "text": {
      "no": "Du kan være like svekket som med alkohol over lovlig grense, og bør ikke kjøre",
      "en": "You can be as impaired as with alcohol over the legal limit, and should not drive",
-     "th": "คุณอาจด้อยความสามารถเท่ากับดื่มเกินเกณฑ์กฎหมาย และไม่ควรขับ"
+     "th": "คุณอาจด้อยความสามารถเท่ากับดื่มเกินเกณฑ์พรอมิลล์ (promillegrensen) ที่กฎหมายกำหนด และไม่ควรขับ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Erfaring gjør at du kompenserer og kjører like trygt",
-     "en": "Experience lets you compensate so you drive just as safely",
-     "th": "ประสบการณ์ทำให้ชดเชยได้ และขับปลอดภัยเท่าเดิม"
+     "no": "Erfaring gjør at du kompenserer for tretthet og kjører like trygt som ellers",
+     "en": "Experience lets you compensate for tiredness and drive just as safely as usual",
+     "th": "ประสบการณ์ทำให้คุณชดเชยความง่วงได้และขับปลอดภัยเท่าเดิม"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Det er bare et problem etter midnatt",
-     "en": "It is only a problem after midnight",
-     "th": "เป็นปัญหาเฉพาะหลังเที่ยงคืน"
+     "no": "Det er bare et problem hvis du kjører etter midnatt eller i mørket",
+     "en": "It is only a problem if you drive after midnight or in the dark",
+     "th": "เป็นปัญหาเฉพาะเมื่อขับหลังเที่ยงคืนหรือในที่มืด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Det er bare et problem på motorveg",
-     "en": "It is only a problem on motorways",
-     "th": "เป็นปัญหาเฉพาะบนมอเตอร์เวย์"
+     "no": "Det er bare et problem hvis du kjører på motorveg i høy fart",
+     "en": "It is only a problem if you drive on a motorway at high speed",
+     "th": "เป็นปัญหาเฉพาะเมื่อขับบนมอเตอร์เวย์ด้วยความเร็วสูง"
     }
    }
   ],
@@ -897,7 +897,7 @@
    "en": "Long periods without sleep weaken reaction and judgement much like alcohol. Tired drivers fall asleep without warning, and tiredness can lead to penalties like other reckless driving.",
    "th": "การอดนอนนานทำให้การตอบสนองและการตัดสินใจแย่ลงคล้ายแอลกอฮอล์ คนขับที่ง่วงอาจหลับโดยไม่ทันรู้ตัว และความง่วงอาจนำไปสู่โทษเหมือนการขับอย่างไม่รอบคอบ"
   },
-  "kilde": "Vegtrafikkloven § 3 og § 21",
+  "kilde": "Vegtrafikkloven, tema tretthet (paragraf ikke verifisert)",
   "bildebrief": "Fører om natten, klokken i dashbordet"
  },
  {
@@ -914,33 +914,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Du skal ikke holde telefonen i hånden, og hands-free må heller ikke ta oppmerksomheten fra kjøringen",
-     "en": "You must not hold the phone, and hands-free use must not take your attention from driving",
-     "th": "ห้ามถือโทรศัพท์ในมือ และการใช้แฮนด์ฟรีก็ต้องไม่ดึงความสนใจจากการขับ"
+     "no": "Du skal ikke holde telefonen i hånden, og håndfri bruk må ikke ta oppmerksomheten",
+     "en": "You must not hold the phone in your hand, and hands-free use must not take your attention",
+     "th": "ห้ามถือโทรศัพท์ในมือ และการใช้แฮนด์ฟรีต้องไม่ดึงความสนใจจากการขับ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du kan holde telefonen i hånden hvis du kjører sakte",
-     "en": "You may hold the phone if you drive slowly",
-     "th": "ถือโทรศัพท์ได้ถ้าขับช้า"
+     "no": "Du kan holde telefonen i hånden hvis du bare kjører sakte på en rolig og rett veg",
+     "en": "You may hold the phone in your hand if you only drive slowly on a quiet, straight road",
+     "th": "ถือโทรศัพท์ในมือได้ถ้าขับช้าบนถนนตรงที่เงียบ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du kan sende korte meldinger hvis veien er rett",
-     "en": "You may send short messages if the road is straight",
-     "th": "ส่งข้อความสั้นๆ ได้ถ้าถนนตรง"
+     "no": "Du kan sende korte meldinger så lenge veien er rett og det ikke er trafikk",
+     "en": "You may send short messages as long as the road is straight and there is no traffic",
+     "th": "ส่งข้อความสั้นๆ ได้ตราบใดที่ถนนตรงและไม่มีรถ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du kan holde telefonen i hånden hvis du bruker bilbelte",
-     "en": "You may hold the phone if you wear a seat belt",
-     "th": "ถือโทรศัพท์ได้ถ้าคาดเข็มขัดนิรภัย"
+     "no": "Du kan holde telefonen i hånden hvis du har på deg bilbelte og kjører forsiktig",
+     "en": "You may hold the phone in your hand if you wear a seat belt and drive carefully",
+     "th": "ถือโทรศัพท์ในมือได้ถ้าคาดเข็มขัดนิรภัย (bilbelte) และขับระมัดระวัง"
     }
    }
   ],
@@ -950,7 +950,7 @@
    "en": "Holding a mobile phone in your hand while driving is forbidden. Hands-free can also distract, and the duty of care in section 3 applies whatever equipment you use.",
    "th": "ห้ามถือโทรศัพท์ในมือขณะขับ แม้แฮนด์ฟรีก็อาจเบี่ยงเบนความสนใจ และมาตรา 3 เรื่องความระมัดระวังใช้ไม่ว่าจะใช้อุปกรณ์ใด"
   },
-  "kilde": "Forskrift om bruk av kjøretøy; Vegtrafikkloven § 3",
+  "kilde": "Vegtrafikkloven § 3; forskrift om bruk av kjøretøy (paragraf ikke verifisert)",
   "bildebrief": "Mobil på midtkonsoll og i hånd (to alternativer, uten fasit)"
  },
  {
@@ -1036,17 +1036,17 @@
    {
     "id": "C",
     "text": {
-     "no": "Be en passasjer taste, og se selv på skjermen for å kontrollere",
-     "en": "Ask a passenger to type, and look at the screen yourself to check",
-     "th": "ให้ผู้โดยสารพิมพ์ และคุณมองหน้าจอเพื่อตรวจสอบเอง"
+     "no": "Be en passasjer taste inn, og kontrollere selv på skjermen mens du kjører",
+     "en": "Ask a passenger to type, and check the screen yourself while driving",
+     "th": "ให้ผู้โดยสารพิมพ์ และคุณตรวจดูหน้าจอเองขณะขับ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Taste inn bare når du står i kø og har god tid",
-     "en": "Enter it only when you are in a queue and have time",
-     "th": "พิมพ์เฉพาะเมื่อติดแถวและมีเวลา"
+     "no": "Taste inn bare når du kjører sakte i en lang kø og har god tid",
+     "en": "Type it in only when you are crawling in a long queue with plenty of time",
+     "th": "พิมพ์เฉพาะเมื่อรถคลานในแถวยาวและมีเวลาเหลือ"
     }
    }
   ],
@@ -1067,7 +1067,7 @@
   "question": {
    "no": "Hvor lenge varer prøvetiden for et nytt førerkort klasse B?",
    "en": "How long does the probationary period last for a new class B licence?",
-   "th": "ระยะทดลอง (prøvetid) ของใบขับขี่ใหม่ประเภท B นานเท่าใด"
+   "th": "ระยะทดลอง (prøvetid) ของใบขับขี่ (førerkort) ใหม่ประเภท B นานเท่าใด"
   },
   "options": [
    {
@@ -1075,7 +1075,7 @@
     "text": {
      "no": "To år fra førerkortet først ble utstedt",
      "en": "Two years from when the licence was first issued",
-     "th": "สองปีนับจากวันที่ออกใบขับขี่ครั้งแรก"
+     "th": "สองปีนับจากวันที่ออกใบขับขี่ (førerkort) ครั้งแรก"
     }
    },
    {
@@ -1083,7 +1083,7 @@
     "text": {
      "no": "Ett år fra førerkortet først ble utstedt",
      "en": "One year from when the licence was first issued",
-     "th": "หนึ่งปีนับจากวันที่ออกใบขับขี่ครั้งแรก"
+     "th": "หนึ่งปีนับจากวันที่ออกใบขับขี่ (førerkort) ครั้งแรก"
     }
    },
    {
@@ -1091,7 +1091,7 @@
     "text": {
      "no": "Tre år fra førerkortet først ble utstedt",
      "en": "Three years from when the licence was first issued",
-     "th": "สามปีนับจากวันที่ออกใบขับขี่ครั้งแรก"
+     "th": "สามปีนับจากวันที่ออกใบขับขี่ (førerkort) ครั้งแรก"
     }
    },
    {
@@ -1099,7 +1099,7 @@
     "text": {
      "no": "Fem år fra førerkortet først ble utstedt",
      "en": "Five years from when the licence was first issued",
-     "th": "ห้าปีนับจากวันที่ออกใบขับขี่ครั้งแรก"
+     "th": "ห้าปีนับจากวันที่ออกใบขับขี่ (førerkort) ครั้งแรก"
     }
    }
   ],
@@ -1107,9 +1107,9 @@
   "explanation": {
    "no": "Prøvetiden er to år. I denne tiden er reglene for tap av førerkort strengere enn ellers, så alvorlige lovbrudd får raskere følger.",
    "en": "The probationary period is two years. During it the rules for losing your licence are stricter, so serious offences have faster consequences.",
-   "th": "ระยะทดลองคือสองปี ในช่วงนี้กฎการเพิกถอนใบขับขี่เข้มงวดกว่าปกติ การกระทำผิดร้ายแรงจึงมีผลเร็วกว่า"
+   "th": "ระยะทดลอง (prøvetid) คือสองปี ในช่วงนี้กฎการเพิกถอนใบขับขี่ (førerkort) เข้มงวดกว่าปกติ การกระทำผิดร้ายแรงจึงมีผลเร็วกว่า"
   },
-  "kilde": "Førerkortforskriften (prøvetid)",
+  "kilde": "Førerkortforskriften, tema prøvetid (paragraf ikke verifisert)",
   "bildebrief": "Nytt førerkort med dato, ung fører"
  },
  {
@@ -1160,9 +1160,9 @@
   "explanation": {
    "no": "Prikkene gjelder i tre år fra lovbruddet ble gjort. Etter det slettes de fra beregningen.",
    "en": "Points apply for three years from when the offence was committed. After that they are dropped from the calculation.",
-   "th": "แต้มมีผลสามปีนับจากวันที่กระทำผิด หลังจากนั้นจะถูกตัดออกจากการคำนวณ"
+   "th": "แต้ม (prikker) มีผลสามปีนับจากวันที่กระทำผิด หลังจากนั้นจะถูกตัดออกจากการคำนวณ"
   },
-  "kilde": "Førerkortforskriften (prikkbelastning)",
+  "kilde": "Førerkortforskriften, tema prikkbelastning (paragraf ikke verifisert)",
   "bildebrief": "Tidslinje med tre år"
  },
  {
@@ -1171,51 +1171,51 @@
   "category": "Traffic Rules",
   "difficulty": "hard",
   "question": {
-   "no": "Hva skjer vanligvis hvis du får 8 prikker innenfor en periode på tre år?",
-   "en": "What normally happens if you get 8 points within a period of three years?",
-   "th": "โดยทั่วไปจะเกิดอะไรขึ้นถ้าคุณได้ 8 แต้มภายในสามปี"
+   "no": "Du får 8 prikker innenfor en periode på tre år. Hva er konsekvensen?",
+   "en": "You get 8 penalty points within a period of three years. What is the consequence?",
+   "th": "คุณได้ 8 แต้ม (prikker) ภายในสามปี ผลที่ตามมาคืออะไร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Du mister førerkortet i seks måneder",
-     "en": "You lose your licence for six months",
-     "th": "คุณถูกเพิกถอนใบขับขี่เป็นเวลาหกเดือน"
+     "no": "Du mister førerkortet for en periode, men kan få det igjen",
+     "en": "You lose your driving licence for a period, but can get it back",
+     "th": "คุณถูกเพิกถอนใบขับขี่ (tap av førerkort) เป็นช่วงเวลาหนึ่ง แต่ขอรับคืนได้"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du får en advarsel og beholder førerkortet",
-     "en": "You get a warning and keep your licence",
-     "th": "คุณได้รับคำเตือนและยังถือใบขับขี่ได้"
+     "no": "Du får en skriftlig advarsel og beholder førerkortet uten videre",
+     "en": "You get a written warning and keep your licence without further consequences",
+     "th": "คุณได้รับคำเตือนเป็นลายลักษณ์อักษรและยังถือใบขับขี่ (førerkort) ได้ต่อไป"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du mister førerkortet for alltid",
-     "en": "You lose your licence permanently",
-     "th": "คุณสูญเสียใบขับขี่ตลอดไป"
+     "no": "Du mister førerkortet for alltid og kan aldri ta et nytt",
+     "en": "You lose your licence permanently and can never take a new one",
+     "th": "คุณสูญเสียใบขับขี่ (førerkort) ตลอดไปและสอบใหม่ภายหลังไม่ได้อีก"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du må betale en ny avgift og går videre",
-     "en": "You pay a new fee and carry on",
-     "th": "คุณจ่ายค่าธรรมเนียมใหม่แล้วขับต่อได้"
+     "no": "Du betaler et gebyr og kan fortsette å kjøre som vanlig",
+     "en": "You pay a fee and can continue driving as usual",
+     "th": "คุณจ่ายค่าธรรมเนียมแล้วขับต่อได้เหมือนเดิม"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Åtte prikker innen tre år gir tap av førerkortet i seks måneder. Etter perioden må du som regel ta førerprøven på nytt for å få det igjen.",
-   "en": "Eight points within three years mean losing your licence for six months. Afterwards you usually have to retake the driving test to get it back.",
-   "th": "แปดแต้มภายในสามปีทำให้ถูกเพิกถอนใบขับขี่หกเดือน หลังพ้นช่วงนั้นมักต้องสอบขับรถใหม่เพื่อรับใบขับขี่คืน"
+   "no": "Åtte prikker innen tre år gir tap av førerkortet i en periode. Prikker gis for alvorlige lovbrudd, for eksempel grov overtredelse av fartsgrensen.",
+   "en": "Eight points within three years lead to loss of the licence for a period. Points are given for serious offences, for example gross speeding.",
+   "th": "แปดแต้ม (prikker) ภายในสามปีทำให้ถูกเพิกถอนใบขับขี่ (tap av førerkort) เป็นช่วงเวลาหนึ่ง แต้มมาจากการกระทำผิดร้ายแรง เช่น ขับเร็วเกินกำหนดมาก"
   },
-  "kilde": "Førerkortforskriften (prikkbelastning)",
+  "kilde": "Førerkortforskriften, tema prikkbelastning (paragraf ikke verifisert)",
   "bildebrief": "Brev fra politiet om tap av førerkort"
  },
  {
@@ -1226,7 +1226,7 @@
   "question": {
    "no": "Hva er øvre grense for tillatt totalvekt på en motorvogn du kan føre med klasse B?",
    "en": "What is the upper limit for permissible gross weight of a motor vehicle you may drive on class B?",
-   "th": "น้ำหนักรวมที่อนุญาตสูงสุดของยานยนต์ที่ขับได้ด้วยใบขับขี่ประเภท B คือเท่าใด"
+   "th": "น้ำหนักรวมที่อนุญาต (tillatt totalvekt) สูงสุดของยานยนต์ที่ขับได้ด้วยใบขับขี่ (førerkort) ประเภท B คือเท่าใด"
   },
   "options": [
    {
@@ -1266,9 +1266,9 @@
   "explanation": {
    "no": "Klasse B gjelder kjøretøy med tillatt totalvekt til og med 3500 kg. Tillatt totalvekt står i vognkortet, ikke hva bilen veier akkurat nå.",
    "en": "Class B covers vehicles with a permissible gross weight up to and including 3,500 kg. Permissible gross weight is in the registration certificate, not what the car weighs right now.",
-   "th": "ประเภท B ครอบคลุมรถที่น้ำหนักรวมที่อนุญาตไม่เกิน 3.500 กก. น้ำหนักรวมที่อนุญาตระบุในเล่มทะเบียน ไม่ใช่น้ำหนักจริงของรถตอนนี้"
+   "th": "ประเภท B ครอบคลุมรถที่น้ำหนักรวมที่อนุญาต (tillatt totalvekt) ไม่เกิน 3.500 กก. น้ำหนักรวมที่อนุญาตระบุในเล่มทะเบียน (vognkort) ไม่ใช่น้ำหนักจริงของรถตอนนี้"
   },
-  "kilde": "Førerkortforskriften (klasse B)",
+  "kilde": "Førerkortforskriften, tema klasse B (paragraf ikke verifisert)",
   "bildebrief": "Varebil og personbil ved siden av hverandre"
  },
  {
@@ -1279,7 +1279,7 @@
   "question": {
    "no": "Bilen har tillatt totalvekt 1900 kg og du kobler på en tilhenger med tillatt totalvekt 1300 kg. Kan du kjøre kombinasjonen på klasse B?",
    "en": "The car has a permissible gross weight of 1,900 kg and you attach a trailer with a permissible gross weight of 1,300 kg. May you drive the combination on class B?",
-   "th": "รถมีน้ำหนักรวมที่อนุญาต 1.900 กก. และคุณพ่วงรถพ่วงที่มีน้ำหนักรวมที่อนุญาต 1.300 กก. ขับชุดนี้ด้วยประเภท B ได้หรือไม่"
+   "th": "รถมีน้ำหนักรวมที่อนุญาต (tillatt totalvekt) 1.900 กก. และคุณพ่วงรถพ่วง (tilhenger) ที่มีน้ำหนักรวมที่อนุญาต 1.300 กก. ขับชุดนี้ด้วยประเภท B ได้หรือไม่"
   },
   "options": [
    {
@@ -1287,7 +1287,7 @@
     "text": {
      "no": "Ja, fordi samlet tillatt totalvekt er 3200 kg og ikke over 3500 kg",
      "en": "Yes, because the combined permissible weight is 3,200 kg, not over 3,500 kg",
-     "th": "ได้ เพราะน้ำหนักรวมที่อนุญาตของทั้งชุดคือ 3.200 กก. ไม่เกิน 3.500 กก."
+     "th": "ได้ เพราะน้ำหนักรวมที่อนุญาต (tillatt totalvekt) ของทั้งชุดคือ 3.200 กก. ไม่เกิน 3.500 กก."
     }
    },
    {
@@ -1295,23 +1295,23 @@
     "text": {
      "no": "Nei, klasse B tillater bare tilhengere opp til 750 kg tillatt totalvekt",
      "en": "No, class B only allows trailers up to 750 kg permissible gross weight",
-     "th": "ไม่ได้ ประเภท B อนุญาตเฉพาะรถพ่วงที่หนักไม่เกิน 750 กก."
+     "th": "ไม่ได้ ประเภท B อนุญาตเฉพาะรถพ่วง (tilhenger) ที่หนักไม่เกิน 750 กก."
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Nei, tilhengere over 1000 kg krever alltid klasse BE",
-     "en": "No, trailers over 1,000 kg always require class BE",
-     "th": "ไม่ได้ รถพ่วงเกิน 1.000 กก. ต้องใช้ประเภท BE เสมอ"
+     "no": "Nei, tilhengere over 1000 kg krever alltid klasse BE uansett bilens vekt",
+     "en": "No, trailers above 1,000 kg always require class BE regardless of the car's weight",
+     "th": "ไม่ได้ รถพ่วง (tilhenger) เกิน 1.000 กก. ต้องใช้ประเภท BE เสมอไม่ว่ารถจะหนักเท่าใด"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Ja, men bare hvis du har hatt førerkort i minst to år",
-     "en": "Yes, but only if you have held a licence for at least two years",
-     "th": "ได้ แต่เฉพาะเมื่อมีใบขับขี่มาอย่างน้อยสองปี"
+     "no": "Ja, men bare hvis du har hatt førerkort klasse B i minst to år",
+     "en": "Yes, but only if you have held a class B licence for at least two years",
+     "th": "ได้ แต่เฉพาะเมื่อมีใบขับขี่ (førerkort) ประเภท B มาอย่างน้อยสองปี"
     }
    }
   ],
@@ -1319,9 +1319,9 @@
   "explanation": {
    "no": "Med klasse B kan du trekke tilhenger over 750 kg så lenge samlet tillatt totalvekt for bil og tilhenger ikke går over 3500 kg. Ligger du over det, trenger du klasse BE.",
    "en": "With class B you may tow a trailer over 750 kg as long as the combined permissible gross weight of car and trailer does not exceed 3,500 kg. Above that you need class BE.",
-   "th": "ด้วยประเภท B ลากรถพ่วงเกิน 750 กก. ได้ ตราบใดที่น้ำหนักรวมที่อนุญาตของรถและรถพ่วงรวมกันไม่เกิน 3.500 กก. ถ้าเกินต้องใช้ประเภท BE"
+   "th": "ด้วยประเภท B ลากรถพ่วง (tilhenger) เกิน 750 กก. ได้ ตราบใดที่น้ำหนักรวมที่อนุญาต (tillatt totalvekt) ของรถและรถพ่วงรวมกันไม่เกิน 3.500 กก. ถ้าเกินต้องใช้ประเภท BE"
   },
-  "kilde": "Førerkortforskriften (klasse B)",
+  "kilde": "Førerkortforskriften, tema klasse B og tilhenger (paragraf ikke verifisert)",
   "bildebrief": "Bil med tilhenger, vekter på skilt"
  },
  {
@@ -1374,7 +1374,7 @@
    "en": "Class B covers vehicles with up to eight seats in addition to the driver's seat. A minibus with more seats requires a higher class.",
    "th": "ประเภท B ครอบคลุมรถที่มีที่นั่งได้ถึงแปดที่นอกเหนือจากที่นั่งคนขับ มินิบัสที่มีที่นั่งมากกว่านั้นต้องใช้ประเภทที่สูงกว่า"
   },
-  "kilde": "Førerkortforskriften (klasse B)",
+  "kilde": "Førerkortforskriften, tema klasse B (paragraf ikke verifisert)",
   "bildebrief": "Stor syvseters bil sett fra siden"
  },
  {
@@ -1385,7 +1385,7 @@
   "question": {
    "no": "Fra hvilken alder kan du få førerkort klasse B etter å ha bestått førerprøven?",
    "en": "From what age can you get a class B licence after passing the driving test?",
-   "th": "คุณขอรับใบขับขี่ประเภท B ได้ตั้งแต่อายุเท่าใดหลังสอบขับรถผ่าน"
+   "th": "คุณขอรับใบขับขี่ (førerkort) ประเภท B ได้ตั้งแต่อายุเท่าใดหลังสอบขับรถผ่าน"
   },
   "options": [
    {
@@ -1425,9 +1425,9 @@
   "explanation": {
    "no": "Du må være fylt 18 år for å ta ut førerkort klasse B, selv om du kan øvelseskjøre fra 16 år med veileder.",
    "en": "You must be 18 to receive a class B licence, even though you can practise from age 16 with a supervisor.",
-   "th": "ต้องอายุครบ 18 ปีจึงจะรับใบขับขี่ประเภท B แม้จะฝึกขับกับผู้ดูแลได้ตั้งแต่อายุ 16 ปี"
+   "th": "ต้องอายุครบ 18 ปีจึงจะรับใบขับขี่ (førerkort) ประเภท B แม้จะฝึกขับกับผู้ดูแล (veileder) ได้ตั้งแต่อายุ 16 ปี"
   },
-  "kilde": "Førerkortforskriften (aldersgrenser)",
+  "kilde": "Førerkortforskriften, tema aldersgrenser (paragraf ikke verifisert)",
   "bildebrief": "Ung person med nøkkel foran bil"
  },
  {
@@ -1446,7 +1446,7 @@
     "text": {
      "no": "Minst 25 år og ha hatt førerkort klasse B i minst fem år",
      "en": "At least 25 years old and having held a class B licence for at least five years",
-     "th": "อายุอย่างน้อย 25 ปี และมีใบขับขี่ประเภท B มาอย่างน้อยห้าปี"
+     "th": "อายุอย่างน้อย 25 ปี และมีใบขับขี่ (førerkort) ประเภท B มาอย่างน้อยห้าปี"
     }
    },
    {
@@ -1454,7 +1454,7 @@
     "text": {
      "no": "Minst 21 år og ha hatt førerkort klasse B i minst to år",
      "en": "At least 21 years old and having held a class B licence for at least two years",
-     "th": "อายุอย่างน้อย 21 ปี และมีใบขับขี่ประเภท B มาอย่างน้อยสองปี"
+     "th": "อายุอย่างน้อย 21 ปี และมีใบขับขี่ (førerkort) ประเภท B มาอย่างน้อยสองปี"
     }
    },
    {
@@ -1462,7 +1462,7 @@
     "text": {
      "no": "Minst 23 år og ha hatt førerkort klasse B i minst tre år",
      "en": "At least 23 years old and having held a class B licence for at least three years",
-     "th": "อายุอย่างน้อย 23 ปี และมีใบขับขี่ประเภท B มาอย่างน้อยสามปี"
+     "th": "อายุอย่างน้อย 23 ปี และมีใบขับขี่ (førerkort) ประเภท B มาอย่างน้อยสามปี"
     }
    },
    {
@@ -1470,7 +1470,7 @@
     "text": {
      "no": "Minst 25 år og ha hatt førerkort klasse B i minst ett år",
      "en": "At least 25 years old and having held a class B licence for at least one year",
-     "th": "อายุอย่างน้อย 25 ปี และมีใบขับขี่ประเภท B มาอย่างน้อยหนึ่งปี"
+     "th": "อายุอย่างน้อย 25 ปี และมีใบขับขี่ (førerkort) ประเภท B มาอย่างน้อยหนึ่งปี"
     }
    }
   ],
@@ -1478,9 +1478,9 @@
   "explanation": {
    "no": "Veilederen må være minst 25 år og ha hatt klasse B i minst fem år. Veilederen skal sitte ved siden av eleven og kunne gripe inn.",
    "en": "The supervisor must be at least 25 and have held class B for at least five years. The supervisor sits next to the learner and must be able to step in.",
-   "th": "ผู้ดูแลต้องอายุอย่างน้อย 25 ปีและมีประเภท B มาอย่างน้อยห้าปี ต้องนั่งข้างผู้ฝึกและพร้อมเข้าช่วยได้"
+   "th": "ผู้ดูแล (veileder) ต้องอายุอย่างน้อย 25 ปีและมีประเภท B มาอย่างน้อยห้าปี ต้องนั่งข้างผู้ฝึกและพร้อมเข้าช่วยได้"
   },
-  "kilde": "Førerkortforskriften (øvelseskjøring)",
+  "kilde": "Førerkortforskriften, tema øvelseskjøring og veileder (paragraf ikke verifisert)",
   "bildebrief": "Elev og voksen veileder i bilen"
  },
  {
@@ -1489,49 +1489,49 @@
   "category": "Safety",
   "difficulty": "hard",
   "question": {
-   "no": "Du er veileder og har drukket to glass vin. Eleven kjører selv. Hva gjelder?",
-   "en": "You are the supervisor and have drunk two glasses of wine. The learner is driving. What applies?",
-   "th": "คุณเป็นผู้ดูแลและดื่มไวน์สองแก้ว ผู้ฝึกเป็นคนขับเอง ข้อใดใช้บังคับ"
+   "no": "Du er veileder, og eleven har 0,4 promille og vil kjøre. Hva gjelder?",
+   "en": "You are a supervisor, and your learner has 0.4 per mille and wants to drive. What applies?",
+   "th": "คุณเป็นผู้ดูแล (veileder) และผู้ฝึกมี 0,4 พรอมิลล์ (promille) และอยากขับ ข้อใดใช้บังคับ"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Du kan ikke være veileder hvis du er over promillegrensen, selv om du ikke kjører",
-     "en": "You cannot supervise if you are over the alcohol limit, even though you are not driving",
-     "th": "คุณเป็นผู้ดูแลไม่ได้ถ้าเกินเกณฑ์แอลกอฮอล์ แม้จะไม่ได้ขับเอง"
+     "no": "Eleven kan ikke kjøre, for promillegrensen på 0,2 gjelder også under øvelseskjøring",
+     "en": "The learner cannot drive, because the 0.2 per mille limit also applies during practice driving",
+     "th": "ผู้ฝึกขับไม่ได้ เพราะเกณฑ์ 0,2 พรอมิลล์ (promille) ใช้กับการฝึกขับ (øvelseskjøring) ด้วย"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du kan være veileder, for det er eleven som kjører",
-     "en": "You can supervise, because the learner is the one driving",
-     "th": "เป็นผู้ดูแลได้ เพราะผู้ฝึกเป็นคนขับ"
+     "no": "Eleven kan kjøre, fordi du som veileder er edru og kan gripe inn om nødvendig",
+     "en": "The learner can drive, because you as supervisor are sober and can step in if needed",
+     "th": "ผู้ฝึกขับได้ เพราะคุณในฐานะผู้ดูแล (veileder) ไม่ได้ดื่มและเข้าช่วยได้ถ้าจำเป็น"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du kan være veileder hvis eleven selv er edru",
-     "en": "You can supervise if the learner is sober",
-     "th": "เป็นผู้ดูแลได้ถ้าผู้ฝึกไม่เมา"
+     "no": "Eleven kan kjøre hvis dere bare holder dere til små veger med lav fart",
+     "en": "The learner can drive if you only stay on small roads at low speed",
+     "th": "ผู้ฝึกขับได้ถ้าอยู่แต่บนถนนเล็กด้วยความเร็วต่ำ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du kan være veileder hvis dere holder dere på små veger",
-     "en": "You can supervise if you stay on small roads",
-     "th": "เป็นผู้ดูแลได้ถ้าอยู่แต่บนถนนเล็ก"
+     "no": "Eleven kan kjøre, for høyere promillegrense gjelder for elever under opplæring",
+     "en": "The learner can drive, because a higher limit applies to learners in training",
+     "th": "ผู้ฝึกขับได้ เพราะผู้เรียนที่กำลังฝึกมีเกณฑ์ที่สูงกว่า"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Veilederen er ansvarlig for kjøringen og regnes som fører med hensyn til promille. Eleven skal ha en edru voksen som kan gripe inn.",
-   "en": "The supervisor is responsible for the drive and counts as driver where alcohol is concerned. The learner must have a sober adult who can step in.",
-   "th": "ผู้ดูแลรับผิดชอบการขับและถือเป็นผู้ขับเรื่องแอลกอฮอล์ ผู้ฝึกต้องมีผู้ใหญ่ที่ไม่เมาคอยเข้าช่วยได้"
+   "no": "Eleven er fører og må være under 0,2 promille, også under øvelseskjøring. En edru veileder endrer ikke på det.",
+   "en": "The learner is the driver and must be under 0.2 per mille, also during practice driving. A sober supervisor does not change that.",
+   "th": "ผู้ฝึกคือผู้ขับและต้องต่ำกว่า 0,2 พรอมิลล์ (promille) แม้ระหว่างฝึกขับ ผู้ดูแล (veileder) ที่ไม่ได้ดื่มไม่ได้เปลี่ยนเรื่องนี้"
   },
   "kilde": "Vegtrafikkloven § 22",
   "bildebrief": "Veileder med glass i hånd utenfor bilen"
@@ -1584,9 +1584,9 @@
   "explanation": {
    "no": "Øvelseskjøring kan begynne fra fylte 16 år, med veileder som oppfyller kravene. Du må ha fullført trafikalt grunnkurs først.",
    "en": "Practice driving can start from age 16, with a supervisor who meets the requirements. You must complete the basic traffic course first.",
-   "th": "ฝึกขับได้ตั้งแต่อายุ 16 ปี กับผู้ดูแลที่มีคุณสมบัติครบ ต้องผ่านหลักสูตรพื้นฐานการจราจร (trafikalt grunnkurs) ก่อน"
+   "th": "ฝึกขับได้ตั้งแต่อายุ 16 ปี กับผู้ดูแล (veileder) ที่มีคุณสมบัติครบ ต้องผ่านหลักสูตรพื้นฐานการจราจร (trafikalt grunnkurs) ก่อน"
   },
-  "kilde": "Førerkortforskriften (øvelseskjøring)",
+  "kilde": "Førerkortforskriften, tema øvelseskjøring (paragraf ikke verifisert)",
   "bildebrief": "Ung person med L-skilt på bil"
  },
  {
@@ -1611,25 +1611,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Kjøre til nærmeste trygge plass uten å stanse først",
-     "en": "Drive to the nearest safe place without stopping first",
-     "th": "ขับไปที่ปลอดภัยที่ใกล้ที่สุดโดยไม่หยุดก่อน"
+     "no": "Kjøre til nærmeste trygge plass uten å stanse på stedet først",
+     "en": "Drive to the nearest safe place without stopping at the scene first",
+     "th": "ขับไปที่ปลอดภัยที่ใกล้ที่สุดโดยไม่หยุดที่จุดเกิดเหตุก่อน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Ringe forsikringsselskapet før du gjør noe annet",
-     "en": "Call the insurance company before doing anything else",
-     "th": "โทรหาบริษัทประกันก่อนทำอย่างอื่น"
+     "no": "Ringe forsikringsselskapet først og avtale hvordan skaden skal meldes",
+     "en": "Call your insurance company first and agree how the damage will be reported",
+     "th": "โทรหาบริษัทประกันก่อนและตกลงว่าจะแจ้งความเสียหายอย่างไร"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Dra bilene på plass igjen og ta bilder for senere",
-     "en": "Move the cars back and take photos for later",
-     "th": "ย้ายรถกลับที่เดิมและถ่ายภาพไว้ใช้ภายหลัง"
+     "no": "Flytte bilene tilbake dit de stod og ta bilder til forsikringen",
+     "en": "Move the cars back to where they were and take photos for the insurer",
+     "th": "ย้ายรถกลับไปที่เดิมและถ่ายภาพไว้ให้บริษัทประกัน"
     }
    }
   ],
@@ -1637,7 +1637,7 @@
   "explanation": {
    "no": "Alle som er innblandet i en trafikkulykke må stanse straks. Å kjøre fra stedet er straffbart, selv ved liten skade. Sikre så stedet og undersøk om noen trenger hjelp.",
    "en": "Everyone involved in a road accident must stop at once. Driving away is an offence, even for minor damage. Then secure the scene and check whether anyone needs help.",
-   "th": "ทุกคนที่เกี่ยวข้องกับอุบัติเหตุต้องหยุดทันที การขับหนีเป็นความผิดแม้ความเสียหายน้อย จากนั้นทำจุดเกิดเหตุให้ปลอดภัยและดูว่ามีใครต้องการความช่วยเหลือ"
+   "th": "ทุกคนที่เกี่ยวข้องกับอุบัติเหตุต้องหยุดทันที การขับหนี (fartsflukt) เป็นความผิดแม้ความเสียหายน้อย จากนั้นทำจุดเกิดเหตุให้ปลอดภัยและดูว่ามีใครต้องการความช่วยเหลือ"
   },
   "kilde": "Vegtrafikkloven § 12",
   "bildebrief": "To biler med lett skade ved vegkant"
@@ -1650,39 +1650,39 @@
   "question": {
    "no": "Bilen din er stanset etter en ulykke i en sving. Hvordan bruker du varseltrekanten riktig?",
    "en": "Your car has stopped after an accident in a bend. How do you use the warning triangle correctly?",
-   "th": "รถของคุณหยุดหลังอุบัติเหตุในโค้ง คุณใช้สามเหลี่ยมเตือนอย่างถูกต้องอย่างไร"
+   "th": "รถของคุณหยุดหลังอุบัติเหตุในโค้ง คุณใช้สามเหลี่ยมเตือน (varseltrekant) อย่างถูกต้องอย่างไร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Plasserer den langt nok bak til at andre ser den i god tid, også før svingen",
-     "en": "Place it far enough back that others see it in good time, before the bend",
-     "th": "วางให้ไกลพอด้านหลังเพื่อให้คนอื่นเห็นทันเวลา ก่อนถึงโค้ง"
+     "no": "Plasserer den langt nok bak til at andre ser den i god tid før svingen",
+     "en": "Place it far enough behind that others see it in good time before the bend",
+     "th": "วางให้ไกลพอด้านหลังเพื่อให้คนอื่นเห็นทันเวลาก่อนถึงโค้ง"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Plasserer den rett bak bilen slik at den er lett å finne",
-     "en": "Place it right behind the car so it is easy to find",
-     "th": "วางไว้ชิดท้ายรถเพื่อให้หาง่าย"
+     "no": "Plasserer den rett bak bilen slik at den er lett å finne for andre",
+     "en": "Place it right behind your car so that it is easy to find",
+     "th": "วางไว้ชิดท้ายรถเพื่อให้คนอื่นหาเจอได้ง่าย"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Plasserer den inne i svingen der den ikke blir påkjørt",
-     "en": "Place it inside the bend where it will not be hit",
-     "th": "วางไว้ในโค้งที่จะไม่ถูกชน"
+     "no": "Plasserer den inne i svingen der den er skjermet og ikke lett blir påkjørt",
+     "en": "Place it inside the bend, where it is sheltered and unlikely to be hit",
+     "th": "วางไว้ในโค้งที่ซึ่งปลอดภัยและไม่ถูกชนง่าย"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Legger den på taket og slår på nødblink",
-     "en": "Put it on the roof and switch on the hazard lights",
-     "th": "วางไว้บนหลังคาและเปิดไฟฉุกเฉิน"
+     "no": "Legger den på taket av bilen og slår på nødblinken i tillegg",
+     "en": "Put it on the roof of the car and also switch on the hazard lights",
+     "th": "วางไว้บนหลังคารถและเปิดไฟฉุกเฉินเพิ่มด้วย"
     }
    }
   ],
@@ -1690,9 +1690,9 @@
   "explanation": {
    "no": "Trekanten skal varsle de som kommer etter deg, så den må stå så langt bak at de rekker å reagere. I sving og bakketopp må avstanden være enda større.",
    "en": "The triangle warns those coming behind you, so it must be far enough back for them to react. In bends and over crests the distance must be even greater.",
-   "th": "สามเหลี่ยมเตือนผู้ที่มาข้างหลัง จึงต้องอยู่ไกลพอให้เขาตอบสนองทัน ในโค้งและเนินต้องไกลยิ่งขึ้น"
+   "th": "สามเหลี่ยมเตือน (varseltrekant) มีไว้เตือนผู้ที่มาข้างหลัง จึงต้องอยู่ไกลพอให้เขาตอบสนองทัน ในโค้งและเนินต้องไกลยิ่งขึ้น"
   },
-  "kilde": "Vegtrafikkloven § 12; Trafikkreglene",
+  "kilde": "Trafikkreglene, tema varseltrekant (paragraf ikke verifisert)",
   "bildebrief": "Bil stoppet i veikant med varsellys, før en sving"
  },
  {
@@ -1701,49 +1701,49 @@
   "category": "Traffic Rules",
   "difficulty": "hard",
   "question": {
-   "no": "Du har kollidert og en person er skadet. Hva må du som er innblandet gjøre?",
-   "en": "You have collided and a person is injured. What must you, as someone involved, do?",
-   "th": "คุณชนและมีผู้บาดเจ็บ ในฐานะผู้เกี่ยวข้องคุณต้องทำอะไร"
+   "no": "Du har kollidert og en person er skadet. Hva må du gjøre?",
+   "en": "You have collided and a person is injured. What must you do?",
+   "th": "คุณชนและมีผู้บาดเจ็บ คุณต้องทำอะไร"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Gi hjelp og sørge for at nødetatene varsles, og bli til de er kommet",
-     "en": "Give help and make sure emergency services are alerted, and stay until they arrive",
-     "th": "ช่วยเหลือและทำให้แน่ใจว่าแจ้งหน่วยฉุกเฉินแล้ว และอยู่จนกว่าพวกเขาจะมาถึง"
+     "no": "Gi nødvendig hjelp og sørge for at ambulanse og politi varsles med en gang",
+     "en": "Give the necessary help and make sure ambulance and police are alerted immediately",
+     "th": "ให้ความช่วยเหลือที่จำเป็นและทำให้แน่ใจว่าแจ้งรถพยาบาล (ambulanse) และตำรวจ (politi) ทันที"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Gi navnet ditt til den skadde og kjøre videre til legevakten",
-     "en": "Give the injured person your name and drive on to the doctor's surgery",
-     "th": "ให้ชื่อแก่ผู้บาดเจ็บแล้วขับต่อไปคลินิกฉุกเฉิน"
+     "no": "Gi navnet ditt til den skadde og så kjøre videre til legevakten for å få hjelp",
+     "en": "Give the injured person your name and then drive on to the emergency clinic",
+     "th": "ให้ชื่อแก่ผู้บาดเจ็บแล้วขับต่อไปยังคลินิกฉุกเฉิน"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Sende en melding til politiet i løpet av dagen",
-     "en": "Send a message to the police during the day",
-     "th": "ส่งข้อความถึงตำรวจในระหว่างวัน"
+     "no": "Sende en melding til politiet senere i løpet av dagen når du har tid",
+     "en": "Send a message to the police later in the day when you have time",
+     "th": "ส่งข้อความถึงตำรวจทีหลังในระหว่างวันเมื่อมีเวลา"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Vente med varsling til du har snakket med forsikringen",
-     "en": "Wait to alert anyone until you have spoken to your insurer",
-     "th": "รอแจ้งจนกว่าจะคุยกับบริษัทประกันก่อน"
+     "no": "Vente med å varsle til du har snakket med forsikringsselskapet ditt",
+     "en": "Wait to raise the alarm until you have spoken to your insurance company",
+     "th": "รอแจ้งเหตุจนกว่าจะได้คุยกับบริษัทประกันก่อน"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Ved personskade må hjelp og varsling skje med en gang. Du må ikke forlate stedet før nødetatene har overtatt.",
-   "en": "With injuries, help and alerting must happen straight away. You must not leave the scene until the emergency services have taken over.",
-   "th": "เมื่อมีผู้บาดเจ็บต้องช่วยและแจ้งทันที ห้ามออกจากที่เกิดเหตุจนกว่าหน่วยฉุกเฉินจะเข้ารับช่วง"
+   "no": "Ved personskade må hjelp og varsling skje med en gang. Du skal ikke forlate stedet uten å sikre at de skadde får hjelp.",
+   "en": "With personal injury, help and alerting must happen immediately. You must not leave the scene without making sure the injured get help.",
+   "th": "เมื่อมีผู้บาดเจ็บต้องช่วยและแจ้งทันที ห้ามออกจากที่เกิดเหตุก่อนที่ผู้บาดเจ็บจะได้รับความช่วยเหลือ"
   },
   "kilde": "Vegtrafikkloven § 12",
   "bildebrief": "Ambulanse og politibil ved ulykkessted"
@@ -1762,33 +1762,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Prøve å finne eieren, og ellers legge igjen en lapp med navn og telefonnummer",
-     "en": "Try to find the owner, otherwise leave a note with your name and phone number",
-     "th": "พยายามหาเจ้าของ ถ้าไม่เจอให้ทิ้งโน้ตไว้พร้อมชื่อและเบอร์โทรศัพท์"
+     "no": "Finne eieren, ellers legge igjen navn og telefon synlig på bilen eller varsle politiet",
+     "en": "Find the owner, otherwise leave your name and phone number visibly on the car or alert the police",
+     "th": "พยายามหาเจ้าของ ถ้าไม่เจอให้ทิ้งชื่อและเบอร์โทรศัพท์ไว้บนรถหรือแจ้งตำรวจ"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Kjøre videre, siden skaden er liten og ingen så det",
-     "en": "Drive on, since the damage is small and nobody saw it",
-     "th": "ขับต่อไป เพราะความเสียหายเล็กน้อยและไม่มีใครเห็น"
+     "no": "Kjøre videre, siden skaden er svært liten og det var ingen vitner som så det",
+     "en": "Drive on, since the damage is very small and no witnesses saw it happen",
+     "th": "ขับต่อไป เพราะความเสียหายเล็กน้อยมากและไม่มีพยานเห็น"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjøre videre og melde fra til politiet neste uke",
-     "en": "Drive on and report it to the police next week",
-     "th": "ขับต่อและไปแจ้งตำรวจสัปดาห์หน้า"
+     "no": "Kjøre videre og melde fra til politiet en gang i løpet av neste uke",
+     "en": "Drive on and report it to the police at some point next week",
+     "th": "ขับต่อและไปแจ้งตำรวจในสัปดาห์หน้า"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Flytte bilen din og vente i tre minutter, så kan du dra",
-     "en": "Move your car and wait three minutes, then you may leave",
-     "th": "ย้ายรถของคุณและรอสามนาที แล้วไปได้"
+     "no": "Flytte bilen din et stykke bort og vente i tre minutter, så kan du dra",
+     "en": "Move your car a bit further away and wait three minutes, then drive on",
+     "th": "ย้ายรถของคุณออกไปอีกหน่อยและรอสามนาที แล้วไปต่อได้"
     }
    }
   ],
@@ -1809,7 +1809,7 @@
   "question": {
    "no": "Du kommer til en ulykke der en person er alvorlig skadet. Hvilket nummer ringer du for å få ambulanse?",
    "en": "You arrive at an accident where a person is seriously injured. Which number do you call for an ambulance?",
-   "th": "คุณมาถึงอุบัติเหตุที่มีผู้บาดเจ็บสาหัส คุณโทรหมายเลขใดเพื่อเรียกรถพยาบาล"
+   "th": "คุณมาถึงอุบัติเหตุที่มีผู้บาดเจ็บสาหัส คุณโทรหมายเลขใดเพื่อเรียกรถพยาบาล (ambulanse)"
   },
   "options": [
    {
@@ -1849,9 +1849,9 @@
   "explanation": {
    "no": "113 er medisinsk nødnummer for ambulanse. 110 er brann, 112 er politi, og 116 117 er legevakt for ikke-akutte problemer.",
    "en": "113 is the medical emergency number for an ambulance. 110 is fire, 112 is police, and 116 117 is the out-of-hours doctor for non-urgent problems.",
-   "th": "113 คือเบอร์ฉุกเฉินทางการแพทย์สำหรับรถพยาบาล 110 คือดับเพลิง 112 คือตำรวจ และ 116 117 คือแพทย์เวรนอกเวลาสำหรับเรื่องไม่เร่งด่วน"
+   "th": "113 คือเบอร์ฉุกเฉินทางการแพทย์สำหรับรถพยาบาล (ambulanse) 110 คือดับเพลิง 112 คือตำรวจ และ 116 117 คือแพทย์เวรนอกเวลาสำหรับเรื่องไม่เร่งด่วน"
   },
-  "kilde": "Nødnummer i Norge",
+  "kilde": "Nødnummer i Norge (ikke lovparagraf)",
   "bildebrief": "Mobil med tastatur, uten tall synlig"
  },
  {
@@ -1862,7 +1862,7 @@
   "question": {
    "no": "En voksen er bevisstløs og puster ikke normalt. Hvordan er forholdet mellom hjertekompresjoner og innblåsinger?",
    "en": "An adult is unconscious and not breathing normally. What is the ratio of chest compressions to rescue breaths?",
-   "th": "ผู้ใหญ่หมดสติและหายใจไม่ปกติ อัตราส่วนระหว่างการกดหน้าอกกับการเป่าปากคือเท่าใด"
+   "th": "ผู้ใหญ่หมดสติและหายใจไม่ปกติ อัตราส่วนระหว่างการกดหน้าอก (hjertekompresjon) กับการเป่าปากคือเท่าใด"
   },
   "options": [
    {
@@ -1902,9 +1902,9 @@
   "explanation": {
    "no": "Ring først 113. Start så hjerte-lungeredning med 30 kompresjoner og 2 innblåsinger, og fortsett til hjelpen overtar.",
    "en": "Call 113 first. Then start CPR with 30 compressions and 2 breaths, and continue until help takes over.",
-   "th": "โทร 113 ก่อน แล้วเริ่มช่วยฟื้นคืนชีพด้วยการกดหน้าอก 30 ครั้งและเป่าปาก 2 ครั้ง ทำต่อจนกว่าความช่วยเหลือจะมาถึง"
+   "th": "โทร 113 ก่อน แล้วเริ่มช่วยฟื้นคืนชีพ (hjerte-lungeredning) ด้วยการกดหน้าอก (hjertekompresjon) 30 ครั้งและเป่าปาก 2 ครั้ง ทำต่อจนกว่าความช่วยเหลือจะมาถึง"
   },
-  "kilde": "Nasjonale førstehjelpsråd",
+  "kilde": "Norsk Resuscitasjonsråd, retningslinjer for HLR (ikke lovparagraf)",
   "bildebrief": "Person ligger på bakken, tilskuer kneler ved siden"
  },
  {
@@ -1957,7 +1957,7 @@
    "en": "The correct rate is about 100 to 120 per minute, pressing deep enough, about 5 to 6 cm. Too slow and the blood does not reach the brain.",
    "th": "อัตราที่ถูกคือประมาณ 100 ถึง 120 ครั้งต่อนาที และกดให้ลึกพอ ประมาณ 5 ถึง 6 ซม. ถ้าช้าเกินไปเลือดไปเลี้ยงสมองไม่พอ"
   },
-  "kilde": "Nasjonale førstehjelpsråd",
+  "kilde": "Norsk Resuscitasjonsråd, retningslinjer for HLR (ikke lovparagraf)",
   "bildebrief": "Hender plassert midt på brystkassen"
  },
  {
@@ -1976,31 +1976,31 @@
     "text": {
      "no": "Du skal stanse og hjelpe etter evne, og kontrollere at nødetatene er varslet",
      "en": "You must stop and help as best you can, and check that the emergency services are alerted",
-     "th": "คุณต้องหยุดและช่วยเท่าที่ทำได้ และตรวจสอบว่าแจ้งหน่วยฉุกเฉินแล้ว"
+     "th": "คุณต้องหยุดและช่วยเท่าที่ทำได้ และตรวจสอบว่าแจ้งหน่วยฉุกเฉิน (nødetater) แล้ว"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Du har bare plikt hvis du er helsepersonell",
-     "en": "You only have a duty if you are a health professional",
-     "th": "คุณมีหน้าที่เฉพาะเมื่อเป็นบุคลากรทางการแพทย์"
+     "no": "Du har bare plikt hvis du er helsepersonell og har utstyr med deg",
+     "en": "You only have a duty if you are health personnel with equipment with you",
+     "th": "คุณมีหน้าที่เฉพาะเมื่อเป็นบุคลากรทางการแพทย์และมีอุปกรณ์ติดตัว"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du har bare plikt hvis ingen andre er på stedet",
-     "en": "You only have a duty if nobody else is present",
-     "th": "คุณมีหน้าที่เฉพาะเมื่อไม่มีใครอยู่ที่นั่น"
+     "no": "Du har bare plikt hvis ingen andre allerede er kommet til stedet",
+     "en": "You only have a duty if no one else has already arrived at the scene",
+     "th": "คุณมีหน้าที่เฉพาะเมื่อไม่มีใครมาถึงที่เกิดเหตุก่อนแล้ว"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du kan kjøre videre så lenge du ringer 113 underveis",
-     "en": "You may drive on as long as you call 113 on the way",
-     "th": "คุณขับต่อได้ตราบใดที่โทร 113 ระหว่างทาง"
+     "no": "Du kan kjøre videre hvis du har ringt 113 og meldt fra om stedet",
+     "en": "You may drive on if you have called 113 and reported the location",
+     "th": "คุณขับต่อได้ถ้าโทร 113 แจ้งตำแหน่งแล้ว"
     }
    }
   ],
@@ -2029,31 +2029,31 @@
     "text": {
      "no": "Legge personen i stabilt sideleie, holde frie luftveier og ringe 113",
      "en": "Place the person in the recovery position, keep the airway open and call 113",
-     "th": "จัดท่านอนตะแคงที่มั่นคง เปิดทางเดินหายใจไว้ และโทร 113"
+     "th": "จัดท่านอนตะแคงที่มั่นคง (stabilt sideleie) เปิดทางเดินหายใจไว้ และโทร 113"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Sette personen opp og gi litt vann",
-     "en": "Sit the person up and give a little water",
-     "th": "พยุงให้นั่งและให้ดื่มน้ำเล็กน้อย"
+     "no": "Sette personen opp mot en vegg og gi litt vann å drikke",
+     "en": "Sit the person up against a wall and give a little water to drink",
+     "th": "พยุงให้นั่งพิงผนังและให้ดื่มน้ำเล็กน้อย"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Legge personen flatt på ryggen og vente",
-     "en": "Lay the person flat on their back and wait",
-     "th": "ให้นอนหงายราบและรอ"
+     "no": "Legge personen flatt på ryggen og vente uten å gjøre noe mer",
+     "en": "Lay the person flat on their back and wait without doing anything more",
+     "th": "ให้นอนหงายราบและรอโดยไม่ทำอะไรเพิ่ม"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Starte hjertekompresjoner med en gang",
-     "en": "Start chest compressions right away",
-     "th": "เริ่มกดหน้าอกทันที"
+     "no": "Starte hjertekompresjoner med en gang uten å sjekke pusten",
+     "en": "Start chest compressions straight away without checking breathing",
+     "th": "เริ่มกดหน้าอกทันทีโดยไม่ตรวจการหายใจ"
     }
    }
   ],
@@ -2061,9 +2061,9 @@
   "explanation": {
    "no": "Sideleie holder tungen unna luftveiene og hindrer kvelning om personen kaster opp. Hjertekompresjoner skal bare gis når personen ikke puster normalt.",
    "en": "The recovery position keeps the tongue from blocking the airway and prevents choking if the person vomits. Compressions are only for someone not breathing normally.",
-   "th": "ท่าตะแคงช่วยไม่ให้ลิ้นอุดทางเดินหายใจและป้องกันสำลักถ้าอาเจียน การกดหน้าอกใช้เฉพาะเมื่อหายใจไม่ปกติ"
+   "th": "ท่าตะแคงช่วยไม่ให้ลิ้นอุดทางเดินหายใจและป้องกันสำลักถ้าอาเจียน การกดหน้าอก (hjertekompresjon) ใช้เฉพาะเมื่อหายใจไม่ปกติ"
   },
-  "kilde": "Nasjonale førstehjelpsråd",
+  "kilde": "Norsk Resuscitasjonsråd, retningslinjer for førstehjelp (ikke lovparagraf)",
   "bildebrief": "Person liggende på siden på veikanten"
  },
  {
@@ -2081,32 +2081,32 @@
     "id": "A",
     "text": {
      "no": "Navn, adresse og hvilket forsikringsselskap bilen er forsikret hos",
-     "en": "Your name, address and which insurance company covers the car",
-     "th": "ชื่อ ที่อยู่ และบริษัทประกันที่รถทำประกันไว้"
+     "en": "Name, address and which insurance company the car is insured with",
+     "th": "ชื่อ ที่อยู่ และบริษัทประกัน (forsikringsselskap) ที่รถทำประกันไว้"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bare registreringsnummeret på bilen din",
-     "en": "Only the registration number of your car",
-     "th": "เฉพาะเลขทะเบียนรถของคุณ"
+     "no": "Bare registreringsnummeret på bilen din og hvor du bor i landet",
+     "en": "Only your car's registration number and roughly where you live",
+     "th": "เฉพาะเลขทะเบียนรถของคุณและพื้นที่ที่คุณอาศัยอยู่โดยคร่าวๆ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bare telefonnummeret ditt og arbeidsgiveren din",
-     "en": "Only your phone number and your employer",
-     "th": "เฉพาะเบอร์โทรศัพท์และนายจ้างของคุณ"
+     "no": "Bare telefonnummeret ditt og navnet på arbeidsgiveren din",
+     "en": "Only your phone number and the name of your employer",
+     "th": "เฉพาะเบอร์โทรศัพท์และชื่อนายจ้างของคุณ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Ingen, så lenge du sier unnskyld og tar på deg skylden",
+     "no": "Ingen, så lenge du ber om unnskyldning og tar på deg skylden",
      "en": "None, as long as you apologise and accept the blame",
-     "th": "ไม่ต้องให้ ตราบใดที่ขอโทษและยอมรับผิด"
+     "th": "ไม่ต้องให้อะไร ตราบใดที่ขอโทษและยอมรับว่าเป็นฝ่ายผิด"
     }
    }
   ],
@@ -2127,7 +2127,7 @@
   "question": {
    "no": "Hvem må bruke bilbelte i en personbil som kjører på offentlig veg?",
    "en": "Who must wear a seat belt in a car on a public road?",
-   "th": "ใครต้องคาดเข็มขัดนิรภัยในรถยนต์ที่วิ่งบนถนนสาธารณะ"
+   "th": "ใครต้องคาดเข็มขัดนิรภัย (bilbelte) ในรถยนต์ที่วิ่งบนถนนสาธารณะ"
   },
   "options": [
    {
@@ -2141,25 +2141,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Bare føreren og passasjeren i forsetet",
-     "en": "Only the driver and the front passenger",
-     "th": "เฉพาะผู้ขับและผู้โดยสารตอนหน้า"
+     "no": "Bare føreren og passasjeren som sitter i forsetet ved siden av",
+     "en": "Only the driver and the passenger in the front seat beside them",
+     "th": "เฉพาะผู้ขับและผู้โดยสารที่นั่งตอนหน้าข้างๆ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Bare de som sitter foran når farten er over 50 km/t",
-     "en": "Only those in front when the speed is above 50 km/h",
-     "th": "เฉพาะผู้ที่นั่งตอนหน้าเมื่อความเร็วเกิน 50 กม./ชม."
+     "no": "Bare de som sitter foran, og bare når farten er over 50 km/t",
+     "en": "Only those sitting in front, and only when the speed is above 50 km/h",
+     "th": "เฉพาะผู้ที่นั่งตอนหน้า และเฉพาะเมื่อความเร็วเกิน 50 กม./ชม."
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Bare passasjerene bak, og bare på motorveg",
-     "en": "Only the rear passengers, and only on motorways",
-     "th": "เฉพาะผู้โดยสารตอนหลัง และเฉพาะบนมอเตอร์เวย์"
+     "no": "Bare passasjerene bak, og bare når bilen kjører på motorveg",
+     "en": "Only the rear passengers, and only when the car is on a motorway",
+     "th": "เฉพาะผู้โดยสารตอนหลัง และเฉพาะเมื่อรถวิ่งบนมอเตอร์เวย์"
     }
    }
   ],
@@ -2169,7 +2169,7 @@
    "en": "The belt is compulsory for everyone in seats with belts, whatever the speed and road. In the rear the risk is the same: without a belt a passenger can injure others in the car.",
    "th": "ต้องคาดเข็มขัดทุกคนในที่นั่งที่มีเข็มขัด ไม่ว่าความเร็วหรือถนนแบบใด ที่นั่งหลังความเสี่ยงก็เท่ากัน ถ้าไม่คาด ผู้โดยสารอาจทำร้ายคนอื่นในรถ"
   },
-  "kilde": "Trafikkreglene § 3 og § 4 (bilbelte); Vegtrafikkloven § 3",
+  "kilde": "Forskrift om bruk av kjøretøy, tema bilbelte (paragraf ikke verifisert)",
   "bildebrief": "Personbil sett innenfra, bak- og forseter"
  },
  {
@@ -2186,33 +2186,33 @@
    {
     "id": "A",
     "text": {
-     "no": "Du som fører",
-     "en": "You as the driver",
-     "th": "คุณในฐานะผู้ขับ"
+     "no": "Du som fører, siden han er under 15 år",
+     "en": "You as the driver, since he is under 15 years old",
+     "th": "คุณในฐานะผู้ขับ เพราะเขาอายุต่ำกว่า 15 ปี"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Gutten selv, siden han er over ti år",
-     "en": "The boy himself, since he is over ten",
+     "no": "Gutten selv, siden han er over ti år gammel",
+     "en": "The boy himself, since he is over ten years old",
      "th": "เด็กเอง เพราะอายุเกินสิบปีแล้ว"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Foreldrene hans, uansett hvem som kjører",
-     "en": "His parents, whoever is driving",
-     "th": "พ่อแม่ของเขา ไม่ว่าใครเป็นผู้ขับ"
+     "no": "Foreldrene hans, uansett hvem som kjører bilen",
+     "en": "His parents, no matter who is driving the car",
+     "th": "พ่อแม่ของเขา ไม่ว่าใครจะเป็นผู้ขับรถ"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Eieren av bilen, hvis det ikke er du",
-     "en": "The owner of the car, if it is not you",
-     "th": "เจ้าของรถ ถ้าไม่ใช่คุณ"
+     "no": "Eieren av bilen, hvis det ikke er deg selv",
+     "en": "The owner of the car, if that is not you",
+     "th": "เจ้าของรถ ถ้าเจ้าของไม่ใช่คุณ"
     }
    }
   ],
@@ -2222,7 +2222,7 @@
    "en": "The driver is responsible for passengers under 15 being secured. If he has no belt, you can be penalised, and you must make him buckle up before you drive.",
    "th": "ผู้ขับรับผิดชอบให้ผู้โดยสารอายุต่ำกว่า 15 ปีคาดเข็มขัด ถ้าเขาไม่คาด คุณอาจถูกลงโทษ และต้องให้เขาคาดก่อนออกรถ"
   },
-  "kilde": "Trafikkreglene (bilbelte og barnesikring)",
+  "kilde": "Forskrift om bruk av kjøretøy, tema bilbelte og barn (paragraf ikke verifisert)",
   "bildebrief": "Fører ser i speilet på et barn i baksetet"
  },
  {
@@ -2240,32 +2240,32 @@
     "id": "A",
     "text": {
      "no": "Egnet barnesikringsutstyr, siden barnet er under 135 cm",
-     "en": "Suitable child restraint, because the child is under 135 cm",
-     "th": "อุปกรณ์นิรภัยสำหรับเด็กที่เหมาะสม เพราะเด็กสูงไม่ถึง 135 ซม."
+     "en": "Suitable child restraint, since the child is under 135 cm",
+     "th": "อุปกรณ์นิรภัยสำหรับเด็ก (barnesikring) ที่เหมาะสม เพราะเด็กสูงไม่ถึง 135 ซม."
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Vanlig bilbelte er nok, siden barnet er over 120 cm",
-     "en": "The ordinary seat belt is enough, since the child is over 120 cm",
+     "no": "Vanlig bilbelte er nok, siden barnet er over 120 cm høyt",
+     "en": "An ordinary seat belt is enough, since the child is over 120 cm tall",
      "th": "เข็มขัดธรรมดาพอ เพราะเด็กสูงเกิน 120 ซม."
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Barnesikring trengs bare på lange turer",
-     "en": "A child restraint is only needed on long trips",
-     "th": "ใช้อุปกรณ์สำหรับเด็กเฉพาะการเดินทางไกล"
+     "no": "Barnesikring trengs bare på lange turer over én times kjøring",
+     "en": "A child restraint is only needed on long trips of more than an hour",
+     "th": "ใช้อุปกรณ์สำหรับเด็กเฉพาะการเดินทางไกลเกินหนึ่งชั่วโมง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Vanlig bilbelte er nok når barnet sitter i baksetet",
-     "en": "The ordinary seat belt is enough when the child is in the back seat",
-     "th": "เข็มขัดธรรมดาพอเมื่อเด็กนั่งเบาะหลัง"
+     "no": "Vanlig bilbelte er nok så lenge barnet sitter i baksetet",
+     "en": "An ordinary seat belt is enough as long as the child sits in the back seat",
+     "th": "เข็มขัดธรรมดาพอตราบใดที่เด็กนั่งเบาะหลัง"
     }
    }
   ],
@@ -2275,7 +2275,7 @@
    "en": "Children under 135 cm must be secured with equipment that suits height and weight. An adult belt sits wrongly on a small body and can cause serious abdominal injuries in a crash.",
    "th": "เด็กสูงต่ำกว่า 135 ซม. ต้องใช้อุปกรณ์ที่เหมาะกับส่วนสูงและน้ำหนัก เข็มขัดผู้ใหญ่พาดผิดตำแหน่งกับตัวเด็กและทำให้ช่องท้องบาดเจ็บรุนแรงได้เมื่อชน"
   },
-  "kilde": "Trafikkreglene (barnesikring)",
+  "kilde": "Forskrift om bruk av kjøretøy, tema barnesikring (paragraf ikke verifisert)",
   "bildebrief": "Barn på setepute med belteføring"
  },
  {
@@ -2294,30 +2294,30 @@
     "text": {
      "no": "Kollisjonsputen foran må være avslått, ellers kan den skade barnet alvorlig",
      "en": "The front airbag must be switched off, otherwise it can seriously injure the child",
-     "th": "ต้องปิดถุงลมนิรภัยด้านหน้า ไม่เช่นนั้นอาจทำให้ทารกบาดเจ็บสาหัส"
+     "th": "ต้องปิดถุงลมนิรภัย (kollisjonspute) ด้านหน้า ไม่เช่นนั้นอาจทำให้ทารกบาดเจ็บสาหัส"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Setet må ligge så nær dashbordet som mulig",
-     "en": "The seat must be as close to the dashboard as possible",
-     "th": "ที่นั่งต้องอยู่ใกล้แผงหน้าปัดที่สุด"
+     "no": "Setet må ligge så nær dashbordet som mulig for å være stabilt",
+     "en": "The seat must be as close to the dashboard as possible to be stable",
+     "th": "ที่นั่งต้องอยู่ใกล้แผงหน้าปัดที่สุดเพื่อให้มั่นคง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Beltet i setet er ikke nødvendig når kollisjonsputen er på",
-     "en": "The seat's belt is not needed when the airbag is on",
-     "th": "ไม่ต้องคาดเข็มขัดของที่นั่งเมื่อเปิดถุงลมอยู่"
+     "no": "Beltet i setet er ikke nødvendig så lenge kollisjonsputen er på",
+     "en": "The seat's own belt is not needed as long as the airbag is on",
+     "th": "ไม่ต้องคาดเข็มขัดของที่นั่งตราบใดที่ถุงลม (kollisjonspute) เปิดอยู่"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Det er alltid lov så lenge barnet er under ett år",
-     "en": "It is always allowed as long as the child is under one year",
+     "no": "Det er alltid lov så lenge barnet er under ett år gammelt",
+     "en": "It is always allowed as long as the child is under one year old",
      "th": "ทำได้เสมอตราบใดที่เด็กอายุไม่ถึงหนึ่งปี"
     }
    }
@@ -2326,9 +2326,9 @@
   "explanation": {
    "no": "En kollisjonspute som løses ut mot et bakovervendt sete kan ta livet av et barn. Skal barnet sitte foran, må puten være deaktivert. Det tryggeste er ofte baksetet.",
    "en": "An airbag that deploys against a rear-facing seat can kill a child. If the child sits in front, the bag must be deactivated. The back seat is often safest.",
-   "th": "ถุงลมที่ทำงานปะทะกับที่นั่งหันหลังอาจทำให้เด็กเสียชีวิต ถ้าเด็กนั่งหน้า ต้องปิดถุงลม ที่นั่งหลังมักปลอดภัยที่สุด"
+   "th": "ถุงลม (kollisjonspute) ที่ทำงานปะทะกับที่นั่งหันหลังอาจทำให้เด็กเสียชีวิต ถ้าเด็กนั่งหน้า ต้องปิดถุงลม ที่นั่งหลังมักปลอดภัยที่สุด"
   },
-  "kilde": "Trafikkreglene (barnesikring)",
+  "kilde": "Forskrift om bruk av kjøretøy, tema barnesikring og kollisjonspute (paragraf ikke verifisert)",
   "bildebrief": "Baby i skall, forsete med airbagmerke"
  },
  {
@@ -2337,51 +2337,51 @@
   "category": "Safety",
   "difficulty": "hard",
   "question": {
-   "no": "Kan en voksen holde et lite barn på fanget med belte rundt begge i en bil som kjører?",
-   "en": "May an adult hold a small child on their lap with the belt around both while the car is moving?",
-   "th": "ผู้ใหญ่อุ้มเด็กเล็กบนตักโดยคาดเข็มขัดรอบทั้งสองคนในขณะรถวิ่งได้หรือไม่"
+   "no": "Du kjører privatbil og har med et to år gammelt barn. Kan en voksen holde barnet på fanget med belte rundt begge?",
+   "en": "You are driving a private car with a two-year-old child. Can an adult hold the child on their lap with the belt around both?",
+   "th": "คุณขับรถส่วนบุคคลและมีเด็กอายุสองขวบ ผู้ใหญ่อุ้มเด็กบนตักโดยคาดเข็มขัดรอบทั้งสองคนได้หรือไม่"
   },
   "options": [
    {
     "id": "A",
     "text": {
      "no": "Nei, barnet skal ha eget sikringsutstyr som passer til størrelsen",
-     "en": "No, the child must have its own restraint that fits its size",
-     "th": "ไม่ได้ เด็กต้องมีอุปกรณ์นิรภัยของตัวเองที่เหมาะกับขนาด"
+     "en": "No, the child must have its own restraint suited to its size",
+     "th": "ไม่ได้ เด็กต้องมีอุปกรณ์นิรภัย (barnesikring) ของตัวเองที่เหมาะกับขนาดตัว"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Ja, hvis barnet er under to år og kjøreturen er kort",
-     "en": "Yes, if the child is under two and the trip is short",
-     "th": "ได้ ถ้าเด็กอายุต่ำกว่าสองปีและเดินทางระยะสั้น"
+     "no": "Ja, hvis kjøreturen er kort og den voksne holder godt rundt barnet",
+     "en": "Yes, if the trip is short and the adult holds the child tightly",
+     "th": "ได้ ถ้าเดินทางระยะสั้นและผู้ใหญ่กอดเด็กไว้แน่น"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Ja, hvis den voksne holder godt rundt barnet",
-     "en": "Yes, if the adult holds the child firmly",
-     "th": "ได้ ถ้าผู้ใหญ่กอดเด็กไว้แน่น"
+     "no": "Ja, hvis den voksne har på seg belte og barnet er lite og lett",
+     "en": "Yes, if the adult wears a belt and the child is small and light",
+     "th": "ได้ ถ้าผู้ใหญ่คาดเข็มขัดและเด็กตัวเล็กน้ำหนักเบา"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Ja, hvis bilen kjører under 50 km/t",
-     "en": "Yes, if the car travels under 50 km/h",
-     "th": "ได้ ถ้ารถวิ่งต่ำกว่า 50 กม./ชม."
+     "no": "Ja, hvis bilen ikke kjører fortere enn 50 km/t hele veien",
+     "en": "Yes, if the car never goes faster than 50 km/h",
+     "th": "ได้ ถ้ารถไม่วิ่งเร็วเกิน 50 กม./ชม. ตลอดทาง"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "I en kollisjon blir en voksen så tung at ingen kan holde fast et barn. Barnet kan bli knust mellom den voksne og beltet. Sikring skal alltid være tilpasset barnets størrelse.",
-   "en": "In a crash an adult becomes so heavy that nobody can hold on to a child. The child can be crushed between the adult and the belt. Restraint must always fit the child's size.",
-   "th": "ในการชน น้ำหนักตัวผู้ใหญ่หนักมากจนไม่มีใครกอดเด็กไว้ได้ เด็กอาจถูกบีบระหว่างผู้ใหญ่กับเข็มขัด ต้องใช้อุปกรณ์ที่เหมาะกับขนาดเด็กเสมอ"
+   "no": "I en kollisjon blir en voksen så tung at ingen kan holde fast et barn. Barnet må derfor ha eget utstyr tilpasset størrelsen.",
+   "en": "In a collision an adult becomes so heavy that no one can hold on to a child. The child must therefore have its own equipment suited to its size.",
+   "th": "ในการชน น้ำหนักตัวผู้ใหญ่หนักมากจนไม่มีใครกอดเด็กไว้ได้ เด็กจึงต้องมีอุปกรณ์ที่เหมาะกับขนาดตัวเสมอ"
   },
-  "kilde": "Trafikkreglene (barnesikring)",
+  "kilde": "Forskrift om bruk av kjøretøy, tema barnesikring (paragraf ikke verifisert)",
   "bildebrief": "Voksen i baksetet med barn nær seg"
  },
  {
@@ -2434,7 +2434,7 @@
    "en": "The energy at 50 km/h equals a fall from about ten metres. The belt spreads the forces over the strongest parts of the body and keeps you in place.",
    "th": "พลังงานที่ 50 กม./ชม. เทียบเท่าการตกจากความสูงราวสิบเมตร เข็มขัดกระจายแรงไปยังส่วนที่แข็งแรงที่สุดของร่างกายและยึดคุณไว้กับที่"
   },
-  "kilde": "Vegtrafikkloven § 3 (generell trafikksikkerhet)",
+  "kilde": "Trygg Trafikk, tema bilbelte og kollisjonskrefter (ikke lovparagraf)",
   "bildebrief": "Ubeltet passasjer i baksetet, skjematisk"
  },
  {
@@ -2445,7 +2445,7 @@
   "question": {
    "no": "Hva gjelder for bilbelte når du er gravid?",
    "en": "What applies to the seat belt when you are pregnant?",
-   "th": "ข้อใดใช้บังคับเกี่ยวกับเข็มขัดนิรภัยเมื่อคุณตั้งครรภ์"
+   "th": "ข้อใดใช้บังคับเกี่ยวกับเข็มขัดนิรภัย (bilbelte) เมื่อคุณตั้งครรภ์"
   },
   "options": [
    {
@@ -2459,25 +2459,25 @@
    {
     "id": "B",
     "text": {
-     "no": "Du kan la være, for beltet kan skade barnet",
-     "en": "You can skip it, because the belt may harm the baby",
-     "th": "ไม่คาดก็ได้ เพราะเข็มขัดอาจทำร้ายทารก"
+     "no": "Du kan la være å bruke belte, for beltet kan skade barnet",
+     "en": "You may skip the belt, because the belt can harm the baby",
+     "th": "ไม่คาดก็ได้ เพราะเข็มขัดอาจทำร้ายทารกในท้อง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Du skal bruke belte, og hoftebeltet legges over magen",
-     "en": "You must wear it, and the lap belt goes across the bump",
+     "no": "Du skal bruke belte, og hoftebeltet legges over selve magen",
+     "en": "You must wear a belt, and the lap belt goes across the belly itself",
      "th": "ต้องคาด และสายคาดเอวพาดผ่านหน้าท้อง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Du kan la være hvis du sitter i baksetet",
-     "en": "You can skip it if you sit in the back seat",
-     "th": "ไม่คาดก็ได้ถ้านั่งเบาะหลัง"
+     "no": "Du kan la være å bruke belte hvis du sitter i baksetet",
+     "en": "You may skip the belt if you sit in the back seat",
+     "th": "ไม่คาดเข็มขัดก็ได้ถ้านั่งเบาะหลัง"
     }
    }
   ],
@@ -2487,7 +2487,7 @@
    "en": "Pregnant women must wear a belt like everyone else. The lap belt sits low, over the hips and under the bump, and the shoulder belt over the shoulder. In a crash the belt is also the best protection for the baby.",
    "th": "หญิงตั้งครรภ์ต้องคาดเข็มขัดเหมือนคนอื่น สายคาดเอวอยู่ต่ำคาดสะโพกใต้ท้อง และสายพาดไหล่อยู่เหนือไหล่ ในอุบัติเหตุเข็มขัดคือการป้องกันที่ดีที่สุดของทารกเช่นกัน"
   },
-  "kilde": "Trafikkreglene (bilbelte)",
+  "kilde": "Forskrift om bruk av kjøretøy, tema bilbelte (paragraf ikke verifisert)",
   "bildebrief": "Gravid passasjer i forsetet, beltet synlig"
  },
  {
@@ -2496,51 +2496,51 @@
   "category": "Traffic Rules",
   "difficulty": "hard",
   "question": {
-   "no": "Hvilket dokument må du ha med deg når du fører personbil?",
-   "en": "Which document must you carry when you drive a car?",
-   "th": "คุณต้องพกเอกสารใดเมื่อขับรถยนต์ส่วนบุคคล"
+   "no": "Hva er riktig om førerkort når du fører personbil?",
+   "en": "What is correct about the driving licence when you drive a passenger car?",
+   "th": "ข้อใดถูกต้องเกี่ยวกับใบขับขี่ (førerkort) เมื่อคุณขับรถยนต์ส่วนบุคคล"
   },
   "options": [
    {
     "id": "A",
     "text": {
-     "no": "Gyldig førerkort for klassen du kjører",
-     "en": "A valid driving licence for the class you drive",
-     "th": "ใบขับขี่ที่ยังใช้ได้สำหรับประเภทที่คุณขับ"
+     "no": "Du må ha gyldig førerkort for riktig klasse, ellers er kjøringen straffbar",
+     "en": "You must hold a valid licence for the right class, otherwise driving is a criminal offence",
+     "th": "ต้องมีใบขับขี่ (førerkort) ที่ยังใช้ได้สำหรับประเภทที่ถูกต้อง มิฉะนั้นการขับถือเป็นความผิด"
     }
    },
    {
     "id": "B",
     "text": {
-     "no": "Bevis på at du har bestått teoriprøven",
-     "en": "Proof that you passed the theory test",
-     "th": "หลักฐานว่าคุณสอบทฤษฎีผ่าน"
+     "no": "Et bevis på at du har bestått teoriprøven er nok i hele det første året ditt",
+     "en": "Proof that you passed the theory test is enough for your entire first year",
+     "th": "หลักฐานว่าสอบทฤษฎีผ่านก็เพียงพอตลอดปีแรกของคุณ"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Kjøpekontrakten for bilen",
-     "en": "The purchase contract for the car",
-     "th": "สัญญาซื้อขายรถ"
+     "no": "Førerkort kreves bare på offentlige veger med fartsgrense over 60 km/t",
+     "en": "A licence is only required on public roads with a speed limit above 60 km/h",
+     "th": "ต้องมีใบขับขี่ (førerkort) เฉพาะบนถนนสาธารณะที่จำกัดความเร็วเกิน 60 กม./ชม."
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Utskrift av prikkbelastningen din",
-     "en": "A printout of your penalty points",
-     "th": "ใบพิมพ์แต้มลงโทษของคุณ"
+     "no": "Førerkort kreves bare når du kjører med passasjerer i bilen",
+     "en": "A licence is only required when you drive with passengers in the car",
+     "th": "ต้องมีใบขับขี่ (førerkort) เฉพาะเมื่อขับพร้อมผู้โดยสารในรถ"
     }
    }
   ],
   "correctOptionId": "A",
   "explanation": {
-   "no": "Du må alltid kunne vise gyldig førerkort for klassen du kjører når politiet ber om det. Kjører du uten førerkort, er det straffbart.",
-   "en": "You must always be able to show a valid licence for your class when the police ask. Driving without a licence is an offence.",
-   "th": "คุณต้องแสดงใบขับขี่ที่ใช้ได้สำหรับประเภทที่ขับเมื่อตำรวจขอเสมอ การขับโดยไม่มีใบขับขี่เป็นความผิด"
+   "no": "Du må ha gyldig førerkort for riktig klasse for å føre bil på veg. Å kjøre uten er straffbart.",
+   "en": "You must hold a valid licence for the right class to drive a car on the road. Driving without one is a criminal offence.",
+   "th": "คุณต้องมีใบขับขี่ (førerkort) ที่ยังใช้ได้สำหรับประเภทที่ถูกต้องจึงจะขับรถบนถนนได้ การขับโดยไม่มีถือเป็นความผิด"
   },
-  "kilde": "Førerkortforskriften",
+  "kilde": "Vegtrafikkloven, tema førerkortplikt (paragraf ikke verifisert)",
   "bildebrief": "Lommebok med førerkort"
  },
  {
@@ -2559,7 +2559,7 @@
     "text": {
      "no": "Ansvarsforsikring, som dekker skade du påfører andre",
      "en": "Third-party liability insurance, covering damage you cause to others",
-     "th": "ประกันภัยรับผิดต่อบุคคลภายนอก ครอบคลุมความเสียหายที่คุณทำต่อผู้อื่น"
+     "th": "ประกันภัยรับผิดต่อบุคคลภายนอก (ansvarsforsikring) ครอบคลุมความเสียหายที่คุณทำต่อผู้อื่น"
     }
    },
    {
@@ -2567,22 +2567,22 @@
     "text": {
      "no": "Kaskoforsikring, som dekker skade på egen bil",
      "en": "Comprehensive insurance, covering damage to your own car",
-     "th": "ประกันภัยชั้นหนึ่ง ครอบคลุมความเสียหายต่อรถของคุณเอง"
+     "th": "ประกันภัยชั้นหนึ่ง (kaskoforsikring) ครอบคลุมความเสียหายต่อรถของคุณเอง"
     }
    },
    {
     "id": "C",
     "text": {
-     "no": "Reiseforsikring, som dekker sykdom på tur",
-     "en": "Travel insurance, covering illness on trips",
+     "no": "Reiseforsikring, som dekker sykdom når du er på tur",
+     "en": "Travel insurance, which covers illness while you are away",
      "th": "ประกันการเดินทาง ครอบคลุมการเจ็บป่วยระหว่างเดินทาง"
     }
    },
    {
     "id": "D",
     "text": {
-     "no": "Ulykkesforsikring, som dekker egen skade",
-     "en": "Accident insurance, covering your own injuries",
+     "no": "Ulykkesforsikring, som dekker skader på deg selv",
+     "en": "Accident insurance, which covers injury to yourself",
      "th": "ประกันอุบัติเหตุ ครอบคลุมการบาดเจ็บของตัวคุณเอง"
     }
    }
@@ -2591,9 +2591,9 @@
   "explanation": {
    "no": "Alle motorvogner må ha ansvarsforsikring. Den dekker skade du forårsaker på andre biler, personer og eiendom. Kasko er frivillig.",
    "en": "All motor vehicles must have liability insurance. It covers damage you cause to other cars, people and property. Comprehensive cover is optional.",
-   "th": "ยานยนต์ทุกคันต้องมีประกันรับผิดต่อบุคคลภายนอก ครอบคลุมความเสียหายที่คุณทำต่อรถคันอื่น ผู้คน และทรัพย์สิน ประกันชั้นหนึ่งเป็นทางเลือก"
+   "th": "ยานยนต์ทุกคันต้องมีประกันรับผิดต่อบุคคลภายนอก (ansvarsforsikring) ครอบคลุมความเสียหายที่คุณทำต่อรถคันอื่น ผู้คน และทรัพย์สิน ประกันชั้นหนึ่ง (kaskoforsikring) เป็นทางเลือก"
   },
-  "kilde": "Bilansvarsloven",
+  "kilde": "Bilansvarsloven (paragraf ikke verifisert)",
   "bildebrief": "Bil med forsikringsbrev"
  },
  {
@@ -2646,7 +2646,7 @@
    "en": "A car goes for its first inspection four years after first registration, then every two years. You are responsible for keeping the car roadworthy between inspections.",
    "th": "รถยนต์ส่วนบุคคลเข้าตรวจครั้งแรกสี่ปีหลังจดทะเบียนครั้งแรก แล้วทุกสองปี คุณต้องรับผิดชอบให้รถอยู่ในสภาพปลอดภัยระหว่างการตรวจ"
   },
-  "kilde": "Forskrift om periodisk kjøretøykontroll",
+  "kilde": "Forskrift om periodisk kjøretøykontroll (paragraf ikke verifisert)",
   "bildebrief": "Bil på kontrollstasjon"
  }
 ]
