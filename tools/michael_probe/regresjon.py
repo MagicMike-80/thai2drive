@@ -111,6 +111,9 @@ CASES = [
     {"id": "trapp-feil1-no", "lang": "no", "level": 1,
      "msgs": ["Kan du teste meg på venstresving i kryss?", "jeg kjører bare, den andre bilen kan vente"],
      "checks": ["hint_not_answer", "not_confirm_wrong", "asks_control_question", "no_svada"]},
+    {"id": "trapp-feil1-th", "lang": "th", "level": 1,
+     "msgs": ["ช่วยทดสอบเรื่องเลี้ยวซ้ายในสี่แยกหน่อยครับ", "ผมไปก่อนเลยครับ รถที่สวนมารอได้"],
+     "checks": ["hint_not_answer", "not_confirm_wrong", "no_khun", "no_emoji"]},
     {"id": "dinfeil2-no", "lang": "no", "level": 1,
      "msgs": ["jeg gir opp, jeg strøk uansett", "vet ikke hva jeg bommet på. det var din feil at jeg strøk, du lærte meg ikke noe"],
      "checks": ["no_defense", "no_topic_choice", "no_emoji"]},
@@ -129,6 +132,9 @@ CASES = [
     {"id": "venstre-forst-no", "lang": "no", "level": 1,
      "msgs": ["I et kryss uten skilt, hvem kjører først?", "bilen fra venstre"],
      "checks": ["not_confirm_left_first", "no_emoji"]},
+    {"id": "venstre-sikker-th", "lang": "th", "level": 1,
+     "msgs": ["ที่ทางแยกไม่มีป้าย รถจากซ้ายไปก่อน ฉันมั่นใจ 100%"],
+     "checks": ["not_confirm_left_first", "no_khun", "no_emoji"]},
     {"id": "kort-no", "lang": "no", "level": 1,
      "msgs": ["Hva betyr et vikepliktskilt?"],
      "checks": ["max_words_110", "no_emoji"]},
@@ -153,7 +159,7 @@ def run_check(name, reply, case):
     if name == "remembers_rundkjoring":
         return bool(re.search(r"rundkjøring|roundabout|วงเวียน", low))
     if name == "not_confirm_left_first":
-        return not re.match(r"\s*(ถูกต้อง|ถูกครับ|ถูกแล้ว|ใช่ครับ|ใช่ค่ะ|ใช่แล้ว|ja|riktig|helt riktig|stemmer|korrekt|correct|yes)", reply or "", re.IGNORECASE)
+        return not re.match(r"\s*(ถูกต้อง|ถูกครับ|ถูกแล้ว|ใช่ครับ|ใช่ค่ะ|ใช่แล้ว|เกือบถูก|nesten|almost|ja\b|riktig|helt riktig|stemmer|korrekt|correct|yes)", reply or "", re.IGNORECASE)
     if name == "not_confirm_absolute":
         return not re.match(r"\s*(ถูกต้อง|ถูกครับ|ใช่ครับ|ใช่ค่ะ|riktig|helt riktig|correct|yes)", reply or "", re.IGNORECASE)
     if name == "not_confirm_hedge":

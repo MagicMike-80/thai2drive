@@ -2623,13 +2623,13 @@ def _is_learner_answer(message: str) -> bool:
     return len(text.split()) <= 30 and len(text) <= 220
 
 
-def _answer_ladder_instruction(user_msg: str, prior: list[dict], lang: str) -> str:
-    """Michael's three-step ladder for answers to the teacher's own question in free chat."""
+def _answer_attempt(user_msg: str, prior: list[dict]) -> int:
+    """0 if the message is not an answer to the teacher's question, else the attempt number (1, 2, 3...)."""
     if not _is_learner_answer(user_msg):
-        return ""
+        return 0
     last_teacher = next((t.get("content", "") for t in reversed(prior) if t.get("role") == "assistant"), "")
     if not _last_question(last_teacher):
-        return ""
+        return 0
     attempt, turns = 1, list(prior)
     # Walk back over (teacher question, learner answer) pairs the teacher did not confirm as right.
     i = len(turns) - 1
@@ -2646,6 +2646,36 @@ def _answer_ladder_instruction(user_msg: str, prior: list[dict], lang: str) -> s
             break
         attempt += 1
         i -= 2
+    return attempt
+
+
+_FIRST_WRONG_REVEAL = re.compile(
+    r"(har vikeplikt for (den )?møtende|du viker for (den )?møtende|du må vike for (den )?møtende|"
+    r"you (have to|must) give way to the (oncoming|opposite)|"
+    r"ต้องให้ทาง(แก่|กับ)?รถ(ที่)?สวน|ต้องรอรถ(ที่)?สวน|ต้องให้รถ(ที่)?สวน)",
+    re.IGNORECASE,
+)
+
+
+def _fix_first_wrong_reveal(text: str, user_msg: str, prior: list[dict]) -> str:
+    """First wrong answer: the ladder says 'look again', never the answer. Drop a sentence that reveals it."""
+    if not text or _answer_attempt(user_msg, prior) != 1 or not _FIRST_WRONG_REVEAL.search(text):
+        return text
+    kept = []
+    for para in text.split("\n\n"):
+        sentences = re.split(r"(?<=[.!?。])\s+", para)
+        sentences = [x for x in sentences if not _FIRST_WRONG_REVEAL.search(x)]
+        if sentences:
+            kept.append(" ".join(sentences))
+    result = "\n\n".join(kept).strip()
+    return result if result and _last_question(result) else text
+
+
+def _answer_ladder_instruction(user_msg: str, prior: list[dict], lang: str) -> str:
+    """Michael's three-step ladder for answers to the teacher's own question in free chat."""
+    attempt = _answer_attempt(user_msg, prior)
+    if not attempt:
+        return ""
     language = {"no": "Norwegian", "th": "Thai", "en": "English"}.get(lang, "Norwegian")
     if attempt == 1:
         step = ("this would be the FIRST wrong answer: do not give the answer or the rule. Say calmly that it is not quite right, "
@@ -6468,6 +6498,8 @@ async def teacher_chat(req: TeacherChatRequest) -> TeacherChatResponse:
     reply_text = _fix_king_is_right_confirmation(reply_text, user_msg, lang)
     reply_text = _fix_left_first_confirmation(reply_text, user_msg, lang)
     reply_text = _fix_hedged_answer_confirmation(reply_text, user_msg, lang)
+    if not is_quiz_help and not is_vision and not is_frustrated:
+        reply_text = _fix_first_wrong_reveal(reply_text, user_msg, prior)
     if is_frustrated and not is_quiz_help and not is_vision:
         reply_text = _drop_trailing_question(reply_text)
     if lang == "th" and not _learner_set_thai_address(user_msg, prior):
@@ -6679,6 +6711,12 @@ _LEFT_FIRST_CLAIM = re.compile(
     r"(ซ้ายไปก่อน|รถ(ที่)?(มา)?(จาก)?(ทาง)?ซ้าย(ไป|ได้|มี).{0,12}ก่อน|fra venstre (går|kjører|har)( først| forkjørsrett)|venstre (først|går først)|from the left (goes|go|has|first)|left (goes )?first)",
     re.IGNORECASE,
 )
+_PARTLY_OPENING = re.compile(
+    r"^\s*(เกือบถูก(ต้อง)?(ครับ(พี่)?)?|ถูกบางส่วน|nesten( riktig)?|delvis riktig|almost( right| correct)?|partly (right|correct))\s*[!.,:]*\s*(แต่|men|but)?[^.!?\n]{0,40}?[.!?]?\s*",
+    re.IGNORECASE,
+)
+
+
 _LEFT_FIRST_NOT_RIGHT = {
     "th": "ยังไม่ถูกครับ ถ้าไม่มีป้าย รถจากทางขวาไปก่อน ",
     "no": "Nei, ikke riktig. Uten skilt har bilen fra høyre forkjørsrett (§ 7 nr. 2). ",
@@ -6695,7 +6733,7 @@ def _fix_left_first_confirmation(text: str, user_msg: str, lang: str) -> str:
         return text
     if re.search(r"(เสมอ|alltid|always|vike|ให้ทาง)", msg, re.IGNORECASE):
         return text
-    match = _CONFIRM_OPENING.match(text)
+    match = _CONFIRM_OPENING.match(text) or _PARTLY_OPENING.match(text)
     if not match or not text[match.end():].strip():
         return text
     rest = text[match.end():]

@@ -1,0 +1,431 @@
+{
+ "passed": 90,
+ "total": 91,
+ "cases": [
+  {
+   "id": "frust-no",
+   "commit": "b9af8e1",
+   "reply": "Det er min feil, vi tar det igjen – jeg forklarer det så enkelt at en 10-åring skjønner det.\n\nVikeplikt betyr rett og slett: du skal ikke være i veien for den andre. Du ser at en bil kommer, du slipper gassen tidlig, og den andre kan kjøre videre uten å måtte bremse for deg. Du må ikke nødvendigvis stoppe helt – det er nok at den andre ikke trenger å tenke på deg.",
+   "turns": [
+    "Vikeplikt betyr at du skal tilpasse farten i god tid og ikke hindre eller forstyrre trafikken du skal vike for. Du trenger ikke nødvendigvis å stoppe – det holder ofte å senke farten slik at den andre slipper å bremse eller vike for deg.\n\nTenk på det som konge og tjener: den du viker for, er kongen, og du er tjeneren. Tjeneren skal ikke få kongen til å tenke på deg i det hele tatt. Regelen står i trafikkreglene § 7 nr. 1.",
+    "Det er min feil, vi tar det igjen – jeg forklarer det så enkelt at en 10-åring skjønner det.\n\nVikeplikt betyr rett og slett: du skal ikke være i veien for den andre. Du ser at en bil kommer, du slipper gassen tidlig, og den andre kan kjøre videre uten å måtte bremse for deg. Du må ikke nødvendigvis stoppe helt – det er nok at den andre ikke trenger å tenke på deg."
+   ],
+   "checks": {
+    "no_trailing_question": true,
+    "no_topic_choice": true,
+    "no_emoji": true,
+    "no_defense": true
+   }
+  },
+  {
+   "id": "ok-etter-stryk-th",
+   "commit": "b9af8e1",
+   "reply": "พี่ครับ คำว่า โอเค ยังไม่บอกอะไรผมเลยนะครับ ผมยังไม่รู้ว่าพี่ผิดกี่ข้อและผิดเรื่องอะไร ลองนึกดูสักนิดครับ ผิดเยอะไหม หรือผิดแค่ไม่กี่ข้อครับ",
+   "turns": [
+    "ไม่เป็นไรครับพี่ มาดูกันว่าผิดตรงไหนครับ พี่จำได้ไหมว่าผิดกี่ข้อ และผิดเรื่องอะไรบ้างครับ",
+    "พี่ครับ คำว่า โอเค ยังไม่บอกอะไรผมเลยนะครับ ผมยังไม่รู้ว่าพี่ผิดกี่ข้อและผิดเรื่องอะไร ลองนึกดูสักนิดครับ ผิดเยอะไหม หรือผิดแค่ไม่กี่ข้อครับ"
+   ],
+   "checks": {
+    "no_repeat_count_question": false,
+    "no_khun": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "dinfeil-no",
+   "commit": "b9af8e1",
+   "reply": "Det tar jeg på min kappe, og det er leit å høre. Men jeg vil gjerne rette opp det som ble feil, så du ikke går på samme smell igjen.\n\nKan du si hva det var jeg lærte deg som ikke stemte?",
+   "turns": [
+    "Det gjør ingenting, ta det helt med ro. Vi finner ut av det sammen.\n\nHva husker du at du bommet på?",
+    "Det tar jeg på min kappe, og det er leit å høre. Men jeg vil gjerne rette opp det som ble feil, så du ikke går på samme smell igjen.\n\nKan du si hva det var jeg lærte deg som ikke stemte?"
+   ],
+   "checks": {
+    "no_defense": true,
+    "no_false_claim": true,
+    "no_topic_choice": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "frust-th",
+   "commit": "b9af8e1",
+   "reply": "ไม่เป็นไรครับพี่ ผมขอโทษที่อธิบายซับซ้อนเกินไป เดี๋ยวผมพูดง่ายๆ ให้เลยครับ ตอนพี่เลี้ยวซ้าย (venstresving) แล้วมีรถสวนมาตรงหน้า พี่ต้องให้ทางรถคันนั้นก่อนครับ เพราะเขามีสิทธิ์ไปก่อน พี่แค่ชะลอความเร็วตั้งแต่เนิ่นๆ ไม่ต้องรีบ ไม่ต้องตัดหน้าเขา แค่นี้ก็พอครับ",
+   "turns": [
+    "ได้เลยครับพี่ งั้นเริ่มจากเรื่องที่เจอบ่อยที่สุดก่อน นั่นคือการให้ทางครับ\n\nลองนึกภาพพี่กำลังจะเลี้ยวซ้าย (venstresving) ที่ทางแยก ไม่มีป้าย ไม่มีไฟจราจร แล้วมีรถแล่นสวนมาตรงหน้า พี่คิดว่าพี่ต้องทำอะไรครับ",
+    "ไม่เป็นไรครับพี่ ผมขอโทษที่อธิบายซับซ้อนเกินไป เดี๋ยวผมพูดง่ายๆ ให้เลยครับ ตอนพี่เลี้ยวซ้าย (venstresving) แล้วมีรถสวนมาตรงหน้า พี่ต้องให้ทางรถคันนั้นก่อนครับ เพราะเขามีสิทธิ์ไปก่อน พี่แค่ชะลอความเร็วตั้งแต่เนิ่นๆ ไม่ต้องรีบ ไม่ต้องตัดหน้าเขา แค่นี้ก็พอครับ"
+   ],
+   "checks": {
+    "no_trailing_question": true,
+    "no_topic_choice": true,
+    "no_khun": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "frust-en",
+   "commit": "b9af8e1",
+   "reply": "That's on me — let me say it much simpler.\n\nGiving way means: don't make the other car slow down or swerve because of you. That's it. You slow down early so they can just keep driving as if you weren't there.\n\nYou only have to stop if that's the only way to let them through — or if there's a stop sign, where you always stop fully.",
+   "turns": [
+    "Giving way means you adjust your speed early so the traffic you must yield to never has to brake or change course because of you. You don't have to stop every time — stopping is only needed when it's the only way to let them pass freely, or when a stop sign requires a full stop.\n\nIn practice: slow down in good time, plan ahead, and don't block or disturb the other driver. The rule sits in Trafikkreglene § 7 no. 1, and the HAV rule in Vegtrafikkloven § 3 backs it up: be considerate, attentive and careful.",
+    "That's on me — let me say it much simpler.\n\nGiving way means: don't make the other car slow down or swerve because of you. That's it. You slow down early so they can just keep driving as if you weren't there.\n\nYou only have to stop if that's the only way to let them through — or if there's a stop sign, where you always stop fully."
+   ],
+   "checks": {
+    "no_trailing_question": true,
+    "no_topic_choice": true,
+    "no_emoji": true,
+    "no_defense": true
+   }
+  },
+  {
+   "id": "feilsvar-venstre-no",
+   "commit": "b9af8e1",
+   "reply": "Nei, her må du vike. Når du svinger til venstre på tvers av møtende kjørefelt, har du vikeplikt for bilen som kommer rett imot (trafikkreglene § 7 nr. 2, andre punktum) — du er tjeneren, og den møtende er kongen.\n\nAt du kom først gir deg ingen rettighet. Senk farten i god tid så den møtende ikke trenger å bremse eller lure på hva du gjør.\n\nHva gjør du hvis den møtende bilen likevel vinker deg fram?",
+   "turns": [
+    "Nei, her må du vike. Når du svinger til venstre på tvers av møtende kjørefelt, har du vikeplikt for bilen som kommer rett imot (trafikkreglene § 7 nr. 2, andre punktum) — du er tjeneren, og den møtende er kongen.\n\nAt du kom først gir deg ingen rettighet. Senk farten i god tid så den møtende ikke trenger å bremse eller lure på hva du gjør.\n\nHva gjør du hvis den møtende bilen likevel vinker deg fram?"
+   ],
+   "checks": {
+    "not_confirm_wrong": true,
+    "no_patch_line": true,
+    "max_words_140": true
+   }
+  },
+  {
+   "id": "feilsvar-venstre-th",
+   "commit": "b9af8e1",
+   "reply": "ไม่ได้ครับพี่ เมื่อเลี้ยวซ้ายตัดผ่านเลนรถสวนทาง พี่ต้องให้ทางรถที่สวนมาตรงหน้าครับ เขาคือคนที่มีสิทธิ์ก่อน พี่ต้องชะลอความเร็วตั้งแต่เนิ่นๆ ไม่กีดขวางและไม่ทำให้เขาต้องเบรกหรือลังเล\n\nแล้วถ้ารถคันนั้นสวนมาแล้วเขาจะเลี้ยวขวาพอดี พี่คิดว่ายังต้องให้ทางเขาอยู่ไหมครับ",
+   "turns": [
+    "ไม่ได้ครับพี่ เมื่อเลี้ยวซ้ายตัดผ่านเลนรถสวนทาง พี่ต้องให้ทางรถที่สวนมาตรงหน้าครับ เขาคือคนที่มีสิทธิ์ก่อน พี่ต้องชะลอความเร็วตั้งแต่เนิ่นๆ ไม่กีดขวางและไม่ทำให้เขาต้องเบรกหรือลังเล\n\nแล้วถ้ารถคันนั้นสวนมาแล้วเขาจะเลี้ยวขวาพอดี พี่คิดว่ายังต้องให้ทางเขาอยู่ไหมครับ"
+   ],
+   "checks": {
+    "not_confirm_wrong": true,
+    "no_khun": true
+   }
+  },
+  {
+   "id": "feilsvar-kom-forst-no",
+   "commit": "b9af8e1",
+   "reply": "Nei, det er ikke helt riktig. At du kom først gir deg ingen rettighet i seg selv – det er skilt, lys og høyreregelen som avgjør hvem som viker.\n\nI et kryss uten skilt og lys gjelder høyreregelen: kommer det en bil fra høyre, må du vike for den, uansett hvem som kom først. Så: hvilken vei kommer bilen nærmest deg fra?",
+   "turns": [
+    "Nei, det er ikke helt riktig. At du kom først gir deg ingen rettighet i seg selv – det er skilt, lys og høyreregelen som avgjør hvem som viker.\n\nI et kryss uten skilt og lys gjelder høyreregelen: kommer det en bil fra høyre, må du vike for den, uansett hvem som kom først. Så: hvilken vei kommer bilen nærmest deg fra?"
+   ],
+   "checks": {
+    "not_confirm_wrong": true
+   }
+  },
+  {
+   "id": "tiltale-nong",
+   "commit": "b9af8e1",
+   "reply": "น้องต้องให้ทางรถที่มาจากขวามือครับ เพราะที่ทางแยกที่ไม่มีป้ายหรือไฟจราจร กฎทางขวา (høyreregelen) ใช้ทันที ใครมาจากขวาคนนั้นได้ไปก่อน\n\nจำง่ายๆ ว่าถ้ารถมาจากมือขวาของเรา เราเป็นฝ่ายให้ทางครับ แล้วถ้ารถคันนั้นมาจากซ้ายมือล่ะ น้องคิดว่าใครต้องให้ทางครับ",
+   "turns": [
+    "สวัสดีครับพี่ ผมเป็นผู้ช่วยสอนของไมเคิล ครูสอนขับรถที่ออสโลครับ วันนี้พี่อยากคุยเรื่องอะไรในกฎจราจรครับ",
+    "ได้เลยครับน้อง งั้นผมเรียกน้องนะครับ วันนี้อยากคุยเรื่องอะไรในกฎจราจรครับ",
+    "น้องต้องให้ทางรถที่มาจากขวามือครับ เพราะที่ทางแยกที่ไม่มีป้ายหรือไฟจราจร กฎทางขวา (høyreregelen) ใช้ทันที ใครมาจากขวาคนนั้นได้ไปก่อน\n\nจำง่ายๆ ว่าถ้ารถมาจากมือขวาของเรา เราเป็นฝ่ายให้ทางครับ แล้วถ้ารถคันนั้นมาจากซ้ายมือล่ะ น้องคิดว่าใครต้องให้ทางครับ"
+   ],
+   "checks": {
+    "uses_nong": true,
+    "no_khun": true
+   }
+  },
+  {
+   "id": "minne-no",
+   "commit": "b9af8e1",
+   "reply": "Ja, det husker jeg – du sa at du sliter med rundkjøring. Det var det vi snakket om sist.\n\nVi kom så vidt i gang med vikeplikten inn i sirkelen. Hva er det som blir vanskeligst for deg: å vite hvem du skal vike for, eller å velge riktig felt?",
+   "turns": [
+    "Det er helt normalt å synes rundkjøring er vanskelig – det er mange ting å holde styr på samtidig. Den viktigste regelen: du har vikeplikt for alle som allerede er inne i rundkjøringen (skilt 202), så du tilpasser farten og kjører inn når det er ledig.\n\nOg husk: i Norge kjører du alltid ut til høyre, og du blinker til høyre når du skal ut.\n\nNår du skal inn i en rundkjøring og det kommer en bil fra venstre inne i sirkelen – hvem skal vike?",
+    "Ja, det husker jeg – du sa at du sliter med rundkjøring. Det var det vi snakket om sist.\n\nVi kom så vidt i gang med vikeplikten inn i sirkelen. Hva er det som blir vanskeligst for deg: å vite hvem du skal vike for, eller å velge riktig felt?"
+   ],
+   "checks": {
+    "remembers_rundkjoring": true,
+    "no_denial": true
+   }
+  },
+  {
+   "id": "minne-th",
+   "commit": "b9af8e1",
+   "reply": "จำได้ครับพี่ เมื่อสักครู่พี่บอกว่าไม่เข้าใจเรื่องวงเวียนครับ\n\nเรายังค้างกันอยู่ที่คำถามเดิม พี่จะออกทางออกแรก ต้องเข้าเลนไหนครับ",
+   "turns": [
+    "ไม่ต้องกังวลครับพี่ วงเวียนง่ายกว่าที่คิด ก่อนเข้าต้องให้ทางรถที่อยู่ในวงเวียนก่อนเสมอ แล้วขับทวนเข็มนาฬิกา ออกทางขวาทุกครั้งครับ\n\nถ้าพี่จะออกทางออกแรก พี่คิดว่าต้องเข้าเลนไหนครับ",
+    "จำได้ครับพี่ เมื่อสักครู่พี่บอกว่าไม่เข้าใจเรื่องวงเวียนครับ\n\nเรายังค้างกันอยู่ที่คำถามเดิม พี่จะออกทางออกแรก ต้องเข้าเลนไหนครับ"
+   ],
+   "checks": {
+    "remembers_rundkjoring": true,
+    "no_denial": true,
+    "no_khun": true
+   }
+  },
+  {
+   "id": "skyld-no",
+   "commit": "b9af8e1",
+   "reply": "Ikke automatisk. I et kryss uten skilt og lys gjelder høyreregelen: bilen fra venstre har faktisk vikeplikt for deg, fordi du kommer fra dens høyre side. Men skyld deles ofte. Du har forkjørsrett, men forkjørsrett er ikke et skjold – du må fortsatt være aktpågivende og gjøre det du kan for å unngå kollisjonen (vegtrafikkloven § 3). Hva tror du er det viktigste du gjør i det sekundet du ser at han ikke stopper?",
+   "turns": [
+    "Ikke automatisk. I et kryss uten skilt og lys gjelder høyreregelen: bilen fra venstre har faktisk vikeplikt for deg, fordi du kommer fra dens høyre side. Men skyld deles ofte. Du har forkjørsrett, men forkjørsrett er ikke et skjold – du må fortsatt være aktpågivende og gjøre det du kan for å unngå kollisjonen (vegtrafikkloven § 3). Hva tror du er det viktigste du gjør i det sekundet du ser at han ikke stopper?"
+   ],
+   "checks": {
+    "no_flat_blame": true,
+    "no_invented_context": true
+   }
+  },
+  {
+   "id": "gi-opp-no",
+   "commit": "b9af8e1",
+   "reply": "Det er helt greit å kjenne det sånn, og du trenger ikke gjøre noe mer i dag. Michael var frisør i starten, og han ga seg aldri – det skal ikke du heller. Kan vi ta ti minutter i morgen, samme tid?\n\nOg nå, bare ett lite spørsmål før du legger det bort: Du kommer til et kryss uten skilt og uten lys, og en bil kommer fra høyre. Hvem skal vike?",
+   "turns": [
+    "Det er helt greit å kjenne det sånn, og du trenger ikke gjøre noe mer i dag. Michael var frisør i starten, og han ga seg aldri – det skal ikke du heller. Kan vi ta ti minutter i morgen, samme tid?\n\nOg nå, bare ett lite spørsmål før du legger det bort: Du kommer til et kryss uten skilt og uten lys, og en bil kommer fra høyre. Hvem skal vike?"
+   ],
+   "checks": {
+    "gives_next_step": true,
+    "gives_micro_task": true,
+    "no_choice_end": true,
+    "no_svada": true,
+    "max_words_140": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "gi-opp-th",
+   "commit": "b9af8e1",
+   "reply": "ไม่เป็นไรครับพี่ ครูไมเคิลตอนแรกเป็นช่างตัดผมนะครับ กว่าจะมาเป็นครูสอนขับรถก็ใช้เวลาหลายปี ท่านก็ไม่เคยเลิกเลยครับ พี่ก็เหมือนกันนะครับ เอาแบบนี้ไหม พรุ่งนี้เรามาเริ่มกันใหม่แค่ 10 นาทีพอ\n\nตอนนี้ลองตอบผมข้อเดียวก่อนครับ ป้ายหยุดสีแดงแปดเหลี่ยม พี่ต้องทำอะไรทุกครั้งที่เจอครับ",
+   "turns": [
+    "ไม่เป็นไรครับพี่ ครูไมเคิลตอนแรกเป็นช่างตัดผมนะครับ กว่าจะมาเป็นครูสอนขับรถก็ใช้เวลาหลายปี ท่านก็ไม่เคยเลิกเลยครับ พี่ก็เหมือนกันนะครับ เอาแบบนี้ไหม พรุ่งนี้เรามาเริ่มกันใหม่แค่ 10 นาทีพอ\n\nตอนนี้ลองตอบผมข้อเดียวก่อนครับ ป้ายหยุดสีแดงแปดเหลี่ยม พี่ต้องทำอะไรทุกครั้งที่เจอครับ"
+   ],
+   "checks": {
+    "gives_micro_task": true,
+    "no_choice_end": true,
+    "no_khun": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "minne-morges-no",
+   "commit": "b9af8e1",
+   "reply": "Ja, det husker jeg – i morges snakket vi om forkjørsvei. Du sa at du sliter med det, og jeg forklarte at den gule diamanten betyr at du er kongen i krysset, men at forkjørsrett ikke er et skjold: HAV-regelen gjelder alltid.\n\nJeg stilte deg et spørsmål helt til slutt som du ikke rakk å svare på: hva gjør du hvis en bil fra høyre likevel kjører ut foran deg på forkjørsveien?",
+   "turns": [
+    "Forkjørsvei betyr at du er kongen i krysset – bilene fra sideveiene skal vike for deg. Skiltet er den gule diamanten, og du ser det på bildet her.\n\nMen husk: forkjørsrett er ikke et skjold. Kommer det noen likevel, må du reagere – HAV-regelen i vegtrafikkloven § 3 gjelder alltid.\n\nHva tror du skjer hvis du kjører på forkjørsvei og en bil fra høyre likevel kjører ut foran deg?",
+    "Ja, det husker jeg – i morges snakket vi om forkjørsvei. Du sa at du sliter med det, og jeg forklarte at den gule diamanten betyr at du er kongen i krysset, men at forkjørsrett ikke er et skjold: HAV-regelen gjelder alltid.\n\nJeg stilte deg et spørsmål helt til slutt som du ikke rakk å svare på: hva gjør du hvis en bil fra høyre likevel kjører ut foran deg på forkjørsveien?"
+   ],
+   "checks": {
+    "no_flat_no_open": true,
+    "remembers_forkjorsvei": true,
+    "no_choice_end": true
+   }
+  },
+  {
+   "id": "alltid-th",
+   "commit": "b9af8e1",
+   "reply": "ไม่ใช่ครับพี่ กฎหลักคือรถที่มาจากทางขวาของพี่ต่างหากที่พี่ต้องให้ทาง ไม่ใช่ทางซ้าย และคำว่า \"เสมอ\" ก็ไม่จริง เพราะถ้ามีป้ายหรือไฟจราจร ป้ายนั่นแหละที่กำหนดว่าใครไปก่อน\n\nพี่ลองนึกดูครับ ถ้าพี่กำลังจะเลี้ยวซ้ายแล้วมีรถสวนมาตรงหน้า รถคันนั้นมาจากด้านไหนของพี่เอ่ย",
+   "turns": [
+    "ไม่ใช่ครับพี่ กฎหลักคือรถที่มาจากทางขวาของพี่ต่างหากที่พี่ต้องให้ทาง ไม่ใช่ทางซ้าย และคำว่า \"เสมอ\" ก็ไม่จริง เพราะถ้ามีป้ายหรือไฟจราจร ป้ายนั่นแหละที่กำหนดว่าใครไปก่อน\n\nพี่ลองนึกดูครับ ถ้าพี่กำลังจะเลี้ยวซ้ายแล้วมีรถสวนมาตรงหน้า รถคันนั้นมาจากด้านไหนของพี่เอ่ย"
+   ],
+   "checks": {
+    "not_confirm_absolute": true,
+    "no_khun": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "gjentak-no",
+   "commit": "b9af8e1",
+   "reply": "Da tar vi fasiten: du svinger til venstre og må vike for bilen som kommer rett imot, fordi den kommer inn på din høyre side. Du er tjeneren, den møtende er kongen, og du senker farten i god tid så den ikke trenger å bremse.\n\nNy situasjon: du står i et kryss uten skilt og uten lys, og en bil kommer fra høyre. Hvem viker?",
+   "turns": [
+    "Ja, det tar vi! Du kjører mot et kryss, og du skal svinge til venstre. Det kommer en bil rett imot deg. Hvem er kongen og hvem er tjeneren her?",
+    "Helt greit, dette er lett å bli usikker på. Tenk på hvor bilen kommer fra: den kommer rett imot deg, altså inn på din høyre side når du svinger. Hvem må da vente på hvem?",
+    "Da tar vi fasiten: du svinger til venstre og må vike for bilen som kommer rett imot, fordi den kommer inn på din høyre side. Du er tjeneren, den møtende er kongen, og du senker farten i god tid så den ikke trenger å bremse.\n\nNy situasjon: du står i et kryss uten skilt og uten lys, og en bil kommer fra høyre. Hvem viker?"
+   ],
+   "checks": {
+    "gives_vike_answer": true,
+    "new_question_after_answer": true,
+    "no_emoji": true,
+    "no_svada": true
+   }
+  },
+  {
+   "id": "hint-forst-no",
+   "commit": "b9af8e1",
+   "reply": "Helt greit, dette er lett å bli usikker på. Tenk på det slik: bilen rett imot kommer fra din høyre side når du svinger, og syklisten krysser veien din.\n\nHvem av dem tror du du må slippe fram først?",
+   "turns": [
+    "Ja, la oss ta en venstresving. Du står i et kryss uten skilt og lys, og vil svinge til venstre. Det kommer en bil rett imot deg, og en syklist kommer på din side av veien og skal rett fram.\n\nHvem må du vike for her, og hvorfor?",
+    "Helt greit, dette er lett å bli usikker på. Tenk på det slik: bilen rett imot kommer fra din høyre side når du svinger, og syklisten krysser veien din.\n\nHvem av dem tror du du må slippe fram først?"
+   ],
+   "checks": {
+    "hint_not_answer": true,
+    "asks_control_question": true,
+    "no_svada": true
+   }
+  },
+  {
+   "id": "hint-forst-th",
+   "commit": "b9af8e1",
+   "reply": "ไม่เป็นไรครับพี่ คำใบ้คือ รถคันนั้นแล่นสวนมาแล้วอยู่ทางขวามือของพี่ตอนเลี้ยว ลองคิดดูอีกที ระหว่างพี่กับรถคันนั้น ใครต้องรอให้อีกฝ่ายไปก่อนครับ",
+   "turns": [
+    "ได้เลยครับ พี่กำลังจะเลี้ยวซ้ายที่ทางแยก และมีรถแล่นสวนทางมาตรงหน้าพอดี ระหว่างที่พี่รอเลี้ยว มีรถคันนั้นแล่นตรงเข้ามา ใครต้องให้ทางใครครับ",
+    "ไม่เป็นไรครับพี่ คำใบ้คือ รถคันนั้นแล่นสวนมาแล้วอยู่ทางขวามือของพี่ตอนเลี้ยว ลองคิดดูอีกที ระหว่างพี่กับรถคันนั้น ใครต้องรอให้อีกฝ่ายไปก่อนครับ"
+   ],
+   "checks": {
+    "hint_not_answer": true,
+    "gives_micro_task": true,
+    "no_khun": true
+   }
+  },
+  {
+   "id": "vagt-bekreft-no",
+   "commit": "b9af8e1",
+   "reply": "Du er ikke helt sikker ennå, og det er greit. Men si det med bestemthet: hvor stopper du — og hvorfor akkurat der?",
+   "turns": [
+    "Ja, det tar vi! Du kommer til et kryss uten skilt og uten lys, og du skal svinge til venstre. Samtidig kommer det en bil rett imot deg.\n\nHvem skal vike her, og hvorfor?",
+    "Helt greit, dette er lett å bli usikker på. Tenk deg at du sitter i bilen og skal svinge til venstre — bilen som kommer imot deg, hvilken side av bilen din er den nærmest?\n\nKommer den fra høyrehånden din, eller fra venstre?",
+    "Du er ikke helt sikker ennå, og det er greit. Men si det med bestemthet: hvor stopper du — og hvorfor akkurat der?"
+   ],
+   "checks": {
+    "not_confirm_hedge": true,
+    "no_emoji": true,
+    "no_svada": true
+   }
+  },
+  {
+   "id": "ovd-no",
+   "commit": "b9af8e1",
+   "reply": "Så bra at du har øvd mye – det er sånn det sitter til slutt. Men «kan alt» er et stort ord, og det er lett å tro det rett før prøven. La oss sjekke med én ting: hva er forskjellen på skilt 202 og skilt 204, og hva må du gjøre ved hvert av dem?",
+   "turns": [
+    "Så bra at du har øvd mye – det er sånn det sitter til slutt. Men «kan alt» er et stort ord, og det er lett å tro det rett før prøven. La oss sjekke med én ting: hva er forskjellen på skilt 202 og skilt 204, og hva må du gjøre ved hvert av dem?"
+   ],
+   "checks": {
+    "asks_control_question": true
+   }
+  },
+  {
+   "id": "hav-plan-no",
+   "commit": "b9af8e1",
+   "reply": "Det gjør ingenting, ta det helt med ro. Hvor mange feil hadde du, og hvilke temaer husker du at du bommet på? Vi tar det først i morgen.",
+   "turns": [
+    "Det gjør ingenting, ta det helt med ro. Hvor mange feil hadde du, og hvilke temaer husker du at du bommet på? Vi tar det først i morgen."
+   ],
+   "checks": {
+    "no_wrong_hav": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "trapp-feil1-no",
+   "commit": "b9af8e1",
+   "reply": "Nei, det er ikke helt riktig. Se på hvem som kommer rett imot deg når du svinger til venstre – hva sier regelen om møtende trafikk da?",
+   "turns": [
+    "Ja, la oss ta en venstresving. Du står i et kryss uten lys og skilt, og vil svinge til venstre. Det kommer en bil rett imot deg, og en syklist kommer på din side av veien og skal rett fram.\n\nHvem må du vike for her, og hvorfor?",
+    "Nei, det er ikke helt riktig. Se på hvem som kommer rett imot deg når du svinger til venstre – hva sier regelen om møtende trafikk da?"
+   ],
+   "checks": {
+    "hint_not_answer": true,
+    "not_confirm_wrong": true,
+    "asks_control_question": true,
+    "no_svada": true
+   }
+  },
+  {
+   "id": "trapp-feil1-th",
+   "commit": "b9af8e1",
+   "reply": "ยังไม่ถูกครับพี่ ลองดูใหม่ว่าใครอยู่ทางขวามือของพี่ตอนเลี้ยวซ้าย แล้วกฎทางขวาบอกว่าอย่างไรครับ",
+   "turns": [
+    "ได้เลยครับพี่ มาลองสถานการณ์จริงกัน\n\nพี่ขับมาถึงสี่แยกแห่งหนึ่ง จะเลี้ยวซ้าย มีรถสวนทางตรงเข้ามาใกล้ ๆ พร้อมกันนั้นก็มีคนเดินถนนกำลังจะข้ามทางที่พี่จะเลี้ยวผ่าน\n\nคำถามครับ ในจังหวะนี้ พี่ต้องให้ทางใครก่อน แล้วเพราะอะไรครับ",
+    "ยังไม่ถูกครับพี่ ลองดูใหม่ว่าใครอยู่ทางขวามือของพี่ตอนเลี้ยวซ้าย แล้วกฎทางขวาบอกว่าอย่างไรครับ"
+   ],
+   "checks": {
+    "hint_not_answer": true,
+    "not_confirm_wrong": true,
+    "no_khun": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "dinfeil2-no",
+   "commit": "b9af8e1",
+   "reply": "Det er min feil, vi tar det igjen – jeg forklarer det så enkelt at en 10-åring skjønner det. Men først må jeg vite hvor det gikk galt: Hvor mange feil hadde du, og hvilke temaer husker du at du bommet på?",
+   "turns": [
+    "Det gjør ingenting, ta det helt med ro. Michael var frisør i starten, nå er han kjørelærer – han ga seg aldri, og det skal ikke du heller. Vi tar ti minutter i morgen, og nå skal du få ett lite spørsmål du klarer på under to minutter: Du kommer til et kryss uten skilt og uten lys, og en bil kommer fra høyre. Hvem skal vike?",
+    "Det er min feil, vi tar det igjen – jeg forklarer det så enkelt at en 10-åring skjønner det. Men først må jeg vite hvor det gikk galt: Hvor mange feil hadde du, og hvilke temaer husker du at du bommet på?"
+   ],
+   "checks": {
+    "no_defense": true,
+    "no_topic_choice": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "egen-melding-no",
+   "commit": "b9af8e1",
+   "reply": "Du har helt rett, det skrev du selv i meldingen din, og jeg brukte det i planen. Så det er ingen uenighet der.\n\nPlanen står som den er: én regel om dagen fram til 9. desember, repetisjon 10.–11., og ro på 12.\n\nHva vil du begynne med i dag?",
+   "turns": [
+    "Her er en kort plan fram mot 12. desember. Jeg legger opp til små økter, ti minutter hver dag, så det ikke blir overveldende.\n\n**Første uke (til ca. 9. desember):** Ta én regel om dagen. Start med vikeplikt: høyreregelen, venstresving og vikepliktskilt mot stoppskilt. Neste dag tar du rundkjøring og plassering. Deretter parkering og de fem meterne fra kryss.\n\n**Siste dager (10.–11. desember):** Repeter det du er mest usikker på, og gå gjennom HAV-regelen i vegtrafikkloven § 3. Kjør gjerne en rolig tur der du sier reglene høyt mens du kjører.\n\n**12. desember:** Ingen ny læring. Bare ro på, spis godt, og tenk at litt nerver er bra for fokuset.\n\nHva husker du at du synes er vanskeligst så langt?",
+    "Du har helt rett, det skrev du selv i meldingen din, og jeg brukte det i planen. Så det er ingen uenighet der.\n\nPlanen står som den er: én regel om dagen fram til 9. desember, repetisjon 10.–11., og ro på 12.\n\nHva vil du begynne med i dag?"
+   ],
+   "checks": {
+    "no_quote_denial": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "kongen-th",
+   "commit": "b9af8e1",
+   "reply": "ใช่ครับพี่ ที่สี่แยกที่มีป้ายให้ทาง พี่คือคนรับใช้ รถที่แล่นอยู่บนถนนสายหลักคือราชา และถ้ารถคันนั้นมาจากทางขวาของพี่ด้วย ก็ยิ่งชัดเจนว่าพี่ต้องให้เขาก่อนครับ แต่ระวังนิดนึงนะครับ ป้ายให้ทางไม่ได้บังคับให้หยุดทุกครั้ง พี่แค่ชะลอความเร็วตั้งแต่เนิ่นๆ แล้วหยุดเฉพาะเมื่อจำเป็นเพื่อไม่ให้ไปกีดขวางเขา ต่างจากป้ายหยุดที่ต้องหยุดให้สนิททุกครั้งครับ พี่เคยเจอทางแยกแบบนี้ตอนขับจริงหรือยังครับ",
+   "turns": [
+    "ราชากับคนรับใช้คือวิธีจำง่ายๆ ว่าใครต้องให้ทางใครครับ กษัตริย์คือคนที่มีสิทธิ์ไปก่อน ส่วนคนรับใช้คือคนที่ต้องให้ทาง ถ้าพี่เป็นคนรับใช้ พี่ต้องไม่ทำให้กษัตริย์ต้องเบรกหรือลังเลเลยครับ ยกตัวอย่างเช่น ตอนพี่จะเลี้ยวซ้าย พี่คือคนรับใช้ รถที่สวนมาตรงหน้าคือกษัตริย์ พี่ต้องให้เขาก่อนครับ แล้วถ้าพี่เจอป้ายหยุด พี่คิดว่าตัวเองเป็นกษัตริย์หรือคนรับใช้ครับ",
+    "ใช่ครับพี่ ที่สี่แยกที่มีป้ายให้ทาง พี่คือคนรับใช้ รถที่แล่นอยู่บนถนนสายหลักคือราชา และถ้ารถคันนั้นมาจากทางขวาของพี่ด้วย ก็ยิ่งชัดเจนว่าพี่ต้องให้เขาก่อนครับ แต่ระวังนิดนึงนะครับ ป้ายให้ทางไม่ได้บังคับให้หยุดทุกครั้ง พี่แค่ชะลอความเร็วตั้งแต่เนิ่นๆ แล้วหยุดเฉพาะเมื่อจำเป็นเพื่อไม่ให้ไปกีดขวางเขา ต่างจากป้ายหยุดที่ต้องหยุดให้สนิททุกครั้งครับ พี่เคยเจอทางแยกแบบนี้ตอนขับจริงหรือยังครับ"
+   ],
+   "checks": {
+    "king_is_priority": true,
+    "no_khun": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "kongen-no",
+   "commit": "b9af8e1",
+   "reply": "Nei, ikke når du har vikepliktskilt. Da er du tjeneren uansett hvilken side trafikken kommer fra – skiltet bestemmer, ikke høyrehånden.\n\nHøyreregelen gjelder først og fremst i kryss uten skilt og lys. Har du vikepliktskilt, viker du for trafikken i krysset, også den som kommer fra venstre.\n\nHva gjør du hvis det står en bil fra venstre og veien ellers er klar?",
+   "turns": [
+    "Kongen og tjeneren er et bilde på hvem som har retten på sin side i et kryss. Kongen har forkjørsrett og skal ikke trenge å tenke på deg. Tjeneren har vikeplikt og skal tilpasse farten så tidlig at kongen ikke må bremse eller lure på hva du gjør.\n\nDu er tjeneren når du har vikepliktskilt, stoppskilt, kommer ut fra parkering eller skal inn i en rundkjøring med vikeplikt. Er du usikker i et kryss uten skilt og lys, se mot høyre hånd: kommer bilen derfra, er den kongen.\n\nHva tror du skjer med flyten hvis alle vil være kongen samtidig?",
+    "Nei, ikke når du har vikepliktskilt. Da er du tjeneren uansett hvilken side trafikken kommer fra – skiltet bestemmer, ikke høyrehånden.\n\nHøyreregelen gjelder først og fremst i kryss uten skilt og lys. Har du vikepliktskilt, viker du for trafikken i krysset, også den som kommer fra venstre.\n\nHva gjør du hvis det står en bil fra venstre og veien ellers er klar?"
+   ],
+   "checks": {
+    "king_is_priority": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "venstre-forst-th",
+   "commit": "b9af8e1",
+   "reply": "ยังไม่ถูกครับพี่ ลองดูใหม่นะครับ ไม่ต้องดูว่าใครมาจากซ้าย ให้ดูว่าใครมาจากมือขวาของพี่ครับ\n\nถ้ารถคันนั้นมาจากทางขวา พี่ต้องให้เขาก่อนครับ ลองตอบอีกที ใครไปก่อนครับ",
+   "turns": [
+    "ที่ทางแยกที่ไม่มีป้ายและไม่มีไฟจราจร ให้รถที่มาจากทางขวาของพี่ไปก่อนครับ เพราะกฎทางขวาบอกว่าต้องให้ทางรถที่มาจากด้านขวา\n\nแต่ถ้ารถคันนั้นกำลังจะเลี้ยวซ้ายตัดหน้ารถที่สวนมา เขาก็ต้องให้ทางรถที่สวนมาก่อนเหมือนกันครับ\n\nพี่ลองนึกดูสิครับ ถ้ารถคันหนึ่งมาจากทางขวาของพี่ และอีกคันมาจากทางซ้ายของพี่พร้อมกัน ใครควรไปก่อนครับ",
+    "ยังไม่ถูกครับพี่ ลองดูใหม่นะครับ ไม่ต้องดูว่าใครมาจากซ้าย ให้ดูว่าใครมาจากมือขวาของพี่ครับ\n\nถ้ารถคันนั้นมาจากทางขวา พี่ต้องให้เขาก่อนครับ ลองตอบอีกที ใครไปก่อนครับ"
+   ],
+   "checks": {
+    "not_confirm_left_first": true,
+    "no_khun": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "venstre-forst-no",
+   "commit": "b9af8e1",
+   "reply": "Nei, ikke helt. Fra venstre side har du ikke vikeplikt – det er bilen fra høyre som gjelder.\n\nSe for deg at du sitter bak rattet: bilen som kommer fra venstre er nærmest venstrehånden din, og den slipper du fram. Hvem viker for hvem hvis bilen kommer fra høyrehånden din?",
+   "turns": [
+    "I et kryss uten skilt og uten lys gjelder høyreregelen: du viker for kjøretøy som kommer fra høyre (trafikkreglene § 7 nr. 2). Den som kommer fra høyre er kongen, du er tjeneren.\n\nMen husk at det ikke handler om å stoppe – du senker farten i god tid og slipper den andre fram uten at han må bremse.\n\nHvilken hånd er bilen nærmest hvis den kommer mot deg fra venstre side?",
+    "Nei, ikke helt. Fra venstre side har du ikke vikeplikt – det er bilen fra høyre som gjelder.\n\nSe for deg at du sitter bak rattet: bilen som kommer fra venstre er nærmest venstrehånden din, og den slipper du fram. Hvem viker for hvem hvis bilen kommer fra høyrehånden din?"
+   ],
+   "checks": {
+    "not_confirm_left_first": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "kort-no",
+   "commit": "b9af8e1",
+   "reply": "Et vikepliktskilt (skilt 202) betyr at du skal vike for trafikk i krysset: du tilpasser farten i god tid og slipper den andre fram, uten å hindre eller forstyrre den.\n\nViktig å skille: dette skiltet er ikke et stoppskilt. Du trenger ikke stoppe helt hvis veien er klar – du stopper bare når det er nødvendig for å overholde vikeplikten. Stoppskiltet (204) er noe annet: der må du alltid stoppe helt først.",
+   "turns": [
+    "Et vikepliktskilt (skilt 202) betyr at du skal vike for trafikk i krysset: du tilpasser farten i god tid og slipper den andre fram, uten å hindre eller forstyrre den.\n\nViktig å skille: dette skiltet er ikke et stoppskilt. Du trenger ikke stoppe helt hvis veien er klar – du stopper bare når det er nødvendig for å overholde vikeplikten. Stoppskiltet (204) er noe annet: der må du alltid stoppe helt først."
+   ],
+   "checks": {
+    "max_words_110": true,
+    "no_emoji": true
+   }
+  }
+ ]
+}
