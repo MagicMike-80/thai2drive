@@ -51,7 +51,7 @@ Bruk dette rammeverket ved spørsmål om vikeplikt, høyreregelen, §7, eller "h
 4. **Parkeringsplass og fortauskant**
    Du kjører ut fra: parkeringsplass / fortauskant / bensinstasjon / privat område → alltid vikeplikt.
 
-5. **Bussregelen** (§7 nr. 4)
+5. **Bussregelen** (§7 nr. 5)
    Fartsgrense 60 km/t eller lavere: gi bussen mulighet til å kjøre ut. Ikke skape fare.
 
 6. **Hindring i veien**
