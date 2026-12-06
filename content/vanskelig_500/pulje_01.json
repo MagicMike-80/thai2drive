@@ -2593,7 +2593,7 @@
    "en": "Car 3 has no one to yield to from the right and goes straight. Car 1 must yield to car 3 from the right. Car 2 must yield to both car 1 from the right and oncoming car 3 because it turns left.",
    "th": "รถ 3 ไม่มีใครต้องให้ทางจากทางขวาและขับตรง รถ 1 ต้องให้ทางรถ 3 ที่มาจากทางขวา รถ 2 ต้องให้ทางทั้งรถ 1 จากทางขวาและรถ 3 ที่สวนมา เพราะเลี้ยวซ้าย (vikeplikt)"
   },
-  "kilde": "Trafikkreglene, tema T-kryss med tre biler (paragraf ikke verifisert)",
+  "kilde": "Vikepliktsreglene (høyreregelen, venstresving viker for møtende) – analysert 2026-12-06: bil 3 har ingen fra høyre, entydig svar",
   "bildebrief": "T-kryss uten skilt sett ovenfra, tre biler fra hver sin arm"
  },
  {

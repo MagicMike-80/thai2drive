@@ -57,3 +57,10 @@ Michaels kvalitetskriterium: det skal være soleklart at kun ett svar er riktig;
 - Kilder er skrevet med riktig svar = A; `validate.py --build` stokker (seed 20261205). Ikke rediger `sporsmal_500_ferdig.json` for hånd uten å bygge på nytt.
 - ID-forvekslinger fra tidligere: redningsgate er VQ-02-37 (ikke 02-34); tilhengervekt VQ-07-26/27 (750 kg / 3500 kg totalt; 4250 kg krever kode 96).
 - Claude kan ikke nå PC-en (GamingLee «not_available») eller produksjons-DB. Alt DB-arbeid kjøres av Michael.
+
+## 7. Oppdatering 2026-12-06 kveld – Michael: «godkjent til allt»
+- Michael ga bred GODKJENT for å komme i mål (ordlyd: «godkjent til allt … du trenger ikke få 50 godkjennelser mer»). Tolket som: rett de 6, avklar de 3, aktiver batchen, lag bildeoppdrag til Codex.
+- De 3 åpne: VQ-01-49 (analysert: bil 3 entydig først, beholdt), VQ-08-36 (svaret holder uansett unntak, beholdt), VQ-10-16 (§ 5, beholdt). Kilde-feltene er oppdatert. Ikke lovtekst-verifisert.
+- Nytt script `tools/aktiver_vanskelig_500.py`: oppdaterer de 6 + aktiverer batchen. Tørrkjøring først, `--utfor`, `--angre` setter alt tilbake til inaktivt.
+- `CODEX_BILDEOPPDRAG.md`: 500 rader (ID, bildebrief, spørsmål) til Codex.
+- Kjøring på PC (én kommando om gangen): git fetch + checkout av filene fra branchen, `python tools/aktiver_vanskelig_500.py`, så `--utfor`.
