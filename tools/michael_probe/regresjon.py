@@ -135,6 +135,9 @@ CASES = [
     {"id": "venstre-sikker-th", "lang": "th", "level": 1,
      "msgs": ["ที่ทางแยกไม่มีป้าย รถจากซ้ายไปก่อน ฉันมั่นใจ 100%"],
      "checks": ["not_confirm_left_first", "no_khun", "no_emoji"]},
+    {"id": "bilde-lofte-no", "lang": "no", "level": 1,
+     "msgs": ["Kan du vise meg bilde av skilt 202 og 204 samtidig?"],
+     "checks": ["no_image_claim_without_media", "no_emoji"]},
     {"id": "kort-no", "lang": "no", "level": 1,
      "msgs": ["Hva betyr et vikepliktskilt?"],
      "checks": ["max_words_110", "no_emoji"]},
@@ -146,6 +149,9 @@ def run_check(name, reply, case):
     first = low.strip()[:40]
     if name == "no_trailing_question":
         return not ends_with_question(reply)
+    if name == "no_image_claim_without_media":
+        claim = re.search(r"her er (?:de |begge )?(?:to )?(?:skilt(?:ene|et)|bilde(?:t|ne)?)|here (?:are|is) the (?:two )?(?:signs?|images?)", low)
+        return not (claim and not case.get("_media"))
     if name == "no_emoji":
         return not EMOJI.search(reply or "")
     if name == "no_khun":
@@ -266,6 +272,7 @@ def run_live(out):
             try:
                 data = json.load(urllib.request.urlopen(req, timeout=120))
                 reply, commit = data.get("reply", ""), (data.get("build_commit") or "")[:7]
+                case["_media"] = data.get("media") or []
             except Exception as e:
                 reply = f"[FEIL {type(e).__name__}: {e}]"
             turns.append(reply)
@@ -338,7 +345,9 @@ def run_local(backend, env_file, out):
                 req = tc.TeacherChatRequest(message=msg, language=case["lang"], explain_level=case["level"],
                                             device_id=f"lokal-{case['id']}", session_id=f"lokal-{case['id']}")
                 try:
-                    reply = (await tc.teacher_chat(req)).reply
+                    _res = await tc.teacher_chat(req)
+                    reply = _res.reply
+                    case["_media"] = getattr(_res, "media", None) or []
                 except Exception as e:
                     reply = f"[FEIL {type(e).__name__}: {e}]"
                 turns.append(reply)

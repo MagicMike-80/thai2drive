@@ -5031,11 +5031,11 @@ def _ground_missing_visual_file_reply(question: str, reply: str, media: list[dic
 _UNATTACHED_IMAGE_CLAIMS = {
     "no": re.compile(
         r"\b(?:se\s+(?:bildet\s+)?(?:under|nedenfor)|her\s+er\s+(?:(?:et\s+)?bilde|bildet|(?:en\s+)?illustrasjon|illustrasjonen)"
-        r"|her\s+er\s+en\s+visuell\s+(?:sak|fremstilling)|den\s+ligger\s+rett\s+under\s+her"
+        r"|her\s+er\s+(?:(?:de|begge)\s+(?:to\s+)?)?(?:skilt(?:ene|et)|veiskilt(?:ene|et)|bildene)|her\s+er\s+en\s+visuell\s+(?:sak|fremstilling)|den\s+ligger\s+rett\s+under\s+her"
         r"|jeg\s+(?:viser|legger\s+ved)\s+(?:deg\s+)?(?:(?:et\s+)?bilde|bildet))\b", re.I,
     ),
     "en": re.compile(
-        r"\b(?:see\s+(?:the\s+image\s+)?below|here\s+is\s+(?:the|an?)\s+(?:image|picture|illustration|visual)"
+        r"\b(?:see\s+(?:the\s+image\s+)?below|here\s+is\s+(?:the|an?)\s+(?:image|picture|illustration|visual)|here\s+are\s+(?:the\s+)?(?:(?:two|both)\s+)?(?:signs|images|pictures)"
         r"|(?:the\s+)?(?:image|picture|illustration)\s+is\s+(?:right\s+)?below"
         r"|i(?:'m|\s+am)\s+showing\s+you\s+(?:an?\s+)?(?:image|picture))\b", re.I,
     ),
