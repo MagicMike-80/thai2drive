@@ -161,3 +161,11 @@ Her står det hva Michael har godkjent, når, og hvor det ligger. Nyeste øverst
 - **Ikke kontrollert på importtidspunktet:** fakta for I-serien i Prøvespørsmål.
 - **Venter:** Argus-pakke (produksjonsverifisering etter VERIFY.md) når spørsmålene er aktivert og live.
 
+## 2026-12-06 kveld – michael-ai-branch-live
+
+- **Godkjent av:** Michael i chat 06.12.2026 («jeg har godkjent dette ... kom deg i mål»).
+- **Omfang:** Michael AI-rettelser fra branchen claude/michael-ukeplan, kun `backend/teacher_chat.py` og testverktøy: «din feil» tar ansvar, ingen fasit ved 1. feil, «venstre først» bekreftes aldri, kongen er den med forkjørsrett, ikke gjenta diagnosespørsmål etter «ok», bilde-vakt for «Her er de to skiltene» uten bilde.
+- **Live:** commit c905812, `/api/web/version` = 2026-12-06-c9058124.
+- **Regresjon:** 94/94 live før (b9af8e1), 108/108 lokalt, 95/96 live etter (kun hint-forst-th, ustabil sjekk gives_micro_task).
+- **Angre:** `git revert d89cb6b 4cb51c3 e40d1db 64fa671 793d96d 839bece` (kodecommits; ev. `git revert -m`-ikke nødvendig, alle er vanlige commits).
+
