@@ -67,11 +67,11 @@ PATCHED_RIGHT_OF_WAY_QUESTION = {
     ],
     "correctOptionId": "A",
     "explanation": {
-        "no": "I et kryss uten skilt gjelder alltid høyreregelen (trafikkreglene § 7 nr. 1). Siden bil B kommer fra din høyre side, har du vikeplikt for bil B. Husk: Veistandard eller veibredde gir aldri forkjørsrett med mindre veien er skiltet med forkjørsveiskilt!",
-        "th": "ในทางแยกที่ไม่มีป้ายจราจร จะใช้กฎให้ทางขวาเสมอ (กฎจราจรมาตรา 7 ข้อ 1) เนื่องจากรถ B มาจากทางขวามือของคุณ คุณจึงต้องให้ทางแก่รถ B จำไว้ว่า: ขนาดหรือมาตรฐานถนนไม่เคยให้สิทธิ์ไปก่อน เว้นแต่จะมีป้ายทางเอกกำกับไว้!",
-        "en": "In an intersection without signs, the right-hand rule always applies (Traffic Rules § 7 no. 1). Since car B comes from your right, you must yield to car B. Remember: Road standard or width never gives right of way unless marked with a priority road sign!",
+        "no": "I et kryss uten skilt gjelder alltid høyreregelen (trafikkreglene § 7 nr. 2). Siden bil B kommer fra din høyre side, har du vikeplikt for bil B. Husk: Veistandard eller veibredde gir aldri forkjørsrett med mindre veien er skiltet med forkjørsveiskilt!",
+        "th": "ในทางแยกที่ไม่มีป้ายจราจร จะใช้กฎให้ทางขวาเสมอ (กฎจราจรมาตรา 7 ข้อ 2) เนื่องจากรถ B มาจากทางขวามือของคุณ คุณจึงต้องให้ทางแก่รถ B จำไว้ว่า: ขนาดหรือมาตรฐานถนนไม่เคยให้สิทธิ์ไปก่อน เว้นแต่จะมีป้ายทางเอกกำกับไว้!",
+        "en": "In an intersection without signs, the right-hand rule always applies (Traffic Rules § 7 no. 2). Since car B comes from your right, you must yield to car B. Remember: Road standard or width never gives right of way unless marked with a priority road sign!",
     },
-    "law_reference": "Trafikkreglene § 7 nr. 1",
+    "law_reference": "Trafikkreglene § 7 nr. 2",
     "learning_area_id": "right_of_way",
     "category": "Right of Way",
     "validated": True,
@@ -112,7 +112,7 @@ def build_master_quiz_operations(payload_path: Optional[Path] = None) -> list[Up
             )
         )
 
-    # Korrigering for vikeplikt T-kryss (§ 7 nr. 1)
+    # Korrigering for vikeplikt T-kryss (§ 7 nr. 2)
     row_fix = dict(PATCHED_RIGHT_OF_WAY_QUESTION)
     row_id = row_fix.pop("id")
     operations.append(
