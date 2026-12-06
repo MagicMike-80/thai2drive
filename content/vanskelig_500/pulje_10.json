@@ -1,0 +1,2652 @@
+[
+ {
+  "id": "VQ-10-01",
+  "tema": "Sikring av ulykkessted",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kommer først til en trafikkulykke på en veg med god fart. Ingen andre har stoppet. Hva gjør du først?",
+   "en": "You are the first to arrive at a road accident on a fast road. Nobody else has stopped. What do you do first?",
+   "th": "คุณมาถึงที่เกิดอุบัติเหตุบนถนนที่รถวิ่งเร็วเป็นคนแรก ยังไม่มีใครจอด คุณทำอะไรเป็นอย่างแรก?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Stanser i trygg avstand, slår på nødblink og sikrer stedet slik at flere ikke blir skadet",
+     "en": "Stops at a safe distance, turns on the hazard lights and secures the scene so nobody else is hurt",
+     "th": "จอดในระยะที่ปลอดภัย เปิดไฟฉุกเฉิน (nødblink) และทำให้จุดเกิดเหตุปลอดภัย เพื่อไม่ให้มีผู้ได้รับบาดเจ็บเพิ่ม"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Løper straks bort til de skadde og starter med førstehjelp før noen har sikret ulykkesstedet mot trafikken",
+     "en": "Runs straight to the injured and starts first aid before anyone has secured the scene against traffic",
+     "th": "วิ่งไปหาผู้บาดเจ็บทันทีและเริ่มการปฐมพยาบาล (førstehjelp) ก่อนที่ใครจะทำให้จุดเกิดเหตุปลอดภัยจากรถที่วิ่งผ่าน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjører sakte forbi for å telle hvor mange som er skadet, og ringer først etterpå",
+     "en": "Drives slowly past to count how many are injured, and only calls for help afterwards",
+     "th": "ขับผ่านช้า ๆ เพื่อนับว่ามีผู้บาดเจ็บกี่คน แล้วค่อยโทรแจ้งขอความช่วยเหลือทีหลัง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Flytter alle de skadde bort fra bilene så raskt som mulig, før noen har vurdert skadene",
+     "en": "Moves everyone who is hurt away from the cars as fast as possible, before anyone has assessed the injuries",
+     "th": "ย้ายผู้บาดเจ็บทุกคนออกห่างจากรถให้เร็วที่สุด ก่อนที่ใครจะประเมินอาการบาดเจ็บ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Først må du hindre at flere blir skadet, ellers blir du selv en ny pasient. Sikre stedet før du hjelper. Å flytte skadde uten grunn kan gjøre skadene verre.",
+   "en": "You must first stop more people getting hurt, or you become another patient. Secure the scene before helping. Moving injured people without reason can make injuries worse.",
+   "th": "ต้องป้องกันไม่ให้มีคนบาดเจ็บเพิ่มก่อน ไม่เช่นนั้นคุณจะกลายเป็นผู้บาดเจ็บอีกคน ควรทำให้จุดเกิดเหตุปลอดภัยก่อนช่วยเหลือ การย้ายผู้บาดเจ็บโดยไม่จำเป็นอาจทำให้อาการแย่ลง"
+  },
+  "kilde": "Vegtrafikkloven, plikter ved trafikkulykke (paragraf ikke verifisert); Trafikkreglene, tema sikring av ulykkessted (paragraf ikke verifisert)",
+  "bildebrief": "Bil med nødblink stanset langs veikant, røyk og en skadet bil lenger fremme"
+ },
+ {
+  "id": "VQ-10-02",
+  "tema": "Varsling av nødetater",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvilket nødnummer ringer du for å få ambulanse (medisinsk nødhjelp) etter en ulykke?",
+   "en": "Which emergency number do you call to get an ambulance (medical help) after an accident?",
+   "th": "หลังเกิดอุบัติเหตุ คุณโทรเบอร์ฉุกเฉินใดเพื่อเรียกรถพยาบาล (ambulanse)?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "113",
+     "en": "113",
+     "th": "113"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "110",
+     "en": "110",
+     "th": "110"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "112",
+     "en": "112",
+     "th": "112"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "116 117",
+     "en": "116 117",
+     "th": "116 117"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "113 er medisinsk nødtelefon i Norge. 112 er politiet og 110 er brann. Ved ulykke med skadde ringer du ofte flere nummer, men ambulanse får du på 113.",
+   "en": "113 is the medical emergency number in Norway. 112 is the police and 110 is the fire service. After an accident with injuries you may call several numbers, but the ambulance is 113.",
+   "th": "113 คือเบอร์ฉุกเฉินทางการแพทย์ในนอร์เวย์ 112 คือตำรวจ (politi) และ 110 คือดับเพลิง (brann) เมื่อมีผู้บาดเจ็บอาจต้องโทรหลายเบอร์ แต่รถพยาบาลคือ 113"
+  },
+  "kilde": "Nødnumre i Norge: 110 brann, 112 politi, 113 medisinsk nødhjelp (ingen paragraf, offentlig kjent informasjon)",
+  "bildebrief": "Mobiltelefon med nødnummer på skjermen, uten tall som røper valget"
+ },
+ {
+  "id": "VQ-10-03",
+  "tema": "Varsling av nødetater",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvilket nødnummer ringer du ved bilbrann som sprer seg?",
+   "en": "Which emergency number do you call for a spreading car fire?",
+   "th": "คุณโทรเบอร์ฉุกเฉินใดเมื่อไฟไหม้รถ (bilbrann)กำลังลุกลาม?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "110",
+     "en": "110",
+     "th": "110"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "113",
+     "en": "113",
+     "th": "113"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "112",
+     "en": "112",
+     "th": "112"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "02800",
+     "en": "02800",
+     "th": "02800"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "110 er brannvesenets nødnummer. Ved brann i bil ringer du 110, og 113 hvis noen er skadet.",
+   "en": "110 is the fire service emergency number. For a car fire you call 110, and 113 if someone is hurt.",
+   "th": "110 คือเบอร์ฉุกเฉินของหน่วยดับเพลิง (brannvesen) เมื่อรถไฟไหม้ให้โทร 110 และโทร 113 หากมีผู้บาดเจ็บ"
+  },
+  "kilde": "Nødnumre i Norge: 110 brann, 112 politi, 113 medisinsk nødhjelp (ingen paragraf, offentlig kjent informasjon)",
+  "bildebrief": "Bil med flammer fra motorrommet langs en vei"
+ },
+ {
+  "id": "VQ-10-04",
+  "tema": "Varsling av nødetater",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du ringer nødsentralen etter en ulykke. Hva er viktigst å oppgi først?",
+   "en": "You call the emergency centre after an accident. What is most important to say first?",
+   "th": "คุณโทรหาศูนย์รับแจ้งเหตุฉุกเฉิน (nødsentral)หลังเกิดอุบัติเหตุ สิ่งสำคัญที่สุดที่ต้องบอกก่อนคืออะไร?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Hvor ulykken har skjedd, så hjelpen kan sendes dit",
+     "en": "Where the accident happened, so help can be sent there",
+     "th": "สถานที่เกิดอุบัติเหตุ เพื่อให้ส่งความช่วยเหลือไปถูกที่"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Hvilke bilmerker og registreringsnumre som er involvert i ulykken",
+     "en": "Which car makes and registration numbers are involved in the accident",
+     "th": "ยี่ห้อรถและหมายเลขทะเบียนของรถที่เกี่ยวข้องกับอุบัติเหตุ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Hvem du mener har skylden for at ulykken skjedde",
+     "en": "Who you think is to blame for the accident happening",
+     "th": "ใครเป็นฝ่ายผิดตามความเห็นของคุณที่ทำให้เกิดอุบัติเหตุ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Navn og fødselsdato på alle som er involvert",
+     "en": "The names and dates of birth of everyone involved",
+     "th": "ชื่อและวันเกิดของทุกคนที่เกี่ยวข้อง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Sted er det første nødsentralen trenger. Fortell så hva som har skjedd, hvor mange som er skadet og hvordan de har det. Bli på linjen til de sier du kan legge på.",
+   "en": "The place is what the centre needs first. Then say what happened, how many are hurt and their condition. Stay on the line until told to hang up.",
+   "th": "สถานที่คือสิ่งแรกที่ศูนย์ต้องการ จากนั้นบอกว่าเกิดอะไรขึ้น มีผู้บาดเจ็บกี่คนและอาการเป็นอย่างไร อยู่ในสายจนกว่าเขาจะบอกให้วางสาย"
+  },
+  "kilde": "Råd om varsling ved ulykke (Trygg Trafikk, Helsenorge); ingen paragraf",
+  "bildebrief": "Person med mobil ved vegkant og et veiskilt med kilometerangivelse"
+ },
+ {
+  "id": "VQ-10-05",
+  "tema": "Livreddende førstehjelp",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "En voksen ligger bevisstløs og puster ikke normalt. Hvordan er riktig forhold mellom brystkompresjoner og innblåsinger i hjerte-lungeredning?",
+   "en": "An adult lies unconscious and is not breathing normally. What is the correct ratio of chest compressions to rescue breaths in CPR?",
+   "th": "ผู้ใหญ่นอนหมดสติและไม่หายใจตามปกติ อัตราส่วนระหว่างการกดหน้าอกกับการเป่าปากที่ถูกต้องในการช่วยฟื้นคืนชีพ (hjerte-lungeredning, HLR) คือข้อใด?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "30 kompresjoner og 2 innblåsinger",
+     "en": "30 compressions and 2 breaths",
+     "th": "กดหน้าอก 30 ครั้ง และเป่าปาก 2 ครั้ง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "15 kompresjoner og 2 innblåsinger",
+     "en": "15 compressions and 2 breaths",
+     "th": "กดหน้าอก 15 ครั้ง และเป่าปาก 2 ครั้ง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "2 kompresjoner og 30 innblåsinger",
+     "en": "2 compressions and 30 breaths",
+     "th": "กดหน้าอก 2 ครั้ง และเป่าปาก 30 ครั้ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "10 kompresjoner og 5 innblåsinger",
+     "en": "10 compressions and 5 breaths",
+     "th": "กดหน้าอก 10 ครั้ง และเป่าปาก 5 ครั้ง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Standarden for voksne er 30 kompresjoner etterfulgt av 2 innblåsinger. Trykk i midten av brystet og gjenta til hjelpen kommer eller personen våkner.",
+   "en": "The standard for adults is 30 compressions followed by 2 breaths. Press the centre of the chest and repeat until help arrives or the person wakes.",
+   "th": "มาตรฐานสำหรับผู้ใหญ่คือกดหน้าอก 30 ครั้ง ตามด้วยเป่าปาก 2 ครั้ง กดตรงกลางหน้าอก แล้วทำซ้ำจนกว่าความช่วยเหลือจะมาถึงหรือผู้ป่วยฟื้น"
+  },
+  "kilde": "Norsk Resuscitasjonsråd, retningslinjer for hjerte-lungeredning (HLR); ingen paragraf",
+  "bildebrief": "Tegnet figur av en person på bakken og en hjelper på knærne ved siden av"
+ },
+ {
+  "id": "VQ-10-06",
+  "tema": "Livreddende førstehjelp",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Omtrent hvor raskt skal du trykke på brystet til en voksen under hjerte-lungeredning?",
+   "en": "About how fast should you press on an adult's chest during CPR?",
+   "th": "ระหว่างการช่วยฟื้นคืนชีพ (hjerte-lungeredning)ผู้ใหญ่ ควรกดหน้าอก (hjertekompresjoner)ด้วยความเร็วประมาณเท่าใด?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "100 til 120 kompresjoner i minuttet",
+     "en": "100 to 120 compressions per minute",
+     "th": "กดประมาณ 100 ถึง 120 ครั้งต่อนาที"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "40 til 60 kompresjoner i minuttet",
+     "en": "40 to 60 compressions per minute",
+     "th": "กดประมาณ 40 ถึง 60 ครั้งต่อนาที"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "60 til 80 kompresjoner i minuttet",
+     "en": "60 to 80 compressions per minute",
+     "th": "กดประมาณ 60 ถึง 80 ครั้งต่อนาที"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "160 til 200 kompresjoner i minuttet",
+     "en": "160 to 200 compressions per minute",
+     "th": "กดประมาณ 160 ถึง 200 ครั้งต่อนาที"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Anbefalt tempo er 100 til 120 i minuttet, omtrent som rytmen i mange sanger. For tregt gir for lite blodsirkulasjon, og for raskt gir ikke hjertet tid til å fylles.",
+   "en": "The recommended pace is 100 to 120 per minute, about the beat of many songs. Too slow gives too little blood flow, and too fast gives the heart no time to fill.",
+   "th": "ความเร็วที่แนะนำคือ 100 ถึง 120 ครั้งต่อนาที ใกล้เคียงจังหวะเพลงหลายเพลง ช้าเกินไปเลือดไหลเวียนไม่พอ เร็วเกินไปหัวใจไม่มีเวลาบีบตัวรับเลือด"
+  },
+  "kilde": "Norsk Resuscitasjonsråd, retningslinjer for hjerte-lungeredning (HLR); ingen paragraf",
+  "bildebrief": "Hender stablet midt på en brystkasse på en øvelsesdukke"
+ },
+ {
+  "id": "VQ-10-07",
+  "tema": "Livreddende førstehjelp",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvor dypt skal brystet trykkes ned på en voksen under hjertekompresjoner?",
+   "en": "How deep should an adult's chest be pressed down during compressions?",
+   "th": "ขณะกดหน้าอก (hjertekompresjoner)ผู้ใหญ่ ควรกดให้ทรวงอกยุบลงลึกประมาณเท่าใด?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Omtrent 5 til 6 cm",
+     "en": "About 5 to 6 cm",
+     "th": "ประมาณ 5 ถึง 6 เซนติเมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Omtrent 1 til 2 cm",
+     "en": "About 1 to 2 cm",
+     "th": "ประมาณ 1 ถึง 2 เซนติเมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Omtrent 9 til 10 cm",
+     "en": "About 9 to 10 cm",
+     "th": "ประมาณ 9 ถึง 10 เซนติเมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Omtrent 12 cm",
+     "en": "About 12 cm",
+     "th": "ประมาณ 12 เซนติเมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Brystet skal trykkes ned omtrent 5 til 6 cm, og slippes helt opp mellom hvert trykk. For grunt trykk gir for lite blod til hjernen.",
+   "en": "The chest should be pressed down about 5 to 6 cm and fully released between presses. Shallow presses give too little blood to the brain.",
+   "th": "ควรกดหน้าอก (hjertekompresjoner)ให้ยุบลงประมาณ 5 ถึง 6 เซนติเมตร และปล่อยให้ยกขึ้นสุดทุกครั้ง การกดตื้นเกินไปทำให้เลือดไปเลี้ยงสมองไม่พอ"
+  },
+  "kilde": "Norsk Resuscitasjonsråd, retningslinjer for hjerte-lungeredning (HLR); ingen paragraf",
+  "bildebrief": "Sidebilde av hjelper med rette armer over brystet på en dukke"
+ },
+ {
+  "id": "VQ-10-08",
+  "tema": "Livreddende førstehjelp",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "En bevisstløs person puster normalt og har ingen synlige livstruende skader. Hva er riktig?",
+   "en": "An unconscious person is breathing normally and has no visible life-threatening injuries. What is correct?",
+   "th": "ผู้ป่วยหมดสติแต่หายใจตามปกติ และไม่มีบาดแผลที่คุกคามชีวิตให้เห็น ข้อใดถูกต้อง?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Legg personen i stabilt sideleie og følg med på pusten til hjelpen kommer",
+     "en": "Place the person in the recovery position and watch the breathing until help arrives",
+     "th": "จัดผู้ป่วยในท่านอนตะแคงที่มั่นคง (stabilt sideleie) และคอยดูการหายใจจนกว่าความช่วยเหลือจะมาถึง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Legg personen flatt på ryggen med en pute under hodet og vent til hjelpen kommer",
+     "en": "Lay the person flat on their back with a pillow under the head and wait for help to arrive",
+     "th": "จัดผู้ป่วยนอนหงายราบพร้อมหมอนรองศีรษะ แล้วรอจนความช่วยเหลือมาถึง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Start hjertekompresjoner for sikkerhets skyld og fortsett til ambulansen kommer",
+     "en": "Start chest compressions just to be safe and continue until the ambulance arrives",
+     "th": "เริ่มกดหน้าอก (hjertekompresjoner) เผื่อไว้ก่อน และทำต่อไปจนกว่ารถพยาบาลจะมาถึง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Sett personen opp i sittende stilling og gi noe å drikke så personen våkner",
+     "en": "Sit the person up and give something to drink so that the person wakes up",
+     "th": "จับผู้ป่วยให้นั่งขึ้นและให้ดื่มน้ำเพื่อให้ฟื้นขึ้นมา"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Stabilt sideleie holder luftveien åpen og hindrer at tunge eller oppkast stenger den. Hjertekompresjoner skal bare gis når personen ikke puster normalt.",
+   "en": "The recovery position keeps the airway open so the tongue or vomit cannot block it. Compressions are only given when the person is not breathing normally.",
+   "th": "ท่านอนตะแคงที่มั่นคง (stabilt sideleie)ช่วยให้ทางเดินหายใจเปิด ไม่ให้ลิ้นหรืออาเจียนอุดกั้น การกดหน้าอก (hjertekompresjoner)ทำเมื่อผู้ป่วยไม่หายใจตามปกติเท่านั้น"
+  },
+  "kilde": "Norsk Resuscitasjonsråd; Røde Kors førstehjelp (stabilt sideleie); ingen paragraf",
+  "bildebrief": "Tegnet person liggende på siden i gresset ved en vegkant"
+ },
+ {
+  "id": "VQ-10-09",
+  "tema": "Livreddende førstehjelp",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "En skadet mann blør kraftig fra et sår på låret. Hva gjør du først?",
+   "en": "An injured man bleeds heavily from a wound on his thigh. What do you do first?",
+   "th": "ชายที่ได้รับบาดเจ็บมีเลือดออกมากจากแผลที่ต้นขา คุณทำอะไรก่อน?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Trykker hardt direkte på såret med hånd eller tykk bandasje",
+     "en": "Presses hard directly on the wound with a hand or thick dressing",
+     "th": "กดแผลโดยตรงให้แน่นด้วยมือหรือผ้าพันแผล (bandasje)หนา ๆ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Fjerner alt tøy rundt såret og vasker det rent med vann før du gjør noe annet",
+     "en": "Removes all clothing around the wound and rinses it clean with water before doing anything else",
+     "th": "ตัดเสื้อผ้ารอบแผลออกและล้างแผลด้วยน้ำให้สะอาดก่อนทำอย่างอื่น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Løfter låret høyt og venter på ambulansen uten å berøre såret",
+     "en": "Lifts the thigh high and waits for the ambulance without touching the wound",
+     "th": "ยกขาขึ้นสูงและรอรถพยาบาลโดยไม่แตะต้องแผล"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Gir ham noe å drikke og lar ham hvile mens du venter på hjelpen",
+     "en": "Gives him something to drink and lets him rest while you wait for help",
+     "th": "ให้เขาดื่มน้ำและพักผ่อนระหว่างรอความช่วยเหลือ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Direkte trykk mot blødningen er den viktigste handlingen, og du må holde trykket konstant. Vask og drikke hører ikke hjemme ved kraftig blødning.",
+   "en": "Direct pressure on the bleeding is the most important action and must be held steadily. Washing and drinks do not belong with heavy bleeding.",
+   "th": "การกดห้ามเลือด (trykk mot blødningen)โดยตรงเป็นสิ่งสำคัญที่สุดและต้องกดต่อเนื่อง การล้างแผลหรือให้ดื่มน้ำไม่เหมาะเมื่อเลือดออกมาก"
+  },
+  "kilde": "Røde Kors førstehjelp, kraftig blødning; ingen paragraf",
+  "bildebrief": "Tegnet bandasjert lår med en hånd som trykker"
+ },
+ {
+  "id": "VQ-10-10",
+  "tema": "Livreddende førstehjelp",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "En motorsyklist ligger våken og puster normalt etter en velt. Hva gjør du med hjelmen?",
+   "en": "A motorcyclist lies awake and breathing normally after a fall. What do you do about the helmet?",
+   "th": "ผู้ขี่มอเตอร์ไซค์ล้มและนอนอยู่ รู้สึกตัวและหายใจปกติ คุณควรทำอย่างไรกับหมวกกันน็อก (hjelm)?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "La hjelmen sitte, og hold hodet og nakken i ro til hjelpen kommer",
+     "en": "Leave the helmet on and keep the head and neck still until help arrives",
+     "th": "ปล่อยหมวกไว้ และประคองศีรษะกับคอให้นิ่งจนกว่าความช่วยเหลือจะมาถึง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Ta av hjelmen raskt så han får frisk luft og kan puste friere",
+     "en": "Take the helmet off quickly so he gets fresh air and can breathe more freely",
+     "th": "ถอดหมวกกันน็อกออกทันทีเพื่อให้เขาได้รับอากาศและหายใจได้สะดวกขึ้น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Be ham reise seg og gå til vegkanten så han ikke sperrer vegen",
+     "en": "Ask him to stand up and walk to the roadside so he does not block the road",
+     "th": "ให้เขาลุกขึ้นและเดินไปข้างทางเพื่อไม่ให้ขวางถนน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Ta av hjelmen og vri hodet forsiktig til siden for å legge ham i sideleie med en gang",
+     "en": "Take the helmet off and gently turn the head to the side to put him in the recovery position straight away",
+     "th": "ถอดหมวกกันน็อกและหันศีรษะไปด้านข้างเบา ๆ เพื่อจัดให้เขานอนตะแคง (sideleie) ทันที"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Hjelmen tas bare av hvis det er nødvendig for å få personen til å puste. Ellers kan nakkeskader bli verre. Her puster han normalt, så hjelmen blir på.",
+   "en": "The helmet is only removed if needed to make the person breathe. Otherwise neck injuries can get worse. He breathes normally here, so the helmet stays on.",
+   "th": "จะถอดหมวกเฉพาะเมื่อจำเป็นเพื่อให้ผู้ป่วยหายใจได้ ไม่เช่นนั้นการบาดเจ็บที่คออาจรุนแรงขึ้น ในกรณีนี้เขาหายใจปกติ จึงควรปล่อยหมวกไว้"
+  },
+  "kilde": "Røde Kors førstehjelp; Trafikkreglene om hjelp ved ulykke (paragraf ikke verifisert)",
+  "bildebrief": "Motorsykkel på siden og en hjelper som holder hodet"
+ },
+ {
+  "id": "VQ-10-11",
+  "tema": "Brann i bil",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det ryker ut fra panseret på bilen din mens du kjører. Hva er riktig rekkefølge?",
+   "en": "Smoke comes out of your car's bonnet while driving. What is the right order?",
+   "th": "มีควันออกจากฝากระโปรง (panser)หน้ารถขณะขับ ลำดับการกระทำใดถูกต้อง?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Stans trygt, slå av motoren, få alle ut og bort fra bilen, og ring deretter 110 fra trygg avstand",
+     "en": "Stop safely, switch off the engine, get everyone out and away from the car, and then call 110 from a safe distance",
+     "th": "จอดอย่างปลอดภัย ดับเครื่องยนต์ พาทุกคนออกไปให้ห่างจากรถ แล้วโทร 110 จากระยะที่ปลอดภัย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Åpne panseret helt for å se hva som brenner, og forsøk å slokke selv",
+     "en": "Open the bonnet fully to see what is burning, and try to put it out yourself",
+     "th": "เปิดฝากระโปรงสุดเพื่อดูว่าอะไรไหม้ แล้วพยายามดับไฟเอง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjør videre til nærmeste bensinstasjon der det finnes slokkeutstyr",
+     "en": "Keep driving to the nearest petrol station where there is fire-fighting equipment",
+     "th": "ขับต่อไปยังปั๊มน้ำมันที่ใกล้ที่สุดซึ่งมีอุปกรณ์ดับเพลิง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Hent bagasjen og verdisakene først, slik at de ikke brenner opp, og ring så",
+     "en": "Get the luggage and valuables first so they do not burn up, and call afterwards",
+     "th": "ไปเอากระเป๋าและของมีค่าออกมาก่อนไม่ให้ไหม้ แล้วค่อยโทรแจ้ง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Liv er viktigere enn ting, og en bilbrann kan vokse raskt. Åpner du panseret helt, får ilden mye luft og kan blusse opp. Bruk gjerne slokkeapparat gjennom en liten åpning hvis det er trygt.",
+   "en": "Lives matter more than things, and a car fire can grow fast. Opening the bonnet fully feeds the fire with air and it can flare up. Use an extinguisher through a small gap if it is safe.",
+   "th": "ชีวิตสำคัญกว่าสิ่งของ และไฟไหม้รถลุกลามได้เร็ว การเปิดฝากระโปรง (panser)สุดทำให้ไฟได้อากาศและลุกโหมได้ ใช้ถังดับเพลิง (slokkeapparat)ฉีดผ่านช่องเล็ก ๆ ได้หากปลอดภัย"
+  },
+  "kilde": "Råd om brann i kjøretøy (DSB, Trygg Trafikk); ingen paragraf",
+  "bildebrief": "Bil med røyk fra panserfugen, passasjerer på vei ut"
+ },
+ {
+  "id": "VQ-10-12",
+  "tema": "Brann i bil",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal slokke en liten brann i motorrommet med slokkeapparat. Hva er mest riktig?",
+   "en": "You will put out a small fire in the engine bay with an extinguisher. What is most correct?",
+   "th": "คุณจะดับไฟเล็ก ๆ ในห้องเครื่อง (motorrom)ด้วยถังดับเพลิง (slokkeapparat) ข้อใดถูกต้องที่สุด?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Åpne panseret bare litt på gløtt og sprøyt inn gjennom åpningen, uten å bøye deg over den",
+     "en": "Open the bonnet only slightly and spray in through the gap, without leaning over it",
+     "th": "เปิดฝากระโปรง (panser)เพียงเล็กน้อยแล้วฉีดผ่านช่อง โดยไม่ก้มตัวเหนือช่อง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Åpne panseret helt og bøy deg godt frem for å treffe riktig sted i motorrommet",
+     "en": "Open the bonnet fully and lean well forward to hit the right spot in the engine bay",
+     "th": "เปิดฝากระโปรงสุดและก้มตัวไปข้างหน้าเพื่อฉีดให้ถูกจุดในห้องเครื่อง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Hell vann fra en flaske jevnt over hele motoren til flammene har dødd ut",
+     "en": "Pour water from a bottle evenly over the whole engine until the flames die out",
+     "th": "เทน้ำจากขวดให้ทั่วเครื่องยนต์จนกว่าไฟจะดับ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Start motoren og gi gass så viften blåser flammene bort fra motorrommet",
+     "en": "Start the engine and rev it so the fan blows the flames out of the engine bay",
+     "th": "สตาร์ทเครื่องและเร่งเครื่องให้พัดลมเป่าไฟออกไปจากห้องเครื่อง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Et lite hull gir lite luft til ilden og du står tryggere. Full åpning kan gi flamme rett mot deg. Er brannen stor, lar du bilen stå og ringer 110.",
+   "en": "A small gap gives the fire little air and keeps you safer. Opening it fully can send flames at you. If the fire is large, leave the car and call 110.",
+   "th": "ช่องเล็กทำให้ไฟได้อากาศน้อยและคุณปลอดภัยกว่า การเปิดสุดอาจทำให้เปลวไฟพุ่งใส่คุณ หากไฟใหญ่ ให้ทิ้งรถไว้แล้วโทร 110"
+  },
+  "kilde": "Råd om brann i kjøretøy (DSB); ingen paragraf",
+  "bildebrief": "Person med slokkeapparat ved en bil med panseret på gløtt"
+ },
+ {
+  "id": "VQ-10-13",
+  "tema": "Motorveg",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjørte forbi avkjørselen din på motorveg. Hva er riktig?",
+   "en": "You drove past your exit on a motorway. What is correct?",
+   "th": "คุณขับเลยทางออก (avkjørsel)บนมอเตอร์เวย์ (motorveg) ข้อใดถูกต้อง?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kjøre videre til neste avkjørsel, selv om det blir en omveg",
+     "en": "Drive on to the next exit, even if it means a detour",
+     "th": "ขับต่อไปยังทางออก (avkjørsel)ถัดไป แม้จะต้องอ้อม"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Rygge sakte langs vegkanten tilbake til avkjørselen du kjørte forbi",
+     "en": "Reverse slowly along the edge of the road back to the exit you passed",
+     "th": "ถอยหลังช้า ๆ ไปตามข้างทางกลับไปยังทางออกที่ขับเลยมา"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Stanse i nødsporet og snu bilen så snart det er ledig i trafikken",
+     "en": "Stop in the emergency lane and turn the car round as soon as the traffic allows",
+     "th": "จอดในช่องฉุกเฉิน (nødspor) แล้วกลับรถทันทีที่การจราจรว่าง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Snu i en åpning i midtdeleren hvis det finnes en slik åpning",
+     "en": "Turn round at a gap in the central reservation if there is one",
+     "th": "กลับรถที่ช่องเปิดตรงเกาะกลางถนน (midtdeler) ถ้ามี"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "På motorveg er det forbudt å snu og rygge. Du må kjøre til neste avkjørsel. Nødsporet er bare for nødstopp.",
+   "en": "Turning round and reversing are forbidden on a motorway. You must drive to the next exit. The hard shoulder is only for emergency stops.",
+   "th": "บนมอเตอร์เวย์ (motorveg)ห้ามกลับรถและห้ามถอยหลัง ต้องขับไปทางออก (avkjørsel)ถัดไป ช่องฉุกเฉิน (nødspor)ใช้เฉพาะเมื่อจำเป็นต้องจอดฉุกเฉิน"
+  },
+  "kilde": "Trafikkreglene, tema motorveg (paragraf ikke verifisert)",
+  "bildebrief": "Motorveg med avkjørselsskilt som passeres, bil i høyre felt"
+ },
+ {
+  "id": "VQ-10-14",
+  "tema": "Motorveg",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvilket av disse kjøretøyene har ikke lov til å kjøre på motorveg?",
+   "en": "Which of these vehicles is not allowed on a motorway?",
+   "th": "ยานพาหนะใดต่อไปนี้ไม่ได้รับอนุญาตให้วิ่งบนมอเตอร์เวย์ (motorveg)?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Moped",
+     "en": "Moped",
+     "th": "รถโมเพด (moped)"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Personbil med tilhenger",
+     "en": "Car with a trailer",
+     "th": "รถยนต์ที่ลากรถพ่วง (personbil med tilhenger)"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Tung motorsykkel",
+     "en": "Heavy motorcycle",
+     "th": "รถจักรยานยนต์ขนาดใหญ่ (tung motorsykkel)"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Rutebuss",
+     "en": "Scheduled bus",
+     "th": "รถโดยสารประจำทาง (rutebuss)"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Motorveg er for raske motorvogner. Moped, traktor, syklister og gående er forbudt. Bil med tilhenger og motorsykkel kan kjøre der.",
+   "en": "Motorways are for fast motor vehicles. Mopeds, tractors, cyclists and pedestrians are forbidden. A car with trailer and a motorcycle may use it.",
+   "th": "มอเตอร์เวย์ (motorveg)สำหรับยานยนต์ความเร็วสูง ห้ามรถโมเพด รถแทรกเตอร์ (traktor) จักรยาน และคนเดินเท้า ส่วนรถพ่วงและรถจักรยานยนต์วิ่งได้"
+  },
+  "kilde": "Trafikkreglene, tema motorveg (paragraf ikke verifisert)",
+  "bildebrief": "Tre kjøretøy og en moped ved innkjøringen til en motorveg"
+ },
+ {
+  "id": "VQ-10-15",
+  "tema": "Motorveg",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bilen din får motorstans på motorveg uten nødspor. Du kommer deg ut til vegkanten. Hva er best for passasjerene?",
+   "en": "Your car breaks down on a motorway with no hard shoulder. You get to the roadside. What is best for the passengers?",
+   "th": "รถของคุณเสียบนมอเตอร์เวย์ (motorveg)ที่ไม่มีช่องฉุกเฉิน (nødspor) คุณลงมาถึงข้างทางได้ ข้อใดดีที่สุดสำหรับผู้โดยสาร?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Gå ut på passasjersiden, bak autovernet og vekk fra trafikken, og vent der",
+     "en": "Get out on the passenger side, behind the crash barrier and away from traffic, and wait there",
+     "th": "ลงทางฝั่งผู้โดยสาร ไปอยู่หลังแนวกั้นกันชน (autovern)และห่างจากการจราจร แล้วรอตรงนั้น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bli sittende i bilen med setebeltet på og vente på hjelp fra veihjelpen eller politiet",
+     "en": "Stay seated in the car with the seatbelt on and wait for help from the breakdown service or the police",
+     "th": "นั่งอยู่ในรถคาดเข็มขัดนิรภัยและรอความช่วยเหลือจากบริการช่วยเหลือบนถนนหรือตำรวจ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Stå ved siden av bilen på kjørebanesiden så andre ser dere godt",
+     "en": "Stand beside the car on the traffic side so others can see you clearly",
+     "th": "ยืนข้างรถด้านที่ติดกับช่องจราจรเพื่อให้คนอื่นเห็นพวกคุณชัด ๆ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Gå til fots langs kjørebanen mot neste avkjørsel for å hente hjelp",
+     "en": "Walk along the carriageway towards the next exit to fetch help",
+     "th": "เดินเท้าไปตามถนนไปยังทางออกถัดไป (avkjørsel) เพื่อขอความช่วยเหลือ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Kjøretøy i høy fart kan treffe en bil som står stille, og de som er i bilen er i fare. Passasjerer bør komme seg bak autovern og vekk fra veien. Slå på nødblink og varsle.",
+   "en": "Fast vehicles can hit a stationary car and people inside are in danger. Passengers should get behind the barrier and away from the road. Switch on hazard lights and call for help.",
+   "th": "ยานพาหนะที่วิ่งเร็วอาจชนรถที่จอดอยู่ คนในรถจึงเสี่ยงอันตราย ผู้โดยสารควรไปอยู่หลังแนวกั้นและห่างจากถนน เปิดไฟฉุกเฉิน (nødblink)และแจ้งขอความช่วยเหลือ"
+  },
+  "kilde": "Trafikkreglene om stans og varsling (paragraf ikke verifisert); råd fra Trygg Trafikk",
+  "bildebrief": "Bil med nødblink og personer bak autovern"
+ },
+ {
+  "id": "VQ-10-16",
+  "tema": "Motorveg",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører i venstre felt på en motorveg med tre felt, og høyre felt er fritt langt frem. Ingen kjører fort bak deg. Hva er riktig?",
+   "en": "You drive in the left lane of a three-lane motorway, and the right lane is free far ahead. Nobody is close behind. What is correct?",
+   "th": "คุณขับในเลนซ้ายของมอเตอร์เวย์ (motorveg)สามเลน และเลนขวาว่างไกลไปข้างหน้า ไม่มีรถตามมาใกล้ ข้อใดถูกต้อง?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du skal holde høyre felt når det er mulig og bare bruke venstre felt til forbikjøring",
+     "en": "You must stay in the right lane when possible and only use the left lane for overtaking",
+     "th": "คุณต้องขับในเลนขวาเมื่อทำได้ และใช้เลนซ้ายเพื่อแซง (forbikjøring) เท่านั้น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan bli i venstre felt så lenge du kjører akkurat i fartsgrensen hele veien",
+     "en": "You can stay in the left lane as long as you drive exactly at the speed limit all the way",
+     "th": "คุณอยู่เลนซ้ายต่อไปได้ ตราบใดที่ขับตามความเร็วที่กำหนด (fartsgrense) ตลอดทาง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Venstre felt er forbeholdt de raskeste, og andre må vike for deg når du kjører der",
+     "en": "The left lane is reserved for the fastest, and others must give way to you when you drive there",
+     "th": "เลนซ้ายสงวนไว้สำหรับรถที่เร็วที่สุด และคนอื่นต้องหลีกให้คุณเมื่อคุณขับอยู่ที่นั่น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du må holde midtfeltet hele tiden til du skal ta av fra motorvegen",
+     "en": "You must stay in the middle lane the whole time until you are to leave the motorway",
+     "th": "คุณต้องอยู่เลนกลางตลอดจนกว่าจะออกจากมอเตอร์เวย์ (motorveg)"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Hovedregelen er å kjøre så langt til høyre som mulig. Venstre felt brukes til forbikjøring, og du bør gå tilbake til høyre når du er forbi.",
+   "en": "The main rule is to drive as far right as possible. The left lane is for overtaking, and you should move back right once past.",
+   "th": "หลักคือให้ขับชิดขวาเท่าที่ทำได้ เลนซ้ายใช้สำหรับแซง และควรกลับมาเลนขวาเมื่อแซงเสร็จ"
+  },
+  "kilde": "Trafikkreglene § 5 (kjøretøys plass på vegen: høyre felt hvis ikke annet er påbudt/tillatt) – bekreftet via vegvesen/klikk.no, ikke lovtekst",
+  "bildebrief": "Tre felt på motorveg, én bil i venstre felt, fritt til høyre"
+ },
+ {
+  "id": "VQ-10-17",
+  "tema": "Motorveg",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvorfor kan lange, rette motorvegstrekninger være farlige selv uten mye trafikk?",
+   "en": "Why can long straight motorway stretches be dangerous even with little traffic?",
+   "th": "ทำไมมอเตอร์เวย์ (motorveg)ช่วงตรงยาว ๆ จึงอันตรายได้แม้รถไม่มาก?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Ensformigheten gjør at føreren lett blir trøtt og mister oppmerksomheten mot trafikken",
+     "en": "The monotony makes the driver tired easily and lose attention to the traffic",
+     "th": "ความซ้ำซากทำให้ผู้ขับเหนื่อยล้าและขาดสมาธิต่อการจราจรได้ง่าย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bilen får dårligere veigrep når vegen går rett fram i lang tid av gangen",
+     "en": "The car gets worse grip when the road runs straight for a long time",
+     "th": "รถยึดเกาะถนนแย่ลงเมื่อถนนตรงยาวต่อเนื่องเป็นเวลานาน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bremselengden blir alltid lengre på lange, rette strekninger enn i svinger",
+     "en": "The braking distance is always longer on long straight stretches than in bends",
+     "th": "ระยะเบรกจะยาวกว่าเสมอบนทางตรงยาว ๆ เมื่อเทียบกับทางโค้ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Fartsgrensen er lavere på rette motorvegstrekninger enn på vanlig veg",
+     "en": "The speed limit is lower on straight motorway stretches than on ordinary roads",
+     "th": "ความเร็วที่กำหนด (fartsgrense) บนมอเตอร์เวย์ (motorveg) ช่วงตรงต่ำกว่าบนถนนทั่วไป"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når det skjer lite, slapper hjernen av, og trøtthet kommer snikende. Ta pause ofte, selv om du ikke føler deg sliten ennå.",
+   "en": "When little happens, the brain relaxes and tiredness creeps in. Take breaks often, even if you do not yet feel tired.",
+   "th": "เมื่อไม่มีเหตุการณ์อะไร สมองจะผ่อนคลายและความง่วงค่อย ๆ แทรกเข้ามา ควรพักบ่อย ๆ แม้ยังไม่รู้สึกเหนื่อย"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktpågivenhet); råd fra Trygg Trafikk om trøtthet",
+  "bildebrief": "Lang, rett motorveg i grålysning med ett kjøretøy"
+ },
+ {
+  "id": "VQ-10-18",
+  "tema": "Tunnel",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvorfor bør du ta av solbriller før du kjører inn i en mørk tunnel?",
+   "en": "Why should you take off sunglasses before driving into a dark tunnel?",
+   "th": "ทำไมควรถอดแว่นกันแดดก่อนขับเข้าอุโมงค์ (tunnel)ที่มืด?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Øynene trenger tid til å tilpasse seg mørket, og solbriller forverrer synet enda mer inne",
+     "en": "The eyes need time to adjust to the dark, and sunglasses make your vision even worse inside",
+     "th": "ดวงตาต้องใช้เวลาปรับตัวกับความมืด และแว่นกันแดดทำให้มองเห็นแย่ลงเมื่ออยู่ข้างใน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Solbriller gir sterke refleksjoner fra tunnelveggene og blender deg inne",
+     "en": "Sunglasses cause strong reflections from the tunnel walls and dazzle you inside",
+     "th": "แว่นกันแดดทำให้เกิดแสงสะท้อนแรงจากผนังอุโมงค์ (tunnel) และทำให้ตาพร่า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Det er forbudt å ha solbriller på seg når du kjører gjennom en tunnel",
+     "en": "It is forbidden to wear sunglasses when driving through a tunnel",
+     "th": "ห้ามสวมแว่นกันแดดเมื่อขับผ่านอุโมงค์ (tunnel)"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Solbriller endrer trykket i øynene så synet blir uskarpt i mange minutter etterpå",
+     "en": "Sunglasses change the pressure in the eyes so your vision stays blurred for many minutes afterwards",
+     "th": "แว่นกันแดดเปลี่ยนความดันในดวงตาทำให้มองไม่ชัดไปอีกหลายนาทีหลังจากนั้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Øyet trenger noen sekunder for å tilpasse seg mørke. Solbriller forsterker problemet, så ta dem av i god tid og reduser gjerne farten litt ved innkjøring.",
+   "en": "The eye needs a few seconds to adapt to darkness. Sunglasses worsen it, so take them off in good time and slow down a little when entering.",
+   "th": "ดวงตาต้องใช้เวลาไม่กี่วินาทีในการปรับตัวกับความมืด แว่นกันแดดทำให้แย่ลง จึงควรถอดล่วงหน้าและลดความเร็วเล็กน้อยเมื่อเข้า"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktpågivenhet); råd fra Trygg Trafikk om kjøring i tunnel",
+  "bildebrief": "Sterkt solskinn utenfor en mørk tunnelåpning"
+ },
+ {
+  "id": "VQ-10-19",
+  "tema": "Tunnel",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bilen din tar fyr i en tunnel og kan ikke kjøres lenger. Hva er riktig?",
+   "en": "Your car catches fire in a tunnel and can no longer be driven. What is correct?",
+   "th": "รถของคุณติดไฟในอุโมงค์ (tunnel) และขับต่อไม่ได้ ข้อใดถูกต้อง?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Slå av motoren, få alle ut og gå mot nærmeste nødutgang, bort fra brannen",
+     "en": "Switch off the engine, get everyone out and walk towards the nearest emergency exit, away from the fire",
+     "th": "ดับเครื่องยนต์ พาทุกคนออกจากรถ แล้วเดินไปยังทางออกฉุกเฉิน (nødutgang) ที่ใกล้ที่สุด ห่างจากไฟ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bli i bilen med lukkede vinduer og ventilasjonen av til brannvesenet kommer",
+     "en": "Stay in the car with the windows closed and the ventilation off until the fire brigade arrives",
+     "th": "อยู่ในรถโดยปิดกระจกและปิดช่องลมจนกว่าหน่วยดับเพลิง (brannvesen) จะมาถึง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Gå ut og stå rett bak bilen i kjørefeltet så andre ser at du trenger hjelp",
+     "en": "Get out and stand right behind the car in the lane so others see that you need help",
+     "th": "ลงจากรถไปยืนข้างหลังรถในเลนจราจรเพื่อให้คนอื่นเห็นว่าคุณต้องการความช่วยเหลือ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Hent bagasjen og verdisakene før du forlater bilen, så de ikke brenner opp",
+     "en": "Fetch the luggage and valuables before you leave the car, so they do not burn up",
+     "th": "ไปเอากระเป๋าและของมีค่าออกมาก่อนจะทิ้งรถ เพื่อไม่ให้ไหม้ไปด้วย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Liv er viktigere enn bilen. Gå ut og bort fra brannen og røyken via nødutgang, og varsle via nødtelefon eller 110. Forsøk bare å slokke hvis brannen er liten og du kan gjøre det trygt.",
+   "en": "Life is more important than the car. Leave and move away from the fire and smoke via an emergency exit, and raise the alarm through the emergency phone or 110. Only try to put the fire out if it is small and you can do it safely.",
+   "th": "ชีวิตสำคัญกว่ารถ ให้ออกห่างจากไฟและควันผ่านทางออกฉุกเฉิน (nødutgang) แล้วแจ้งเหตุทางโทรศัพท์ฉุกเฉิน (nødtelefon) หรือโทร 110 พยายามดับไฟเฉพาะเมื่อไฟยังเล็กและทำได้อย่างปลอดภัย"
+  },
+  "kilde": "Statens vegvesens råd om tunnelsikkerhet (paragraf ikke verifisert)",
+  "bildebrief": "Bil med røyk i en tunnel og grønt nødutgangsskilt"
+ },
+ {
+  "id": "VQ-10-20",
+  "tema": "Tunnel",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Veien går gjennom en godt opplyst tunnel. Må du ha lys på bilen?",
+   "en": "The road goes through a well-lit tunnel. Must you have lights on the car?",
+   "th": "ถนนผ่านอุโมงค์ที่มีแสงสว่างดี คุณต้องเปิดไฟรถหรือไม่?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Ja, bilen skal ha nærlys på også i en godt opplyst tunnel",
+     "en": "Yes, the car must have dipped headlights on even in a well-lit tunnel",
+     "th": "ต้องเปิด รถต้องเปิดไฟต่ำ (nærlys) แม้ในอุโมงค์ (tunnel) ที่สว่างดี"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Nei, belysningen i tunnelen er sterk nok til at bilen ikke trenger eget lys",
+     "en": "No, the lighting in the tunnel is strong enough that the car needs no lights of its own",
+     "th": "ไม่ต้อง ไฟในอุโมงค์ (tunnel) สว่างพอจนรถไม่ต้องเปิดไฟของตัวเอง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Nei, lys trengs bare i tunneler som er lengre enn én kilometer",
+     "en": "No, lights are only needed in tunnels longer than one kilometre",
+     "th": "ไม่ต้อง ต้องเปิดไฟเฉพาะในอุโมงค์ (tunnel) ที่ยาวกว่าหนึ่งกิโลเมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bare hvis det er mørkt eller regner utenfor tunnelen når du kjører inn",
+     "en": "Only if it is dark or raining outside the tunnel when you drive in",
+     "th": "ต้องเปิดเฉพาะเมื่อข้างนอกอุโมงค์ (tunnel) มืดหรือฝนตกตอนที่คุณขับเข้าไป"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Lys skal være på når bilen er i bevegelse, så andre ser deg. Tunnelbelysning erstatter ikke bilens eget lys.",
+   "en": "Lights must be on when the car is moving, so others can see you. Tunnel lighting does not replace the car's own lights.",
+   "th": "ต้องเปิดไฟเมื่อรถเคลื่อนที่ เพื่อให้คนอื่นเห็นคุณ ไฟของอุโมงค์ไม่ได้ทดแทนไฟของรถเอง"
+  },
+  "kilde": "Trafikkreglene/kjøretøyforskriften om bruk av lys, tema kjørelys og nærlys (paragraf ikke verifisert)",
+  "bildebrief": "Innsiden av en opplyst tunnel med kjøretøy"
+ },
+ {
+  "id": "VQ-10-21",
+  "tema": "Tunnel",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du står i kø inne i en tunnel. Hva er riktig å gjøre?",
+   "en": "You are in a queue inside a tunnel. What is the right thing to do?",
+   "th": "คุณติดอยู่ในแถวรถภายในอุโมงค์ (tunnel) ควรทำอย่างไร?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Holde god avstand til bilen foran, så utrykningskjøretøy kommer forbi",
+     "en": "Keep a good distance to the car in front so emergency vehicles can get past",
+     "th": "เว้นระยะห่างจากรถคันหน้าให้พอ เพื่อให้รถฉุกเฉิน (utrykningskjøretøy) ผ่านไปได้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre helt inntil bilen foran, så flest mulig biler får plass inne i tunnelen",
+     "en": "Drive right up to the car in front so as many cars as possible fit inside the tunnel",
+     "th": "ขับชิดรถคันหน้ามากที่สุด เพื่อให้มีรถอยู่ในอุโมงค์ได้มากที่สุด"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Slå av alle lys for å spare batteriet mens køen står stille",
+     "en": "Switch off all lights to save the battery while the queue stands still",
+     "th": "ปิดไฟทุกดวงเพื่อประหยัดแบตเตอรี่ขณะที่แถวรถหยุดนิ่ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre forbi køen i motsatt kjørefelt for å komme raskere ut",
+     "en": "Drive past the queue in the oncoming lane to get out faster",
+     "th": "ขับแซงแถวรถโดยใช้เลนฝั่งตรงข้ามเพื่อออกไปให้เร็วขึ้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Ved kø i tunnel må det være plass til at brannbil og ambulanse kommer frem. Lysene skal stå på, og du skal følge med på skilt og meldinger fra tunnelen. Å kjøre forbi eller snu i kø er farlig.",
+   "en": "In a tunnel queue there must be room for fire engines and ambulances to get through. Keep your lights on and follow the signs and messages from the tunnel. Driving past or turning round in a queue is dangerous.",
+   "th": "เมื่อรถติดในอุโมงค์ (tunnel) ต้องมีที่ว่างให้รถดับเพลิงและรถพยาบาลผ่านได้ ให้เปิดไฟไว้และติดตามป้ายกับประกาศจากอุโมงค์ การแซงหรือกลับรถในแถวรถอันตราย"
+  },
+  "kilde": "Statens vegvesens råd om kjøring i tunnel (paragraf ikke verifisert)",
+  "bildebrief": "Tunnel med stillestående kø av personbiler i begge felt, sett bakfra, avstand mellom bilene"
+ },
+ {
+  "id": "VQ-10-22",
+  "tema": "Tunnel",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Over kjørefeltet i en tunnel lyser et rødt kryss. Hva betyr det?",
+   "en": "A red cross lights up above your lane in a tunnel. What does it mean?",
+   "th": "มีกากบาทสีแดง (rødt kryss)สว่างอยู่เหนือเลน (kjørefelt) ของคุณในอุโมงค์ (tunnel) ความหมายคืออะไร?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kjørefeltet er stengt, og du skal ikke kjøre inn i det",
+     "en": "The lane is closed and you must not drive into it",
+     "th": "เลนถูกปิด ห้ามขับเข้าไป"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Det er fare for glatt veg i feltet, så du må senke farten og kjøre forsiktig",
+     "en": "There is a risk of a slippery road in the lane, so you must reduce speed and drive carefully",
+     "th": "มีความเสี่ยงถนนลื่นในเลนนั้น คุณจึงต้องลดความเร็วและขับอย่างระมัดระวัง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du skal øke farten og kjøre ut av tunnelen så raskt du kan",
+     "en": "You must speed up and get out of the tunnel as fast as you can",
+     "th": "คุณต้องเร่งความเร็วและขับออกจากอุโมงค์ (tunnel) ให้เร็วที่สุด"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Feltet er reservert for utrykningskjøretøy og buss i hele tunnelen",
+     "en": "The lane is reserved for emergency vehicles and buses throughout the tunnel",
+     "th": "เลนนั้นสงวนไว้สำหรับรถฉุกเฉินและรถโดยสารตลอดความยาวอุโมงค์"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Rødt kryss over et felt betyr at feltet er stengt. Du må skifte felt i god tid eller stanse, ikke kjøre videre i det stengte feltet.",
+   "en": "A red cross over a lane means the lane is closed. You must change lanes in good time or stop, not carry on in the closed lane.",
+   "th": "กากบาทสีแดง (rødt kryss)เหนือเลนหมายความว่าเลนปิด ต้องเปลี่ยนเลนล่วงหน้าหรือหยุด ห้ามขับต่อในเลนที่ปิด"
+  },
+  "kilde": "Skiltforskriften, tema kjørefeltsignal i tunnel (paragraf ikke verifisert)",
+  "bildebrief": "Tunnel med rødt kryss over venstre felt, grønn pil over høyre"
+ },
+ {
+  "id": "VQ-10-23",
+  "tema": "Økonomisk kjøring",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du vil kjøre mest mulig drivstoffsparende i en bil med manuell girkasse. Hva er mest riktig?",
+   "en": "You want to drive as fuel-efficiently as possible in a manual car. What is most correct?",
+   "th": "คุณต้องการขับให้ประหยัดน้ำมันที่สุดในรถเกียร์ธรรมดา (manuell girkasse) ข้อใดถูกต้องที่สุด?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Skifte til høyere gir tidlig og holde lavt turtall når bilen har nok kraft",
+     "en": "Change up early and keep the revs low when the car has enough power",
+     "th": "เปลี่ยนเกียร์สูงขึ้นเร็วและรักษารอบเครื่อง (turtall)ต่ำเมื่อรถมีกำลังพอ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holde lavt gir så lenge som mulig, slik at du har best kontroll over bilen hele tiden",
+     "en": "Stay in a low gear as long as possible so you have the best control of the car at all times",
+     "th": "ใช้เกียร์ต่ำให้นานที่สุดเพื่อควบคุมรถได้ดีที่สุดตลอดเวลา"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Gi full gass i hvert gir til turtallet er helt oppe før du skifter opp",
+     "en": "Use full throttle in every gear until the revs are right at the top before you change up",
+     "th": "เหยียบคันเร่งสุดในทุกเกียร์จนรอบเครื่อง (turtall) ขึ้นสูงสุดก่อนเปลี่ยนเกียร์ขึ้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Vente med å skifte opp til motoren begynner å rykke og miste kraft",
+     "en": "Wait to change up until the engine starts to jerk and lose power",
+     "th": "รอเปลี่ยนเกียร์ขึ้นจนกว่าเครื่องยนต์จะเริ่มกระตุกและเสียกำลัง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Høyt turtall bruker mye drivstoff. Skift opp tidlig og kjør med moderat gass, men ikke så lavt at motoren rykker eller blir overbelastet.",
+   "en": "High revs use a lot of fuel. Change up early and use moderate throttle, but not so low that the engine judders or is overloaded.",
+   "th": "รอบเครื่อง (turtall)สูงสิ้นเปลืองน้ำมัน ควรเปลี่ยนเกียร์ขึ้นเร็วและใช้คันเร่งปานกลาง แต่ไม่ต่ำจนเครื่องกระตุกหรือรับภาระหนักเกินไป"
+  },
+  "kilde": "Råd om økonomisk og miljøvennlig kjøring (Trygg Trafikk, Statens vegvesen); ingen paragraf",
+  "bildebrief": "Turtallsmåler med nålen lavt i grønt felt"
+ },
+ {
+  "id": "VQ-10-24",
+  "tema": "Økonomisk kjøring",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du ser rødt lys langt foran deg. Hvordan sparer du mest drivstoff og bremser slitasje?",
+   "en": "You see a red light far ahead. How do you save the most fuel and brake wear?",
+   "th": "คุณเห็นไฟแดง (rødt lys)อยู่ไกลข้างหน้า ทำอย่างไรจึงประหยัดน้ำมันและลดการสึกของเบรกได้มากที่สุด?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Slipper gassen tidlig og lar bilen rulle i gir, så du bremser lite",
+     "en": "Lifts off the accelerator early and lets the car roll in gear so you brake little",
+     "th": "ยกเท้าจากคันเร่งแต่เนิ่น ๆ ปล่อยรถไหลในเกียร์ (gir) เพื่อเบรกให้น้อยที่สุด"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holder farten helt frem og bremser kraftig like før du kommer til lyset",
+     "en": "Keeps your speed all the way and brakes hard just before you reach the light",
+     "th": "รักษาความเร็วไว้จนถึงที่สุดแล้วเบรกแรงก่อนถึงสัญญาณไฟเล็กน้อย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Setter girkassen i fri tidlig og lar bilen rulle fremover mot lyset",
+     "en": "Puts the gearbox in neutral early and lets the car roll towards the light",
+     "th": "เข้าเกียร์ว่างแต่เนิ่น ๆ แล้วปล่อยให้รถไหลไปหาสัญญาณไฟ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Slår av motoren og lar bilen rulle uten motor frem til lyset",
+     "en": "Switches off the engine and lets the car roll without the engine to the light",
+     "th": "ดับเครื่องยนต์แล้วปล่อยให้รถไหลโดยไม่ใช้เครื่องไปจนถึงสัญญาณไฟ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når du ruller i gir uten gass, bruker moderne biler nesten ingen drivstoff. Fri girkasse sparer ikke og gir dårligere kontroll. Å slå av motoren mens du kjører er farlig.",
+   "en": "When you roll in gear without throttle, modern cars use almost no fuel. Neutral does not save fuel and gives less control. Switching off the engine while driving is dangerous.",
+   "th": "เมื่อปล่อยรถไหลในเกียร์ (gir)โดยไม่เหยียบคันเร่ง รถสมัยใหม่แทบไม่ใช้น้ำมัน เกียร์ว่างไม่ประหยัดและควบคุมได้แย่ลง การดับเครื่องขณะขับอันตราย"
+  },
+  "kilde": "Råd om økonomisk og miljøvennlig kjøring (Trygg Trafikk, Statens vegvesen); ingen paragraf",
+  "bildebrief": "Bil som nærmer seg et rødt lyskryss langt foran"
+ },
+ {
+  "id": "VQ-10-25",
+  "tema": "Økonomisk kjøring",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvordan påvirker for lavt lufttrykk i dekkene bilen?",
+   "en": "How does too low tyre pressure affect the car?",
+   "th": "แรงดันลมยาง (lufttrykk)ต่ำเกินไปส่งผลต่อรถอย่างไร?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Det øker rullemotstanden, drivstofforbruket og slitasjen på dekkene",
+     "en": "It increases rolling resistance, fuel use and tyre wear",
+     "th": "เพิ่มแรงต้านการหมุน (rullemotstand) การสิ้นเปลืองน้ำมัน และการสึกของยาง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Det minsker forbruket fordi dekket får større flate mot underlaget",
+     "en": "It reduces consumption because the tyre gets a larger contact patch on the road",
+     "th": "ลดการสิ้นเปลืองเพราะยางมีพื้นที่สัมผัสกับพื้นถนนมากขึ้น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Det påvirker bare kjørekomforten, ikke forbruket og heller ikke slitasjen på dekkene",
+     "en": "It only affects ride comfort, not consumption and not tyre wear either",
+     "th": "ส่งผลเฉพาะความสบายในการขับ ไม่ส่งผลต่อการสิ้นเปลืองและไม่ส่งผลต่อการสึกของยาง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Det gir kortere bremselengde på tørr veg fordi dekket har mer grep",
+     "en": "It gives a shorter braking distance on a dry road because the tyre has more grip",
+     "th": "ทำให้ระยะเบรกบนถนนแห้งสั้นลงเพราะยางมีแรงยึดเกาะมากขึ้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Slappe dekk bøyer seg mer, bruker mer energi og blir varmere og slites fortere. Sjekk lufttrykket jevnlig, også av sikkerhetsgrunner.",
+   "en": "Soft tyres flex more, use more energy and get hotter and wear faster. Check tyre pressure regularly, also for safety.",
+   "th": "ยางอ่อนบิดตัวมาก ใช้พลังงานมากขึ้น ร้อนขึ้น และสึกเร็ว ควรตรวจแรงดันลมยาง (lufttrykk)สม่ำเสมอ ซึ่งสำคัญต่อความปลอดภัยด้วย"
+  },
+  "kilde": "Råd om økonomisk og miljøvennlig kjøring (Trygg Trafikk, Statens vegvesen); ingen paragraf",
+  "bildebrief": "Dekk med tydelig bule mot underlaget og et trykkmanometer"
+ },
+ {
+  "id": "VQ-10-26",
+  "tema": "Økonomisk kjøring",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva skjer med drivstofforbruket når du setter en tom takboks på bilen og kjører i 90 km/t?",
+   "en": "What happens to fuel use when you fit an empty roof box and drive at 90 km/h?",
+   "th": "จะเกิดอะไรกับการสิ้นเปลืองน้ำมันเมื่อคุณติดกล่องหลังคา (takboks)เปล่าและขับที่ 90 กม./ชม.?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Forbruket øker fordi luftmotstanden blir større",
+     "en": "Fuel use increases because air resistance becomes greater",
+     "th": "การสิ้นเปลืองเพิ่มขึ้นเพราะแรงต้านอากาศ (luftmotstand)มากขึ้น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Forbruket er uendret siden boksen er tom og veier nesten ingenting",
+     "en": "Consumption is unchanged since the box is empty and weighs almost nothing",
+     "th": "การสิ้นเปลืองไม่เปลี่ยน เพราะกล่องว่างและแทบไม่มีน้ำหนัก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Forbruket synker fordi bilen får mer stabilitet på vegen",
+     "en": "Consumption drops because the car gets more stability on the road",
+     "th": "การสิ้นเปลืองลดลงเพราะรถทรงตัวบนถนนได้ดีขึ้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Forbruket synker fordi bilen får trykk ned mot veien",
+     "en": "Consumption drops because the car is pushed down towards the road",
+     "th": "การสิ้นเปลืองลดลงเพราะรถถูกกดลงสู่พื้นถนน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "En takboks gir økt luftmotstand, også når den er tom. Ved høy fart betyr luftmotstanden mest, så du bruker merkbart mer drivstoff. Ta den av når du ikke bruker den.",
+   "en": "A roof box adds air resistance even when empty. At higher speeds air resistance matters most, so you use noticeably more fuel. Remove it when not in use.",
+   "th": "กล่องหลังคา (takboks)เพิ่มแรงต้านอากาศ (luftmotstand)แม้ว่างเปล่า ที่ความเร็วสูงแรงต้านอากาศมีผลมากที่สุด จึงสิ้นเปลืองน้ำมันมากขึ้นชัดเจน ควรถอดออกเมื่อไม่ใช้"
+  },
+  "kilde": "Råd om økonomisk og miljøvennlig kjøring (Trygg Trafikk, Statens vegvesen); ingen paragraf",
+  "bildebrief": "Bil med stor takboks sett fra siden"
+ },
+ {
+  "id": "VQ-10-27",
+  "tema": "Økonomisk kjøring",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du øker farten på en rett veg fra 80 til 100 km/t. Hva skjer med luftmotstanden?",
+   "en": "You increase speed on a straight road from 80 to 100 km/h. What happens to air resistance?",
+   "th": "คุณเพิ่มความเร็วบนทางตรงจาก 80 เป็น 100 กม./ชม. แรงต้านอากาศ (luftmotstand)เป็นอย่างไร?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Den øker mer enn farten gjør, og forbruket stiger tydelig",
+     "en": "It increases by more than the speed does, and fuel use rises clearly",
+     "th": "เพิ่มขึ้นมากกว่าที่ความเร็วเพิ่ม และการสิ้นเปลืองเพิ่มชัดเจน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Den øker like mye som farten, altså omtrent 25 prosent økt forbruk",
+     "en": "It increases by the same amount as the speed, so about 25 percent more consumption",
+     "th": "เพิ่มขึ้นเท่ากับความเร็ว คือประมาณ 25 เปอร์เซ็นต์ในการสิ้นเปลือง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Den er uendret siden bilen og motoren er den samme som før",
+     "en": "It is unchanged since the car and the engine are the same as before",
+     "th": "ไม่เปลี่ยน เพราะรถและเครื่องยนต์ยังคงเป็นคันเดิม"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Den minker fordi motoren går jevnere ved høyere fart",
+     "en": "It decreases because the engine runs more smoothly at higher speed",
+     "th": "ลดลงเพราะเครื่องยนต์ทำงานนิ่มขึ้นเมื่อความเร็วสูงขึ้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Luftmotstanden øker med kvadratet av farten. Når farten stiger 25 prosent, vokser motstanden nesten 56 prosent. Derfor sparer du mye på litt lavere fart.",
+   "en": "Air resistance grows with the square of speed. When speed rises 25 percent, resistance grows nearly 56 percent. So a slightly lower speed saves a lot.",
+   "th": "แรงต้านอากาศ (luftmotstand)เพิ่มตามกำลังสองของความเร็ว เมื่อความเร็วเพิ่ม 25 เปอร์เซ็นต์ แรงต้านเพิ่มเกือบ 56 เปอร์เซ็นต์ ดังนั้นลดความเร็วลงเล็กน้อยจึงประหยัดได้มาก"
+  },
+  "kilde": "Fysikk: luftmotstand; råd fra Trygg Trafikk om fart og forbruk; ingen paragraf",
+  "bildebrief": "To like biler side om side med ulik fart og vindpiler"
+ },
+ {
+  "id": "VQ-10-28",
+  "tema": "Økonomisk kjøring",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du må vente i bilen i ti minutter på en parkeringsplass en kald dag. Hva er mest miljøvennlig?",
+   "en": "You must wait in the car for ten minutes in a car park on a cold day. What is the most environmentally friendly?",
+   "th": "คุณต้องรอในรถสิบนาทีที่ลานจอดรถในวันหนาว ข้อใดเป็นมิตรต่อสิ่งแวดล้อมที่สุด?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Slå av motoren og bruk klær, og eventuelt seteoppvarming med måte mens du venter",
+     "en": "Switch off the engine and use clothing, and perhaps the seat heating in moderation while you wait",
+     "th": "ดับเครื่องยนต์และใช้เสื้อผ้าให้อบอุ่น และอาจใช้ฮีตเตอร์เบาะเท่าที่จำเป็นระหว่างรอ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "La motoren gå på tomgang så bilen holder seg varm hele ventetiden",
+     "en": "Let the engine idle so the car stays warm for the whole wait",
+     "th": "ปล่อยเครื่องยนต์เดินเบา (tomgang) เพื่อให้รถอุ่นตลอดช่วงที่รอ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "La motoren gå på høyere turtall så den ikke stopper og kjøler seg ned",
+     "en": "Let the engine run at higher revs so it does not stall and cool down",
+     "th": "ปล่อยเครื่องยนต์ที่รอบสูงขึ้นเพื่อไม่ให้ดับและเย็นลง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjør rundt kvartalet noen ganger for å holde varmen oppe i bilen",
+     "en": "Drive round the block a few times to keep the heat up in the car",
+     "th": "ขับวนรอบบล็อกสองสามรอบเพื่อให้ในรถอุ่นอยู่"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Tomgangskjøring gir forbruk og utslipp uten at du kommer noen vei. Moderne motorer trenger ikke lang oppvarming stillestående.",
+   "en": "Idling uses fuel and gives emissions without taking you anywhere. Modern engines do not need long warm-up while standing.",
+   "th": "การเดินเบา (tomgang)สิ้นเปลืองน้ำมันและปล่อยไอเสียโดยไม่ได้ไปไหน เครื่องยนต์สมัยใหม่ไม่ต้องอุ่นเครื่องนานขณะจอด"
+  },
+  "kilde": "Råd om økonomisk og miljøvennlig kjøring (Trygg Trafikk, Statens vegvesen); ingen paragraf",
+  "bildebrief": "Bil på en parkeringsplass med eksosdamp i kulda"
+ },
+ {
+  "id": "VQ-10-29",
+  "tema": "Økonomisk kjøring",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvorfor bruker en bil ofte mer drivstoff på mange korte turer i kaldt vær enn på én lang tur?",
+   "en": "Why does a car often use more fuel on many short trips in cold weather than on one long trip?",
+   "th": "ทำไมรถจึงมักสิ้นเปลืองน้ำมันมากกว่าในการเดินทางสั้น ๆ หลายครั้งในอากาศหนาว เทียบกับการเดินทางไกลครั้งเดียว?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kald motor og kalde deler gir høyere forbruk til de når normal temperatur",
+     "en": "A cold engine and cold parts use more fuel until they reach normal temperature",
+     "th": "เครื่องยนต์ (motor) และชิ้นส่วนที่เย็นใช้น้ำมันมากกว่าจนกว่าจะถึงอุณหภูมิปกติ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bilen veier mer i kulda fordi tettere luft presser på karosseriet",
+     "en": "The car weighs more in the cold because denser air presses on the body",
+     "th": "รถหนักขึ้นในอากาศหนาวเพราะอากาศที่หนาแน่นกดทับตัวถัง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Fartsgrensene er lavere på korte turer i byen, så motoren går mer ineffektivt",
+     "en": "Speed limits are lower on short trips in town, so the engine runs less efficiently",
+     "th": "ความเร็วที่กำหนด (fartsgrense) ต่ำกว่าในการเดินทางสั้น ๆ ในเมือง เครื่องยนต์จึงทำงานได้ไม่มีประสิทธิภาพ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Drivstoffet inneholder mindre energi når det er kaldt ute, så du trenger mer",
+     "en": "The fuel contains less energy when it is cold outside, so you need more",
+     "th": "น้ำมันมีพลังงานน้อยลงเมื่ออากาศหนาว คุณจึงต้องใช้มากขึ้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "En kald motor har mer friksjon og trenger rikere drivstoffblanding. Derfor sparer du ved å slå sammen ærend til én tur.",
+   "en": "A cold engine has more friction and needs a richer fuel mixture. So you save by combining errands into one trip.",
+   "th": "เครื่องยนต์ที่เย็นมีแรงเสียดทานมากกว่าและต้องใช้ส่วนผสมน้ำมันที่เข้มข้นกว่า จึงประหยัดได้ถ้ารวมธุระหลายอย่างไว้ในการเดินทางครั้งเดียว"
+  },
+  "kilde": "Råd om økonomisk og miljøvennlig kjøring (Trygg Trafikk, Statens vegvesen); ingen paragraf",
+  "bildebrief": "Termometer som viser minusgrader og en kort vei mellom to butikker"
+ },
+ {
+  "id": "VQ-10-30",
+  "tema": "Miljøvennlig kjøring",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvorfor er piggfrie vinterdekk bedre for miljøet i byer enn piggdekk?",
+   "en": "Why are studless winter tyres better for the environment in cities than studded tyres?",
+   "th": "ทำไมยางหน้าหนาวแบบไม่มีหมุดจึงดีต่อสิ่งแวดล้อมในเมืองมากกว่ายางหมุด (piggdekk)?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Piggdekk sliter opp asfalten og lager mye svevestøv som er skadelig å puste inn",
+     "en": "Studded tyres wear down the asphalt and create a lot of airborne dust that is harmful to breathe in",
+     "th": "ยางหมุดทำให้ผิวถนนสึกและเกิดฝุ่นละออง (svevestøv) จำนวนมากที่เป็นอันตรายต่อการหายใจ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Piggdekk gjør at bilen får mye høyere utslipp av CO2 fra motoren",
+     "en": "Studded tyres give the car much higher CO2 emissions from the engine",
+     "th": "ยางหมุดทำให้รถปล่อยก๊าซคาร์บอนไดออกไซด์จากเครื่องยนต์มากขึ้นอย่างมาก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Piggfrie dekk smelter snøen og isen på vegen raskere så luften blir renere",
+     "en": "Studless tyres melt the snow and ice on the road faster so the air gets cleaner",
+     "th": "ยางไม่มีหมุดทำให้หิมะและน้ำแข็งบนถนนละลายเร็วกว่า อากาศจึงสะอาดขึ้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Piggdekk lager mer eksos fordi motoren må jobbe hardere i hver sving",
+     "en": "Studded tyres create more exhaust because the engine has to work harder in every bend",
+     "th": "ยางหมุดสร้างไอเสียมากกว่าเพราะเครื่องยนต์ต้องทำงานหนักขึ้นในทุกโค้ง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Pigger slipper små partikler fra veibanen. Det er en viktig del av lokal luftforurensning i byer vinterstid. Dekktype påvirker ikke eksosen direkte.",
+   "en": "Studs release small particles from the road surface. This is a major part of local air pollution in cities in winter. Tyre type does not affect exhaust directly.",
+   "th": "หมุดทำให้เกิดอนุภาคเล็ก ๆ จากผิวถนน ซึ่งเป็นส่วนสำคัญของมลพิษทางอากาศในเมืองช่วงหน้าหนาว ชนิดยางไม่ส่งผลต่อไอเสียโดยตรง"
+  },
+  "kilde": "Forskrift om bruk av piggdekk; Statens vegvesen om svevestøv (paragraf ikke verifisert)",
+  "bildebrief": "Asfalt med riller og støvsky bak et piggdekk"
+ },
+ {
+  "id": "VQ-10-31",
+  "tema": "Økonomisk kjøring",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvilken påstand om ekstra vekt i bilen er riktig?",
+   "en": "Which statement about extra weight in the car is correct?",
+   "th": "ข้อความใดเกี่ยวกับน้ำหนักบรรทุกเพิ่มในรถถูกต้อง?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Unødvendig last øker drivstofforbruket, særlig ved mye akselerasjon og i bakker",
+     "en": "Unnecessary load increases fuel consumption, especially with a lot of acceleration and on hills",
+     "th": "สัมภาระที่ไม่จำเป็นเพิ่มการสิ้นเปลืองน้ำมัน โดยเฉพาะเมื่อเร่งบ่อยและขึ้นเนิน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Last i bagasjerommet påvirker aldri forbruket, uansett hvor tung den er",
+     "en": "Load in the boot never affects consumption, however heavy it is",
+     "th": "ของในท้ายรถไม่มีผลต่อการสิ้นเปลืองเลย ไม่ว่าจะหนักแค่ไหน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Mer vekt gir alltid lavere forbruk på motorveg fordi bilen ligger stødigere",
+     "en": "More weight always gives lower consumption on a motorway because the car sits more steadily",
+     "th": "น้ำหนักที่มากขึ้นทำให้สิ้นเปลืองน้อยลงเสมอบนมอเตอร์เวย์ (motorveg) เพราะรถนิ่งกว่า"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Vekt påvirker bare biler med forbrenningsmotor, aldri elbiler eller hybrider",
+     "en": "Weight only affects cars with combustion engines, never electric cars or hybrids",
+     "th": "น้ำหนักมีผลเฉพาะรถที่ใช้เครื่องยนต์สันดาป ไม่เคยมีผลกับรถไฟฟ้าหรือรถไฮบริด"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Mer masse krever mer energi for å komme i fart og opp bakker. Alle biler, også elbiler, bruker mer energi med mer vekt. Ta ut det du ikke trenger.",
+   "en": "More mass needs more energy to get moving and to climb hills. All cars, electric ones too, use more energy with more weight. Take out what you do not need.",
+   "th": "มวลที่มากขึ้นต้องใช้พลังงานมากขึ้นในการเริ่มเคลื่อนที่และขึ้นเนิน รถทุกประเภทรวมถึงรถไฟฟ้าใช้พลังงานมากขึ้นเมื่อหนักขึ้น เอาของที่ไม่จำเป็นออก"
+  },
+  "kilde": "Råd om økonomisk og miljøvennlig kjøring (Trygg Trafikk, Statens vegvesen); ingen paragraf",
+  "bildebrief": "Bagasjerom fullt av ting man sjelden bruker"
+ },
+ {
+  "id": "VQ-10-32",
+  "tema": "Økonomisk kjøring",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører elbil nedover en lang bakke og slipper gasspedalen. Hva skjer ved regenerativ bremsing?",
+   "en": "You drive an electric car down a long hill and release the accelerator. What happens with regenerative braking?",
+   "th": "คุณขับรถไฟฟ้าลงเนินยาวและยกเท้าจากคันเร่ง จะเกิดอะไรขึ้นเมื่อใช้เบรกแบบสร้างพลังงานคืน (regenerativ bremsing)?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Motoren virker som generator og lader batteriet med energi fra bilens bevegelse",
+     "en": "The motor acts as a generator and charges the battery with energy from the car's motion",
+     "th": "มอเตอร์ทำหน้าที่เป็นเครื่องกำเนิดไฟฟ้าและชาร์จแบตเตอรี่ด้วยพลังงานจากการเคลื่อนที่ของรถ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Batteriet bruker ekstra strøm for å presse bremseklossene hardere mot skivene",
+     "en": "The battery uses extra power to press the brake pads harder against the discs",
+     "th": "แบตเตอรี่ใช้ไฟฟ้าเพิ่มเพื่อกดผ้าเบรกให้แนบจานเบรกแรงขึ้น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bilen taper energien som varme i bremseskivene, uten at batteriet får noe tilbake",
+     "en": "The car loses the energy as heat in the brake discs, with nothing returned to the battery",
+     "th": "รถสูญเสียพลังงานเป็นความร้อนที่จานเบรก โดยแบตเตอรี่ไม่ได้รับอะไรคืน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Motoren kobles helt fra hjulene, og bilen ruller uten å bremse eller lade",
+     "en": "The motor is disconnected from the wheels completely, and the car rolls without braking or charging",
+     "th": "มอเตอร์ถูกตัดออกจากล้อทั้งหมด และรถไหลไปโดยไม่เบรกและไม่ชาร์จ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Ved regenerativ bremsing virker elmotoren som generator og lader batteriet med energi fra bilens bevegelse. Da gjenvinner du energi som ellers ville blitt til varme i bremsene. Bilen bremses også litt uten at du bruker bremsepedalen.",
+   "en": "With regenerative braking the electric motor acts as a generator and charges the battery with energy from the car's motion. You recover energy that would otherwise turn into heat in the brakes. The car also slows down a little without you using the brake pedal.",
+   "th": "เมื่อใช้เบรกแบบสร้างพลังงานคืน (regenerativ bremsing) มอเตอร์ไฟฟ้าทำหน้าที่เป็นเครื่องกำเนิดไฟฟ้าและชาร์จแบตเตอรี่ด้วยพลังงานจากการเคลื่อนที่ของรถ คุณจึงได้พลังงานคืนที่ปกติจะกลายเป็นความร้อนที่เบรก รถยังชะลอลงเล็กน้อยโดยไม่ต้องเหยียบแป้นเบรก"
+  },
+  "kilde": "Råd om økonomisk og miljøvennlig kjøring med elbil (Trygg Trafikk, Statens vegvesen); ingen paragraf",
+  "bildebrief": "Elbil på vei nedover en lang bakke med bilde av batteri"
+ },
+ {
+  "id": "VQ-10-33",
+  "tema": "Gruppepress",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører med tre venner i bilen. De roper at du skal kjøre fortere på en svingete veg med fartsgrense 60. Hva er best?",
+   "en": "You drive with three friends. They shout for you to go faster on a winding road with a 60 limit. What is best?",
+   "th": "คุณขับรถกับเพื่อนสามคน พวกเขาตะโกนให้ขับเร็วขึ้นบนถนนคดเคี้ยวที่จำกัดความเร็ว (fartsgrense) 60 ทางเลือกใดดีที่สุด?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Holde fartsgrensen og si rolig at du som fører har ansvaret",
+     "en": "Keep to the speed limit and say calmly that you, as driver, are responsible",
+     "th": "ขับไม่เกินความเร็วที่กำหนด (fartsgrense)และบอกอย่างใจเย็นว่าคุณในฐานะผู้ขับเป็นผู้รับผิดชอบ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Øke farten litt over fartsgrensen for å få fred fra vennene dine",
+     "en": "Speed up a little above the limit to get some peace from your friends",
+     "th": "เพิ่มความเร็วเกินที่กำหนดเล็กน้อยเพื่อให้เพื่อนเลิกบ่น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre fortere bare på de rette strekningene og saktere i svingene",
+     "en": "Drive faster only on the straight stretches and slower in the bends",
+     "th": "ขับเร็วขึ้นเฉพาะช่วงทางตรง และช้าลงในช่วงทางโค้ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bytte med en venn som er mer villig til å kjøre fort på denne vegen",
+     "en": "Swap with a friend who is more willing to drive fast on this road",
+     "th": "สลับให้เพื่อนที่ยินดีขับเร็วบนถนนสายนี้มาขับแทน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Føreren har ansvaret, ikke passasjerene. Gruppepress er en vanlig årsak til ulykker blant unge. Å si nei trygt og rolig er det modne valget.",
+   "en": "The driver is responsible, not the passengers. Peer pressure is a common cause of accidents among young people. Saying no calmly is the mature choice.",
+   "th": "ผู้ขับเป็นผู้รับผิดชอบ ไม่ใช่ผู้โดยสาร แรงกดดันจากกลุ่มเพื่อนเป็นสาเหตุอุบัติเหตุที่พบบ่อยในวัยรุ่น การปฏิเสธอย่างใจเย็นเป็นทางเลือกที่เป็นผู้ใหญ่"
+  },
+  "kilde": "Vegtrafikkloven § 3 (hensynsfull, aktpågivende og varsom); risikoforståelse i trafikkopplæringen",
+  "bildebrief": "Fire unge i en bil, sjåføren ser rolig fremover"
+ },
+ {
+  "id": "VQ-10-34",
+  "tema": "Selvtillit og risiko",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvorfor er nyutdannede sjåfører mer utsatt for ulykker enn erfarne?",
+   "en": "Why are newly qualified drivers more at risk of accidents than experienced ones?",
+   "th": "ทำไมผู้ขับขี่ที่เพิ่งได้ใบขับขี่ (nyutdannet sjåfør)จึงเสี่ยงอุบัติเหตุมากกว่าผู้มีประสบการณ์?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "De overvurderer ofte egne ferdigheter og har lite erfaring med å oppdage fare tidlig",
+     "en": "They often overestimate their own skills and have little experience in spotting danger early",
+     "th": "มักประเมินทักษะของตัวเองสูงเกินไป และมีประสบการณ์น้อยในการมองเห็นอันตรายตั้งแต่เนิ่น ๆ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Nye sjåfører får bare biler med dårligere bremser og svakere sikkerhetsutstyr",
+     "en": "New drivers only get cars with poorer brakes and weaker safety equipment",
+     "th": "ผู้ขับขี่ใหม่ได้รถที่เบรกแย่กว่าและอุปกรณ์ความปลอดภัยอ่อนกว่าเท่านั้น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "De kjører alltid saktere enn alle andre og blir derfor oftere påkjørt bakfra",
+     "en": "They always drive slower than everyone else and are therefore hit from behind more often",
+     "th": "ขับช้ากว่าคนอื่นเสมอจึงถูกชนท้ายบ่อยกว่า"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "De kan ikke trafikkreglene fordi teoriprøven er altfor lett å bestå uten å forstå",
+     "en": "They do not know the traffic rules because the theory test is far too easy to pass without understanding",
+     "th": "ไม่รู้กฎจราจรเพราะข้อสอบทฤษฎีง่ายเกินไปจนสอบผ่านได้โดยไม่ต้องเข้าใจ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Overdreven selvtillit og manglende erfaring er en farlig kombinasjon. Erfaring lærer deg å se fare tidlig, og det tar tid. Derfor bør du holde god margin.",
+   "en": "Overconfidence and lack of experience are a dangerous mix. Experience teaches you to see danger early, and that takes time. So keep a good safety margin.",
+   "th": "ความมั่นใจเกินจริงและขาดประสบการณ์เป็นส่วนผสมที่อันตราย ประสบการณ์สอนให้เห็นอันตรายแต่เนิ่น ๆ ซึ่งต้องใช้เวลา จึงควรเผื่อระยะปลอดภัยให้มาก"
+  },
+  "kilde": "Vegtrafikkloven § 3 (hensynsfull, aktpågivende og varsom); risikoforståelse i trafikkopplæringen",
+  "bildebrief": "Ung sjåfør med nytt førerkort ved rattet"
+ },
+ {
+  "id": "VQ-10-35",
+  "tema": "Trøtthet",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du merker at du er veldig trøtt mens du kjører. Hva hjelper best?",
+   "en": "You notice you are very tired while driving. What helps most?",
+   "th": "คุณรู้สึกง่วงมาก (trøtt)ขณะขับรถ อะไรช่วยได้ดีที่สุด?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Stoppe på et trygt sted og hvile eller ta en kort lur",
+     "en": "Stop at a safe place and rest or take a short nap",
+     "th": "จอดในที่ปลอดภัยและพักหรืองีบสั้น ๆ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Åpne vinduet og skru opp musikken for å holde deg våken",
+     "en": "Open the window and turn up the music to stay awake",
+     "th": "เปิดหน้าต่างและเปิดเพลงดังขึ้นเพื่อให้ตื่นอยู่"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Drikke en kopp kaffe og kjøre videre med en gang uten å stoppe",
+     "en": "Drink a cup of coffee and drive straight on without stopping",
+     "th": "ดื่มกาแฟหนึ่งแก้วแล้วขับต่อทันทีโดยไม่หยุดพัก"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Øke farten litt for å komme raskere frem, og hvile når du er fremme",
+     "en": "Speed up a little to arrive sooner, and rest when you get there",
+     "th": "เพิ่มความเร็วเล็กน้อยเพื่อไปถึงเร็วขึ้น แล้วค่อยพักเมื่อถึงที่หมาย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Frisk luft og musikk virker bare noen minutter. Kaffe tar tid å virke. Eneste virkelige løsning er søvn, så stans og hvil.",
+   "en": "Fresh air and music work for only a few minutes. Coffee takes time to work. The only real solution is sleep, so stop and rest.",
+   "th": "อากาศบริสุทธิ์และเสียงเพลงช่วยได้เพียงไม่กี่นาที กาแฟต้องใช้เวลากว่าจะออกฤทธิ์ ทางแก้จริงมีเพียงการนอน จึงควรหยุดพัก"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktpågivenhet); Trygg Trafikk om trøtthet (paragraf om trøtte førere ikke verifisert)",
+  "bildebrief": "Parkert bil på en rasteplass og en fører som lukker øynene"
+ },
+ {
+  "id": "VQ-10-36",
+  "tema": "Trøtthet",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvor langt kjører en bil i 100 km/t i løpet av tre sekunders mikrosøvn?",
+   "en": "How far does a car travel at 100 km/h during three seconds of micro-sleep?",
+   "th": "รถที่วิ่ง 100 กม./ชม. เคลื่อนที่ได้ไกลประมาณเท่าใดในระหว่างงีบหลับสั้น ๆ (mikrosøvn) สามวินาที?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Omtrent 80 meter",
+     "en": "About 80 metres",
+     "th": "ประมาณ 80 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Omtrent 8 meter",
+     "en": "About 8 metres",
+     "th": "ประมาณ 8 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Omtrent 30 meter",
+     "en": "About 30 metres",
+     "th": "ประมาณ 30 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Omtrent 300 meter",
+     "en": "About 300 metres",
+     "th": "ประมาณ 300 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "100 km/t er omtrent 28 meter i sekundet. På tre sekunder blir det rundt 80 meter uten at føreren styrer. Det er nok til å forlate vegen eller treffe møtende.",
+   "en": "100 km/h is about 28 metres per second. In three seconds that is around 80 metres with nobody steering. That is enough to leave the road or hit oncoming traffic.",
+   "th": "100 กม./ชม. เท่ากับประมาณ 28 เมตรต่อวินาที ใน 3 วินาทีรถวิ่งราว 80 เมตรโดยไม่มีใครควบคุม พอให้ตกถนนหรือชนรถที่สวนมา"
+  },
+  "kilde": "Regning: 100 km/t er omtrent 27,8 m/s; Trygg Trafikk om trøtthet; ingen paragraf",
+  "bildebrief": "Rett veg, bil med lukkede øyne hos fører i silhuett"
+ },
+ {
+  "id": "VQ-10-37",
+  "tema": "Forventninger i trafikken",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du har forkjørsrett i et kryss, men en bil fra sideveien kjører inn i full fart uten å vike. Hva er riktig?",
+   "en": "You have right of way at a junction, but a car from the side road drives in at full speed without giving way. What is correct?",
+   "th": "คุณมีสิทธิ์ไปก่อน (forkjørsrett) ในทางแยก แต่รถจากทางรองขับเข้ามาด้วยความเร็วโดยไม่ให้ทาง (vikeplikt) ข้อใดถูกต้อง?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du må likevel gjøre alt du kan for å unngå en ulykke, selv om du har forkjørsrett",
+     "en": "You must still do everything you can to avoid an accident, even though you have right of way",
+     "th": "คุณยังต้องทำทุกอย่างเพื่อหลีกเลี่ยงอุบัติเหตุ แม้คุณจะมีสิทธิ์ไปก่อน (forkjørsrett)"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du holder farten og tuter, siden du har forkjørsrett og det er den andres feil",
+     "en": "You keep your speed and sound the horn, since you have right of way and it is the other driver's fault",
+     "th": "คุณรักษาความเร็วและบีบแตร เพราะคุณมีสิทธิ์ไปก่อน และเป็นความผิดของอีกฝ่าย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du stopper alltid helt i ethvert kryss, selv om ingen kommer fra sideveien",
+     "en": "You always stop completely at every junction, even if nobody comes from the side road",
+     "th": "คุณหยุดสนิทเสมอในทุกทางแยก แม้ไม่มีรถมาจากทางรอง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du øker farten for å komme gjennom krysset før bilen fra sideveien rekker frem",
+     "en": "You speed up to get through the junction before the car from the side road reaches it",
+     "th": "คุณเร่งความเร็วเพื่อผ่านทางแยกไปก่อนที่รถจากทางรองจะมาถึง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Alle skal opptre aktpågivende, og du skal gjøre det du kan for å unngå ulykker. «Kongen» med forkjørsrett må også se seg for, siden «tjeneren» kan gjøre feil. Rett til å kjøre gir ikke rett til å treffe.",
+   "en": "Everyone must be attentive and do what they can to avoid accidents. The \"king\" with right of way must also look out, since the \"servant\" may make a mistake. Having the right to go does not give the right to collide.",
+   "th": "ทุกคนต้องระมัดระวังและทำทุกอย่างเพื่อหลีกเลี่ยงอุบัติเหตุ ผู้มีสิทธิ์ไปก่อน (ราชา, kongen) ก็ต้องมองรอบตัว เพราะผู้ที่ต้องให้ทาง (คนรับใช้, tjeneren) อาจทำผิดพลาด สิทธิ์ไปก่อนไม่ใช่สิทธิ์ที่จะชน"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktpågivenhet); Trafikkreglene om vikeplikt og forkjørsrett (paragraf i Trafikkreglene ikke verifisert)",
+  "bildebrief": "Kryss der sidebil kommer fort mot en bil på forkjørsvei"
+ },
+ {
+  "id": "VQ-10-38",
+  "tema": "HAV-regelen",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva legger vi i å være «aktpågivende» etter HAV-regelen?",
+   "en": "What do we mean by being \"attentive\" (aktpågivende) under the HAV rule?",
+   "th": "เราหมายถึงอะไรเมื่อบอกว่า \"ระมัดระวัง\" (aktpågivende) ตามหลัก HAV?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "At du hele tiden følger med og ser etter farer og andre trafikanter rundt deg",
+     "en": "That you keep paying attention the whole time and look out for hazards and other road users around you",
+     "th": "ว่าคุณคอยสังเกตและมองหาอันตรายและผู้ใช้ถนนอื่น ๆ รอบตัวอยู่ตลอดเวลา"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "At du viser hensyn til andre ved å slippe dem foran deg i trafikken",
+     "en": "That you show consideration to others by letting them in ahead of you in traffic",
+     "th": "ว่าคุณแสดงน้ำใจต่อผู้อื่นโดยให้พวกเขาไปก่อนคุณในการจราจร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "At du alltid kjører sakte, uansett hvilke forhold som møter deg på vegen",
+     "en": "That you always drive slowly, whatever conditions you meet on the road",
+     "th": "ว่าคุณขับช้าเสมอ ไม่ว่าจะเจอสภาพถนนแบบไหน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "At du bare kjører bil når du er helt uthvilt og i godt humør",
+     "en": "That you only drive when you are fully rested and in a good mood",
+     "th": "ว่าคุณขับรถเฉพาะเมื่อพักผ่อนเต็มที่และอารมณ์ดีเท่านั้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "HAV står for Hensynsfull, Aktpågivende og Varsom. Aktpågivende betyr å være våken, se fremover og forutse hva andre kan gjøre. Hensyn og fart er egne deler av regelen.",
+   "en": "HAV stands for considerate, attentive and careful. Attentive means being alert, looking ahead and predicting what others may do. Consideration and speed are separate parts of the rule.",
+   "th": "HAV ย่อมาจาก ใส่ใจผู้อื่น (Hensynsfull) ระมัดระวัง (Aktpågivende) และไม่ประมาท (Varsom) ระมัดระวังหมายถึงตื่นตัว มองไปข้างหน้า และคาดการณ์สิ่งที่ผู้อื่นอาจทำ ส่วนความใส่ใจและความเร็วเป็นอีกส่วนของหลักนี้"
+  },
+  "kilde": "Vegtrafikkloven § 3 (hensynsfull, aktpågivende og varsom); risikoforståelse i trafikkopplæringen",
+  "bildebrief": "Fører med blikket langt fremover i bytrafikk"
+ },
+ {
+  "id": "VQ-10-39",
+  "tema": "HAV-regelen",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal kjøre forbi en syklist på en smal veg med mye møtende trafikk. Hva gjør en hensynsfull og varsom sjåfør?",
+   "en": "You are about to pass a cyclist on a narrow road with a lot of oncoming traffic. What does a considerate and careful driver do?",
+   "th": "คุณกำลังจะแซงนักปั่นจักรยาน (syklist)บนถนนแคบที่มีรถสวนมาก คนขับที่ใส่ใจ (hensynsfull) และไม่ประมาท (varsom)จะทำอย่างไร?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Venter til det er trygt og gir syklisten god plass i sidled når du passerer",
+     "en": "Waits until it is safe and gives the cyclist plenty of room sideways when passing",
+     "th": "รอจนปลอดภัยและเว้นระยะข้างให้นักปั่นมาก ๆ เมื่อแซง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjører tett inntil syklisten for å rekke forbi før de møtende kommer frem",
+     "en": "Drives close to the cyclist to get past before the oncoming traffic arrives",
+     "th": "ขับชิดนักปั่นเพื่อแซงให้ทันก่อนที่รถสวนจะมาถึง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Tuter langt og lenge så syklisten skjønner at han skal flytte seg ut av vegen",
+     "en": "Sounds the horn long and hard so the cyclist understands he must move off the road",
+     "th": "บีบแตรยาว ๆ นาน ๆ ให้นักปั่นเข้าใจว่าต้องหลบออกจากถนน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Følger tett bak syklisten med høy fart til syklisten selv stanser og slipper deg forbi",
+     "en": "Follows close behind the cyclist at speed until the cyclist stops and lets you pass",
+     "th": "ขับตามติดหลังนักปั่นด้วยความเร็วสูงจนนักปั่นหยุดเองและให้คุณแซง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Syklister er sårbare, så du må gi god sideavstand og vente på sikker sjanse. Tuting og tett kjøring skaper fare. Hensyn og varsomhet går foran hastverk.",
+   "en": "Cyclists are vulnerable, so you must give good side clearance and wait for a safe chance. Honking and tailgating create danger. Consideration and care come before hurry.",
+   "th": "นักปั่นเป็นผู้ใช้ถนนที่เปราะบาง จึงต้องเว้นระยะข้างมากและรอจังหวะที่ปลอดภัย การบีบแตรและขับตามติดสร้างอันตราย ความใส่ใจและความระมัดระวังต้องมาก่อนความรีบ"
+  },
+  "kilde": "Vegtrafikkloven § 3 (hensynsfull, aktpågivende og varsom); Trafikkreglene om forbikjøring (paragraf ikke verifisert)",
+  "bildebrief": "Syklist langs vegkanten på en smal landevei"
+ },
+ {
+  "id": "VQ-10-40",
+  "tema": "Samspill i trafikken",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører mot et gangfelt og bilen foran deg bremser og stanser. Hva må du ikke gjøre?",
+   "en": "You drive towards a pedestrian crossing and the car ahead brakes and stops. What must you not do?",
+   "th": "คุณขับเข้าใกล้ทางม้าลาย (gangfelt)และรถคันหน้าเบรกแล้วหยุด คุณห้ามทำอะไร?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kjøre forbi den stansede bilen frem til gangfeltet",
+     "en": "Drive past the stopped car up to the pedestrian crossing",
+     "th": "ขับแซงรถที่หยุดอยู่ไปจนถึงทางม้าลาย (gangfelt)"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bremse og stanse bak bilen foran, uten å kjøre forbi",
+     "en": "Brake and stop behind the car in front, without driving past",
+     "th": "เบรกและหยุดอยู่หลังรถคันหน้า โดยไม่ขับแซง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Se etter gående som kan komme frem foran den stansede bilen",
+     "en": "Look out for pedestrians who may step out in front of the stopped car",
+     "th": "มองหาคนเดินเท้าที่อาจก้าวออกมาจากหน้ารถที่หยุดอยู่"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Holde god avstand til bilen foran og være klar til å stanse",
+     "en": "Keep a good distance to the car in front and be ready to stop",
+     "th": "รักษาระยะห่างจากรถคันหน้าและพร้อมหยุดเสมอ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Bilen foran kan skjule en gående som krysser. Du skal ikke kjøre forbi et kjøretøy som stanser foran et gangfelt. Samspill betyr å tenke på det du ikke ser.",
+   "en": "The car ahead can hide a pedestrian crossing. You must not overtake a vehicle that stops before a pedestrian crossing. Interaction means thinking about what you cannot see.",
+   "th": "รถคันหน้าอาจบังคนที่กำลังข้าม ห้ามแซงรถที่หยุดก่อนทางม้าลาย (gangfelt) การอยู่ร่วมกันบนถนนหมายถึงการคิดถึงสิ่งที่มองไม่เห็น"
+  },
+  "kilde": "Trafikkreglene, tema forbikjøring ved gangfelt (paragraf ikke verifisert)",
+  "bildebrief": "Bil som stanser før gangfelt og en ukjent bak den"
+ },
+ {
+  "id": "VQ-10-41",
+  "tema": "Distraksjon og holdninger",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva er riktig om bruk av håndfri mobiltelefon under kjøring?",
+   "en": "What is correct about using a hands-free phone while driving?",
+   "th": "ข้อใดถูกต้องเกี่ยวกับการใช้โทรศัพท์แบบแฮนด์ฟรี (håndfri)ขณะขับรถ?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Samtalen kan likevel ta oppmerksomheten fra trafikken og øke risikoen",
+     "en": "The conversation can still take your attention from traffic and increase the risk",
+     "th": "การสนทนายังอาจดึงความสนใจจากการจราจรและเพิ่มความเสี่ยง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Håndfri er helt like trygt som å ikke snakke i telefonen i det hele tatt",
+     "en": "Hands-free is exactly as safe as not talking on the phone at all",
+     "th": "แฮนด์ฟรี (håndfri) ปลอดภัยเท่ากับไม่คุยโทรศัพท์เลย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Håndfri er trygt, men bare når du kjører på motorveg i dagslys og uten trafikk",
+     "en": "Hands-free is safe, but only when you drive on a motorway in daylight and without traffic",
+     "th": "แฮนด์ฟรี (håndfri) ปลอดภัย แต่เฉพาะเมื่อขับบนมอเตอร์เวย์ (motorveg) ตอนกลางวันและไม่มีรถ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Håndfri bruk av mobiltelefon er forbudt for alle som kjører bil",
+     "en": "Hands-free use of a mobile phone is forbidden for everyone who drives a car",
+     "th": "ห้ามใช้โทรศัพท์มือถือแบบแฮนด์ฟรี (håndfri) สำหรับทุกคนที่ขับรถ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Håndfri er tillatt, men tankene er opptatt av samtalen, og du ser mindre av trafikken. Vurder om samtalen kan vente, spesielt i krevende trafikk.",
+   "en": "Hands-free is allowed, but your mind is on the call and you see less of the traffic. Consider whether the call can wait, especially in demanding traffic.",
+   "th": "แฮนด์ฟรี (håndfri)ทำได้ แต่ความคิดจดจ่ออยู่กับการสนทนา ทำให้เห็นการจราจรน้อยลง ควรพิจารณาว่ารอได้หรือไม่ โดยเฉพาะเมื่อการจราจรซับซ้อน"
+  },
+  "kilde": "Trafikkreglene, tema bruk av mobiltelefon under kjøring (paragraf ikke verifisert); Vegtrafikkloven § 3",
+  "bildebrief": "Hånd på rattet, øre-plugg og stor trafikk foran"
+ },
+ {
+  "id": "VQ-10-42",
+  "tema": "Helse og kjøring",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Medisinen du har fått fra legen har en rød trekant på pakningen. Hva betyr det?",
+   "en": "The medicine from your doctor has a red triangle on the packaging. What does it mean?",
+   "th": "ยาที่แพทย์สั่งให้มีรูปสามเหลี่ยมสีแดง (rød trekant)บนบรรจุภัณฑ์ หมายความว่าอย่างไร?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Medisinen kan påvirke kjøreevnen, og du må vurdere om du kan kjøre trygt",
+     "en": "The medicine may affect driving ability and you must judge whether you can drive safely",
+     "th": "ยานี้อาจมีผลต่อความสามารถในการขับรถ และคุณต้องพิจารณาว่าขับได้อย่างปลอดภัยหรือไม่"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Medisinen er helt trygg å kombinere med alkohol og tunge måltider",
+     "en": "The medicine is completely safe to combine with alcohol and heavy meals",
+     "th": "ยานี้ปลอดภัยโดยสิ้นเชิงที่จะใช้ร่วมกับแอลกอฮอล์และอาหารมื้อหนัก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Medisinen skal alltid tas på tom mage, helst før du legger deg",
+     "en": "The medicine must always be taken on an empty stomach, preferably before you go to bed",
+     "th": "ต้องกินยานี้ตอนท้องว่างเสมอ ควรกินก่อนนอน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Medisinen er bare beregnet på barn under tolv år, og voksne skal ikke bruke den",
+     "en": "The medicine is only intended for children under twelve, and adults must not use it",
+     "th": "ยานี้ออกแบบมาสำหรับเด็กอายุต่ำกว่าสิบสองปีเท่านั้น ผู้ใหญ่ห้ามใช้"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Rød trekant varsler om legemiddel som kan gi trøtthet eller redusert reaksjonsevne. Følg legens råd, og la bilen stå hvis du er usikker.",
+   "en": "A red triangle warns of a medicine that can cause drowsiness or reduced reaction. Follow your doctor's advice and leave the car if you are unsure.",
+   "th": "สามเหลี่ยมสีแดง (rød trekant)เตือนว่ายาอาจทำให้ง่วงหรือปฏิกิริยาตอบสนองช้าลง ปฏิบัติตามคำแนะนำของแพทย์ และอย่าขับรถหากไม่แน่ใจ"
+  },
+  "kilde": "Vegtrafikkloven, om førerens skikkethet (paragraf ikke verifisert); merking av legemidler med rød trekant",
+  "bildebrief": "Medisinpakke med tydelig rød trekant"
+ },
+ {
+  "id": "VQ-10-43",
+  "tema": "Sikt og fart",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Veien svinger skarpt, og du ser bare 40 meter fremover. Hvordan skal farten være?",
+   "en": "The road bends sharply and you can only see 40 metres ahead. What should your speed be?",
+   "th": "ถนนโค้งหักศอกและคุณมองเห็นไปข้างหน้าเพียง 40 เมตร ควรใช้ความเร็วอย่างไร?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Så lav at du kan stanse innenfor den delen av vegen du ser er fri",
+     "en": "Low enough that you can stop within the part of the road you can see is clear",
+     "th": "ต่ำพอที่จะหยุดได้ภายในช่วงถนนที่คุณเห็นว่าว่าง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Opp til fartsgrensen, så lenge du ikke ser noe farlig akkurat nå",
+     "en": "Up to the speed limit, as long as you do not see anything dangerous right now",
+     "th": "ได้ถึงความเร็วที่กำหนด ตราบใดที่ตอนนี้ยังไม่เห็นอะไรอันตราย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Så lav at du kan stanse innen 100 meter, selv om du bare ser 40 meter frem",
+     "en": "Low enough that you can stop within 100 metres, even if you can only see 40 metres ahead",
+     "th": "ต่ำพอที่จะหยุดได้ภายใน 100 เมตร แม้คุณจะเห็นไปข้างหน้าเพียง 40 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Samme fart som bilen foran deg, siden den også har kjørt her",
+     "en": "The same speed as the car in front of you, since it has driven here as well",
+     "th": "ความเร็วเท่ากับรถคันหน้า เพราะมันก็ขับผ่านที่นี่เหมือนกัน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fartsgrensen er et tak, ikke en anbefaling. Du må kunne stanse innenfor det du ser, for det kan stå et hinder rett bak svingen.",
+   "en": "The speed limit is a ceiling, not a recommendation. You must be able to stop within what you see, since an obstacle may be just round the bend.",
+   "th": "ขีดจำกัดความเร็ว (fartsgrense)เป็นเพดาน ไม่ใช่ค่าแนะนำ คุณต้องหยุดได้ภายในระยะที่เห็น เพราะอาจมีสิ่งกีดขวางอยู่หลังโค้ง"
+  },
+  "kilde": "Trafikkreglene, tema fart og sikt (paragraf ikke verifisert); Vegtrafikkloven § 3",
+  "bildebrief": "Skarp sving med skog på begge sider"
+ },
+ {
+  "id": "VQ-10-44",
+  "tema": "Observasjon",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal skifte til venstre felt. Speilet og sidespeilet viser tomt. Hva mangler for å være sikker?",
+   "en": "You will change to the left lane. The mirror and wing mirror show nothing. What is still missing?",
+   "th": "คุณจะเปลี่ยนไปเลนซ้าย กระจกมองหลังและกระจกข้างไม่เห็นอะไร อะไรที่ยังขาดเพื่อให้แน่ใจ?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Et blikk over venstre skulder for å sjekke blindsonen",
+     "en": "A glance over your left shoulder to check the blind spot",
+     "th": "เหลือบมองข้ามไหล่ซ้ายเพื่อเช็กจุดบอด (blindsone)"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Å tute kort for å varsle bilene bak om at du skifter felt",
+     "en": "To give a short honk to warn the cars behind that you are changing lanes",
+     "th": "บีบแตรสั้น ๆ เพื่อเตือนรถด้านหลังว่าคุณกำลังเปลี่ยนเลน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Å bremse kraftig ned slik at alle andre biler kommer forbi deg først",
+     "en": "To brake hard so that all other cars pass you first",
+     "th": "เบรกแรง ๆ ให้รถคันอื่นทั้งหมดผ่านคุณไปก่อน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Å øke farten og skifte felt raskt før noen rekker å reagere",
+     "en": "To speed up and change lanes quickly before anyone has time to react",
+     "th": "เร่งความเร็วและเปลี่ยนเลนอย่างรวดเร็วก่อนที่ใครจะทันตอบสนอง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Speilene har blindsoner der en bil eller motorsykkel kan skjules. Skuldersjekk tar bort risikoen, og du gir blinklys før du skifter.",
+   "en": "Mirrors have blind spots where a car or motorcycle can be hidden. A shoulder check removes the risk, and you signal before changing.",
+   "th": "กระจกมีจุดบอด (blindsone)ที่รถหรือมอเตอร์ไซค์อาจซ่อนอยู่ การมองข้ามไหล่ช่วยขจัดความเสี่ยง และต้องให้สัญญาณไฟ (blinklys)ก่อนเปลี่ยนเลน"
+  },
+  "kilde": "Trafikkreglene, tema feltskifte og signalgiving (paragraf ikke verifisert)",
+  "bildebrief": "Bil i sidespeil som ikke viser en motorsykkel i blindsonen"
+ },
+ {
+  "id": "VQ-10-45",
+  "tema": "Syn og fart",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva skjer med synsfeltet ditt når farten øker?",
+   "en": "What happens to your field of vision as speed increases?",
+   "th": "สนามการมองเห็น (synsfelt)ของคุณเป็นอย่างไรเมื่อความเร็วเพิ่มขึ้น?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Det blir smalere, så du ser mindre til sidene og får «tunnelsyn»",
+     "en": "It narrows, so you see less to the sides and get \"tunnel vision\"",
+     "th": "แคบลง ทำให้มองเห็นด้านข้างน้อยลงและเกิด \"สายตาเหมือนมองผ่านอุโมงค์\""
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Det blir bredere, så du oppdager flere biler og syklister fra sidene",
+     "en": "It gets wider, so you notice more cars and cyclists from the sides",
+     "th": "กว้างขึ้น คุณจึงสังเกตเห็นรถและนักปั่นจากด้านข้างได้มากขึ้น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Det forblir akkurat det samme uansett hvor fort du kjører eller hvor trøtt du er",
+     "en": "It stays exactly the same however fast you drive or however tired you are",
+     "th": "คงเดิมเหมือนเดิมทุกอย่าง ไม่ว่าคุณจะขับเร็วแค่ไหนหรือเหนื่อยแค่ไหน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du ser bedre rett frem, og sidene blir like skarpe som midten av synsfeltet",
+     "en": "You see better straight ahead, and the sides become as sharp as the centre of your view",
+     "th": "คุณมองเห็นตรงหน้าชัดขึ้น และด้านข้างก็ชัดเท่ากับกลางสนามการมองเห็น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Ved høyere fart snevres synsfeltet inn, og du oppdager fotgjengere, sykler og biler fra siden senere. Lavere fart gir bredere oversikt.",
+   "en": "At higher speed the field of vision narrows, and you notice pedestrians, bikes and cars from the side later. Lower speed gives a wider overview.",
+   "th": "เมื่อความเร็วสูงขึ้น สนามการมองเห็น (synsfelt)จะแคบลง ทำให้สังเกตเห็นคนเดินเท้า จักรยาน และรถจากด้านข้างช้าลง ความเร็วต่ำให้ภาพรวมกว้างกว่า"
+  },
+  "kilde": "Trafikkreglene, tema fart og sikt (paragraf ikke verifisert); Vegtrafikkloven § 3",
+  "bildebrief": "To bilder av samme gate: bred og smal synsvinkel"
+ },
+ {
+  "id": "VQ-10-46",
+  "tema": "Observasjon",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva er mest riktig om hvor du skal se når du kjører?",
+   "en": "What is most correct about where to look when driving?",
+   "th": "ข้อใดถูกต้องที่สุดเกี่ยวกับการมองขณะขับรถ?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Se langt frem og la blikket gå jevnlig mellom frem, sidene og speilene mens du kjører",
+     "en": "Look far ahead and let your gaze move regularly between ahead, the sides and the mirrors while you drive",
+     "th": "มองไกลไปข้างหน้าและเลื่อนสายตาไปมาระหว่างด้านหน้า ด้านข้าง และกระจก (speil) อย่างสม่ำเสมอขณะขับรถ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Se stivt på bilen rett foran for å holde jevn avstand hele tiden",
+     "en": "Stare fixedly at the car right in front to keep an even distance all the time",
+     "th": "จ้องรถคันหน้าอย่างเดียวเพื่อรักษาระยะห่างให้คงที่ตลอดเวลา"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Se mest i speilene så du alltid vet nøyaktig hva som kommer bakfra",
+     "en": "Look mostly in the mirrors so you always know exactly what is coming from behind",
+     "th": "มองกระจกเป็นหลักเพื่อให้รู้เสมอว่าอะไรกำลังมาจากด้านหลัง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Se rett ned i veibanen like foran panseret for å se alle hull og hindringer",
+     "en": "Look straight down at the road just in front of the bonnet to see every hole and obstacle",
+     "th": "มองลงไปที่ถนนตรงหน้ากระโปรงรถเพื่อดูหลุมและสิ่งกีดขวางทุกอย่าง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Langt blikk gir tid til å planlegge, og jevnlig skanning gir oversikt over hele situasjonen. Stirrer du på ett punkt, går du glipp av farer.",
+   "en": "A long view gives time to plan, and regular scanning gives the whole picture. If you stare at one point you miss dangers.",
+   "th": "การมองไกลให้เวลาวางแผน และการกวาดสายตาสม่ำเสมอให้เห็นภาพรวมทั้งหมด หากจ้องจุดเดียวจะพลาดอันตราย"
+  },
+  "kilde": "Trafikkreglene, tema fart og sikt (paragraf ikke verifisert); Vegtrafikkloven § 3",
+  "bildebrief": "Fører med blikk-linjer som går frem, til siden og til speil"
+ },
+ {
+  "id": "VQ-10-47",
+  "tema": "Sikt og lys",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Lav sol blender deg midt i en lang bakke og du ser dårlig. Hva er riktig?",
+   "en": "The low sun dazzles you in the middle of a long hill and you see poorly. What is correct?",
+   "th": "แสงอาทิตย์ต่ำทำให้คุณตาพร่าบนเนินยาวและมองเห็นไม่ชัด ข้อใดถูกต้อง?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Redusere farten, holde rutene rene, bruke solskjerm og stanse hvis du ikke ser",
+     "en": "Reduce speed, keep the windows clean, use the sun visor and stop if you cannot see",
+     "th": "ลดความเร็ว รักษากระจกให้สะอาด ใช้ที่บังแดด (solskjerm) และหยุดถ้ามองไม่เห็น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holde farten og stole på at de andre bilene ser deg og bremser i tide",
+     "en": "Keep your speed and trust that the other cars see you and brake in time",
+     "th": "รักษาความเร็วและเชื่อว่ารถคันอื่นจะเห็นคุณและเบรกทัน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Lukke øynene et øyeblikk for å hvile dem og fortsette uten å stanse",
+     "en": "Close your eyes for a moment to rest them and carry on without stopping",
+     "th": "หลับตาสักครู่เพื่อพักสายตาแล้วขับต่อไปโดยไม่หยุด"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Slå på nærlys så andre ser deg og kjøre videre som vanlig i samme fart gjennom bakken",
+     "en": "Switch on dipped headlights so others see you and carry on as normal at the same speed through the hill",
+     "th": "เปิดไฟต่ำ (nærlys) ให้คนอื่นเห็นคุณ แล้วขับต่อไปตามปกติด้วยความเร็วเดิมตลอดเนิน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når du ikke ser, kan du ikke unngå det du ikke ser. Skitne ruter sprer lyset og gjør det verre. Senk farten og stans hvis du ikke ser trafikken.",
+   "en": "When you cannot see, you cannot avoid what you cannot see. Dirty windows scatter the light and make it worse. Slow down and stop if you cannot see the traffic.",
+   "th": "เมื่อมองไม่เห็นก็หลีกสิ่งที่มองไม่เห็นไม่ได้ กระจกสกปรกทำให้แสงกระจายและแย่ลง ลดความเร็วและหยุดถ้ามองไม่เห็นการจราจร"
+  },
+  "kilde": "Trafikkreglene, tema fart og sikt (paragraf ikke verifisert); Vegtrafikkloven § 3",
+  "bildebrief": "Lav sol bak en bakketopp på en landevei"
+ },
+ {
+  "id": "VQ-10-48",
+  "tema": "Sikt i tåke",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "I tett tåke ser du lysene til bilen foran. Hvorfor er det dårlig å bare følge dem?",
+   "en": "In thick fog you can see the car ahead's lights. Why is it bad to simply follow them?",
+   "th": "ในหมอก (tåke) หนาคุณเห็นไฟของรถคันหน้า ทำไมการตามไฟนั้นเฉย ๆ จึงไม่ดี?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du kommer for nær, og den foran kan stoppe brått uten at du rekker å stanse i tide",
+     "en": "You get too close, and the car in front can stop suddenly without you being able to stop in time",
+     "th": "คุณเข้าใกล้เกินไปและรถคันหน้าอาจหยุดกะทันหันก่อนที่คุณจะหยุดทัน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Lysene på bilen foran tåler ikke tåke og kan slukke uten varsel til deg",
+     "en": "The lights on the car in front cannot handle fog and can go out without warning you",
+     "th": "ไฟของรถคันหน้าทนหมอกไม่ได้และอาจดับโดยไม่เตือนคุณ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bilen foran kjører alltid for fort i tåke, så du burde heller kjøre foran",
+     "en": "The car in front always drives too fast in fog, so you should rather drive in front",
+     "th": "รถคันหน้าขับเร็วเกินไปเสมอเมื่อมีหมอก คุณจึงควรขับนำหน้าแทน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Det er ulovlig å bruke lysene til en annen bil som ledelys når sikten er dårlig",
+     "en": "It is illegal to use another car's lights as a guide when visibility is poor",
+     "th": "การใช้ไฟของรถคันอื่นเป็นตัวนำทางเมื่อทัศนวิสัยแย่นั้นผิดกฎหมาย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Falsk trygghet er farlig, og i tåke er avstand og tilpasset fart nøkkelen. Bruk riktig lys og stol på egen sikt, ikke på bilens bremselys.",
+   "en": "False security is dangerous, and in fog distance and adapted speed are the key. Use the right lights and trust your own visibility, not the car's brake lights.",
+   "th": "ความรู้สึกปลอดภัยที่ผิดอันตราย ในหมอกระยะห่างและความเร็วที่เหมาะสมคือกุญแจสำคัญ ใช้ไฟให้ถูกต้องและเชื่อทัศนวิสัยของตัวเอง ไม่ใช่ไฟเบรก (bremselys)ของรถคันหน้า"
+  },
+  "kilde": "Trafikkreglene, tema fart og sikt i tåke (paragraf ikke verifisert); Vegtrafikkloven § 3",
+  "bildebrief": "Tåke på en rett veg med to baklys foran"
+ },
+ {
+  "id": "VQ-10-49",
+  "tema": "Sikt i kryss",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du står i en sidevei med vikeplikt, og en høy hekk skjuler trafikk fra venstre. Hva er riktig?",
+   "en": "You are in a side road with a give-way duty, and a tall hedge hides traffic from the left. What is correct?",
+   "th": "คุณอยู่ในทางรองที่ต้องให้ทาง (vikeplikt) และพุ่มไม้สูงบังรถจากทางซ้าย ข้อใดถูกต้อง?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Stans og kryp sakte frem til du ser nok til å kjøre trygt ut",
+     "en": "Stop and creep slowly forward until you can see enough to enter safely",
+     "th": "หยุดแล้วค่อย ๆ คืบไปข้างหน้าจนมองเห็นพอจะขับออกอย่างปลอดภัย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre ut raskt og bestemt, siden den som kommer fra venstre må vike for deg",
+     "en": "Pull out quickly and decisively, since whoever comes from the left must give way to you",
+     "th": "ขับออกไปอย่างรวดเร็วและมั่นใจ เพราะคนที่มาจากทางซ้ายต้องหลีกให้คุณ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Tute lenge først, så alle som kommer stanser før du kjører ut",
+     "en": "Sound the horn for a long time first, so everyone coming stops before you pull out",
+     "th": "บีบแตรนาน ๆ ก่อน เพื่อให้ทุกคนที่มาหยุดก่อนที่คุณจะขับออก"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre ut mens du ser kun mot høyre, siden hekken bare skjuler venstre",
+     "en": "Pull out while looking only to the right, since the hedge only hides the left",
+     "th": "ขับออกไปโดยมองแค่ทางขวา เพราะพุ่มไม้บังเฉพาะทางซ้าย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Vikeplikt gjelder også det du ikke ser. Du må ha oversikt før du kjører ut, og rolig frem-kryping gir sikt uten å sperre vegen.",
+   "en": "The give-way duty also applies to what you cannot see. You must have an overview before pulling out, and slow creeping gives a view without blocking the road.",
+   "th": "หน้าที่ให้ทาง (vikeplikt)ใช้กับสิ่งที่มองไม่เห็นด้วย คุณต้องเห็นภาพรวมก่อนขับออก และการคืบช้า ๆ ช่วยให้มองเห็นโดยไม่ขวางถนน"
+  },
+  "kilde": "Trafikkreglene, tema vikeplikt og sikt i kryss (paragraf ikke verifisert)",
+  "bildebrief": "Sideveg med hekk til venstre og forkjørsvei på tvers"
+ },
+ {
+  "id": "VQ-10-50",
+  "tema": "Sikt og avstand",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvorfor bør du holde større avstand bak en lastebil enn bak en personbil?",
+   "en": "Why should you keep more distance behind a lorry than behind a car?",
+   "th": "ทำไมควรเว้นระยะห่างจากรถบรรทุก (lastebil)มากกว่าจากรถยนต์ส่วนบุคคล?"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du ser mindre av vegen foran og får dermed mindre tid til å reagere",
+     "en": "You see less of the road ahead and therefore get less time to react",
+     "th": "คุณมองเห็นถนนข้างหน้าน้อยลงจึงมีเวลาตอบสนองน้อยลง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Lastebiler har alltid kortere bremselengde enn personbiler og stanser derfor brått",
+     "en": "Lorries always have a shorter braking distance than cars and therefore stop abruptly",
+     "th": "รถบรรทุกมีระยะเบรกสั้นกว่ารถยนต์เสมอ จึงหยุดกะทันหัน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Lastebiler kjører alltid raskere enn personbiler på samme veg",
+     "en": "Lorries always drive faster than cars on the same road",
+     "th": "รถบรรทุกขับเร็วกว่ารถยนต์เสมอบนถนนเส้นเดียวกัน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Det er forbudt å følge etter lastebiler på motorveg og motortrafikkveg",
+     "en": "It is forbidden to follow lorries on motorways and motor traffic roads",
+     "th": "ห้ามขับตามหลังรถบรรทุกบนมอเตอร์เวย์ (motorveg) และถนนสำหรับยานยนต์"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Bak en stor bil mister du oversikt over vegen foran, og du ser ikke hva som skjer før den foran bremser. Større avstand gir bedre sikt og mer tid.",
+   "en": "Behind a large vehicle you lose the overview of the road ahead and do not see what is happening until it brakes. More distance gives better view and more time.",
+   "th": "ด้านหลังรถคันใหญ่คุณเสียภาพรวมของถนนข้างหน้าและไม่เห็นว่าเกิดอะไรขึ้นจนกว่ารถจะเบรก ระยะห่างมากขึ้นให้มุมมองดีขึ้นและมีเวลามากขึ้น"
+  },
+  "kilde": "Trafikkreglene, tema avstand til kjøretøy foran (paragraf ikke verifisert); Vegtrafikkloven § 3",
+  "bildebrief": "Personbil bak lastebil, med sikt forbi lastebilen innsnevret"
+ }
+]
