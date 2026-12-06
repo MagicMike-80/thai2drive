@@ -1,0 +1,2652 @@
+[
+ {
+  "id": "VQ-03-01",
+  "tema": "Reaksjonslengde",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører 90 km/t og bruker 1 sekund på å reagere. Hvor lang er reaksjonslengden etter tommelfingerregelen (fart delt på 10, ganget med 3)? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "You drive at 90 km/h and need 1 second to react. What is the reaction distance using the rule of thumb (speed divided by 10, times 3)? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "คุณขับรถด้วยความเร็ว 90 กม./ชม. และใช้เวลา 1 วินาทีในการตอบสนอง ระยะปฏิกิริยา (reaksjonslengde) ตามสูตรคร่าวๆ (ความเร็วหาร 10 แล้วคูณ 3) คือเท่าใด สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "27 m",
+     "en": "27 m",
+     "th": "27 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "18 m",
+     "en": "18 m",
+     "th": "18 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "36 m",
+     "en": "36 m",
+     "th": "36 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "270 m",
+     "en": "270 m",
+     "th": "270 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "90 delt på 10 er 9, og 9 ganger 3 gir 27 meter. Bilen fortsetter altså omtrent 27 meter før du i det hele tatt begynner å bremse. Reaksjonslengden vokser jevnt med farten. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "90 divided by 10 is 9, and 9 times 3 gives 27 metres. So the car travels about 27 metres before you even start to brake. The reaction distance grows evenly with speed. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "90 หาร 10 ได้ 9 และ 9 คูณ 3 ได้ 27 เมตร นั่นคือรถยังวิ่งไปประมาณ 27 เมตรก่อนที่คุณจะเริ่มเบรกด้วยซ้ำ ระยะปฏิกิริยา (reaksjonslengde) เพิ่มขึ้นตามความเร็วในอัตราคงที่ นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Lærebok klasse B (reaksjonslengde, tommelfingerregel)",
+  "bildebrief": "Bil sett ovenfra på rett veg med målestokk i meter foran bilen, føreren med hendene på rattet"
+ },
+ {
+  "id": "VQ-03-02",
+  "tema": "Bremselengde",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva er bremselengden ved 60 km/t på tørr asfalt etter tommelfingerregelen (fart delt på 10, opphøyd i andre, delt på 2)? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "What is the braking distance at 60 km/h on dry asphalt using the rule of thumb (speed divided by 10, squared, divided by 2)? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "ระยะเบรก (bremselengde) ที่ความเร็ว 60 กม./ชม. บนถนนแอสฟัลต์แห้งตามสูตรคร่าวๆ (ความเร็วหาร 10 ยกกำลังสอง แล้วหาร 2) คือเท่าใด สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "18 m",
+     "en": "18 m",
+     "th": "18 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "36 m",
+     "en": "36 m",
+     "th": "36 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "12 m",
+     "en": "12 m",
+     "th": "12 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "180 m",
+     "en": "180 m",
+     "th": "180 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "60 delt på 10 er 6, 6 ganger 6 er 36, og delt på 2 gir 18 meter. Dette gjelder bare strekningen etter at du har begynt å bremse. Reaksjonslengden kommer i tillegg. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "60 divided by 10 is 6, 6 times 6 is 36, and divided by 2 gives 18 metres. This is only the distance after you have started braking. The reaction distance comes on top of that. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "60 หาร 10 ได้ 6, 6 คูณ 6 ได้ 36 และหาร 2 ได้ 18 เมตร นี่คือระยะหลังจากเริ่มเบรกแล้วเท่านั้น ระยะปฏิกิริยา (reaksjonslengde) ต้องบวกเพิ่มเข้าไปอีก นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Lærebok klasse B (bremselengde, tommelfingerregel)",
+  "bildebrief": "Bil med bremselys på tørr asfalt og bremsespor, målestokk i meter"
+ },
+ {
+  "id": "VQ-03-03",
+  "tema": "Stopplengde",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører 80 km/t på tørr asfalt og reagerer etter 1 sekund. Hva er stopplengden omtrent etter tommelfingerreglene? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "You drive at 80 km/h on dry asphalt and react after 1 second. What is the stopping distance using the rules of thumb? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "คุณขับรถด้วยความเร็ว 80 กม./ชม. บนถนนแอสฟัลต์แห้ง และใช้เวลาตอบสนอง 1 วินาที ระยะหยุดรถ (stopplengde) ตามสูตรคร่าวๆ ประมาณเท่าใด สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "ca. 56 m",
+     "en": "approx. 56 m",
+     "th": "ประมาณ 56 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "ca. 32 m",
+     "en": "approx. 32 m",
+     "th": "ประมาณ 32 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "ca. 104 m",
+     "en": "approx. 104 m",
+     "th": "ประมาณ 104 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "ca. 48 m",
+     "en": "approx. 48 m",
+     "th": "ประมาณ 48 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Reaksjonslengden er 24 meter (8 ganger 3), og bremselengden er 32 meter (8 ganger 8 delt på 2). Stopplengden er summen: 56 meter. Å se bare på bremselengden gir et altfor optimistisk svar. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "The reaction distance is 24 metres (8 times 3) and the braking distance is 32 metres (8 times 8 divided by 2). The stopping distance is the sum: 56 metres. Looking only at the braking distance gives an answer that is far too optimistic. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "ระยะปฏิกิริยา (reaksjonslengde) คือ 24 เมตร (8 คูณ 3) และระยะเบรก (bremselengde) คือ 32 เมตร (8 คูณ 8 หาร 2) ระยะหยุดรถ (stopplengde) คือผลรวม 56 เมตร ถ้าดูแค่ระยะเบรกจะได้คำตอบที่มองโลกในแง่ดีเกินไป นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Lærebok klasse B (stopplengde = reaksjonslengde + bremselengde, tommelfingerregel)",
+  "bildebrief": "Bil på landeveg med tre markeringer langs vegen som viser avstander, uten tall"
+ },
+ {
+  "id": "VQ-03-04",
+  "tema": "Reaksjonslengde og bremselengde ved dobbel fart",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Farten dobles fra 40 til 80 km/t på tørr veg. Hva skjer etter tommelfingerreglene med reaksjonslengden og bremselengden? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "The speed is doubled from 40 to 80 km/h on a dry road. What happens, using the rules of thumb, to the reaction distance and the braking distance? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "ความเร็วเพิ่มเป็นสองเท่าจาก 40 เป็น 80 กม./ชม. บนถนนแห้ง ระยะปฏิกิริยา (reaksjonslengde) และระยะเบรก (bremselengde) จะเป็นอย่างไร สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Reaksjonslengden dobles, og bremselengden firedobles",
+     "en": "The reaction distance doubles, and the braking distance becomes four times as long",
+     "th": "ระยะปฏิกิริยา (reaksjonslengde) เพิ่มเป็นสองเท่า และระยะเบรก (bremselengde) เพิ่มเป็นสี่เท่า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Både reaksjonslengden og bremselengden blir doblet",
+     "en": "Both the reaction distance and the braking distance double in length",
+     "th": "ทั้งระยะปฏิกิริยา (reaksjonslengde) และระยะเบรก (bremselengde) เพิ่มเป็นสองเท่า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Reaksjonslengden firedobles, og bremselengden dobles",
+     "en": "The reaction distance becomes four times as long, and the braking distance doubles",
+     "th": "ระยะปฏิกิริยา (reaksjonslengde) เพิ่มเป็นสี่เท่า และระยะเบรก (bremselengde) เพิ่มเป็นสองเท่า"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Både reaksjonslengden og bremselengden blir firedoblet",
+     "en": "Both the reaction distance and the braking distance become four times as long",
+     "th": "ทั้งระยะปฏิกิริยา (reaksjonslengde) และระยะเบรก (bremselengde) เพิ่มเป็นสี่เท่า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Reaksjonslengden følger tiden du bruker, så den vokser like mye som farten. Bremselengden vokser med farten ganget med seg selv. Dobler du farten, blir den derfor fire ganger så lang. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "The reaction distance depends on the time you use, so it grows in step with speed. The braking distance grows with speed multiplied by itself. If you double the speed, it becomes four times as long. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "ระยะปฏิกิริยา (reaksjonslengde) ขึ้นกับเวลาที่ใช้ จึงเพิ่มตามความเร็วโดยตรง ส่วนระยะเบรก (bremselengde) เพิ่มตามความเร็วคูณตัวเอง ถ้าความเร็วเพิ่มเป็นสองเท่า ระยะเบรกจะเพิ่มเป็นสี่เท่า นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Lærebok klasse B (fysikk og stopplengde, tommelfingerregel)",
+  "bildebrief": "To like biler side om side på rett veg, den ene med lengre bremsespor"
+ },
+ {
+  "id": "VQ-03-05",
+  "tema": "Bevegelsesenergi",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du øker farten fra 30 til 90 km/t. Hvor mange ganger større blir bilens bevegelsesenergi?",
+   "en": "You increase your speed from 30 to 90 km/h. How many times larger does the car's kinetic energy become?",
+   "th": "คุณเพิ่มความเร็วจาก 30 เป็น 90 กม./ชม. พลังงานจลน์ (bevegelsesenergi) ของรถจะเพิ่มขึ้นกี่เท่า"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Ni ganger",
+     "en": "Nine times",
+     "th": "เก้าเท่า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Tre ganger",
+     "en": "Three times",
+     "th": "สามเท่า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Seks ganger",
+     "en": "Six times",
+     "th": "หกเท่า"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Tolv ganger",
+     "en": "Twelve times",
+     "th": "สิบสองเท่า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Bevegelsesenergien følger farten ganget med seg selv. Tredobles farten, blir energien 3 ganger 3, altså ni ganger større. Det er energien som må tas opp i en kollisjon, og den avgjør hvor store skadene blir.",
+   "en": "Kinetic energy follows speed multiplied by itself. If speed triples, energy becomes 3 times 3, that is nine times larger. This is the energy that has to be absorbed in a crash, and it decides how bad the damage is.",
+   "th": "พลังงานจลน์ (bevegelsesenergi) เพิ่มตามความเร็วคูณตัวเอง ถ้าความเร็วเพิ่มเป็นสามเท่า พลังงานจะเป็น 3 คูณ 3 คือเก้าเท่า พลังงานนี้ต้องถูกดูดซับในการชน และเป็นตัวกำหนดความรุนแรงของความเสียหาย"
+  },
+  "kilde": "Lærebok klasse B (fart og energi)",
+  "bildebrief": "Tre like biler i rekke på en veg med økende størrelse på skyggene bak seg"
+ },
+ {
+  "id": "VQ-03-06",
+  "tema": "Stopplengde ved 50 km/t",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører 50 km/t på tørr asfalt og reagerer etter 1 sekund. Hva er stopplengden omtrent? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "You drive at 50 km/h on dry asphalt and react after 1 second. What is the stopping distance approximately? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "คุณขับรถด้วยความเร็ว 50 กม./ชม. บนถนนแอสฟัลต์แห้ง และตอบสนองใน 1 วินาที ระยะหยุดรถ (stopplengde) ประมาณเท่าใด สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "ca. 28 m",
+     "en": "approx. 28 m",
+     "th": "ประมาณ 28 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "ca. 15 m",
+     "en": "approx. 15 m",
+     "th": "ประมาณ 15 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "ca. 12 m",
+     "en": "approx. 12 m",
+     "th": "ประมาณ 12 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "ca. 40 m",
+     "en": "approx. 40 m",
+     "th": "ประมาณ 40 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Reaksjonslengden er 15 meter (5 ganger 3), og bremselengden er 12,5 meter (5 ganger 5 delt på 2). Til sammen blir det omtrent 28 meter. Den første delen skjer før du har trykket på bremsen. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "The reaction distance is 15 metres (5 times 3) and the braking distance is 12.5 metres (5 times 5 divided by 2). Together that is about 28 metres. The first part happens before you have touched the brake. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "ระยะปฏิกิริยา (reaksjonslengde) คือ 15 เมตร (5 คูณ 3) และระยะเบรก (bremselengde) คือ 12.5 เมตร (5 คูณ 5 หาร 2) รวมประมาณ 28 เมตร ช่วงแรกเกิดขึ้นก่อนที่คุณจะแตะเบรกด้วยซ้ำ นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Lærebok klasse B (stopplengde, tommelfingerregel)",
+  "bildebrief": "Boligveg med fartshump og en fotball som ligger i vegkanten"
+ },
+ {
+  "id": "VQ-03-07",
+  "tema": "Veggrep og stopplengde",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Veien blir plutselig glatt på grunn av regn og løv. Hvilken av disse lengdene påvirkes IKKE av at veien er glatt?",
+   "en": "The road suddenly becomes slippery because of rain and leaves. Which of these distances is NOT affected by the road being slippery?",
+   "th": "ถนนลื่นขึ้นอย่างกะทันหันเพราะฝนและใบไม้ ระยะใดต่อไปนี้ไม่ได้รับผลกระทบจากการที่ถนนลื่น"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Reaksjonslengden før du begynner å bremse",
+     "en": "The reaction distance before you start to brake",
+     "th": "ระยะปฏิกิริยา (reaksjonslengde) ก่อนที่คุณจะเริ่มเบรก"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bremselengden etter at du har begynt å bremse",
+     "en": "The braking distance after you have started to brake",
+     "th": "ระยะเบรก (bremselengde) หลังจากที่คุณเริ่มเบรกแล้ว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Stopplengden fra du ser faren til bilen står stille",
+     "en": "The stopping distance from seeing the danger until the car stands still",
+     "th": "ระยะหยุดรถ (stopplengde) ตั้งแต่เห็นอันตรายจนรถหยุดนิ่ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Lengden bilen sklir med låste hjul på glatt veg",
+     "en": "The distance the car skids with locked wheels on a slippery road",
+     "th": "ระยะที่รถไถลเมื่อล้อล็อกบนถนนลื่น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Reaksjonslengden er strekningen du kjører mens du oppdager faren og flytter foten. Den avhenger av fart og reaksjonstid, ikke av veggrepet. Bremselengden og stopplengden blir lengre når veien er glatt.",
+   "en": "The reaction distance is how far you travel while you notice the danger and move your foot. It depends on speed and reaction time, not on grip. The braking distance and the stopping distance both get longer on a slippery road.",
+   "th": "ระยะปฏิกิริยา (reaksjonslengde) คือระยะที่คุณขับไปในขณะที่สังเกตเห็นอันตรายและขยับเท้า ขึ้นกับความเร็วและเวลาตอบสนอง ไม่ขึ้นกับแรงยึดเกาะ (veggrep) ถนน ส่วนระยะเบรก (bremselengde) และระยะหยุดรถ (stopplengde) จะยาวขึ้นเมื่อถนนลื่น"
+  },
+  "kilde": "Lærebok klasse B (stopplengde og veggrep)",
+  "bildebrief": "Bil på våt veg med løv og vanndråper på frontruten"
+ },
+ {
+  "id": "VQ-03-08",
+  "tema": "Reaksjonstid i sekunder",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører 72 km/t, som tilsvarer 20 meter i sekundet. Du trenger 1,5 sekund for å reagere. Hvor langt kjører du før du begynner å bremse?",
+   "en": "You drive at 72 km/h, which equals 20 metres per second. You need 1.5 seconds to react. How far do you travel before you start to brake?",
+   "th": "คุณขับรถด้วยความเร็ว 72 กม./ชม. ซึ่งเท่ากับ 20 เมตรต่อวินาที และต้องใช้เวลา 1.5 วินาทีในการตอบสนอง คุณจะขับไปไกลเท่าใดก่อนเริ่มเบรก"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "30 m",
+     "en": "30 m",
+     "th": "30 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "20 m",
+     "en": "20 m",
+     "th": "20 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "40 m",
+     "en": "40 m",
+     "th": "40 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "108 m",
+     "en": "108 m",
+     "th": "108 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "20 meter i sekundet i 1,5 sekund gir 30 meter. Reaksjonstiden regnes i sekunder, og bilen beveger seg hele tiden. Selv en kort forsinkelse blir til mange meter ved vanlig landeveisfart.",
+   "en": "20 metres per second for 1.5 seconds gives 30 metres. Reaction time is counted in seconds, and the car keeps moving all the time. Even a short delay becomes many metres at normal country road speed.",
+   "th": "20 เมตรต่อวินาทีเป็นเวลา 1.5 วินาทีเท่ากับ 30 เมตร เวลาตอบสนองนับเป็นวินาที และรถเคลื่อนที่ตลอดเวลา แม้ความล่าช้าเพียงสั้นๆ ก็กลายเป็นหลายเมตรที่ความเร็วบนถนนทั่วไป"
+  },
+  "kilde": "Lærebok klasse B (reaksjonstid og fart)",
+  "bildebrief": "Sjåfør som ser en elg i vegkanten langt fremme, hender på rattet"
+ },
+ {
+  "id": "VQ-03-09",
+  "tema": "Stopplengde ved 100 km/t",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører 100 km/t på tørr asfalt og reagerer etter 1 sekund. Hva er stopplengden omtrent etter tommelfingerreglene? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "You drive at 100 km/h on dry asphalt and react after 1 second. What is the stopping distance using the rules of thumb? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "คุณขับรถด้วยความเร็ว 100 กม./ชม. บนถนนแอสฟัลต์แห้ง และตอบสนองใน 1 วินาที ระยะหยุดรถ (stopplengde) ตามสูตรคร่าวๆ ประมาณเท่าใด สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "ca. 80 m",
+     "en": "approx. 80 m",
+     "th": "ประมาณ 80 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "ca. 50 m",
+     "en": "approx. 50 m",
+     "th": "ประมาณ 50 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "ca. 65 m",
+     "en": "approx. 65 m",
+     "th": "ประมาณ 65 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "ca. 100 m",
+     "en": "approx. 100 m",
+     "th": "ประมาณ 100 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Reaksjonslengden er 30 meter (10 ganger 3), og bremselengden er 50 meter (10 ganger 10 delt på 2). Summen er 80 meter. 50 meter er bare bremselengden. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "The reaction distance is 30 metres (10 times 3) and the braking distance is 50 metres (10 times 10 divided by 2). The sum is 80 metres. 50 metres is only the braking distance. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "ระยะปฏิกิริยา (reaksjonslengde) คือ 30 เมตร (10 คูณ 3) และระยะเบรก (bremselengde) คือ 50 เมตร (10 คูณ 10 หาร 2) รวมเป็น 80 เมตร ส่วน 50 เมตรคือระยะเบรกเท่านั้น นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Lærebok klasse B (stopplengde, tommelfingerregel)",
+  "bildebrief": "Motorveg med bil i kjørefeltet og stolper langs vegen"
+ },
+ {
+  "id": "VQ-03-10",
+  "tema": "Stopplengde ved 40 km/t",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "En bil kjører 40 km/t i et boligområde på tørr asfalt. Reaksjonstiden er 1 sekund. Omtrent hvor lang er stopplengden? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "A car drives at 40 km/h in a residential area on dry asphalt. The reaction time is 1 second. About how long is the stopping distance? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "รถคันหนึ่งขับด้วยความเร็ว 40 กม./ชม. ในย่านที่อยู่อาศัยบนถนนแอสฟัลต์แห้ง เวลาตอบสนองคือ 1 วินาที ระยะหยุดรถ (stopplengde) ประมาณเท่าใด สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "ca. 20 m",
+     "en": "approx. 20 m",
+     "th": "ประมาณ 20 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "ca. 8 m",
+     "en": "approx. 8 m",
+     "th": "ประมาณ 8 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "ca. 12 m",
+     "en": "approx. 12 m",
+     "th": "ประมาณ 12 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "ca. 28 m",
+     "en": "approx. 28 m",
+     "th": "ประมาณ 28 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Reaksjonslengden er 12 meter (4 ganger 3), og bremselengden er 8 meter (4 ganger 4 delt på 2). Stopplengden blir omtrent 20 meter. Bremselengden alene, 8 meter, er bare under halvparten av dette. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "The reaction distance is 12 metres (4 times 3) and the braking distance is 8 metres (4 times 4 divided by 2). The stopping distance is about 20 metres. The braking distance alone, 8 metres, is less than half of this. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "ระยะปฏิกิริยา (reaksjonslengde) คือ 12 เมตร (4 คูณ 3) และระยะเบรก (bremselengde) คือ 8 เมตร (4 คูณ 4 หาร 2) ระยะหยุดรถ (stopplengde) ประมาณ 20 เมตร ระยะเบรกอย่างเดียวคือ 8 เมตรซึ่งน้อยกว่าครึ่งหนึ่งของระยะนี้ นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Lærebok klasse B (stopplengde, tommelfingerregel)",
+  "bildebrief": "Boligveg med parkerte biler og et barn som sykler på fortauet"
+ },
+ {
+  "id": "VQ-03-11",
+  "tema": "Stopplengde mot hinder",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Et barn løper ut i vegen 30 meter foran deg. Veien er tørr, og du trenger 1 sekund for å reagere. Hvilken av disse fartene gjør at du akkurat rekker å stanse før barnet? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "A child runs out into the road 30 metres ahead of you. The road is dry and you need 1 second to react. At which of these speeds can you just manage to stop before reaching the child? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "เด็กวิ่งออกมาบนถนนห่างจากคุณไปข้างหน้า 30 เมตร ถนนแห้งและคุณใช้เวลา 1 วินาทีในการตอบสนอง ที่ความเร็วใดต่อไปนี้คุณหยุดรถได้ทันก่อนถึงเด็ก สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "50 km/t",
+     "en": "50 km/h",
+     "th": "50 กม./ชม."
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "60 km/t",
+     "en": "60 km/h",
+     "th": "60 กม./ชม."
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "70 km/t",
+     "en": "70 km/h",
+     "th": "70 กม./ชม."
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "100 km/t",
+     "en": "100 km/h",
+     "th": "100 กม./ชม."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Ved 50 km/t er stopplengden omtrent 28 meter, så du stanser før barnet. Ved 60 km/t er den omtrent 36 meter, og du treffer barnet. Høyere fart gir enda lengre stopplengde. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "At 50 km/h the stopping distance is about 28 metres, so you stop before the child. At 60 km/h it is about 36 metres and you hit the child. Higher speeds give an even longer stopping distance. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "ที่ 50 กม./ชม. ระยะหยุดรถ (stopplengde) ประมาณ 28 เมตร คุณจึงหยุดก่อนถึงเด็ก ที่ 60 กม./ชม. ระยะประมาณ 36 เมตร และคุณจะชนเด็ก ความเร็วที่สูงกว่านี้ทำให้ระยะหยุดรถยาวขึ้นไปอีก นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Vegtrafikkloven § 3; Lærebok klasse B (stopplengde, tommelfingerregel)",
+  "bildebrief": "Boliggate sett bakfra fra førerplass, ball i vegkanten, ingen barn synlig"
+ },
+ {
+  "id": "VQ-03-12",
+  "tema": "Tilpasset fart i tåke",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det er tåke, og sikten er 40 meter. Veien er tørr, og du trenger 1 sekund for å reagere. Hva er den høyeste av disse fartene som lar deg stanse innenfor den synlige strekningen? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "It is foggy and visibility is 40 metres. The road is dry and you need 1 second to react. What is the highest of these speeds that lets you stop within the visible distance? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "มีหมอก ทัศนวิสัย (sikt) เหลือ 40 เมตร ถนนแห้งและคุณใช้เวลา 1 วินาทีในการตอบสนอง ความเร็วสูงสุดในตัวเลือกใดที่ยังทำให้คุณหยุดรถได้ภายในระยะที่มองเห็น สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "60 km/t",
+     "en": "60 km/h",
+     "th": "60 กม./ชม."
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "70 km/t",
+     "en": "70 km/h",
+     "th": "70 กม./ชม."
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "80 km/t",
+     "en": "80 km/h",
+     "th": "80 กม./ชม."
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "110 km/t",
+     "en": "110 km/h",
+     "th": "110 กม./ชม."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Ved 60 km/t er stopplengden omtrent 36 meter, som er innenfor 40 meter. Ved 70 km/t er den omtrent 46 meter, og du rekker ikke å stanse. Du skal alltid kunne stanse innen den delen av vegen du ser. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "At 60 km/h the stopping distance is about 36 metres, which is within 40 metres. At 70 km/h it is about 46 metres and you cannot stop in time. You must always be able to stop within the part of the road you can see. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "ที่ 60 กม./ชม. ระยะหยุดรถ (stopplengde) ประมาณ 36 เมตร ซึ่งอยู่ในระยะ 40 เมตร ที่ 70 กม./ชม. ระยะประมาณ 46 เมตร และคุณหยุดไม่ทัน คุณต้องหยุดรถได้ภายในส่วนของถนนที่มองเห็นเสมอ นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Trafikkreglene § 13; Lærebok klasse B (stopplengde, tommelfingerregel)",
+  "bildebrief": "Landeveg i tett tåke der bare de nærmeste stolpene er synlige"
+ },
+ {
+  "id": "VQ-03-13",
+  "tema": "Mobil og reaksjonslengde",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører 90 km/t, som er 25 meter i sekundet, og ser ned på mobilen i 2 sekunder. Omtrent hvor langt kjører bilen uten at du følger med på vegen?",
+   "en": "You drive at 90 km/h, which is 25 metres per second, and look down at your phone for 2 seconds. About how far does the car travel without you watching the road?",
+   "th": "คุณขับรถด้วยความเร็ว 90 กม./ชม. ซึ่งเท่ากับ 25 เมตรต่อวินาที และก้มมองโทรศัพท์ 2 วินาที รถวิ่งไปประมาณกี่เมตรโดยที่คุณไม่ได้มองถนน"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "ca. 50 m",
+     "en": "approx. 50 m",
+     "th": "ประมาณ 50 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "ca. 25 m",
+     "en": "approx. 25 m",
+     "th": "ประมาณ 25 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "ca. 36 m",
+     "en": "approx. 36 m",
+     "th": "ประมาณ 36 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "ca. 180 m",
+     "en": "approx. 180 m",
+     "th": "ประมาณ 180 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "25 meter i sekundet i 2 sekunder gir 50 meter. På den strekningen kan du ikke reagere på noe som skjer foran deg. Å bruke mobilen uten handsfree under kjøring er også forbudt.",
+   "en": "25 metres per second for 2 seconds gives 50 metres. Over that distance you cannot react to anything happening ahead. Using a phone while driving without hands-free is also prohibited.",
+   "th": "25 เมตรต่อวินาทีเป็นเวลา 2 วินาทีเท่ากับ 50 เมตร ตลอดระยะนั้นคุณไม่สามารถตอบสนองต่อสิ่งที่เกิดขึ้นข้างหน้าได้ และการใช้โทรศัพท์ขณะขับรถโดยไม่ใช้แฮนด์ฟรีก็ผิดกฎหมายด้วย"
+  },
+  "kilde": "Vegtrafikkloven § 3; Lærebok klasse B (reaksjonslengde)",
+  "bildebrief": "Hånd som holder mobil nær rattet, vegen sees uskarpt gjennom frontruten"
+ },
+ {
+  "id": "VQ-03-14",
+  "tema": "Trøtthet og reaksjonstid",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du er veldig sliten, og reaksjonstiden din er 2 sekunder i stedet for 1. Du kjører 108 km/t, som er 30 meter i sekundet. Hvor mye lengre blir reaksjonslengden?",
+   "en": "You are very tired and your reaction time is 2 seconds instead of 1. You drive at 108 km/h, which is 30 metres per second. How much longer does the reaction distance become?",
+   "th": "คุณเหนื่อยมาก เวลาตอบสนองของคุณคือ 2 วินาทีแทนที่จะเป็น 1 วินาที คุณขับด้วยความเร็ว 108 กม./ชม. ซึ่งเท่ากับ 30 เมตรต่อวินาที ระยะปฏิกิริยา (reaksjonslengde) จะยาวขึ้นกี่เมตร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "30 m",
+     "en": "30 m",
+     "th": "30 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "60 m",
+     "en": "60 m",
+     "th": "60 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "15 m",
+     "en": "15 m",
+     "th": "15 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "120 m",
+     "en": "120 m",
+     "th": "120 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Med 1 sekund er reaksjonslengden 30 meter, og med 2 sekunder er den 60 meter. Forskjellen er altså 30 meter ekstra før du begynner å bremse. Tretthet og rus gjør reaksjonstiden lengre.",
+   "en": "With 1 second the reaction distance is 30 metres and with 2 seconds it is 60 metres. The difference is 30 extra metres before you start to brake. Fatigue and intoxication make reaction time longer.",
+   "th": "เมื่อใช้เวลา 1 วินาที ระยะปฏิกิริยา (reaksjonslengde) คือ 30 เมตร และเมื่อใช้ 2 วินาทีคือ 60 เมตร ผลต่างคือเพิ่มอีก 30 เมตรก่อนที่คุณจะเริ่มเบรก ความเหนื่อยล้าและการเมาทำให้เวลาตอบสนองนานขึ้น"
+  },
+  "kilde": "Vegtrafikkloven § 3; Lærebok klasse B (reaksjonstid)",
+  "bildebrief": "Sjåfør med tunge øyelokk og gjesp ved rattet, nattveg og gule striper"
+ },
+ {
+  "id": "VQ-03-15",
+  "tema": "Fart i kurver",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører gjennom en kurve og dobler farten uten at svingen endres. Hvor mange ganger større blir kreftene som må holde bilen på vegen?",
+   "en": "You drive through a curve and double your speed without the curve changing. How many times larger do the forces holding the car on the road become?",
+   "th": "คุณขับผ่านโค้งและเพิ่มความเร็วเป็นสองเท่าโดยที่โค้งไม่เปลี่ยน แรงที่ต้องยึดรถให้อยู่บนถนนจะเพิ่มขึ้นกี่เท่า"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Fire ganger",
+     "en": "Four times",
+     "th": "สี่เท่า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "To ganger",
+     "en": "Two times",
+     "th": "สองเท่า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Tre ganger",
+     "en": "Three times",
+     "th": "สามเท่า"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Seksten ganger",
+     "en": "Sixteen times",
+     "th": "สิบหกเท่า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Sidekreftene i en kurve vokser med farten ganget med seg selv. Dobbel fart gir derfor fire ganger så store krefter. Dekkene har bare et begrenset veggrep, så litt for høy fart kan være nok til å miste kontrollen.",
+   "en": "The sideways forces in a curve grow with speed multiplied by itself. Double speed therefore gives four times the force. The tyres have only limited grip, so slightly too high a speed can be enough to lose control.",
+   "th": "แรงด้านข้างในโค้งเพิ่มตามความเร็วคูณตัวเอง ความเร็วสองเท่าจึงทำให้แรงเพิ่มเป็นสี่เท่า ยางมีแรงยึดเกาะ (veggrep) จำกัด ดังนั้นความเร็วที่สูงเกินไปเพียงเล็กน้อยก็อาจทำให้เสียการควบคุมได้"
+  },
+  "kilde": "Lærebok klasse B (kurvekjøring og fysikk)",
+  "bildebrief": "Bil sett ovenfra i en skarp høyresving med piler som peker utover"
+ },
+ {
+  "id": "VQ-03-16",
+  "tema": "Bremselengde ved 70 km/t",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva er bremselengden omtrent ved 70 km/t på tørr asfalt etter tommelfingerregelen (fart delt på 10, opphøyd i andre, delt på 2)? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "What is the braking distance approximately at 70 km/h on dry asphalt using the rule of thumb (speed divided by 10, squared, divided by 2)? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "ระยะเบรก (bremselengde) ที่ความเร็ว 70 กม./ชม. บนถนนแอสฟัลต์แห้งประมาณเท่าใดตามสูตรคร่าวๆ (ความเร็วหาร 10 ยกกำลังสอง แล้วหาร 2) สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "ca. 25 m",
+     "en": "approx. 25 m",
+     "th": "ประมาณ 25 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "ca. 49 m",
+     "en": "approx. 49 m",
+     "th": "ประมาณ 49 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "ca. 14 m",
+     "en": "approx. 14 m",
+     "th": "ประมาณ 14 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "ca. 35 m",
+     "en": "approx. 35 m",
+     "th": "ประมาณ 35 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "70 delt på 10 er 7, 7 ganger 7 er 49, og delt på 2 gir omtrent 25 meter. 49 meter er verdien før du deler på 2. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "70 divided by 10 is 7, 7 times 7 is 49, and divided by 2 gives about 25 metres. 49 metres is the value before dividing by 2. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "70 หาร 10 ได้ 7, 7 คูณ 7 ได้ 49 และหาร 2 ได้ประมาณ 25 เมตร ส่วน 49 เมตรคือค่าก่อนหาร 2 นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Lærebok klasse B (bremselengde, tommelfingerregel)",
+  "bildebrief": "Bil med tydelig bremselys på en tørr landeveg"
+ },
+ {
+  "id": "VQ-03-17",
+  "tema": "Vilt og skumring",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører på en strekning med viltskilt i skumringen. Hva er riktig å gjøre?",
+   "en": "You are driving on a stretch with a wildlife warning sign at dusk. What is the correct thing to do?",
+   "th": "คุณขับรถบนช่วงถนนที่มีป้ายเตือนสัตว์ป่า (viltskilt) ในช่วงพลบค่ำ สิ่งที่ถูกต้องคือข้อใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Redusere farten og følge nøye med i vegkanten",
+     "en": "Reduce speed and watch the roadside closely",
+     "th": "ลดความเร็วและมองดูข้างทางอย่างระมัดระวัง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holde fartsgrensen og stole på at dyrene holder seg unna",
+     "en": "Keep to the speed limit and trust that the animals stay away",
+     "th": "ขับตามความเร็วจำกัด (fartsgrense) และเชื่อว่าสัตว์จะอยู่ห่างออกไป"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre fortere for å komme raskt gjennom strekningen",
+     "en": "Drive faster to get through the stretch quickly",
+     "th": "ขับให้เร็วขึ้นเพื่อผ่านช่วงถนนนั้นอย่างรวดเร็ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Blinke med nærlys for å skremme dyrene bort",
+     "en": "Flash the dipped beam to scare the animals away",
+     "th": "กะพริบไฟต่ำเพื่อไล่สัตว์ให้หนีไป"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Skiltet varsler at det er fare for vilt, og i skumring og mørke er dyrene vanskelige å se. Lavere fart gir mer tid til å reagere og kortere stopplengde. Fartsgrensen er bare en øvre grense.",
+   "en": "The sign warns of wildlife, and at dusk and in the dark the animals are hard to see. A lower speed gives more time to react and a shorter stopping distance. The speed limit is only an upper limit.",
+   "th": "ป้ายเตือนว่ามีสัตว์ป่าอาจข้ามถนน และในช่วงพลบค่ำและมืดมองเห็นสัตว์ได้ยาก ความเร็วที่ต่ำลงให้เวลาตอบสนองมากขึ้นและระยะหยุดรถ (stopplengde) สั้นลง ความเร็วจำกัด (fartsgrense) เป็นเพียงขีดสูงสุดเท่านั้น"
+  },
+  "kilde": "Trafikkreglene § 13; Skiltforskriften (varselskilt for vilt, paragraf ikke verifisert)",
+  "bildebrief": "Landeveg i skumring med skog på begge sider og et lysende øye i vegkanten"
+ },
+ {
+  "id": "VQ-03-18",
+  "tema": "Vannplaning årsak",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva er årsaken til at vannplaning oppstår?",
+   "en": "What causes aquaplaning to occur?",
+   "th": "อะไรเป็นสาเหตุที่ทำให้เกิดการไฮโดรเพลนนิ่ง (vannplaning)"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Dekkene får ikke presset bort vannet, og en vannfilm skiller dem fra vegen",
+     "en": "The tyres cannot push the water away, so a film of water separates them from the road",
+     "th": "ยางรีดน้ำออกไม่ทัน จึงเกิดฟิล์มน้ำคั่นระหว่างยางกับถนน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bremsene blir overopphetet av regnet og slutter å virke på våt veg",
+     "en": "The brakes get overheated by the rain and stop working on a wet road",
+     "th": "เบรกร้อนจัดจากฝนจนหยุดทำงานบนถนนเปียก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Motoren mister kraft fordi den får for lite luft når det regner mye",
+     "en": "The engine loses power because it gets too little air when it rains heavily",
+     "th": "เครื่องยนต์สูญเสียกำลังเพราะได้รับอากาศน้อยเกินไปเมื่อฝนตกหนัก"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Vegbanen er for hard og jevn, slik at dekkene mister friksjon mot den",
+     "en": "The road surface is too hard and smooth, so the tyres lose friction against it",
+     "th": "ผิวถนนแข็งและเรียบเกินไปจนยางสูญเสียแรงเสียดทานกับถนน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Ved vannplaning får bilen ingen kontakt med vegen, fordi vannet ikke rekker å renne ut under dekkene. Da virker verken styring eller bremser. Det skjer lettere ved høy fart, mye vann og slitte dekk.",
+   "en": "In aquaplaning the car loses contact with the road because the water cannot escape from under the tyres. Then neither steering nor brakes work. It happens more easily at high speed, with a lot of water and with worn tyres.",
+   "th": "เมื่อเกิดไฮโดรเพลนนิ่ง (vannplaning) รถจะไม่สัมผัสถนนเพราะน้ำไหลออกจากใต้ยางไม่ทัน ทำให้พวงมาลัยและเบรกไม่ทำงาน มักเกิดง่ายเมื่อขับเร็ว น้ำมาก และยางสึก"
+  },
+  "kilde": "Lærebok klasse B (vannplaning)",
+  "bildebrief": "Nærbilde av dekk i raskt vann på veg med store vannpytter, regn"
+ },
+ {
+  "id": "VQ-03-19",
+  "tema": "Vannplaning riktig reaksjon",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører på en våt veg, og bilen begynner å vannplane. Hva er riktig reaksjon?",
+   "en": "You are driving on a wet road and the car starts to aquaplane. What is the correct reaction?",
+   "th": "คุณขับบนถนนเปียกและรถเริ่มไฮโดรเพลนนิ่ง (vannplaning) ปฏิกิริยาที่ถูกต้องคืออะไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Slippe gassen og holde rattet stille rett fram, uten hard bremsing",
+     "en": "Release the accelerator and hold the wheel still and straight, without braking hard",
+     "th": "ปล่อยคันเร่งและจับพวงมาลัยให้นิ่งตรง โดยไม่เบรกแรง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bremse så hardt som mulig med en gang for å få tak i vegen",
+     "en": "Brake as hard as possible at once to get hold of the road",
+     "th": "เบรกให้แรงที่สุดทันทีเพื่อให้ยางจับถนนได้"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Gi mer gass slik at bilen kommer seg raskere ut av vannet",
+     "en": "Give more throttle so the car gets out of the water faster",
+     "th": "เหยียบคันเร่งเพิ่มเพื่อให้รถพ้นจากน้ำเร็วขึ้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Rykke rattet kraftig til siden for å finne veggrep igjen",
+     "en": "Jerk the wheel sharply to the side to find grip again",
+     "th": "หักพวงมาลัยแรงๆ ไปด้านข้างเพื่อหาแรงยึดเกาะ (veggrep) อีกครั้ง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Dekkene har ikke kontakt med vegen, så hard bremsing eller rask styring hjelper ikke. Slipp gassen slik at farten synker av seg selv, og hold rattet rolig. Når dekkene tar grep igjen, kan du bremse forsiktig.",
+   "en": "The tyres are not touching the road, so hard braking or sudden steering does not help. Release the accelerator so the speed drops by itself and keep the wheel steady. When the tyres grip again you can brake gently.",
+   "th": "ยางไม่ได้สัมผัสถนน การเบรกแรงหรือการหักพวงมาลัยกะทันหันจึงไม่ช่วย ให้ปล่อยคันเร่งเพื่อให้ความเร็วลดลงเอง และจับพวงมาลัยให้นิ่ง เมื่อยางยึดเกาะอีกครั้งจึงเบรกเบาๆ ได้"
+  },
+  "kilde": "Lærebok klasse B (vannplaning)",
+  "bildebrief": "Bil sett ovenfra i en kraftig regnbyge med spredte vannsprut bak hjulene"
+ },
+ {
+  "id": "VQ-03-20",
+  "tema": "Mønsterdybde sommerdekk",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva er minste tillatte mønsterdybde på sommerdekk på personbil?",
+   "en": "What is the minimum permitted tread depth on summer tyres on a passenger car?",
+   "th": "ความลึกของดอกยาง (mønsterdybde) ขั้นต่ำที่กฎหมายอนุญาตสำหรับยางหน้าร้อนของรถยนต์นั่งคือเท่าใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "1,6 mm",
+     "en": "1.6 mm",
+     "th": "1.6 มม."
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "3 mm",
+     "en": "3 mm",
+     "th": "3 มม."
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "2,5 mm",
+     "en": "2.5 mm",
+     "th": "2.5 มม."
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "0,16 mm",
+     "en": "0.16 mm",
+     "th": "0.16 มม."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Kravet er 1,6 millimeter mønsterdybde på sommerdekk. Når mønsteret er lite, klarer ikke dekkene å presse bort vann, og risikoen for vannplaning øker. Det er derfor lurt å bytte dekk før de når grensen.",
+   "en": "The requirement is 1.6 millimetres of tread depth on summer tyres. With little tread the tyres cannot push away water, and the risk of aquaplaning increases. It is wise to change tyres before they reach the limit.",
+   "th": "ข้อกำหนดคือความลึกของดอกยาง (mønsterdybde) 1.6 มิลลิเมตรสำหรับยางหน้าร้อน เมื่อดอกยางตื้นยางจะรีดน้ำออกไม่ทันและเสี่ยงต่อการไฮโดรเพลนนิ่ง (vannplaning) มากขึ้น จึงควรเปลี่ยนยางก่อนถึงขีดจำกัด"
+  },
+  "kilde": "Forskrift om bruk av kjøretøy (krav til dekk, paragraf ikke verifisert)",
+  "bildebrief": "Nærbilde av dekkmønster med en målestav som holdes i sporet"
+ },
+ {
+  "id": "VQ-03-21",
+  "tema": "Mønsterdybde vinterdekk",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvorfor bør du bytte vinterdekk i god tid før mønsterdybden når lovens minstegrense?",
+   "en": "Why should you replace winter tyres well before the tread depth reaches the legal minimum?",
+   "th": "ทำไมจึงควรเปลี่ยนยางหน้าหนาวก่อนที่ความลึกของดอกยาง (mønsterdybde) จะถึงขีดจำกัดตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Mønsteret leder bort snø, slaps og vann, så slitte dekk gir dårligere grep",
+     "en": "The tread channels away snow, slush and water, so worn tyres give poorer grip",
+     "th": "ดอกยางช่วยรีดหิมะ น้ำแข็งเหลว และน้ำออกไป ยางที่สึกจึงยึดเกาะได้แย่ลง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Gummien blir hardere av å ha mye mønster igjen, og grepet blir dårligere",
+     "en": "The rubber gets harder when a lot of tread remains, and the grip becomes poorer",
+     "th": "ยางจะแข็งขึ้นเมื่อมีดอกยางเหลืออยู่มาก และการยึดเกาะจึงแย่ลง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Slitte dekk gir mer støy, men påvirker ikke grepet på snø eller is",
+     "en": "Worn tyres make more noise, but do not affect the grip on snow or ice",
+     "th": "ยางที่สึกทำให้เสียงดังขึ้น แต่ไม่กระทบการยึดเกาะบนหิมะหรือน้ำแข็ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Mønsteret er bare pynt og har ingen betydning for grepet på føret om vinteren",
+     "en": "The tread is only decoration and has no effect on grip on the road in winter",
+     "th": "ดอกยางเป็นเพียงลวดลายและไม่มีผลต่อการยึดเกาะบนถนนในฤดูหนาว"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Mønsteret leder bort snø, slaps og vann slik at gummien får kontakt med vegen. Jo mer slitt mønsteret er, desto dårligere grep og desto lengre bremselengde. Lovens minstegrense er en nedre grense, ikke et mål å kjøre dekkene helt ned til.",
+   "en": "The tread channels away snow, slush and water so that the rubber stays in contact with the road. The more worn the tread is, the poorer the grip and the longer the braking distance. The legal minimum is a lower limit, not a target to wear the tyres down to.",
+   "th": "ดอกยางช่วยรีดหิมะ น้ำแข็งเหลว และน้ำออกไป เพื่อให้ยางสัมผัสถนนได้ ยิ่งดอกยางสึกมาก การยึดเกาะยิ่งแย่ลงและระยะเบรก (bremselengde) ยิ่งยาวขึ้น ขีดจำกัดตามกฎหมายเป็นเพียงขั้นต่ำ ไม่ใช่เป้าหมายที่ต้องใช้ยางจนถึงจุดนั้น"
+  },
+  "kilde": "Forskrift om bruk av kjøretøy (krav til dekk, paragraf ikke verifisert); Lærebok klasse B (dekk)",
+  "bildebrief": "Bil med vinterdekk på snødekt veg, snøfnugg i lyset fra lyktene"
+ },
+ {
+  "id": "VQ-03-22",
+  "tema": "Veibane og bremselengde",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du bremser fra samme fart på fire ulike underlag. På hvilket underlag blir bremselengden lengst?",
+   "en": "You brake from the same speed on four different surfaces. On which surface is the braking distance longest?",
+   "th": "คุณเบรกจากความเร็วเท่ากันบนพื้นผิวสี่แบบ ระยะเบรก (bremselengde) จะยาวที่สุดบนพื้นผิวใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Blank is",
+     "en": "Glare ice",
+     "th": "น้ำแข็งใส"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Våt asfalt",
+     "en": "Wet asphalt",
+     "th": "แอสฟัลต์เปียก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Tørr grus",
+     "en": "Dry gravel",
+     "th": "กรวดแห้ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Tørr asfalt",
+     "en": "Dry asphalt",
+     "th": "แอสฟัลต์แห้ง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "På is har dekkene svært lite grep, og bremselengden kan bli mange ganger lengre enn på tørr asfalt. Våt asfalt og grus er dårligere enn tørr asfalt, men likevel bedre enn is. Derfor må du tilpasse farten mye mer på glatt føre.",
+   "en": "On ice the tyres have very little grip and the braking distance can become many times longer than on dry asphalt. Wet asphalt and gravel are worse than dry asphalt but still better than ice. That is why you must adjust your speed much more on slippery roads.",
+   "th": "บนน้ำแข็งยางแทบไม่มีแรงยึดเกาะ (veggrep) และระยะเบรก (bremselengde) อาจยาวกว่าบนแอสฟัลต์แห้งหลายเท่า แอสฟัลต์เปียกและกรวดแย่กว่าแอสฟัลต์แห้งแต่ยังดีกว่าน้ำแข็ง ดังนั้นต้องปรับความเร็วลงมากกว่าเดิมบนถนนลื่น"
+  },
+  "kilde": "Lærebok klasse B (friksjon)",
+  "bildebrief": "Fire parallelle felt med ulike underlag sett ovenfra, med like biler på startstreken"
+ },
+ {
+  "id": "VQ-03-23",
+  "tema": "Tung last og bremselengde",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bilen din er fullastet med passasjerer og bagasje. Hvordan påvirker det bremselengden ved samme fart?",
+   "en": "Your car is fully loaded with passengers and luggage. How does that affect the braking distance at the same speed?",
+   "th": "รถของคุณบรรทุกผู้โดยสารและสัมภาระเต็มที่ มีผลต่อระยะเบรก (bremselengde) อย่างไรที่ความเร็วเท่ากัน"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Bremselengden blir lengre fordi bilen har mer masse å stanse",
+     "en": "The braking distance gets longer because the car has more mass to stop",
+     "th": "ระยะเบรก (bremselengde) ยาวขึ้นเพราะรถมีมวลมากขึ้นที่ต้องหยุด"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bremselengden blir kortere fordi dekkene presses hardere mot vegen",
+     "en": "The braking distance gets shorter because the tyres are pressed harder to the road",
+     "th": "ระยะเบรก (bremselengde) สั้นลงเพราะยางถูกกดแนบถนนมากขึ้น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bremselengden blir den samme siden bilens bremser er like sterke",
+     "en": "The braking distance stays the same because the brakes are equally strong",
+     "th": "ระยะเบรก (bremselengde) เท่าเดิมเพราะเบรกของรถแรงเท่ากัน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bremselengden blir kortere fordi farten synker av seg selv",
+     "en": "The braking distance gets shorter because speed drops by itself",
+     "th": "ระยะเบรก (bremselengde) สั้นลงเพราะความเร็วลดลงเอง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "En tung bil har mer bevegelsesenergi ved samme fart, og bremsene må gjøre mer arbeid. Bremselengden blir derfor lengre, og bremsene kan også bli varmere. Du må øke avstanden til bilen foran.",
+   "en": "A heavy car has more kinetic energy at the same speed and the brakes must do more work. The braking distance therefore gets longer, and the brakes can also get hotter. You must increase the distance to the car in front.",
+   "th": "รถที่หนักกว่ามีพลังงานจลน์ (bevegelsesenergi) มากกว่าที่ความเร็วเท่ากัน และเบรกต้องทำงานหนักขึ้น ระยะเบรก (bremselengde) จึงยาวขึ้นและเบรกอาจร้อนขึ้นด้วย คุณจึงต้องเว้นระยะจากรถคันหน้ามากขึ้น"
+  },
+  "kilde": "Lærebok klasse B (fysikk, last)",
+  "bildebrief": "Bil med full bagasjerom og tak med boks, vegen foran er tom"
+ },
+ {
+  "id": "VQ-03-24",
+  "tema": "ABS-bremser",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bilen din har ABS. Du må bremse hardt for å unngå en kollisjon, og pedalen begynner å pulsere. Hva skal du gjøre?",
+   "en": "Your car has ABS. You have to brake hard to avoid a collision and the pedal starts to pulse. What should you do?",
+   "th": "รถของคุณมี ABS คุณต้องเบรกแรงเพื่อหลีกเลี่ยงการชน และแป้นเบรกเริ่มสั่นเป็นจังหวะ คุณควรทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Holde pedalen nede med full kraft og styre unna hindringen",
+     "en": "Keep the pedal pressed with full force and steer around the obstacle",
+     "th": "กดแป้นเบรกค้างไว้เต็มแรงและหักพวงมาลัยหลบสิ่งกีดขวาง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Slippe pedalen opp og ned flere ganger i rask rekkefølge",
+     "en": "Pump the pedal up and down several times in quick succession",
+     "th": "ปล่อยและกดแป้นเบรกขึ้นลงหลายครั้งอย่างรวดเร็ว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Slippe pedalen helt, siden pulseringen betyr at bremsene svikter",
+     "en": "Release the pedal completely, since the pulsing means the brakes are failing",
+     "th": "ปล่อยแป้นเบรกทั้งหมด เพราะการสั่นหมายความว่าเบรกเสีย"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Trykke lett og jevnt for ikke å låse hjulene",
+     "en": "Press lightly and evenly so as not to lock the wheels",
+     "th": "กดเบาๆ และสม่ำเสมอเพื่อไม่ให้ล้อล็อก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Pulseringen viser at ABS jobber og hindrer hjulene i å låse seg. Da kan du fortsatt styre, så hold pedalen nede og styr unna. Å pumpe eller slippe pedalen ødelegger virkningen.",
+   "en": "The pulsing shows that ABS is working and stopping the wheels from locking. You can still steer, so keep the pedal down and steer around. Pumping or releasing the pedal ruins the effect.",
+   "th": "การสั่นแสดงว่า ABS กำลังทำงานและป้องกันไม่ให้ล้อล็อก คุณยังหักเลี้ยวได้ ดังนั้นให้กดแป้นเบรกค้างไว้แล้วหักหลบ การย้ำเบรกหรือปล่อยแป้นเบรกจะทำให้ระบบไม่ได้ผล"
+  },
+  "kilde": "Lærebok klasse B (ABS-bremser)",
+  "bildebrief": "Bil som bremser hardt og svinger rundt en pappkasse på tørr veg"
+ },
+ {
+  "id": "VQ-03-25",
+  "tema": "Fartsforskjell ved påkjørsel bakfra",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bil 1 kjører 90 km/t og kjører på bil 2 bakfra. Bil 2 kjører 70 km/t. Hva avgjør i hovedsak hvor kraftig sammenstøtet blir?",
+   "en": "Car 1 drives at 90 km/h and hits car 2 from behind. Car 2 drives at 70 km/h. What mainly decides how violent the impact will be?",
+   "th": "รถคันที่ 1 ขับด้วยความเร็ว 90 กม./ชม. และชนท้ายรถคันที่ 2 ซึ่งขับด้วยความเร็ว 70 กม./ชม. อะไรเป็นตัวกำหนดหลักว่าการชนจะรุนแรงเพียงใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Fartsforskjellen på 20 km/t mellom bilene",
+     "en": "The speed difference of 20 km/h between the cars",
+     "th": "ผลต่างความเร็ว 20 กม./ชม. ระหว่างรถทั้งสองคัน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Den høye farten på 90 km/t til bil 1 alene",
+     "en": "The high speed of 90 km/h of car 1 alone",
+     "th": "ความเร็วสูง 90 กม./ชม. ของรถคันที่ 1 เพียงอย่างเดียว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Summen av de to fartene, altså 160 km/t",
+     "en": "The sum of the two speeds, that is 160 km/h",
+     "th": "ผลรวมของความเร็วทั้งสอง คือ 160 กม./ชม."
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Den lave farten på 70 km/t til bil 2 alene",
+     "en": "The low speed of 70 km/h of car 2 alone",
+     "th": "ความเร็วต่ำ 70 กม./ชม. ของรถคันที่ 2 เพียงอย่างเดียว"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når begge kjører i samme retning, er det bare fartsforskjellen som gjør at bilene treffer hverandre. Her er den 20 km/t. Ved møting framfra legges fartene derimot sammen, og slike ulykker er mye farligere.",
+   "en": "When both drive in the same direction, only the speed difference makes the cars hit each other. Here it is 20 km/h. In a head-on meeting the speeds are added together instead, and such crashes are much more dangerous.",
+   "th": "เมื่อรถทั้งสองคันขับไปในทิศทางเดียวกัน ผลต่างความเร็วเท่านั้นที่ทำให้รถชนกัน ในกรณีนี้คือ 20 กม./ชม. ส่วนการชนหน้าของรถที่สวนกัน ความเร็วจะรวมกัน และอันตรายกว่ามาก"
+  },
+  "kilde": "Lærebok klasse B (fysikk i kollisjoner)",
+  "bildebrief": "To biler på rett veg i samme kjøreretning, den bakre kommer litt raskere, ingen kollisjon vist"
+ },
+ {
+  "id": "VQ-03-26",
+  "tema": "Fart og synsfelt",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva skjer med synsfeltet ditt når du øker farten?",
+   "en": "What happens to your field of vision when you increase your speed?",
+   "th": "ขอบเขตการมองเห็น (synsfelt) ของคุณจะเป็นอย่างไรเมื่อคุณเพิ่มความเร็ว"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Synsfeltet blir smalere, og det er vanskeligere å se ting til siden",
+     "en": "The field of vision narrows, and it is harder to see things to the side",
+     "th": "ขอบเขตการมองเห็นแคบลง และมองเห็นสิ่งที่อยู่ด้านข้างได้ยากขึ้น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Synsfeltet blir bredere fordi du må se lenger fram på vegen foran deg",
+     "en": "The field of vision widens because you must look further ahead on the road",
+     "th": "ขอบเขตการมองเห็นกว้างขึ้นเพราะคุณต้องมองไกลไปข้างหน้ามากขึ้น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Synsfeltet endrer seg ikke, men reaksjonstiden din blir kortere",
+     "en": "The field of vision stays the same, but your reaction time gets shorter",
+     "th": "ขอบเขตการมองเห็นไม่เปลี่ยน แต่เวลาตอบสนองของคุณสั้นลง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Synsfeltet flytter seg, så du ser mer til høyre enn til venstre for bilen",
+     "en": "The field of vision shifts, so you see more to the right than to the left of the car",
+     "th": "ขอบเขตการมองเห็นเลื่อนไป ทำให้คุณเห็นด้านขวาของรถมากกว่าด้านซ้าย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Jo fortere du kjører, jo mer går blikket mot det som er langt fremme. Synsfeltet blir smalere, og du ser dårligere fotgjengere og dyr som kommer fra siden. Det er en ekstra grunn til å senke farten i tettbygd strøk.",
+   "en": "The faster you drive, the more your gaze goes to what is far ahead. The field of vision narrows and you see pedestrians and animals coming from the side less well. This is an extra reason to slow down in built-up areas.",
+   "th": "ยิ่งขับเร็วสายตายิ่งมองไปไกลข้างหน้า ขอบเขตการมองเห็นแคบลง และคุณเห็นคนเดินเท้า (fotgjenger) และสัตว์ที่ออกมาจากด้านข้างได้แย่ลง นี่เป็นเหตุผลเพิ่มเติมที่ควรลดความเร็วในเขตชุมชน (tettbygd strøk)"
+  },
+  "kilde": "Lærebok klasse B (syn og fart)",
+  "bildebrief": "Sjåførens utsikt gjennom frontruten, tydelig tunnelaktig sløring ved kantene"
+ },
+ {
+  "id": "VQ-03-27",
+  "tema": "Blending",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du blir blendet av en møtende bil og ser nesten ingenting. Hva er riktig?",
+   "en": "You are dazzled by an oncoming car and can hardly see anything. What is correct?",
+   "th": "คุณถูกไฟรถที่สวนมาแยงตา (blending)จนแทบมองไม่เห็นอะไร สิ่งใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Redusere farten, stanse om nødvendig og se mot høyre vegkant",
+     "en": "Reduce speed, stop if necessary and look towards the right edge of the road",
+     "th": "ลดความเร็ว หยุดรถหากจำเป็น และมองไปที่ขอบถนนด้านขวา"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holde farten og stole på at vegen foran deg er fri",
+     "en": "Keep your speed and trust that the road ahead of you is clear",
+     "th": "รักษาความเร็วและเชื่อว่าถนนข้างหน้าว่าง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Blende tilbake med fjernlys for å vise at du har sett bilen",
+     "en": "Dazzle back with the main beam to show that you have seen the car",
+     "th": "เปิดไฟสูง (fjernlys) ตอบกลับเพื่อแสดงว่าคุณเห็นรถคันนั้นแล้ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Gi litt gass for å komme raskt forbi den møtende bilen",
+     "en": "Accelerate a little to get past the oncoming car quickly",
+     "th": "เร่งความเร็วเล็กน้อยเพื่อผ่านรถที่สวนมาให้เร็วที่สุด"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når du er blendet, er du praktisk talt blind, og du kan ikke stanse for det du ikke ser. Senk farten, stans om nødvendig, og se mot vegkanten så øynene tåler lyset. Å blende tilbake gjør bare vondt verre.",
+   "en": "When you are dazzled you are practically blind and cannot stop for what you cannot see. Reduce speed, stop if necessary, and look towards the edge of the road so your eyes can cope with the light. Dazzling back only makes things worse.",
+   "th": "เมื่อถูกไฟแยงตาคุณแทบมองไม่เห็นและไม่สามารถหยุดรถเพื่อสิ่งที่มองไม่เห็นได้ ให้ลดความเร็ว หยุดรถหากจำเป็น และมองไปที่ขอบถนนเพื่อให้ตาทนแสงได้ การเปิดไฟสูง (fjernlys) ตอบมีแต่ทำให้แย่ลง"
+  },
+  "kilde": "Vegtrafikkloven § 3; Lærebok klasse B (blending)",
+  "bildebrief": "Smal landeveg om natten med to skarpe lyskjegler fra en møtende bil"
+ },
+ {
+  "id": "VQ-03-28",
+  "tema": "Motorbrems i nedoverbakke",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal kjøre en lang og bratt nedoverbakke. Hva er best for å holde farten under kontroll?",
+   "en": "You are going to drive down a long, steep hill. What is best for keeping your speed under control?",
+   "th": "คุณกำลังจะขับลงเนินที่ยาวและชัน สิ่งใดดีที่สุดสำหรับการควบคุมความเร็ว"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Velge lavt gir før bakken og bruke motorbrems, med fotbrems ved behov",
+     "en": "Choose a low gear before the hill and use engine braking, foot brake when needed",
+     "th": "เลือกเกียร์ต่ำก่อนถึงเนินและใช้เบรกเครื่องยนต์ (motorbrems) โดยใช้เบรกเท้าเมื่อจำเป็น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre i fri uten gir og bremse jevnt med fotbremsen hele veien ned",
+     "en": "Coast in neutral and keep braking steadily with the foot brake all the way down",
+     "th": "เข้าเกียร์ว่างปล่อยไหล และเบรกด้วยเบรกเท้าอย่างต่อเนื่องตลอดทางลง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre i høyt gir for å spare drivstoff og bremse hardt nederst i bakken",
+     "en": "Drive in a high gear to save fuel and brake hard at the bottom of the hill",
+     "th": "ใช้เกียร์สูงเพื่อประหยัดน้ำมัน แล้วเบรกแรงตอนท้ายของเนิน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Slå av motoren og la bilen rulle ned for å spare bremsene i bakken",
+     "en": "Switch off the engine and let the car roll down the hill to save the brakes",
+     "th": "ดับเครื่องแล้วปล่อยรถไหลลงเนินเพื่อถนอมเบรกระหว่างทาง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Motorbrems holder farten nede uten at bremsene blir overopphetet. Kontinuerlig bruk av fotbremsen kan gjøre den så varm at bremsekraften svekkes. Velg gir før bakken, ikke midt i den.",
+   "en": "Engine braking holds the speed down without overheating the brakes. Continuous use of the foot brake can make it so hot that the braking force weakens. Choose your gear before the hill, not in the middle of it.",
+   "th": "เบรกเครื่องยนต์ (motorbrems) ช่วยควบคุมความเร็วโดยไม่ทำให้เบรกร้อนเกินไป การใช้เบรกเท้าต่อเนื่องอาจทำให้เบรกร้อนจนแรงเบรกลดลง ควรเลือกเกียร์ก่อนถึงเนิน ไม่ใช่กลางเนิน"
+  },
+  "kilde": "Lærebok klasse B (kjøring i bakker)",
+  "bildebrief": "Bratt fjellvei med hårnålssvinger og et skilt som viser bratt bakke, uten tall"
+ },
+ {
+  "id": "VQ-03-29",
+  "tema": "Bremsing før kurven",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvordan bør du kjøre inn i en skarp kurve på våt veg?",
+   "en": "How should you enter a sharp curve on a wet road?",
+   "th": "คุณควรขับเข้าโค้งแคบบนถนนเปียกอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Redusere farten før kurven og holde jevn fart gjennom den",
+     "en": "Reduce speed before the curve and keep an even speed through it",
+     "th": "ลดความเร็วก่อนถึงโค้งและรักษาความเร็วให้สม่ำเสมอตลอดโค้ง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holde farten inn i kurven og bremse hardt midt i svingen",
+     "en": "Keep your speed into the curve and brake hard in the middle of the bend",
+     "th": "รักษาความเร็วเข้าโค้งและเบรกแรงกลางโค้ง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Gi gass inn i kurven for å få bedre veggrep på våt veg",
+     "en": "Accelerate into the curve to get better grip on the wet road",
+     "th": "เร่งความเร็วเข้าโค้งเพื่อให้ยึดเกาะถนนเปียกได้ดีขึ้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre fort inn og bremse jevnt gjennom hele kurven",
+     "en": "Enter fast and brake evenly through the entire curve",
+     "th": "เข้าโค้งด้วยความเร็วสูงและเบรกสม่ำเสมอตลอดโค้ง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Dekkene kan bare gi en viss mengde grep, og i en kurve brukes mye av det til å svinge. Hard bremsing midt i svingen kan gjøre at hjulene mister grepet. Fartsvalget skal derfor gjøres før du kommer inn i kurven.",
+   "en": "The tyres can give only a certain amount of grip, and in a curve much of it is used for turning. Hard braking in the middle of the bend can make the wheels lose grip. The choice of speed should therefore be made before you enter the curve.",
+   "th": "ยางให้แรงยึดเกาะ (veggrep) ได้จำกัด และในโค้งแรงยึดเกาะส่วนใหญ่ใช้ไปกับการเลี้ยว การเบรกแรงกลางโค้งอาจทำให้ล้อเสียการยึดเกาะ ดังนั้นต้องเลือกความเร็วก่อนเข้าโค้ง"
+  },
+  "kilde": "Lærebok klasse B (kurvekjøring)",
+  "bildebrief": "Bil som nærmer seg en kraftig høyresving på våt asfalt med regn"
+ },
+ {
+  "id": "VQ-03-30",
+  "tema": "Fartsgrensen er en øvre grense",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det står fartsgrense 80 km/t, men det er tett tåke og glatt vei. Hva er riktig?",
+   "en": "The speed limit is 80 km/h, but there is dense fog and the road is slippery. What is correct?",
+   "th": "ความเร็วจำกัด (fartsgrense) คือ 80 กม./ชม. แต่มีหมอกหนาและถนนลื่น ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Fartsgrensen er en øvre grense, og du må kjøre langsommere enn den",
+     "en": "The speed limit is an upper limit and you must drive slower than it",
+     "th": "ความเร็วจำกัด (fartsgrense) เป็นขีดสูงสุด และคุณต้องขับช้ากว่านั้น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan kjøre 80 km/t så lenge du ikke overskrider skiltet",
+     "en": "You may drive 80 km/h as long as you do not exceed the sign",
+     "th": "คุณขับ 80 กม./ชม. ได้ตราบใดที่ไม่เกินตามป้าย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du må kjøre akkurat 80 km/t for ikke å hindre andre bilister",
+     "en": "You must drive exactly 80 km/h so as not to obstruct other drivers",
+     "th": "คุณต้องขับพอดี 80 กม./ชม. เพื่อไม่ให้ขวางผู้ขับขี่คนอื่น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan kjøre 90 km/t fordi tåken gjør at de fleste kjører sakte",
+     "en": "You may drive 90 km/h because the fog makes most people drive slowly",
+     "th": "คุณขับ 90 กม./ชม. ได้เพราะหมอกทำให้คนส่วนใหญ่ขับช้า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fartsgrensen viser det høyeste du kan kjøre under gode forhold. Når sikt eller veggrep er dårlig, må du kjøre langsommere slik at du kan stanse i tide. Det er du som fører som må vurdere forholdene.",
+   "en": "The speed limit shows the highest you may drive in good conditions. When visibility or grip is poor, you must drive slower so that you can stop in time. It is you as the driver who must assess the conditions.",
+   "th": "ความเร็วจำกัด (fartsgrense) แสดงความเร็วสูงสุดที่ขับได้ในสภาพที่ดี เมื่อทัศนวิสัย (sikt) หรือแรงยึดเกาะ (veggrep) ไม่ดี คุณต้องขับช้าลงเพื่อให้หยุดรถได้ทัน ผู้ขับขี่เองต้องประเมินสภาพแวดล้อม"
+  },
+  "kilde": "Trafikkreglene § 13",
+  "bildebrief": "Fartsgrenseskilt langs en tåkete veg, vegen forsvinner i tåken"
+ },
+ {
+  "id": "VQ-03-31",
+  "tema": "Fartsfølelse etter motorveg",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du har kjørt lenge på motorveg og kommer inn på en vei med 50-sone. Hva er viktigst å gjøre?",
+   "en": "You have driven for a long time on a motorway and enter a road with a 50 zone. What is most important to do?",
+   "th": "คุณขับบนมอเตอร์เวย์ (motorveg) มานานและเข้าสู่ถนนที่มีเขตความเร็วจำกัด (fartsgrense) 50 สิ่งใดสำคัญที่สุดที่ควรทำ"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Sjekke speedometeret og senke farten aktivt, siden du undervurderer den",
+     "en": "Check the speedometer and actively slow down, since you underestimate your speed",
+     "th": "ตรวจมาตรวัดความเร็วและลดความเร็วอย่างตั้งใจ เพราะคุณประเมินความเร็วต่ำเกินไป"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Stole på følelsen din, siden du har god kontroll etter lang kjøring",
+     "en": "Trust your feeling, since you have good control after long driving",
+     "th": "เชื่อความรู้สึกของคุณ เพราะคุณควบคุมได้ดีหลังขับมานาน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Beholde farten til du ser et nytt fartsgrenseskilt langs vegen",
+     "en": "Keep your speed until you see a new speed limit sign by the road",
+     "th": "คงความเร็วไว้จนกว่าจะเห็นป้ายความเร็วจำกัด (fartsgrense) ใหม่ข้างทาง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Senke farten bare hvis det står gangfelt rett foran bilen din",
+     "en": "Slow down only if there is a pedestrian crossing right ahead of your car",
+     "th": "ลดความเร็วเฉพาะเมื่อมีทางม้าลาย (gangfelt) อยู่ข้างหน้ารถของคุณทันที"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Etter lang tid i høy fart føles lavere fart tregere enn den egentlig er. Da kan du lett komme inn i tettbygd strøk med for høy fart. Se på speedometeret og tilpass farten til skiltet med en gang.",
+   "en": "After a long time at high speed, a lower speed feels slower than it really is. You can then easily enter a built-up area at too high a speed. Look at the speedometer and adjust your speed to the sign straight away.",
+   "th": "หลังจากขับเร็วเป็นเวลานาน ความเร็วที่ต่ำกว่าจะรู้สึกช้ากว่าความเป็นจริง คุณจึงอาจเข้าเขตชุมชน (tettbygd strøk) ด้วยความเร็วที่สูงเกินไปได้ง่าย ให้ดูมาตรวัดความเร็วและปรับความเร็วตามป้ายทันที"
+  },
+  "kilde": "Vegtrafikkloven § 3; Trafikkreglene § 13",
+  "bildebrief": "Utkjørsel fra motorveg inn mot et tettsted med et fartsgrenseskilt tegnet uten tall"
+ },
+ {
+  "id": "VQ-03-32",
+  "tema": "Fartsgrense i tettbygd strøk",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører i tettbygd strøk, og det står ingen fartsgrenseskilt på strekningen. Hva er fartsgrensen?",
+   "en": "You are driving in a built-up area and there are no speed limit signs on the stretch. What is the speed limit?",
+   "th": "คุณขับรถในเขตชุมชน (tettbygd strøk) และไม่มีป้ายความเร็วจำกัด (fartsgrense) บนช่วงถนนนั้น ความเร็วจำกัดคือเท่าใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "50 km/t",
+     "en": "50 km/h",
+     "th": "50 กม./ชม."
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "40 km/t",
+     "en": "40 km/h",
+     "th": "40 กม./ชม."
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "60 km/t",
+     "en": "60 km/h",
+     "th": "60 กม./ชม."
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Ingen generell fartsgrense",
+     "en": "No general speed limit",
+     "th": "ไม่มีความเร็วจำกัดทั่วไป"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Uten skilt er fartsgrensen 50 km/t i tettbygd strøk. Skiltet «Tettbygd strøk» forteller at du er i et slikt område. Er det mange fotgjengere eller barn, kan det likevel være for fort.",
+   "en": "Without a sign the speed limit is 50 km/h in a built-up area. The «built-up area» sign tells you that you are in such an area. If there are many pedestrians or children it can still be too fast.",
+   "th": "เมื่อไม่มีป้าย ความเร็วจำกัด (fartsgrense) ในเขตชุมชน (tettbygd strøk) คือ 50 กม./ชม. ป้าย «เขตชุมชน» (tettbygd strøk) บอกว่าคุณอยู่ในพื้นที่แบบนั้น หากมีคนเดินเท้า (fotgjenger) หรือเด็กจำนวนมาก 50 ก็อาจยังเร็วเกินไป"
+  },
+  "kilde": "Trafikkreglene § 13",
+  "bildebrief": "Gate i et tettsted med butikker og en gangfelt, ingen fartsgrenseskilt synlig"
+ },
+ {
+  "id": "VQ-03-33",
+  "tema": "Fartsgrense utenfor tettbygd strøk",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører utenfor tettbygd strøk på en vanlig landeveg. Det står ingen fartsgrenseskilt. Hva er fartsgrensen for personbil?",
+   "en": "You are driving outside a built-up area on an ordinary country road. There are no speed limit signs. What is the speed limit for a passenger car?",
+   "th": "คุณขับรถนอกเขตชุมชน (tettbygd strøk) บนถนนทั่วไป ไม่มีป้ายความเร็วจำกัด (fartsgrense) ความเร็วจำกัดสำหรับรถยนต์นั่งคือเท่าใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "80 km/t",
+     "en": "80 km/h",
+     "th": "80 กม./ชม."
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "70 km/t",
+     "en": "70 km/h",
+     "th": "70 กม./ชม."
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "90 km/t",
+     "en": "90 km/h",
+     "th": "90 กม./ชม."
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "100 km/t",
+     "en": "100 km/h",
+     "th": "100 กม./ชม."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Utenfor tettbygd strøk er den generelle fartsgrensen 80 km/t når det ikke er skiltet noe annet. Høyere fartsgrenser som 90 og 100 gjelder bare der det står skilt. Skilt kan også gi lavere grense enn 80.",
+   "en": "Outside built-up areas the general speed limit is 80 km/h when nothing else is signed. Higher limits such as 90 and 100 apply only where signs say so. Signs can also give a limit lower than 80.",
+   "th": "นอกเขตชุมชน (tettbygd strøk) ความเร็วจำกัด (fartsgrense) ทั่วไปคือ 80 กม./ชม. เมื่อไม่มีป้ายระบุเป็นอย่างอื่น ความเร็วจำกัดที่สูงกว่า เช่น 90 และ 100 ใช้ได้เฉพาะเมื่อมีป้ายเท่านั้น ป้ายอาจกำหนดความเร็วต่ำกว่า 80 ได้เช่นกัน"
+  },
+  "kilde": "Trafikkreglene § 13",
+  "bildebrief": "Rett landeveg i åpent landskap, uten skilt"
+ },
+ {
+  "id": "VQ-03-34",
+  "tema": "Fartsgrense ved forbikjøring",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du er på veg med fartsgrense 80 km/t og skal forbikjøre en traktor. Hva gjelder for farten din under forbikjøringen?",
+   "en": "You are on a road with an 80 km/h speed limit and are about to overtake a tractor. What applies to your speed during the overtaking?",
+   "th": "คุณอยู่บนถนนที่มีความเร็วจำกัด (fartsgrense) 80 กม./ชม. และกำลังจะแซง (forbikjøring) รถแทรกเตอร์ ข้อใดใช้กับความเร็วของคุณระหว่างการแซง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du må holde deg under 80 km/t, også for å fullføre forbikjøringen",
+     "en": "You must stay at or below 80 km/h, even to complete the overtaking",
+     "th": "คุณต้องไม่เกิน 80 กม./ชม. แม้เพื่อแซง (forbikjøring) ให้เสร็จ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan kjøre opptil 90 km/t så lenge du er i motsatt kjørefelt",
+     "en": "You may drive up to 90 km/h as long as you are in the opposite lane",
+     "th": "คุณขับได้ถึง 90 กม./ชม. ตราบที่อยู่ในช่องทาง (kjørefelt) ตรงข้าม"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan kjøre fortere under forbikjøringen hvis du bruker blinklyset",
+     "en": "You may drive faster during the overtaking if you use your indicator",
+     "th": "คุณขับเร็วขึ้นได้ระหว่างการแซง (forbikjøring) หากเปิดไฟเลี้ยว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan overskride fartsgrensen med 10 km/t i inntil 10 sekunder",
+     "en": "You may exceed the speed limit by 10 km/h for up to 10 seconds",
+     "th": "คุณเกินความเร็วจำกัด (fartsgrense) ได้ 10 กม./ชม. เป็นเวลาไม่เกิน 10 วินาที"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fartsgrensen gjelder også under forbikjøring, og det finnes ingen unntak for å fullføre den. Planlegg derfor forbikjøringen slik at du klarer den innenfor fartsgrensen. Er det ikke plass nok, skal du ikke begynne.",
+   "en": "The speed limit also applies during overtaking and there are no exceptions for completing it. Therefore plan the overtaking so that you can manage it within the speed limit. If there is not enough room, you must not start.",
+   "th": "ความเร็วจำกัด (fartsgrense) ใช้บังคับระหว่างการแซง (forbikjøring) ด้วย และไม่มีข้อยกเว้นเพื่อแซงให้เสร็จ จึงต้องวางแผนการแซงให้ทำได้ภายในความเร็วจำกัด หากพื้นที่ไม่พอก็ไม่ควรเริ่มแซง"
+  },
+  "kilde": "Trafikkreglene § 13",
+  "bildebrief": "Landeveg med en traktor foran og en personbil bak, tom veg foran traktoren"
+ },
+ {
+  "id": "VQ-03-35",
+  "tema": "Gågate og gatetun",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvilken fart gjelder for kjøretøy som har lov til å kjøre i en gågate?",
+   "en": "What speed applies to vehicles that are allowed to drive in a pedestrian street?",
+   "th": "ความเร็วใดใช้กับยานพาหนะที่ได้รับอนุญาตให้ขับในถนนคนเดิน (gågate)"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Gangfart, og du må ta hensyn til fotgjengerne",
+     "en": "Walking pace, and you must show consideration for pedestrians",
+     "th": "ความเร็วเท่าการเดิน (gangfart) และต้องคำนึงถึงคนเดินเท้า (fotgjenger)"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Opptil 20 km/t, så lenge fotgjengerne holder seg til sidene",
+     "en": "Up to 20 km/h, as long as pedestrians keep to the sides",
+     "th": "ไม่เกิน 20 กม./ชม. ตราบที่คนเดินเท้า (fotgjenger) อยู่ชิดด้านข้าง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Opptil 30 km/t, siden gågaten er en lokal gate",
+     "en": "Up to 30 km/h, since the pedestrian street is a local street",
+     "th": "ไม่เกิน 30 กม./ชม. เพราะถนนคนเดินเป็นถนนในพื้นที่"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Samme fart som i omkringliggende gater, så lenge det er fri bane",
+     "en": "The same speed as in the surrounding streets, as long as the way is clear",
+     "th": "ความเร็วเท่ากับถนนรอบข้าง ตราบที่ทางโล่ง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "I en gågate er det fotgjengerne som skal føle seg trygge. Kjørende må holde gangfart og ta hensyn til dem. Å kjøre fortere er farlig, selv om farten er under en vanlig fartsgrense.",
+   "en": "In a pedestrian street the pedestrians should feel safe. Drivers must keep to walking pace and show consideration for them. Driving faster is dangerous, even if the speed is below an ordinary speed limit.",
+   "th": "ในถนนคนเดิน (gågate) คนเดินเท้า (fotgjenger) ต้องรู้สึกปลอดภัย ผู้ขับรถต้องใช้ความเร็วเท่าการเดิน (gangfart) และคำนึงถึงพวกเขา การขับเร็วกว่านี้อันตราย แม้จะต่ำกว่าความเร็วจำกัด (fartsgrense) ทั่วไป"
+  },
+  "kilde": "Trafikkreglene, tema Gågate (paragraf ikke verifisert)",
+  "bildebrief": "Bred gågate med kafébord og folk, en varebil som kjører langsomt"
+ },
+ {
+  "id": "VQ-03-36",
+  "tema": "Fartsgrensesone",
+  "category": "Traffic Signs",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører inn i en fartsgrensesone med skilt for 30 km/t. Hva gjelder i sonen?",
+   "en": "You drive into a speed limit zone with a sign for 30 km/h. What applies in the zone?",
+   "th": "คุณขับเข้าไปในเขตจำกัดความเร็ว (fartsgrensesone) ที่มีป้าย 30 กม./ชม. ข้อใดใช้ในเขตนั้น"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Fartsgrensen gjelder på alle vegene i sonen til sonen slutter",
+     "en": "The speed limit applies on all roads in the zone until the zone ends",
+     "th": "ความเร็วจำกัด (fartsgrense) ใช้กับทุกถนนในเขตจนกว่าเขตจะสิ้นสุด"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Fartsgrensen gjelder bare på hovedvegen i sonen og ikke på sidevegene",
+     "en": "The speed limit applies only on the main road in the zone, not on the side roads",
+     "th": "ความเร็วจำกัด (fartsgrense) ใช้เฉพาะถนนสายหลักในเขต ไม่ใช้กับถนนสายแยก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Fartsgrensen gjelder bare til du kommer til det første krysset",
+     "en": "The speed limit applies only until you reach the first junction",
+     "th": "ความเร็วจำกัด (fartsgrense) ใช้ถึงแค่ทางแยก (kryss) แรกที่ไปถึง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Fartsgrensen gjelder bare de tidspunktene det er barn i nærheten",
+     "en": "The speed limit applies only at the times when children are nearby",
+     "th": "ความเร็วจำกัด (fartsgrense) ใช้เฉพาะช่วงเวลาที่มีเด็กอยู่ใกล้ๆ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Sonen gjelder området innenfor skiltene, ikke bare vegen du kjører på. Du trenger ikke nytt skilt ved hvert kryss. Sonen slutter først ved skiltet som markerer slutten.",
+   "en": "The zone applies to the area inside the signs, not just the road you are driving on. You do not need a new sign at every junction. The zone only ends at the sign that marks its end.",
+   "th": "เขตนี้ใช้กับพื้นที่ภายในป้าย ไม่ใช่เฉพาะถนนที่คุณขับอยู่ ไม่จำเป็นต้องมีป้ายใหม่ที่ทุกทางแยก (kryss) เขตจะสิ้นสุดเมื่อถึงป้ายที่บอกว่าเขตสิ้นสุดเท่านั้น"
+  },
+  "kilde": "Skiltforskriften (fartsgrensesone, paragraf ikke verifisert)",
+  "bildebrief": "Innkjørsel til et boligområde med et rundt skilt, ingen tall synlig"
+ },
+ {
+  "id": "VQ-03-37",
+  "tema": "Barn nær vegen",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører i 50-sone forbi en skolegård. Barn leker nær gjerdet langs vegen. Hva er riktig fart?",
+   "en": "You drive in a 50 zone past a schoolyard. Children are playing near the fence along the road. What is the right speed?",
+   "th": "คุณขับรถในเขตความเร็ว 50 ผ่านสนามโรงเรียน เด็กๆ กำลังเล่นอยู่ใกล้รั้วริมถนน ความเร็วที่เหมาะสมคือเท่าใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Så lav at du kan stanse for et barn som løper ut, selv om grensen er 50",
+     "en": "Low enough that you can stop for a child who runs out, even though the limit is 50",
+     "th": "ต่ำพอที่จะหยุดรถได้เมื่อเด็กวิ่งออกมา แม้ความเร็วจำกัด (fartsgrense) คือ 50"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Akkurat 50 km/t, siden skiltet sier at det er lov å kjøre så fort her",
+     "en": "Exactly 50 km/h, since the sign says it is allowed to drive that fast here",
+     "th": "50 กม./ชม. พอดี เพราะป้ายบอกว่าขับเร็วขนาดนี้ได้"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Rundt 50 km/t, men tut for å varsle barna om at bilen kommer",
+     "en": "Around 50 km/h, but sound the horn to warn the children that the car is coming",
+     "th": "ประมาณ 50 กม./ชม. แต่บีบแตรเตือนเด็กๆ ว่ารถกำลังมา"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Fartsgrensen er bindende for deg, så det er barnas eget ansvar å passe seg",
+     "en": "The limit is binding for you, so it is the children's own responsibility to take care",
+     "th": "ความเร็วจำกัด (fartsgrense) บังคับใช้กับคุณ ดังนั้นเด็กต้องรับผิดชอบระวังตัวเอง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fartsgrensen er øvre grense. Barn er uberegnelige, og du må kjøre så sakte at du kan stanse i tide. Loven krever at du viser hensyn og er aktpågivende.",
+   "en": "The speed limit is an upper limit. Children are unpredictable and you must drive slowly enough to stop in time. The law requires you to show consideration and be attentive.",
+   "th": "ความเร็วจำกัด (fartsgrense) เป็นขีดสูงสุด เด็กคาดเดาไม่ได้ และคุณต้องขับช้าพอที่จะหยุดทัน กฎหมายกำหนดให้คุณคำนึงถึงผู้อื่นและตื่นตัวอยู่เสมอ"
+  },
+  "kilde": "Vegtrafikkloven § 3; Trafikkreglene § 13",
+  "bildebrief": "Skolegård med gjerde langs en veg, ingen barn nær vegen i selve bildet"
+ },
+ {
+  "id": "VQ-03-38",
+  "tema": "Regn og sikt",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Det regner hardt, og vindusviskerne klarer så vidt å holde ruten fri. Hva er riktig?",
+   "en": "It is raining heavily and the wipers can barely keep the windscreen clear. What is correct?",
+   "th": "ฝนตกหนัก และที่ปัดน้ำฝนแทบไม่สามารถรักษากระจกให้ใสได้ ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Senke farten og øke avstanden til bilen foran",
+     "en": "Reduce your speed and increase the distance to the car in front",
+     "th": "ลดความเร็วและเพิ่มระยะห่างจากรถคันหน้า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holde fartsgrensen siden vegen er tørr under regnet",
+     "en": "Keep to the speed limit since the road is dry under the rain",
+     "th": "ขับตามความเร็วจำกัด (fartsgrense) เพราะถนนแห้งใต้ฝน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre tettere på bilen foran for å bruke baklysene som mål",
+     "en": "Follow the car in front more closely so you can use its tail lights as a guide",
+     "th": "ขับชิดรถคันหน้าเพื่อใช้ไฟท้ายเป็นจุดอ้างอิง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Øke farten for å komme raskere ut av været",
+     "en": "Increase your speed to get out of the weather faster",
+     "th": "เพิ่มความเร็วเพื่อให้พ้นสภาพอากาศเร็วขึ้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Dårlig sikt og vått føre gir både lengre bremselengde og mindre tid til å oppdage farer. Det er derfor nødvendig å senke farten og holde større avstand. Å følge tett etter gir deg ingen tid til å reagere.",
+   "en": "Poor visibility and wet conditions both give a longer braking distance and less time to spot hazards. It is therefore necessary to slow down and keep a larger distance. Following closely gives you no time to react.",
+   "th": "ทัศนวิสัย (sikt) แย่และถนนเปียกทำให้ระยะเบรก (bremselengde) ยาวขึ้นและมีเวลาน้อยลงในการสังเกตอันตราย จึงต้องลดความเร็วและเว้นระยะห่างให้มากขึ้น การขับชิดเกินไปทำให้คุณไม่มีเวลาตอบสนอง"
+  },
+  "kilde": "Vegtrafikkloven § 3; Trafikkreglene § 13",
+  "bildebrief": "Frontrute i kraftig regn med uklare bremselys fra bilen foran"
+ },
+ {
+  "id": "VQ-03-39",
+  "tema": "Tunnelinnkjøring",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører fra sterkt sollys inn i en lang, mørk tunnel. Hva bør du gjøre?",
+   "en": "You drive from bright sunlight into a long, dark tunnel. What should you do?",
+   "th": "คุณขับจากแสงแดดจ้าเข้าไปในอุโมงค์ที่ยาวและมืด คุณควรทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Senke farten litt slik at øynene får tid til å tilpasse seg mørket",
+     "en": "Slow down a little so your eyes have time to adapt to the dark",
+     "th": "ลดความเร็วเล็กน้อยเพื่อให้ตามีเวลาปรับตัวกับความมืด"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holde farten og stole på at lysene i tunnelen er nok for deg",
+     "en": "Keep your speed and trust that the lights in the tunnel are bright enough",
+     "th": "คงความเร็วไว้และเชื่อว่าไฟในอุโมงค์สว่างพอ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Øke farten for å komme seg raskt gjennom den mørke delen",
+     "en": "Speed up to get through the dark part of the tunnel quickly",
+     "th": "เร่งความเร็วเพื่อผ่านช่วงที่มืดของอุโมงค์ไปให้เร็ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Lukke øynene en kort stund slik at de venner seg til mørket",
+     "en": "Close your eyes for a short moment so they get used to the dark",
+     "th": "หลับตาชั่วขณะเพื่อให้ตาคุ้นกับความมืด"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Øynene bruker litt tid på å venne seg til mørket, og i mellomtiden ser du dårlig. Da må farten være lav nok til at du kan stanse for det du faktisk kan se. Slå også på lysene i god tid.",
+   "en": "The eyes need some time to get used to the dark and in the meantime you see poorly. The speed must then be low enough that you can stop for what you can actually see. Also switch on your lights in good time.",
+   "th": "ดวงตาต้องใช้เวลาปรับตัวกับความมืด และระหว่างนั้นคุณมองเห็นไม่ดี ความเร็วจึงต้องต่ำพอที่จะหยุดรถได้ทันสำหรับสิ่งที่มองเห็นจริง และควรเปิดไฟล่วงหน้าด้วย"
+  },
+  "kilde": "Vegtrafikkloven § 3; Trafikkreglene § 13",
+  "bildebrief": "Tunnelåpning sett utenfra en lys dag, vegen i tunnelen er mørk"
+ },
+ {
+  "id": "VQ-03-40",
+  "tema": "Fart over bakketopp",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du nærmer deg en bakketopp der du ikke ser hva som er på den andre siden. Hva er riktig tilpasning av farten?",
+   "en": "You are approaching a hilltop where you cannot see what is on the other side. What is the right way to adapt your speed?",
+   "th": "คุณกำลังเข้าใกล้ยอดเนินที่มองไม่เห็นว่าอีกด้านมีอะไร การปรับความเร็วที่ถูกต้องคือข้อใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kjøre så sakte at du kan stanse på den delen av vegen du ser",
+     "en": "Drive slowly enough that you can stop within the part of the road you can see",
+     "th": "ขับช้าพอที่จะหยุดรถได้ภายในส่วนของถนนที่คุณมองเห็น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holde fartsgrensen, siden vegen sannsynligvis er fri bak toppen",
+     "en": "Keep to the speed limit, since the road is probably clear behind the crest",
+     "th": "ขับตามความเร็วจำกัด (fartsgrense) เพราะถนนหลังยอดเนินน่าจะโล่ง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Tute og holde farten for å varsle andre om at du kommer",
+     "en": "Sound the horn and keep your speed to warn others that you are coming",
+     "th": "บีบแตรและคงความเร็วเพื่อเตือนผู้อื่นว่าคุณกำลังมา"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Øke farten litt for å komme raskt over toppen og få oversikt",
+     "en": "Increase your speed slightly to get over the crest quickly and see ahead",
+     "th": "เพิ่มความเร็วเล็กน้อยเพื่อข้ามยอดเนินให้เร็วและมองเห็นข้างหน้า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du må alltid kunne stanse innenfor den strekningen du har oversikt over. Det kan stå en bil eller en fotgjenger rett bak toppen. Kjør derfor roligere og hold deg på din side av vegen.",
+   "en": "You must always be able to stop within the stretch you can overview. There may be a car or a pedestrian right behind the top. Therefore drive more calmly and keep to your side of the road.",
+   "th": "คุณต้องหยุดรถได้เสมอภายในระยะที่คุณมองเห็น อาจมีรถหรือคนเดินเท้า (fotgjenger) อยู่หลังยอดเนินพอดี จึงควรขับให้ช้าลงและอยู่ในช่องทาง (kjørefelt) ของตนเอง"
+  },
+  "kilde": "Vegtrafikkloven § 3; Trafikkreglene § 13",
+  "bildebrief": "Landeveg som stiger mot en bakketopp mot en klar himmel, veien bak er skjult"
+ },
+ {
+  "id": "VQ-03-41",
+  "tema": "Stopplengde ved 120 km/t",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører 120 km/t på tørr asfalt og reagerer etter 1 sekund. Hva er stopplengden omtrent etter tommelfingerreglene? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "You drive at 120 km/h on dry asphalt and react after 1 second. What is the stopping distance using the rules of thumb? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "คุณขับด้วยความเร็ว 120 กม./ชม. บนถนนแอสฟัลต์แห้ง และตอบสนองใน 1 วินาที ระยะหยุดรถ (stopplengde) ตามสูตรคร่าวๆ ประมาณเท่าใด สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "ca. 108 m",
+     "en": "approx. 108 m",
+     "th": "ประมาณ 108 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "ca. 72 m",
+     "en": "approx. 72 m",
+     "th": "ประมาณ 72 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "ca. 144 m",
+     "en": "approx. 144 m",
+     "th": "ประมาณ 144 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "ca. 84 m",
+     "en": "approx. 84 m",
+     "th": "ประมาณ 84 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Reaksjonslengden er 36 meter (12 ganger 3), og bremselengden er 72 meter (12 ganger 12 delt på 2). Til sammen blir det omtrent 108 meter. Det er omtrent like langt som en fotballbane. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "The reaction distance is 36 metres (12 times 3) and the braking distance is 72 metres (12 times 12 divided by 2). Together that is about 108 metres. That is about as long as a football pitch. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "ระยะปฏิกิริยา (reaksjonslengde) คือ 36 เมตร (12 คูณ 3) และระยะเบรก (bremselengde) คือ 72 เมตร (12 คูณ 12 หาร 2) รวมประมาณ 108 เมตร ซึ่งยาวประมาณสนามฟุตบอลหนึ่งสนาม นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Lærebok klasse B (stopplengde, tommelfingerregel)",
+  "bildebrief": "Lang rett motorveg sett ovenfra med en bil og to målestolper langt fra hverandre"
+ },
+ {
+  "id": "VQ-03-42",
+  "tema": "Omregning km/t til meter per sekund",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvor mange meter kjører en bil per sekund ved 36 km/t?",
+   "en": "How many metres does a car travel per second at 36 km/h?",
+   "th": "รถวิ่งได้กี่เมตรต่อวินาทีที่ความเร็ว 36 กม./ชม."
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "10 m",
+     "en": "10 m",
+     "th": "10 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "36 m",
+     "en": "36 m",
+     "th": "36 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "3,6 m",
+     "en": "3.6 m",
+     "th": "3.6 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "6 m",
+     "en": "6 m",
+     "th": "6 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "36 km/t betyr 36 000 meter på 3600 sekunder, altså 10 meter i sekundet. Som tommelfingerregel deler du km/t på 3,6. Slik kan du regne ut hvor langt du kjører i løpet av en reaksjonstid.",
+   "en": "36 km/h means 36,000 metres in 3600 seconds, that is 10 metres per second. As a rule of thumb you divide km/h by 3.6. That is how you can work out how far you travel during a reaction time.",
+   "th": "36 กม./ชม. หมายถึง 36,000 เมตรใน 3,600 วินาที คือ 10 เมตรต่อวินาที โดยทั่วไปให้หาร กม./ชม. ด้วย 3.6 วิธีนี้ช่วยคำนวณว่าคุณขับไปไกลเท่าใดในช่วงเวลาตอบสนอง"
+  },
+  "kilde": "Lærebok klasse B (fart og tid)",
+  "bildebrief": "Fartsmåler på bilens dashbord uten synlig tall, vegen foran"
+ },
+ {
+  "id": "VQ-03-43",
+  "tema": "Fart og sparte minutter",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal kjøre 20 km på en vei med fartsgrense 50 km/t. Hvor mye tid sparer du på å kjøre 60 km/t hele veien?",
+   "en": "You are going to drive 20 km on a road with a 50 km/h speed limit. How much time do you save by driving 60 km/h the whole way?",
+   "th": "คุณจะขับ 20 กม. บนถนนที่มีความเร็วจำกัด (fartsgrense) 50 กม./ชม. คุณประหยัดเวลาได้เท่าใดหากขับ 60 กม./ชม. ตลอดทาง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Omtrent 4 minutter",
+     "en": "About 4 minutes",
+     "th": "ประมาณ 4 นาที"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Omtrent 8 minutter",
+     "en": "About 8 minutes",
+     "th": "ประมาณ 8 นาที"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Omtrent 1 minutt",
+     "en": "About 1 minute",
+     "th": "ประมาณ 1 นาที"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Omtrent 12 minutter",
+     "en": "About 12 minutes",
+     "th": "ประมาณ 12 นาที"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "20 km i 50 km/t tar 24 minutter, og i 60 km/t tar det 20 minutter. Du sparer altså bare ca. 4 minutter, men får lengre stopplengde og mye større risiko. Å bryte fartsgrensen lønner seg ikke.",
+   "en": "20 km at 50 km/h takes 24 minutes and at 60 km/h it takes 20 minutes. So you save only about 4 minutes, but get a longer stopping distance and much greater risk. Breaking the speed limit does not pay.",
+   "th": "20 กม. ที่ 50 กม./ชม. ใช้เวลา 24 นาที และที่ 60 กม./ชม. ใช้เวลา 20 นาที คุณจึงประหยัดเวลาได้เพียงประมาณ 4 นาที แต่ได้ระยะหยุดรถ (stopplengde) ที่ยาวขึ้นและความเสี่ยงที่สูงขึ้นมาก การฝ่าฝืนความเร็วจำกัด (fartsgrense) ไม่คุ้มค่า"
+  },
+  "kilde": "Lærebok klasse B (fart og tid); Vegtrafikkloven § 3",
+  "bildebrief": "Klokke og et fartsgrenseskilt uten tall sett ved siden av hverandre"
+ },
+ {
+  "id": "VQ-03-44",
+  "tema": "Sidevind",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører over en høy bru med sterk sidevind. Hva er riktig?",
+   "en": "You drive over a high bridge with strong crosswinds. What is correct?",
+   "th": "คุณขับข้ามสะพานสูงที่มีลมกรรโชกด้านข้างแรง ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Senke farten, holde godt fast i rattet og være klar for vindkast",
+     "en": "Reduce speed, hold the wheel firmly and be ready for gusts of wind",
+     "th": "ลดความเร็ว จับพวงมาลัยให้มั่น และเตรียมพร้อมรับลมกระโชก"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Holde farten og slappe av i rattet, siden brua gir god plass",
+     "en": "Keep your speed and relax your grip, since the bridge gives plenty of room",
+     "th": "คงความเร็วและผ่อนมือจากพวงมาลัย เพราะสะพานมีที่ว่างมาก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Øke farten for å komme så raskt som mulig over brua før vinden tar tak",
+     "en": "Speed up to get across the bridge as quickly as possible before the wind takes hold",
+     "th": "เร่งความเร็วเพื่อข้ามสะพานให้เร็วที่สุดก่อนลมจะพัดแรง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre midt i vegen for å få mer plass til å ta imot vindkast",
+     "en": "Drive in the middle of the road to have more room to take the gusts",
+     "th": "ขับกลางถนนเพื่อให้มีที่ว่างมากขึ้นรับลมกระโชก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Sidevind kan dytte bilen sideveis, særlig ut av en skjerm som lastebiler eller bygninger. Lavere fart gir mer tid og kontroll. Hold deg i eget felt og vær forsiktig når du møter eller kjører forbi høye kjøretøy.",
+   "en": "Crosswinds can push the car sideways, especially when leaving the shelter of lorries or buildings. A lower speed gives more time and control. Stay in your lane and be careful when meeting or passing tall vehicles.",
+   "th": "ลมข้างอาจผลักรถไปด้านข้าง โดยเฉพาะเมื่อพ้นจากที่กำบังของรถบรรทุกหรืออาคาร ความเร็วที่ต่ำลงให้เวลาและการควบคุมมากขึ้น ให้อยู่ในช่องทาง (kjørefelt) ของตนและระวังเมื่อพบหรือแซง (forbikjøring) รถคันสูง"
+  },
+  "kilde": "Vegtrafikkloven § 3; Lærebok klasse B (sidevind)",
+  "bildebrief": "Høy bru over en fjord med hengende vimpler som peker sideveis"
+ },
+ {
+  "id": "VQ-03-45",
+  "tema": "Fartsgrense og vegarbeid",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kommer til et vegarbeid med skilt for redusert fartsgrense 30 km/t, men det er ingen arbeidere å se. Hva gjelder?",
+   "en": "You come to roadworks with a sign for a reduced speed limit of 30 km/h, but no workers are in sight. What applies?",
+   "th": "คุณมาถึงจุดซ่อมถนนที่มีป้ายลดความเร็วจำกัด (fartsgrense) เป็น 30 กม./ชม. แต่ไม่เห็นคนงาน ข้อใดใช้บังคับ"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Skiltet gjelder, og du må holde maks 30 km/t gjennom hele området",
+     "en": "The sign applies, and you must keep to at most 30 km/h through the whole area",
+     "th": "ป้ายยังบังคับใช้ และคุณต้องขับไม่เกิน 30 กม./ชม. ตลอดบริเวณ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Skiltet gjelder bare når det faktisk er arbeidere ute i vegen",
+     "en": "The sign applies only when workers are actually out in the road",
+     "th": "ป้ายใช้เฉพาะเมื่อมีคนงานอยู่บนถนนจริงๆ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan kjøre 50 km/t så lenge vegen er tørr og uten hull",
+     "en": "You may drive 50 km/h as long as the road is dry and without holes",
+     "th": "คุณขับ 50 กม./ชม. ได้ตราบใดที่ถนนแห้งและไม่มีหลุม"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Skiltet er bare en anbefaling siden arbeiderne ikke er der nå",
+     "en": "The sign is only a recommendation since the workers are not there now",
+     "th": "ป้ายเป็นเพียงคำแนะนำเพราะตอนนี้ไม่มีคนงาน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Et fartsgrenseskilt gjelder til det kommer et skilt som opphever det. Det spiller ingen rolle om arbeiderne er der akkurat nå. Vegen kan ha hull, løs grus eller skarpe kanter som du ikke ser.",
+   "en": "A speed limit sign applies until a sign cancels it. It makes no difference whether the workers are there right now. The road can have holes, loose gravel or sharp edges that you cannot see.",
+   "th": "ป้ายความเร็วจำกัด (fartsgrense) ใช้บังคับจนกว่าจะมีป้ายยกเลิก ไม่สำคัญว่าคนงานอยู่ตรงนั้นหรือไม่ ถนนอาจมีหลุม กรวดหลวม หรือขอบแหลมที่คุณมองไม่เห็น"
+  },
+  "kilde": "Trafikkreglene § 13; Skiltforskriften (fartsgrense, paragraf ikke verifisert)",
+  "bildebrief": "Vegarbeid med rød-hvite sperrer og en kjegle, ingen arbeidere synlige"
+ },
+ {
+  "id": "VQ-03-46",
+  "tema": "Bremselengde ved 90 km/t",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva er bremselengden omtrent ved 90 km/t på tørr asfalt etter tommelfingerregelen (fart delt på 10, opphøyd i andre, delt på 2)? (Tommelfingerregel som veiledning, ikke lovkrav.)",
+   "en": "What is the braking distance approximately at 90 km/h on dry asphalt using the rule of thumb (speed divided by 10, squared, divided by 2)? (A rule of thumb for guidance, not a legal requirement.)",
+   "th": "ระยะเบรก (bremselengde) ที่ 90 กม./ชม. บนถนนแอสฟัลต์แห้งประมาณเท่าใดตามสูตรคร่าวๆ (ความเร็วหาร 10 ยกกำลังสอง แล้วหาร 2) สูตรคร่าวๆ (tommelfingerregel) นี้ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "ca. 40 m",
+     "en": "approx. 40 m",
+     "th": "ประมาณ 40 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "ca. 27 m",
+     "en": "approx. 27 m",
+     "th": "ประมาณ 27 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "ca. 81 m",
+     "en": "approx. 81 m",
+     "th": "ประมาณ 81 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "ca. 100 m",
+     "en": "approx. 100 m",
+     "th": "ประมาณ 100 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "90 delt på 10 er 9, 9 ganger 9 er 81, og delt på 2 gir omtrent 40 meter. Reaksjonslengden på 27 meter kommer i tillegg, så stopplengden er rundt 67 meter. Dette er en tommelfingerregel som veiledning, ikke et lovkrav.",
+   "en": "90 divided by 10 is 9, 9 times 9 is 81, and divided by 2 gives about 40 metres. The reaction distance of 27 metres comes on top, so the stopping distance is around 67 metres. This is a rule of thumb for guidance, not a legal requirement.",
+   "th": "90 หาร 10 ได้ 9, 9 คูณ 9 ได้ 81 และหาร 2 ได้ประมาณ 40 เมตร ระยะปฏิกิริยา (reaksjonslengde) 27 เมตรบวกเพิ่มเข้าไป ดังนั้นระยะหยุดรถ (stopplengde) ประมาณ 67 เมตร นี่เป็นสูตรคร่าวๆ (tommelfingerregel) ใช้เป็นแนวทาง ไม่ใช่ข้อบังคับตามกฎหมาย"
+  },
+  "kilde": "Lærebok klasse B (bremselengde, tommelfingerregel)",
+  "bildebrief": "Bil med bremselys på tørr landeveg med lang bremsestrek bak seg"
+ },
+ {
+  "id": "VQ-03-47",
+  "tema": "Tid per distanse",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører 72 km/t. Hvor lang tid bruker du på en strekning på 100 meter?",
+   "en": "You drive at 72 km/h. How long does it take you to cover a distance of 100 metres?",
+   "th": "คุณขับด้วยความเร็ว 72 กม./ชม. คุณใช้เวลานานเท่าใดสำหรับระยะทาง 100 เมตร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "5 sekunder",
+     "en": "5 seconds",
+     "th": "5 วินาที"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "10 sekunder",
+     "en": "10 seconds",
+     "th": "10 วินาที"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "2 sekunder",
+     "en": "2 seconds",
+     "th": "2 วินาที"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "7 sekunder",
+     "en": "7 seconds",
+     "th": "7 วินาที"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "72 km/t er 20 meter i sekundet. 100 meter delt på 20 meter i sekundet gir 5 sekunder. Det viser hvor kort tid du har til å reagere på noe som skjer 100 meter foran deg.",
+   "en": "72 km/h is 20 metres per second. 100 metres divided by 20 metres per second gives 5 seconds. This shows how little time you have to react to something that happens 100 metres ahead of you.",
+   "th": "72 กม./ชม. คือ 20 เมตรต่อวินาที 100 เมตรหาร 20 เมตรต่อวินาที ได้ 5 วินาที ซึ่งแสดงว่าคุณมีเวลาน้อยเพียงใดในการตอบสนองต่อสิ่งที่เกิดขึ้นห่างออกไป 100 เมตร"
+  },
+  "kilde": "Lærebok klasse B (fart og tid)",
+  "bildebrief": "Rett veg med en kilometerstolpe langt fremme, uten tall"
+ },
+ {
+  "id": "VQ-03-48",
+  "tema": "Å kjøre for sakte",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Fartsgrensen er 80 km/t og forholdene er gode. Hva gjelder om du kjører mye langsommere enn de andre uten grunn?",
+   "en": "The speed limit is 80 km/h and conditions are good. What applies if you drive much slower than the others for no reason?",
+   "th": "ความเร็วจำกัด (fartsgrense) คือ 80 กม./ชม. และสภาพถนนดี ข้อใดใช้หากคุณขับช้ากว่าคนอื่นมากโดยไม่มีเหตุผล"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du skal ikke hindre eller sinke andre unødig, og må slippe forbi ved kø",
+     "en": "You must not obstruct or delay others unnecessarily, and must let them pass when a queue forms",
+     "th": "คุณต้องไม่ขัดขวางหรือทำให้ผู้อื่นล่าช้าโดยไม่จำเป็น และต้องให้ผู้อื่นผ่านเมื่อมีรถต่อคิวยาว"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du har rett til å kjøre så sakte du vil så lenge du holder deg til høyre i vegen",
+     "en": "You have the right to drive as slowly as you like as long as you keep to the right of the road",
+     "th": "คุณมีสิทธิ์ขับช้าได้ตามต้องการตราบใดที่อยู่ชิดขวาของถนน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du må alltid kjøre nøyaktig fartsgrensen, også når forholdene er dårlige",
+     "en": "You must always drive exactly the speed limit, even when conditions are poor",
+     "th": "คุณต้องขับตามความเร็วจำกัด (fartsgrense) พอดีเสมอ แม้สภาพถนนจะไม่ดี"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du må øke farten til fartsgrensen helt til alle andre har kjørt forbi",
+     "en": "You must speed up to the limit until everyone else has passed you",
+     "th": "คุณต้องเร่งความเร็วไปถึงความเร็วจำกัด (fartsgrense) จนกว่าคนอื่นจะแซง (forbikjøring) ไปหมด"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal tilpasse farten til forholdene, men ikke kjøre så sakte at du hindrer annen trafikk unødig. Er det dårlig føre eller en god grunn til lav fart, er det i orden. Kommer det kø bak deg, bør du la andre kjøre forbi der det er trygt.",
+   "en": "You must adapt speed to the conditions, but not drive so slowly that you obstruct other traffic unnecessarily. If there is bad road condition or a good reason for low speed, that is fine. If a queue builds up behind you, you should let others pass where it is safe.",
+   "th": "คุณต้องปรับความเร็วให้เหมาะกับสภาพ แต่ไม่ควรขับช้าจนขัดขวางการจราจรอื่นโดยไม่จำเป็น หากถนนไม่ดีหรือมีเหตุผลที่ดีในการขับช้าก็ไม่เป็นไร หากมีรถต่อคิวด้านหลัง ควรให้ผู้อื่นแซง (forbikjøring) เมื่อปลอดภัย"
+  },
+  "kilde": "Vegtrafikkloven § 3 (unødig hindring); Trafikkreglene, tema Kjøring for sakte (paragraf ikke verifisert)",
+  "bildebrief": "Landeveg med en lang kø av biler bak en liten bil som kjører rolig"
+ },
+ {
+  "id": "VQ-03-49",
+  "tema": "Bremselengde i nedoverbakke",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvordan påvirker en bratt nedoverbakke bremselengden ved samme fart?",
+   "en": "How does a steep downhill slope affect the braking distance at the same speed?",
+   "th": "ทางลงเนินชันมีผลต่อระยะเบรก (bremselengde) อย่างไรที่ความเร็วเท่ากัน"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Bremselengden blir lengre fordi tyngdekraften drar bilen framover",
+     "en": "The braking distance gets longer because gravity pulls the car forward",
+     "th": "ระยะเบรก (bremselengde) ยาวขึ้นเพราะแรงโน้มถ่วงดึงรถไปข้างหน้า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bremselengden blir kortere fordi bilen får bedre grep",
+     "en": "The braking distance gets shorter because the car gets better grip",
+     "th": "ระยะเบรก (bremselengde) สั้นลงเพราะรถยึดเกาะดีขึ้น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bremselengden blir den samme som på flat veg",
+     "en": "The braking distance is the same as on a flat road",
+     "th": "ระยะเบรก (bremselengde) เท่ากับบนถนนราบ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bremselengden blir kortere fordi bremsene virker bedre når de er varme",
+     "en": "The braking distance gets shorter because the brakes work better when they are warm",
+     "th": "ระยะเบรก (bremselengde) สั้นลงเพราะเบรกทำงานดีขึ้นเมื่อร้อน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "I nedoverbakke hjelper tyngdekraften bilen til å holde farten, så det tar lengre tid å stanse. I oppoverbakke er det motsatt. I nedoverbakke må du derfor kjøre roligere og holde større avstand.",
+   "en": "Downhill, gravity helps the car keep its speed, so it takes longer to stop. Uphill it is the opposite. Downhill you must therefore drive more calmly and keep a bigger distance.",
+   "th": "ขณะลงเนินแรงโน้มถ่วงช่วยให้รถรักษาความเร็วไว้ จึงใช้เวลานานขึ้นในการหยุด ส่วนขึ้นเนินเป็นตรงกันข้าม ดังนั้นขณะลงเนินต้องขับช้าลงและเว้นระยะห่างมากขึ้น"
+  },
+  "kilde": "Lærebok klasse B (fysikk i bakker)",
+  "bildebrief": "Bil på en bratt nedoverbakke med en liten bil forran, begge rolige"
+ },
+ {
+  "id": "VQ-03-50",
+  "tema": "Vannpytt og bremser",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du har kjørt gjennom en stor vannpytt, og bremsene virker svakere enn vanlig. Hva er riktig?",
+   "en": "You have driven through a large puddle and the brakes work weaker than usual. What is correct?",
+   "th": "คุณขับผ่านแอ่งน้ำขนาดใหญ่และเบรกทำงานอ่อนกว่าปกติ ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Bremse lett flere ganger i lav fart for å tørke skivene",
+     "en": "Brake lightly several times at low speed to dry the discs",
+     "th": "เบรกเบาๆ หลายครั้งด้วยความเร็วต่ำเพื่อให้จานเบรกแห้ง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre fortere slik at vinden tørker bremsene raskere",
+     "en": "Drive faster so the wind dries the brakes more quickly",
+     "th": "ขับเร็วขึ้นเพื่อให้ลมทำให้เบรกแห้งเร็วขึ้น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Stå stille helt til bremsene har tørket av seg selv",
+     "en": "Stand still until the brakes have dried by themselves",
+     "th": "จอดนิ่งๆ จนกว่าเบรกจะแห้งเอง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bremse hardt én gang for å presse vannet ut av bremseskivene",
+     "en": "Brake hard once to push the water out of the brake discs",
+     "th": "เบรกแรงหนึ่งครั้งเพื่อรีดน้ำออกจากจานเบรก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Våte bremser gir mindre friksjon, så bremselengden blir lengre. Lett bruk av bremsen varmer opp skivene og tørker vannet. Test bremsene når det er trygt, og vær forberedt på lengre bremselengde til de virker normalt igjen.",
+   "en": "Wet brakes give less friction, so the braking distance gets longer. Light use of the brake warms the discs and dries the water. Test the brakes when it is safe and be prepared for a longer braking distance until they work normally again.",
+   "th": "เบรกที่เปียกให้แรงเสียดทานน้อยลง ระยะเบรก (bremselengde) จึงยาวขึ้น การเบรกเบาๆ จะทำให้จานเบรกอุ่นขึ้นและน้ำแห้งไป ควรทดสอบเบรกเมื่อปลอดภัยและเตรียมรับระยะเบรกที่ยาวขึ้นจนกว่าเบรกจะกลับมาทำงานปกติ"
+  },
+  "kilde": "Lærebok klasse B (bremser og vann)",
+  "bildebrief": "Bil som kjører gjennom en stor vannpytt med vannsprut på begge sider"
+ }
+]

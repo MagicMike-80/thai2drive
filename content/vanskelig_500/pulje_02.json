@@ -1,0 +1,2652 @@
+[
+ {
+  "id": "VQ-02-01",
+  "tema": "Rundkjøring",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører i en rundkjøring og skal ta tredje avkjøring. Hva er riktig bruk av blinklys?",
+   "en": "You are in a roundabout and will take the third exit. What is the correct use of the indicator?",
+   "th": "คุณขับอยู่ในวงเวียน (rundkjøring) และจะออกทางออกที่สาม ข้อใดคือการใช้ไฟเลี้ยว (blinklys) ที่ถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Gi tegn til høyre like før du kjører ut av rundkjøringen",
+     "en": "Signal right just before you leave the roundabout",
+     "th": "เปิดไฟเลี้ยวขวาก่อนออกจากวงเวียนเล็กน้อย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Gi tegn til venstre hele veien rundt til du er ute",
+     "en": "Signal left all the way round until you are out",
+     "th": "เปิดไฟเลี้ยวซ้ายตลอดทางจนกว่าจะออกจากวงเวียน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Gi tegn til høyre allerede når du kjører inn i rundkjøringen",
+     "en": "Signal right already when you enter the roundabout",
+     "th": "เปิดไฟเลี้ยวขวาตั้งแต่ตอนขับเข้าวงเวียน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "La være å gi tegn, siden du kjører rundt og ikke svinger",
+     "en": "Give no signal, since you drive round and do not turn",
+     "th": "ไม่ต้องเปิดไฟเลี้ยว เพราะคุณขับวนอยู่และไม่ได้เลี้ยว"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal vise at du kjører ut, slik at de som venter på å kjøre inn forstår hva du gjør. Tegn til høyre gis derfor like før utkjøringen. Å blinke for tidlig kan lure andre til å tro at du tar en tidligere avkjøring.",
+   "en": "You must show that you are leaving so those waiting to enter understand what you do. The right signal is therefore given just before the exit. Signalling too early can make others think you take an earlier exit.",
+   "th": "คุณต้องแสดงว่ากำลังจะออก เพื่อให้คนที่รอเข้าวงเวียน (rundkjøring) เข้าใจ จึงเปิดไฟเลี้ยว (blinklys) ขวาก่อนทางออกเล็กน้อย การเปิดเร็วเกินไปอาจทำให้คนอื่นคิดว่าคุณจะออกทางออกก่อนหน้า"
+  },
+  "kilde": "Trafikkreglene, tema rundkjøring og bruk av retningsviser (paragraf ikke verifisert)",
+  "bildebrief": "Rundkjøring sett ovenfra med en bil i indre sirkel og en bil som venter på tilfarten"
+ },
+ {
+  "id": "VQ-02-02",
+  "tema": "Rundkjøring",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal inn i en rundkjøring med vikepliktskilt. Bil 1 i rundkjøringen kommer fra venstre og blinker til høyre like foran avkjøringen din. Hva må du gjøre?",
+   "en": "You are about to enter a roundabout with a give-way sign. Car 1 in the roundabout comes from the left and signals right just before your entrance. What must you do?",
+   "th": "คุณจะเข้าวงเวียน (rundkjøring) ที่มีป้ายให้ทาง (vikepliktskilt) รถคันที่ 1 ในวงเวียนมาจากทางซ้ายและเปิดไฟเลี้ยว (blinklys) ขวาก่อนถึงทางเข้าของคุณ คุณต้องทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Vente til du ser at bil 1 faktisk kjører ut",
+     "en": "Wait until you see that car 1 actually leaves",
+     "th": "รอจนเห็นว่ารถคันที่ 1 ออกจากวงเวียนจริง ๆ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre inn, siden bil 1 har vist at den skal ut",
+     "en": "Drive in, since car 1 has shown it is leaving",
+     "th": "ขับเข้าไปเลย เพราะรถคันที่ 1 แสดงแล้วว่าจะออก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre inn hvis bil 1 kjører saktere enn deg",
+     "en": "Drive in if car 1 is driving slower than you",
+     "th": "ขับเข้าไปถ้ารถคันที่ 1 ขับช้ากว่าคุณ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Blinke til høyre og kjøre inn foran bil 1",
+     "en": "Signal right and drive in ahead of car 1",
+     "th": "เปิดไฟเลี้ยวขวาแล้วขับเข้าไปก่อนหน้ารถคันที่ 1"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du har vikeplikt for kjøretøy i rundkjøringen. Et blinklys er bare et signal om hva føreren akkurat nå har tenkt, og føreren kan ombestemme seg. Vent til bil 1 faktisk har svingt ut av rundkjøringen.",
+   "en": "You must give way to vehicles in the roundabout. A signal only shows what the driver intends, and the driver may change their mind. Wait until car 1 has actually turned out of the roundabout.",
+   "th": "คุณมีหน้าที่ให้ทาง (vikeplikt) แก่รถในวงเวียน (rundkjøring) ไฟเลี้ยว (blinklys) เป็นเพียงสัญญาณว่าผู้ขับตั้งใจจะทำอะไร และเขาอาจเปลี่ยนใจได้ ให้รอจนรถคันที่ 1 เลี้ยวออกจากวงเวียนจริง ๆ"
+  },
+  "kilde": "Trafikkreglene, tema vikeplikt i rundkjøring (paragraf ikke verifisert)",
+  "bildebrief": "Tilfart til rundkjøring, bil fra venstre med høyre blinklys, vikepliktskilt synlig"
+ },
+ {
+  "id": "VQ-02-03",
+  "tema": "Rundkjøring",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører ut av en rundkjøring. På avkjøringen er det et gangfelt, og en fotgjenger står klar til å gå over. Hva gjelder?",
+   "en": "You are leaving a roundabout. On the exit road there is a pedestrian crossing, and a pedestrian is ready to cross. What applies?",
+   "th": "คุณกำลังขับออกจากวงเวียน (rundkjøring) บนถนนทางออกมีทางม้าลาย (gangfelt) และมีคนเดินเท้าพร้อมจะข้าม ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du må stanse for fotgjengeren som skal over gangfeltet",
+     "en": "You must stop for the pedestrian who is about to cross",
+     "th": "คุณต้องหยุดให้คนเดินเท้าที่กำลังจะข้ามทางม้าลาย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan kjøre først siden du kommer fra rundkjøringen",
+     "en": "You may go first since you come from the roundabout",
+     "th": "คุณขับไปก่อนได้เพราะคุณมาจากวงเวียน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Fotgjengeren må vente på at hele rundkjøringen er tom",
+     "en": "The pedestrian must wait until the whole roundabout is empty",
+     "th": "คนเดินเท้าต้องรอจนวงเวียนว่างทั้งหมด"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan kjøre hvis du ikke bremser og viser tydelig tegn",
+     "en": "You may go if you do not brake and signal clearly",
+     "th": "คุณขับต่อได้ถ้าไม่เบรกและให้สัญญาณชัดเจน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Forkjørsretten i rundkjøringen gjelder mot andre kjøretøy, ikke mot gående i gangfeltet. Du skal stanse for gående som skal over eller har begynt å gå over. Fotgjengeren skal kunne gå trygt uten å skynde seg.",
+   "en": "The right of way in the roundabout applies against other vehicles, not against pedestrians on the crossing. You must stop for pedestrians who are about to cross or have started crossing. The pedestrian must be able to cross safely without hurrying.",
+   "th": "สิทธิ์ไปก่อน (forkjørsrett) ในวงเวียน (rundkjøring) ใช้กับรถคันอื่น ไม่ใช่กับคนเดินเท้าบนทางม้าลาย (gangfelt) คุณต้องหยุดให้คนที่จะข้ามหรือกำลังข้ามอยู่ คนเดินเท้าควรข้ามได้อย่างปลอดภัยโดยไม่ต้องรีบ"
+  },
+  "kilde": "Trafikkreglene, tema gangfelt og vikeplikt for gående (paragraf ikke verifisert)",
+  "bildebrief": "Rundkjøring med gangfelt på avkjøringen og fotgjenger ved kanten"
+ },
+ {
+  "id": "VQ-02-04",
+  "tema": "Rundkjøring",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører i indre felt i en rundkjøring med to felt og skal ut ved neste avkjøring. En bil ligger i ytre felt ved siden av deg. Hvem har vikeplikt?",
+   "en": "You are in the inner lane of a two-lane roundabout and will take the next exit. A car is in the outer lane beside you. Who must give way?",
+   "th": "คุณอยู่ในช่องในของวงเวียน (rundkjøring) สองช่องและจะออกทางออกถัดไป มีรถอยู่ในช่องนอกข้างคุณ ใครต้องให้ทาง (vikeplikt)"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du, fordi du skifter felt for å kjøre ut",
+     "en": "You, because you change lanes to exit",
+     "th": "คุณ เพราะคุณเปลี่ยนช่องทาง (skifte av kjørefelt) เพื่อออก"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bilen i ytre felt, fordi du er nærmest avkjøringen",
+     "en": "The car in the outer lane, because you are closest to the exit",
+     "th": "รถในช่องนอก เพราะคุณอยู่ใกล้ทางออกที่สุด"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Den som kjører raskest i rundkjøringen",
+     "en": "Whoever drives fastest in the roundabout",
+     "th": "คนที่ขับเร็วที่สุดในวงเวียน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Ingen, fordi dere begge kjører i samme retning",
+     "en": "Nobody, because you both drive in the same direction",
+     "th": "ไม่มีใคร เพราะทั้งสองขับไปทิศทางเดียวกัน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Den som skifter kjørefelt har vikeplikt for dem som kjører i feltet. Dette gjelder også i rundkjøring. Sjekk speilet og se over skulderen før du krysser mot ytre felt.",
+   "en": "Anyone changing lanes must give way to those in the lane. This also applies in a roundabout. Check the mirror and look over your shoulder before you cross to the outer lane.",
+   "th": "ผู้ที่เปลี่ยนช่องทาง (skifte av kjørefelt) มีหน้าที่ให้ทาง (vikeplikt) แก่รถที่อยู่ในช่องนั้น กฎนี้ใช้ในวงเวียน (rundkjøring) ด้วย ตรวจกระจกและมองข้ามไหล่ก่อนข้ามไปช่องนอก"
+  },
+  "kilde": "Trafikkreglene, tema skifte av kjørefelt (paragraf ikke verifisert)",
+  "bildebrief": "Rundkjøring med to felt, to biler side om side, den indre skal ut"
+ },
+ {
+  "id": "VQ-02-05",
+  "tema": "Rundkjøring",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal inn i en rundkjøring og ser en syklist som kjører i rundkjøringens kjørebane fra venstre. Hva gjelder?",
+   "en": "You are about to enter a roundabout and see a cyclist riding on the roundabout carriageway from the left. What applies?",
+   "th": "คุณจะเข้าวงเวียน (rundkjøring) และเห็นนักปั่นจักรยานขี่อยู่บนผิวจราจรของวงเวียนมาจากทางซ้าย ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du har vikeplikt, akkurat som for en bil i rundkjøringen",
+     "en": "You must give way, just as for a car in the roundabout",
+     "th": "คุณต้องให้ทาง (vikeplikt) เหมือนกับรถยนต์ในวงเวียน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Syklisten må vike fordi den kjører saktere enn deg",
+     "en": "The cyclist must give way because it is slower than you",
+     "th": "นักปั่นต้องให้ทางเพราะขี่ช้ากว่าคุณ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du slipper vikeplikt siden sykler ikke er kjøretøy",
+     "en": "You have no duty to give way since bicycles are not vehicles",
+     "th": "คุณไม่ต้องให้ทางเพราะจักรยานไม่ใช่ยานพาหนะ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Den som er først ved innkjøringen får kjøre først",
+     "en": "Whoever reaches the entry first gets to go first",
+     "th": "ใครถึงทางเข้าก่อนก็ได้ไปก่อน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "En syklist i rundkjøringens kjørebane er et kjøretøy i rundkjøringen og har forkjørsrett som alle andre der. Tilfarten har vikeplikt. Synlighet og fart spiller ingen rolle for hvem som skal vike.",
+   "en": "A cyclist on the roundabout carriageway is a vehicle in the roundabout and has priority like everyone else there. The entry road must give way. Speed and visibility do not change who must give way.",
+   "th": "นักปั่นบนผิวจราจรของวงเวียน (rundkjøring) ถือเป็นยานพาหนะในวงเวียนและมีสิทธิ์ไปก่อน (forkjørsrett) เหมือนทุกคน ทางเข้าต้องให้ทาง (vikeplikt) ความเร็วไม่ได้เปลี่ยนว่าใครต้องให้ทาง"
+  },
+  "kilde": "Trafikkreglene, tema vikeplikt i rundkjøring (paragraf ikke verifisert)",
+  "bildebrief": "Syklist i rundkjøring, bil på tilfart med vikepliktskilt"
+ },
+ {
+  "id": "VQ-02-06",
+  "tema": "Rundkjøring",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører i en rundkjøring og et utrykningskjøretøy med blålys og sirene kommer bakfra. Hva er best?",
+   "en": "You are driving in a roundabout and an emergency vehicle with blue lights and siren approaches from behind. What is best?",
+   "th": "คุณขับอยู่ในวงเวียน (rundkjøring) และรถฉุกเฉิน (utrykningskjøretøy) ที่เปิดไฟสีน้ำเงินและไซเรนมาจากด้านหลัง ข้อใดดีที่สุด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kjøre ut av rundkjøringen og stanse på et trygt sted",
+     "en": "Drive out of the roundabout and stop in a safe place",
+     "th": "ขับออกจากวงเวียนแล้วหยุดในที่ปลอดภัย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Stanse midt i rundkjøringen og vente på at den passerer",
+     "en": "Stop in the middle of the roundabout and wait for it to pass",
+     "th": "หยุดกลางวงเวียนและรอให้รถฉุกเฉินผ่านไป"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Øke farten og kjøre flere runder foran den",
+     "en": "Speed up and keep circling ahead of it",
+     "th": "เร่งความเร็วและวนหลายรอบข้างหน้ารถฉุกเฉิน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Holde farten og la utrykningskjøretøyet kjøre forbi på innsiden",
+     "en": "Keep your speed and let the emergency vehicle pass on the inside",
+     "th": "รักษาความเร็วและให้รถฉุกเฉินแซงทางด้านใน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Å stå stille inne i rundkjøringen blokkerer ofte stedet utrykningskjøretøyet trenger. Kjør ut og stans der det er plass. Da kommer utrykningen raskt og trygt forbi.",
+   "en": "Standing still inside the roundabout often blocks the space the emergency vehicle needs. Drive out and stop where there is room. Then it gets past quickly and safely.",
+   "th": "การหยุดนิ่งในวงเวียน (rundkjøring) มักปิดที่ที่รถฉุกเฉิน (utrykningskjøretøy) ต้องใช้ ให้ขับออกแล้วหยุดในที่ที่มีพื้นที่ รถฉุกเฉินจะผ่านไปได้เร็วและปลอดภัย"
+  },
+  "kilde": "Trafikkreglene, tema plikt til å gi plass for utrykningskjøretøy (paragraf ikke verifisert)",
+  "bildebrief": "Rundkjøring sett fra bak, blålys i bakspeilet, avkjøring foran"
+ },
+ {
+  "id": "VQ-02-07",
+  "tema": "Rundkjøring",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kommer ikke til å rekke den avkjøringen du skulle ta i rundkjøringen. Hva er riktig?",
+   "en": "You are about to pass the exit you meant to take in a roundabout. What is correct?",
+   "th": "คุณกำลังจะขับเลยทางออกที่ตั้งใจจะใช้ในวงเวียน (rundkjøring) ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kjøre en runde til og ta riktig avkjøring",
+     "en": "Drive another lap and take the right exit",
+     "th": "ขับวนอีกรอบแล้วออกทางออกที่ถูกต้อง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Stanse og bakke tilbake til avkjøringen",
+     "en": "Stop and reverse back to the exit",
+     "th": "หยุดแล้วถอยหลัง (rygge) กลับไปที่ทางออก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre over midtøya for å korte ned",
+     "en": "Drive over the central island to cut across",
+     "th": "ขับข้ามเกาะกลาง (midtøy) เพื่อลัดเส้นทาง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre ut mot kjøreretningen i den avkjøringen",
+     "en": "Drive out against the direction of traffic into that exit",
+     "th": "ขับสวนทิศทางจราจรเข้าไปในทางออกนั้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Rundkjøringen er enveiskjørt, så du kan alltid ta en runde til. Det er tryggere og ofte raskere enn å bakke eller snu. Hold deg i rundkjøringens kjøreretning.",
+   "en": "The roundabout is one-way, so you can always do another lap. That is safer and often quicker than reversing or turning. Stay in the roundabout's direction of travel.",
+   "th": "วงเวียน (rundkjøring) เป็นทางเดินรถทางเดียว คุณจึงวนอีกรอบได้เสมอ ซึ่งปลอดภัยกว่าและมักเร็วกว่าการถอยหลัง (rygge) หรือกลับรถ (snu) ให้ขับตามทิศทางของวงเวียน"
+  },
+  "kilde": "Trafikkreglene, tema rundkjøring og forbud mot bakking (paragraf ikke verifisert)",
+  "bildebrief": "Rundkjøring med bil som har passert ønsket avkjøring"
+ },
+ {
+  "id": "VQ-02-08",
+  "tema": "Rundkjøring",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal inn i en rundkjøring og det er et gangfelt på tilfarten rett foran vikepliktlinjen. En fotgjenger går ut i gangfeltet mens ingen bil er i rundkjøringen. Hva gjelder?",
+   "en": "You are entering a roundabout and there is a pedestrian crossing on the entry road just before the give-way line. A pedestrian steps onto the crossing while no car is in the roundabout. What applies?",
+   "th": "คุณจะเข้าวงเวียน (rundkjøring) และมีทางม้าลาย (gangfelt) บนทางเข้าก่อนเส้นให้ทาง คนเดินเท้าก้าวลงทางม้าลายขณะที่ไม่มีรถในวงเวียน ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du må stanse for fotgjengeren selv om rundkjøringen er tom",
+     "en": "You must stop for the pedestrian even though the roundabout is empty",
+     "th": "คุณต้องหยุดให้คนเดินเท้าแม้วงเวียนจะว่าง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan kjøre inn fordi rundkjøringen er tom og ingen biler kommer",
+     "en": "You may drive in because the roundabout is empty and no cars are coming",
+     "th": "คุณเข้าไปได้เพราะวงเวียนว่างและไม่มีรถมา"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Fotgjengeren må vike hvis du allerede har rullet over vikepliktlinjen",
+     "en": "The pedestrian must give way if you have already rolled over the give-way line",
+     "th": "คนเดินเท้าต้องให้ทาง (vikeplikt) ถ้าคุณขับล้ำเส้นให้ทางไปแล้ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan kjøre inn hvis du først gir tydelig tegn med blinklyset",
+     "en": "You may drive in if you first give a clear signal with the indicator",
+     "th": "คุณเข้าไปได้ถ้าให้สัญญาณไฟเลี้ยว (blinklys) อย่างชัดเจนก่อน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Gående i gangfeltet har fortrinn uansett om rundkjøringen er tom. Vikepliktskiltet for rundkjøringen gjelder andre kjøretøy. Stans før gangfeltet og kjør først når fotgjengeren er over.",
+   "en": "Pedestrians on the crossing have priority whether or not the roundabout is empty. The give-way sign for the roundabout applies to other vehicles. Stop before the crossing and go once the pedestrian is across.",
+   "th": "คนเดินเท้าบนทางม้าลาย (gangfelt) มีสิทธิ์ก่อนไม่ว่าวงเวียน (rundkjøring) จะว่างหรือไม่ ป้ายให้ทาง (vikepliktskilt) ของวงเวียนใช้กับยานพาหนะอื่น หยุดก่อนทางม้าลายและเคลื่อนต่อเมื่อคนเดินข้ามพ้นแล้ว"
+  },
+  "kilde": "Trafikkreglene, tema gangfelt (paragraf ikke verifisert)",
+  "bildebrief": "Tilfart til rundkjøring med gangfelt og fotgjenger på vei ut"
+ },
+ {
+  "id": "VQ-02-09",
+  "tema": "Feltbruk",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "På en veg med to felt i din retning er det lite trafikk. Hva er hovedregelen for valg av felt?",
+   "en": "On a road with two lanes in your direction traffic is light. What is the main rule for choosing a lane?",
+   "th": "บนถนนที่มีสองช่องทางในทิศทางของคุณ รถน้อย กฎหลักในการเลือกช่องทางคืออะไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kjøre i høyre felt og bruke venstre felt til forbikjøring og sving til venstre",
+     "en": "Drive in the right lane and use the left lane for overtaking and left turns",
+     "th": "ขับในช่องขวา และใช้ช่องซ้ายสำหรับแซง (forbikjøring) และเลี้ยวซ้าย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre i venstre felt så lenge du holder fartsgrensen og ikke blir forbikjørt",
+     "en": "Drive in the left lane as long as you keep to the speed limit and are not overtaken",
+     "th": "ขับในช่องซ้ายตราบใดที่คุณไม่เกินขีดจำกัดความเร็วและไม่ถูกแซง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Velge feltet med flest biler foran deg, siden det alltid går jevnest",
+     "en": "Choose the lane with the most cars ahead of you, since it always flows best",
+     "th": "เลือกช่องที่มีรถข้างหน้ามากที่สุด เพราะรถจะไหลสม่ำเสมอที่สุด"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bytte felt jevnlig for å holde jevn fart og slippe å bremse ned",
+     "en": "Change lanes regularly to keep an even speed and avoid slowing down",
+     "th": "เปลี่ยนช่อง (skifte av kjørefelt) บ่อย ๆ เพื่อรักษาความเร็วให้คงที่และไม่ต้องเบรก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal holde deg til høyre så langt det er forsvarlig. Det venstre feltet er til forbikjøring og sving til venstre. Unødige filskifter skaper uro og farlige situasjoner.",
+   "en": "You should keep to the right as far as is safe. The left lane is for overtaking and turning left. Unnecessary lane changes create unrest and dangerous situations.",
+   "th": "คุณควรชิดขวาเท่าที่ปลอดภัย ช่องซ้ายไว้สำหรับแซง (forbikjøring) และเลี้ยวซ้าย การเปลี่ยนช่อง (skifte av kjørefelt) โดยไม่จำเป็นทำให้เกิดความวุ่นวายและอันตราย"
+  },
+  "kilde": "Trafikkreglene, tema plassering i kjørefelt (paragraf ikke verifisert)",
+  "bildebrief": "Veg med to felt i samme retning, én bil i høyre felt"
+ },
+ {
+  "id": "VQ-02-10",
+  "tema": "Feltbruk",
+  "category": "Traffic Signs",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører i et felt som har bare en pil til høyre malt i vegbanen. Rett fram er ledig. Hva gjelder?",
+   "en": "You are in a lane with only a right-turn arrow painted on the road. Straight ahead is clear. What applies?",
+   "th": "คุณอยู่ในช่องทางที่มีเพียงลูกศรเลี้ยวขวาบนพื้นถนน ทางตรงข้างหน้าว่าง ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du skal svinge til høyre",
+     "en": "You must turn right",
+     "th": "คุณต้องเลี้ยวขวา"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan kjøre rett fram siden det er ledig",
+     "en": "You may go straight on since it is clear",
+     "th": "คุณขับตรงไปได้เพราะว่าง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan velge fritt hvis du blinker i god tid",
+     "en": "You may choose freely if you signal in good time",
+     "th": "คุณเลือกได้เองถ้าเปิดไฟเลี้ยว (blinklys) ไว้ล่วงหน้า"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Pilen er bare en anbefaling og kan ses bort fra",
+     "en": "The arrow is only a recommendation and may be ignored",
+     "th": "ลูกศรเป็นเพียงคำแนะนำและไม่ต้องทำตามก็ได้"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Piler i vegbanen er bindende og viser hvilken retning feltet skal brukes til. Du må følge pilen i feltet du har valgt. Velg riktig felt i god tid før krysset.",
+   "en": "Arrows on the road are binding and show which direction the lane must be used for. You must follow the arrow in the lane you have chosen. Choose the right lane in good time before the junction.",
+   "th": "ลูกศรบนพื้นถนนมีผลบังคับและบอกทิศทางที่ช่องทางนั้นต้องใช้ คุณต้องทำตามลูกศรในช่องที่เลือก ควรเลือกช่องที่ถูกต้องล่วงหน้าก่อนถึงทางแยก (kryss)"
+  },
+  "kilde": "Skiltforskriften, tema vegmerking, pil i kjørefelt (paragraf ikke verifisert)",
+  "bildebrief": "Kjørefelt med høyresvingpil i vegbanen foran kryss"
+ },
+ {
+  "id": "VQ-02-11",
+  "tema": "Feltbruk",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Midtlinjen på en veg består av en heltrukket linje og en stiplet linje ved siden av. Den stiplede linjen er på din side. Hva gjelder?",
+   "en": "The centre line of a road consists of a solid line and a broken line beside it. The broken line is on your side. What applies?",
+   "th": "เส้นกลางถนน (midtlinje) ประกอบด้วยเส้นทึบ (heltrukket linje) และเส้นประ (stiplet linje) อยู่ติดกัน เส้นประอยู่ด้านของคุณ ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du kan krysse til venstre for å kjøre forbi når det er trygt",
+     "en": "You may cross to the left to overtake when it is safe",
+     "th": "คุณข้ามเส้นไปทางซ้ายเพื่อแซง (forbikjøring) ได้เมื่อปลอดภัย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du må ikke krysse midtlinjen under noen omstendigheter her",
+     "en": "You must not cross the centre line under any circumstances here",
+     "th": "คุณห้ามข้ามเส้นกลางถนนไม่ว่ากรณีใดที่นี่"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bare møtende trafikk har lov til å krysse midtlinjene her",
+     "en": "Only oncoming traffic is allowed to cross the centre lines here",
+     "th": "เฉพาะรถที่สวนมาเท่านั้นที่ข้ามเส้นกลางถนนได้ที่นี่"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan krysse bare når du har passert en bakketopp først",
+     "en": "You may cross only once you have passed the top of a hill",
+     "th": "คุณข้ามได้เฉพาะเมื่อผ่านยอดเนินไปแล้ว"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når en stiplet linje ligger nærmest deg, gjelder den for deg, og du kan krysse når det er trygt. Møtende har heltrukket linje nærmest seg og kan ikke krysse. Andre forbud mot forbikjøring gjelder fortsatt.",
+   "en": "When a broken line is closest to you it applies to you and you may cross when safe. Oncoming traffic has the solid line closest to it and may not cross. Other overtaking bans still apply.",
+   "th": "เมื่อเส้นประ (stiplet linje) อยู่ใกล้คุณที่สุด ถือว่าใช้กับคุณ และคุณข้ามได้เมื่อปลอดภัย รถสวนทางมีเส้นทึบ (heltrukket linje) อยู่ใกล้ตัวจึงข้ามไม่ได้ ข้อห้ามแซง (forbikjøring) อื่น ๆ ยังคงใช้อยู่"
+  },
+  "kilde": "Skiltforskriften, tema vegmerking, doble midtlinjer (paragraf ikke verifisert)",
+  "bildebrief": "Dobbel midtlinje med stiplet på førerens side"
+ },
+ {
+  "id": "VQ-02-12",
+  "tema": "Feltbruk",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du og en annen bil ligger i hvert deres felt ved siden av hverandre, og begge felt er merket for sving til venstre i krysset. Hva er riktig?",
+   "en": "You and another car are in two adjacent lanes, and both lanes are marked for a left turn at the junction. What is correct?",
+   "th": "คุณกับรถอีกคันอยู่ในช่องทางติดกัน และทั้งสองช่องมีเครื่องหมายให้เลี้ยวซ้ายที่ทางแยก (kryss) ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Holde seg i sitt eget felt gjennom hele svingen",
+     "en": "Stay in your own lane throughout the turn",
+     "th": "อยู่ในช่องของตนเองตลอดการเลี้ยว"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kutte inn mot det innerste feltet for å korte ned svingen",
+     "en": "Cut in towards the innermost lane to shorten the turn",
+     "th": "ตัดเข้าไปทางช่องในสุดเพื่อให้เลี้ยวสั้นลง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Den som kommer først, tar hele svingen og velger sporet selv",
+     "en": "Whoever arrives first takes the whole turn and chooses the track",
+     "th": "ใครมาถึงก่อนก็ใช้โค้งทั้งหมดและเลือกเส้นทางเอง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre vidt ut i det ytre feltet for å få bedre oversikt",
+     "en": "Swing wide into the outer lane to get a better view",
+     "th": "ขับออกไปกว้าง ๆ ทางช่องนอกเพื่อให้มองเห็นดีขึ้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når to felt svinger ved siden av hverandre, må begge holde seg i sitt eget felt. Da unngår dere å treffe hverandre i svingen. Ikke skift felt midt i krysset.",
+   "en": "When two lanes turn side by side, both must stay in their own lane. That way you avoid hitting each other in the turn. Do not change lane in the middle of the junction.",
+   "th": "เมื่อสองช่องทางเลี้ยวพร้อมกัน ทั้งสองคันต้องอยู่ในช่องของตนเอง จึงจะไม่ชนกันในโค้ง ห้ามเปลี่ยนช่อง (skifte av kjørefelt) กลางทางแยก (kryss)"
+  },
+  "kilde": "Trafikkreglene, tema kjøring i kryss og kjørefelt (paragraf ikke verifisert)",
+  "bildebrief": "Kryss med to venstresvingfelt side om side, to biler i svingen"
+ },
+ {
+  "id": "VQ-02-13",
+  "tema": "Feltbruk",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "På en smal veg uten midtlinje møter du en bil. Hvor skal du holde deg?",
+   "en": "On a narrow road without a centre line you meet a car. Where should you position yourself?",
+   "th": "บนถนนแคบที่ไม่มีเส้นกลางคุณพบรถสวนมา คุณควรอยู่ตำแหน่งใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Så langt til høyre som det er trygt og praktisk",
+     "en": "As far to the right as is safe and practical",
+     "th": "ชิดขวาเท่าที่ปลอดภัยและทำได้จริง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Midt på vegen til dere er forbi hverandre",
+     "en": "In the middle of the road until you have passed",
+     "th": "กลางถนนจนกว่าจะผ่านกันไป"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Mot venstre så møtende får kjøre på sin høyre side",
+     "en": "To the left so the oncoming car can use its right side",
+     "th": "ชิดซ้ายเพื่อให้รถสวนใช้ด้านขวาของเขาได้"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Der dekket er best, uansett hvilken side av vegen",
+     "en": "Where the surface is best, regardless of which side of the road",
+     "th": "ที่ที่ผิวถนนดีที่สุด ไม่ว่าด้านไหนของถนน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "I Norge er det høyretrafikk, og du skal holde så langt til høyre som forholdene gjør det trygt. Er det for trangt, senker du farten eller stanser. Da kan begge komme forbi uten risiko.",
+   "en": "In Norway we drive on the right, and you must keep as far right as conditions make safe. If it is too tight, slow down or stop. Then both can pass without risk.",
+   "th": "ในนอร์เวย์ขับชิดขวา และคุณต้องชิดขวาเท่าที่สภาพทำให้ปลอดภัย ถ้าแคบเกินไปให้ชะลอหรือหยุด ทั้งสองคันจะผ่านกันได้โดยไม่เสี่ยง"
+  },
+  "kilde": "Trafikkreglene, tema plassering i vegbanen (paragraf ikke verifisert)",
+  "bildebrief": "Smal veg uten midtlinje, to biler som møtes"
+ },
+ {
+  "id": "VQ-02-14",
+  "tema": "Feltbruk",
+  "category": "Traffic Signs",
+  "difficulty": "hard",
+  "question": {
+   "no": "Over et felt på en veg med reversibelt kjørefelt viser lyssignalet et rødt kryss. Hva betyr det?",
+   "en": "Above a lane on a road with a reversible lane the signal shows a red cross. What does it mean?",
+   "th": "เหนือช่องทางบนถนนที่มีช่องทางสลับทิศทาง (reversibelt kjørefelt) สัญญาณไฟแสดงกากบาทสีแดง หมายความว่าอะไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Feltet er stengt, og du skal ikke kjøre i det",
+     "en": "The lane is closed and you must not drive in it",
+     "th": "ช่องทางถูกปิด คุณห้ามขับในช่องนี้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Feltet er reservert for utrykningskjøretøy og buss",
+     "en": "The lane is reserved for emergency vehicles and buses",
+     "th": "ช่องทางนี้สงวนไว้สำหรับรถฉุกเฉิน (utrykningskjøretøy) และรถบัส"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du må stanse foran signalet og vente til det blir grønt",
+     "en": "You must stop at the signal and wait until it turns green",
+     "th": "คุณต้องหยุดหน้าสัญญาณและรอจนเป็นสีเขียว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Feltet kan brukes hvis du kjører med maks 30 km/t",
+     "en": "The lane may be used if you drive at no more than 30 km/h",
+     "th": "ใช้ช่องทางนี้ได้ถ้าขับไม่เกิน 30 กม./ชม."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Rødt kryss over et felt betyr at feltet er stengt for deg. En grønn pil ned betyr at feltet er åpent. Du må bytte til et åpent felt i god tid og se etter andre som bytter.",
+   "en": "A red cross over a lane means the lane is closed to you. A green arrow pointing down means the lane is open. You must move to an open lane in good time and watch for others changing.",
+   "th": "กากบาทสีแดงเหนือช่องทางหมายความว่าช่องทางนั้นปิดสำหรับคุณ ลูกศรสีเขียวชี้ลงหมายความว่าเปิด คุณต้องเปลี่ยนไปช่องที่เปิดล่วงหน้าและระวังคนอื่นที่เปลี่ยนช่อง (skifte av kjørefelt) เช่นกัน"
+  },
+  "kilde": "Skiltforskriften, tema kjørefeltsignal (paragraf ikke verifisert)",
+  "bildebrief": "Portal over flere felt, rødt kryss over venstre felt, grønn pil over de andre"
+ },
+ {
+  "id": "VQ-02-15",
+  "tema": "Filskifte",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører i venstre felt og vil over til høyre felt. En bil ligger like bak og ved siden av deg i høyre felt, delvis i dødvinkelen. Hvem har vikeplikt?",
+   "en": "You are in the left lane and want to move to the right lane. A car is just behind and beside you in the right lane, partly in your blind spot. Who must give way?",
+   "th": "คุณอยู่ช่องซ้ายและต้องการเปลี่ยนไปช่องขวา มีรถอยู่ด้านหลังเยื้องข้างคุณในช่องขวา อยู่ในจุดอับสายตา (dødvinkel) บางส่วน ใครมีหน้าที่ให้ทาง (vikeplikt)"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du, fordi du skifter felt",
+     "en": "You, because you are changing lanes",
+     "th": "คุณ เพราะคุณเปลี่ยนช่องทาง (skifte av kjørefelt)"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bilen i høyre felt, fordi den er bak deg",
+     "en": "The car in the right lane, because it is behind you",
+     "th": "รถในช่องขวา เพราะอยู่ข้างหลังคุณ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bilen som kjører raskest",
+     "en": "The car driving fastest",
+     "th": "รถคันที่ขับเร็วกว่า"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Den som først viser blinklys",
+     "en": "Whoever signals first",
+     "th": "คนที่เปิดไฟเลี้ยว (blinklys) ก่อน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Den som skifter felt har vikeplikt for kjøretøy i feltet. Blinklys gir ingen rett til å skifte. Se i speilet og over skulderen så du er sikker på at feltet er ledig.",
+   "en": "The one changing lanes must give way to vehicles in the lane. A signal gives no right to change. Check the mirror and over your shoulder so you are sure the lane is free.",
+   "th": "ผู้ที่เปลี่ยนช่องทาง (skifte av kjørefelt) มีหน้าที่ให้ทาง (vikeplikt) แก่รถในช่องนั้น ไฟเลี้ยว (blinklys) ไม่ได้ให้สิทธิ์ในการเปลี่ยนช่อง ให้ดูกระจกและมองข้ามไหล่เพื่อแน่ใจว่าช่องว่าง"
+  },
+  "kilde": "Trafikkreglene, tema skifte av kjørefelt (paragraf ikke verifisert)",
+  "bildebrief": "To felt i samme retning, bil i dødvinkel til høyre bak"
+ },
+ {
+  "id": "VQ-02-16",
+  "tema": "Filskifte",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva gjelder når du blinker for å skifte felt og ser at en bil i nabofeltet øker farten?",
+   "en": "What applies when you signal to change lanes and see a car in the next lane speeding up?",
+   "th": "ข้อใดถูกต้องเมื่อคุณเปิดไฟเลี้ยว (blinklys) เพื่อเปลี่ยนช่อง (skifte av kjørefelt) และเห็นรถในช่องข้างเร่งความเร็วขึ้น"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du må vente, for blinklyset gir deg ingen forkjørsrett",
+     "en": "You must wait, since the signal gives you no priority",
+     "th": "คุณต้องรอ เพราะไฟเลี้ยวไม่ได้ให้สิทธิ์ไปก่อน (forkjørsrett)"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan skifte, for den andre må tilpasse seg tegnet ditt",
+     "en": "You may change, since the other must adapt to your signal",
+     "th": "คุณเปลี่ยนช่องได้ เพราะอีกคันต้องปรับตามสัญญาณ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan skifte hvis du bruker horn",
+     "en": "You may change if you use the horn",
+     "th": "คุณเปลี่ยนช่องได้ถ้าบีบแตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan skifte hvis du kjører litt raskere",
+     "en": "You may change if you drive a little faster",
+     "th": "คุณเปลี่ยนช่องได้ถ้าขับเร็วขึ้นเล็กน้อย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Blinklys varsler bare hva du har tenkt å gjøre. Vikeplikten ligger fortsatt hos deg som skifter felt. Vent til feltet er ledig, og skift først da.",
+   "en": "A signal only announces what you plan to do. The duty to give way still lies with you who change lanes. Wait until the lane is free and change only then.",
+   "th": "ไฟเลี้ยว (blinklys) เพียงบอกว่าคุณตั้งใจจะทำอะไร หน้าที่ให้ทาง (vikeplikt) ยังเป็นของคุณผู้เปลี่ยนช่อง (skifte av kjørefelt) รอจนช่องว่างแล้วจึงเปลี่ยน"
+  },
+  "kilde": "Trafikkreglene, tema skifte av kjørefelt og bruk av retningsviser (paragraf ikke verifisert)",
+  "bildebrief": "To biler i nabofelt, bil bak i nabofeltet øker farten"
+ },
+ {
+  "id": "VQ-02-17",
+  "tema": "Filskifte",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva er dødvinkelen når du skal skifte felt?",
+   "en": "What is the blind spot when you want to change lanes?",
+   "th": "จุดอับสายตา (dødvinkel) คืออะไรเมื่อคุณต้องการเปลี่ยนช่องทาง (skifte av kjørefelt)"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Området ved siden av og bak bilen som speilene ikke viser",
+     "en": "The area beside and behind the car that the mirrors do not show",
+     "th": "บริเวณข้างและเยื้องท้ายรถที่กระจกมองไม่เห็น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Området rett foran bilen som du ser godt gjennom frontruten",
+     "en": "The area right in front of the car that you see well through the windscreen",
+     "th": "บริเวณหน้ารถที่คุณมองเห็นได้ดีผ่านกระจกหน้า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Området bak bilen som du ser godt i innerspeilet og sidespeilene",
+     "en": "The area behind the car that you see well in the rear-view and side mirrors",
+     "th": "บริเวณท้ายรถที่คุณเห็นชัดในกระจกมองหลังและกระจกข้าง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Avstanden mellom bilen din og bilen som står foran deg i kø",
+     "en": "The distance between your car and the car queuing in front of you",
+     "th": "ระยะห่างระหว่างรถของคุณกับรถที่ติดอยู่ข้างหน้า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Dødvinkelen er området ved siden av og litt bak bilen som du ikke ser i speilene. Derfor må du se over skulderen før du skifter felt. Biler og motorsykler kan være skjult der.",
+   "en": "The blind spot is the area beside and slightly behind the car that you cannot see in the mirrors. That is why you must look over your shoulder before changing lanes. Cars and motorcycles can hide there.",
+   "th": "จุดอับสายตา (dødvinkel) คือบริเวณข้างและเยื้องท้ายรถที่มองไม่เห็นในกระจก ดังนั้นต้องมองข้ามไหล่ก่อนเปลี่ยนช่อง (skifte av kjørefelt) รถยนต์และมอเตอร์ไซค์อาจซ่อนอยู่ตรงนั้น"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet); Trafikkreglene, tema aktsomhet ved skifte av felt (paragraf ikke verifisert)",
+  "bildebrief": "Bil sett ovenfra med markert felt ved siden og bak"
+ },
+ {
+  "id": "VQ-02-18",
+  "tema": "Filskifte",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du står i feltet for rett fram og oppdager 20 meter før krysset at du egentlig skulle til venstre. Det er heltrukket linje mellom feltene. Hva gjør du?",
+   "en": "You are in the straight-ahead lane and find 20 metres before the junction that you actually should turn left. There is a solid line between the lanes. What do you do?",
+   "th": "คุณอยู่ในช่องทางตรงและพบว่าก่อนถึงทางแยก (kryss) 20 เมตรว่าคุณต้องเลี้ยวซ้ายจริง ๆ มีเส้นทึบ (heltrukket linje) คั่นระหว่างช่อง คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Følge feltet rett fram og ta en omvei tilbake",
+     "en": "Follow the lane straight ahead and take a detour back",
+     "th": "ขับตรงไปตามช่องและหาทางอ้อมกลับมา"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Krysse linjen raskt hvis ingen kommer",
+     "en": "Cross the line quickly if nobody comes",
+     "th": "ข้ามเส้นอย่างรวดเร็วถ้าไม่มีรถมา"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bremse og vente på at feltet ved siden av stopper",
+     "en": "Brake and wait for the next lane to stop",
+     "th": "เบรกและรอให้ช่องข้าง ๆ หยุด"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Svinge til venstre fra feltet du står i",
+     "en": "Turn left from the lane you are in",
+     "th": "เลี้ยวซ้ายจากช่องที่คุณอยู่"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke krysse en heltrukket linje, og du må følge pilen i feltet. Kjør rett fram og vend et trygt sted. En feilvalgt fil er ikke grunn til å bryte reglene.",
+   "en": "You must not cross a solid line and you must follow the arrow in the lane. Drive straight on and turn round at a safe place. A wrongly chosen lane is no reason to break the rules.",
+   "th": "คุณห้ามข้ามเส้นทึบ (heltrukket linje) และต้องทำตามลูกศรในช่อง ขับตรงไปแล้วกลับรถ (snu) ในที่ปลอดภัย การเลือกช่องผิดไม่ใช่เหตุผลที่จะฝ่าฝืนกฎ"
+  },
+  "kilde": "Skiltforskriften, tema vegmerking, heltrukket linje og pil i felt (paragraf ikke verifisert)",
+  "bildebrief": "Kryss med heltrukket linje mellom rettframfelt og venstresvingfelt"
+ },
+ {
+  "id": "VQ-02-19",
+  "tema": "Filskifte",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal skifte til et felt der trafikken holder 80 km/t, og du selv kjører 60. Hva er riktig?",
+   "en": "You will move into a lane where traffic runs at 80 km/h while you drive 60. What is correct?",
+   "th": "คุณจะเปลี่ยนไปช่องที่รถวิ่ง 80 กม./ชม. ขณะที่คุณขับ 60 ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Tilpasse farten til trafikken i det nye feltet før du går inn",
+     "en": "Adapt your speed to traffic in the new lane before moving in",
+     "th": "ปรับความเร็วให้เข้ากับรถในช่องใหม่ก่อนเข้าไป"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Gå inn med 60 km/t og regne med at de bak deg bremser ned i god tid",
+     "en": "Move in at 60 km/h and expect those behind you to brake in good time",
+     "th": "เข้าไปด้วยความเร็ว 60 กม./ชม. และคาดว่ารถข้างหลังจะเบรกทันเอง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Gå inn fort og øke farten først etter at du er kommet inn i feltet",
+     "en": "Move in quickly and only speed up after you are in the lane",
+     "th": "เข้าไปเร็ว ๆ แล้วค่อยเร่งความเร็วหลังจากอยู่ในช่องแล้ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Blinke lenge nok i forkant, så er det de andres jobb å vike",
+     "en": "Signal long enough in advance, then it is up to the others to give way",
+     "th": "เปิดไฟเลี้ยว (blinklys) ล่วงหน้านานพอ แล้วเป็นหน้าที่ของคนอื่นที่ต้องหลบ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når du skifter felt må du ikke tvinge de andre til å bremse. Øk farten i eget felt, og gå inn når det er et godt gap. Stor forskjell i fart gjør filskiftet farlig.",
+   "en": "When you change lanes you must not force others to brake. Speed up in your own lane and move in when there is a good gap. A large speed difference makes the change dangerous.",
+   "th": "เมื่อเปลี่ยนช่อง (skifte av kjørefelt) คุณต้องไม่บังคับให้คนอื่นเบรก เร่งความเร็วในช่องของตนแล้วเข้าไปเมื่อมีช่องว่างที่ดี ความเร็วต่างกันมากทำให้การเปลี่ยนช่องอันตราย"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet); Trafikkreglene, tema skifte av kjørefelt (paragraf ikke verifisert)",
+  "bildebrief": "Bil i sakte felt ved siden av et felt med raskere trafikk"
+ },
+ {
+  "id": "VQ-02-20",
+  "tema": "Sammenfletting",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "To felt blir til ett, og det er kø i begge. Hva er riktig måte å flette på?",
+   "en": "Two lanes become one, and there is a queue in both. What is the correct way to merge?",
+   "th": "สองช่องทางรวมเป็นหนึ่งช่องและมีรถติดทั้งสองช่อง วิธีสลับเข้า (flette) ที่ถูกต้องคือข้อใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kjøre fram til slutten av feltet og slippe inn annenhver bil",
+     "en": "Drive to the end of the lane and let in every other car",
+     "th": "ขับไปจนสุดช่องและให้รถสลับเข้าทีละคัน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Skifte felt tidlig og ikke slippe inn andre bak deg i køen",
+     "en": "Change lanes early and not let anyone in behind you in the queue",
+     "th": "เปลี่ยนช่อง (skifte av kjørefelt) ตั้งแต่เนิ่น ๆ และไม่ให้คนอื่นเข้ามาข้างหลังคุณในแถว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "La den bilen som har høyest fart komme inn først i køen",
+     "en": "Let the car with the highest speed merge into the queue first",
+     "th": "ให้รถคันที่ความเร็วสูงสุดเข้าแถวก่อน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Stanse til alle bilene i det ene feltet har passert",
+     "en": "Stop until all the cars in one of the lanes have passed",
+     "th": "หยุดรอจนรถทุกคันในช่องหนึ่งผ่านไปหมด"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Ved sammenfletting i kø kjører man til feltet tar slutt og slipper til hverandre ett og ett. Da flyter køen best. Det er ikke feil å kjøre helt til enden.",
+   "en": "When merging in a queue you drive until the lane ends and let each other in one by one. That keeps the queue flowing best. It is not wrong to drive to the very end.",
+   "th": "เมื่อสลับเข้า (flette) ช่องในรถติด ให้ขับไปจนช่องสิ้นสุดและให้กันเข้าทีละคัน ซึ่งทำให้รถไหลดีที่สุด การขับไปจนสุดช่องไม่ผิด"
+  },
+  "kilde": "Trafikkreglene, tema sammenfletting av felt i kø (paragraf ikke verifisert)",
+  "bildebrief": "To felt som smalner til ett i kø, biler som veksler"
+ },
+ {
+  "id": "VQ-02-21",
+  "tema": "Sammenfletting",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører på et påkjøringsfelt til en motorveg. Bil 1 kjører på motorvegen med jevn fart. Hva må du gjøre?",
+   "en": "You are on an acceleration lane joining a motorway. Car 1 is driving on the motorway at an even speed. What must you do?",
+   "th": "คุณอยู่บนช่องเร่งความเร็ว (påkjøringsfelt) เข้าทางด่วน (motorveg) รถคันที่ 1 วิ่งบนทางด่วนด้วยความเร็วคงที่ คุณต้องทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Tilpasse farten og gå inn først når det er et tilstrekkelig gap",
+     "en": "Adapt your speed and move in only when there is a sufficient gap",
+     "th": "ปรับความเร็วและเข้าไปเมื่อมีช่องว่างพอเท่านั้น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Gå inn med en gang og regne med at bil 1 bremser for deg",
+     "en": "Move in at once and expect car 1 to brake for you",
+     "th": "เข้าไปทันทีและคาดว่ารถคันที่ 1 จะเบรกให้คุณ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Stanse på påkjøringsfeltet til motorvegen er tom for biler",
+     "en": "Stop on the acceleration lane until the motorway is completely empty of cars",
+     "th": "หยุดบนช่องเร่งความเร็วจนกว่าทางด่วนจะไม่มีรถเลย"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre sakte langs feltet til bil 1 gir deg tegn om å komme",
+     "en": "Drive slowly along the lane until car 1 has signalled you to come in",
+     "th": "ขับช้า ๆ ไปตามช่องจนกว่ารถคันที่ 1 จะให้สัญญาณให้คุณเข้า"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du som kommer fra påkjøringsfeltet skal inn i trafikk som allerede går, og må ikke hindre den. Bruk feltets lengde til å få opp farten. Stans på påkjøringsfeltet er farlig fordi bilene bak deg ikke venter det.",
+   "en": "You who come from the acceleration lane join traffic already moving and must not hinder it. Use the length of the lane to build up speed. Stopping on the lane is dangerous because cars behind do not expect it.",
+   "th": "คุณที่มาจากช่องเร่ง (påkjøringsfelt) กำลังเข้าไปในกระแสรถที่วิ่งอยู่และต้องไม่ขวางรถนั้น ใช้ความยาวของช่องเร่งเพื่อเพิ่มความเร็ว การหยุดบนช่องเร่งอันตราย เพราะรถข้างหลังไม่คาดคิด"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet); Trafikkreglene, tema påkjøring til motorveg (paragraf ikke verifisert)",
+  "bildebrief": "Påkjøringsfelt til motorveg, bil 1 på motorvegen"
+ },
+ {
+  "id": "VQ-02-22",
+  "tema": "Sammenfletting",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører på påkjøringsfeltet og skal inn i høyre felt på motorvegen. Når skal du gi tegn med blinklys?",
+   "en": "You are on the acceleration lane and about to enter the right lane of the motorway. When should you signal with the indicator?",
+   "th": "คุณอยู่บนช่องเร่งความเร็ว (påkjøringsfelt) และจะเข้าช่องขวาของทางด่วน (motorveg) คุณควรเปิดไฟเลี้ยว (blinklys) เมื่อใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Gi tegn til venstre i god tid før du går inn i motorvegens felt",
+     "en": "Signal left in good time before you move into the motorway lane",
+     "th": "เปิดไฟเลี้ยวซ้ายล่วงหน้าก่อนเข้าช่องของทางด่วน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Gi tegn til høyre helt til du har fått opp farten langs feltet",
+     "en": "Signal right until you have built up speed along the lane",
+     "th": "เปิดไฟเลี้ยวขวาจนกว่าจะเร่งความเร็วได้ตามช่องเร่ง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "La være å gi tegn, siden påkjøringsfeltet uansett tar slutt",
+     "en": "Give no signal, since the acceleration lane ends anyway",
+     "th": "ไม่ต้องเปิดไฟเลี้ยว เพราะช่องเร่งความเร็วสิ้นสุดอยู่แล้ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bruke varselblink hele veien til du er kommet inn i feltet",
+     "en": "Use the hazard lights all the way until you are in the lane",
+     "th": "เปิดไฟฉุกเฉิน (varselblink) ตลอดทางจนกว่าจะเข้าช่องเรียบร้อย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skifter felt og skal derfor gi tegn med blinklys i god tid, slik at de på motorvegen forstår hva du skal gjøre. Tegnet gis til venstre, mot motorvegens felt. Tegnet gir deg ingen rett til å gå inn, så du må fortsatt vente på et klart gap.",
+   "en": "You are changing lanes and must therefore signal in good time, so that those on the motorway understand what you will do. The signal is given to the left, towards the motorway lane. The signal does not give you any right to move in, so you must still wait for a clear gap.",
+   "th": "คุณกำลังเปลี่ยนช่อง (skifte av kjørefelt) จึงต้องเปิดไฟเลี้ยว (blinklys) ล่วงหน้า เพื่อให้รถบนทางด่วน (motorveg) เข้าใจว่าคุณจะทำอะไร สัญญาณเลี้ยวซ้ายชี้ไปทางช่องของทางด่วน สัญญาณไม่ได้ให้สิทธิ์เข้าก่อน คุณต้องรอช่องว่างที่ปลอดภัยด้วย"
+  },
+  "kilde": "Trafikkreglene, tema skifte av kjørefelt og bruk av retningsviser (paragraf ikke verifisert)",
+  "bildebrief": "Påkjøringsfelt til motorveg sett ovenfra med en bil på feltet og trafikk i høyre felt på motorvegen"
+ },
+ {
+  "id": "VQ-02-23",
+  "tema": "Forbikjøring",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "En bil bak deg har begynt å kjøre forbi deg. Hva skal du gjøre?",
+   "en": "A car behind you has started to overtake you. What should you do?",
+   "th": "รถที่อยู่ข้างหลังเริ่มแซง (forbikjøring) คุณ คุณควรทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Ikke øke farten, og hold deg så langt til høyre som mulig",
+     "en": "Do not increase your speed, and keep as far to the right as possible",
+     "th": "อย่าเร่งความเร็ว และชิดขวาให้มากที่สุดเท่าที่ทำได้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Øke farten litt slik at forbikjøringen går raskere unna",
+     "en": "Speed up a little so that the overtaking is over more quickly",
+     "th": "เร่งความเร็วเล็กน้อยเพื่อให้การแซงจบเร็วขึ้น"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bremse hardt slik at den forbikjørende kommer fort inn foran",
+     "en": "Brake hard so that the overtaking car can pull in ahead quickly",
+     "th": "เบรกแรง ๆ เพื่อให้รถที่แซงเข้ามาข้างหน้าได้เร็ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Holde deg midt i feltet så bilen får god plass på begge sider",
+     "en": "Stay in the middle of your lane so the car has plenty of room on both sides",
+     "th": "อยู่กลางช่องเพื่อให้รถที่แซงมีที่ว่างทั้งสองข้าง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Den som blir forbikjørt skal ikke øke farten. Hold deg til høyre og gjør forbikjøringen så enkel som mulig. Å øke farten kan gjøre at den forbikjørende ikke rekker inn før møtende kommer.",
+   "en": "The one being overtaken must not speed up. Keep to the right and make the overtaking as easy as possible. Speeding up can leave the overtaker unable to get back in before oncoming traffic arrives.",
+   "th": "ผู้ที่ถูกแซงต้องไม่เร่งความเร็ว ชิดขวาและทำให้การแซง (forbikjøring) ง่ายที่สุด การเร่งอาจทำให้ผู้แซงกลับเข้าช่องไม่ทันก่อนรถสวนมา"
+  },
+  "kilde": "Trafikkreglene, tema forbikjøring (paragraf ikke verifisert)",
+  "bildebrief": "To biler på tofeltsveg, den bakre ligger i motgående felt ved siden av"
+ },
+ {
+  "id": "VQ-02-24",
+  "tema": "Forbikjøring",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bil 1 foran deg har stanset rett før et gangfelt. Det er ingen fotgjengere å se. Hva gjør du?",
+   "en": "Car 1 ahead of you has stopped right before a pedestrian crossing. You see no pedestrians. What do you do?",
+   "th": "รถคันที่ 1 ข้างหน้าหยุดก่อนถึงทางม้าลาย (gangfelt) พอดี คุณมองไม่เห็นคนเดินเท้า คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Stanse bak bil 1 og ikke kjøre forbi",
+     "en": "Stop behind car 1 and do not overtake",
+     "th": "หยุดอยู่หลังรถคันที่ 1 และไม่แซง (forbikjøring)"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre forbi sakte, siden ingen går over",
+     "en": "Overtake slowly since nobody is crossing",
+     "th": "แซงช้า ๆ เพราะไม่มีใครข้าม"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre forbi hvis du bruker horn",
+     "en": "Overtake if you sound the horn",
+     "th": "แซงไปถ้าบีบแตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre forbi på høyre side med lav fart",
+     "en": "Overtake on the right side at low speed",
+     "th": "แซงทางขวาด้วยความเร็วต่ำ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke kjøre forbi et kjøretøy som har stanset foran et gangfelt. Bil 1 kan skjule en fotgjenger du ikke ser. Vent til bil 1 kjører videre.",
+   "en": "You must not overtake a vehicle that has stopped before a pedestrian crossing. Car 1 may hide a pedestrian you cannot see. Wait until car 1 drives on.",
+   "th": "คุณห้ามแซง (forbikjøring) รถที่หยุดก่อนถึงทางม้าลาย (gangfelt) รถคันที่ 1 อาจบังคนเดินเท้าที่คุณมองไม่เห็น รอจนรถคันที่ 1 ขับต่อไป"
+  },
+  "kilde": "Trafikkreglene, tema forbikjøring ved gangfelt (paragraf ikke verifisert)",
+  "bildebrief": "Bil stanset foran gangfelt, bil bak i samme felt"
+ },
+ {
+  "id": "VQ-02-25",
+  "tema": "Forbikjøring",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Bil 1 foran deg på en bred veg har blinket til venstre og bremser for å svinge. Hva er riktig?",
+   "en": "Car 1 ahead of you on a wide road has signalled left and is slowing to turn. What is correct?",
+   "th": "รถคันที่ 1 ข้างหน้าบนถนนกว้างเปิดไฟเลี้ยว (blinklys) ซ้ายและชะลอเพื่อเลี้ยว ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du kan kjøre forbi på høyre side hvis det er plass og trygt",
+     "en": "You may pass on the right side if there is room and it is safe",
+     "th": "คุณแซง (forbikjøring) ทางขวาได้ถ้ามีที่ว่างและปลอดภัย"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du må kjøre forbi på venstre side siden bilen skal til venstre",
+     "en": "You must overtake on the left since the car is going left",
+     "th": "คุณต้องแซงทางซ้ายเพราะรถกำลังจะเลี้ยวซ้าย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du må stanse bak bilen til den har fullført hele svingen",
+     "en": "You must stop behind the car until it has completed the whole turn",
+     "th": "คุณต้องหยุดอยู่ข้างหลังจนกว่ารถจะเลี้ยวเสร็จทั้งหมด"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du må vente til møtende trafikk har passert før du kjører forbi",
+     "en": "You must wait for oncoming traffic to pass before you overtake",
+     "th": "คุณต้องรอให้รถสวนทางผ่านไปก่อนจึงจะแซงได้"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Et kjøretøy som skal til venstre og har gitt tegn, kan kjøres forbi på høyre side. Du må ha god plass og se at ingen kommer ut til høyre. Kjør aldri forbi på venstre når bilen foran skal til venstre.",
+   "en": "A vehicle that will turn left and has signalled can be passed on the right side. You need good room and must see that nobody comes out on the right. Never pass on the left when the car ahead will turn left.",
+   "th": "รถที่จะเลี้ยวซ้ายและให้สัญญาณแล้วสามารถแซง (forbikjøring) ทางขวาได้ คุณต้องมีที่ว่างพอและเห็นว่าไม่มีรถออกมาทางขวา อย่าแซงทางซ้ายเมื่อรถข้างหน้ากำลังจะเลี้ยวซ้าย"
+  },
+  "kilde": "Trafikkreglene, tema forbikjøring av kjøretøy som skal til venstre (paragraf ikke verifisert)",
+  "bildebrief": "Bred veg, bil foran med venstre blinklys, ledig plass på høyre side"
+ },
+ {
+  "id": "VQ-02-26",
+  "tema": "Forbikjøring",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører på en veg og nærmer deg et kryss der du ikke har forkjørsrett. Bilen foran kjører sakte. Kan du kjøre forbi like før krysset?",
+   "en": "You are approaching a junction where you do not have priority. The car ahead drives slowly. May you overtake just before the junction?",
+   "th": "คุณกำลังเข้าใกล้ทางแยก (kryss) ที่คุณไม่มีสิทธิ์ไปก่อน (forkjørsrett) รถข้างหน้าขับช้า คุณแซง (forbikjøring) ก่อนถึงทางแยกได้ไหม"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Nei, du må ikke kjøre forbi like før et slikt kryss",
+     "en": "No, you must not overtake just before such a junction",
+     "th": "ไม่ได้ คุณห้ามแซงก่อนถึงทางแยกแบบนี้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Ja, hvis du ser at ingen kommer inn fra sidene før krysset",
+     "en": "Yes, if you can see that nobody is coming in from the sides before the junction",
+     "th": "ได้ ถ้าคุณเห็นว่าไม่มีใครมาจากด้านข้างก่อนถึงทางแยก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Ja, hvis du holder fartsgrensen hele veien gjennom krysset",
+     "en": "Yes, if you keep to the speed limit all the way through the junction",
+     "th": "ได้ ถ้าคุณไม่เกินขีดจำกัดความเร็วตลอดทางผ่านทางแยก"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Ja, hvis du blinker til venstre i god tid før du kjører ut",
+     "en": "Yes, if you signal left in good time before pulling out",
+     "th": "ได้ ถ้าคุณเปิดไฟเลี้ยว (blinklys) ซ้ายล่วงหน้าก่อนออกไปแซง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Forbikjøring er forbudt i og rett før kryss der du ikke har forkjørsrett. Andre kan komme fra sidene og du ser dem sent. Vent til du er forbi krysset.",
+   "en": "Overtaking is forbidden in and just before junctions where you do not have priority. Others can come from the sides and you see them late. Wait until you are past the junction.",
+   "th": "ห้ามแซง (forbikjøring) ในและก่อนถึงทางแยก (kryss) ที่คุณไม่มีสิทธิ์ไปก่อน (forkjørsrett) รถอื่นอาจมาจากด้านข้างและคุณเห็นช้า รอจนพ้นทางแยกแล้วค่อยแซง"
+  },
+  "kilde": "Trafikkreglene, tema forbikjøring i kryss (paragraf ikke verifisert)",
+  "bildebrief": "Vegkryss med vikepliktskilt, bil sakte foran, venstre felt ledig"
+ },
+ {
+  "id": "VQ-02-27",
+  "tema": "Forbikjøring",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva må du ha oversikt over før du begynner en forbikjøring på en veg med fartsgrense 80 km/t?",
+   "en": "What must you be sure of before you start overtaking on a road with an 80 km/h limit?",
+   "th": "คุณต้องแน่ใจเรื่องใดก่อนเริ่มแซง (forbikjøring) บนถนนที่จำกัดความเร็ว 80 กม./ชม."
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "At du kan fullføre uten å hindre møtende eller kjøre over fartsgrensen",
+     "en": "That you can finish without hindering oncoming traffic or exceeding the limit",
+     "th": "ว่าคุณแซงจบได้โดยไม่ขวางรถสวนทางหรือเกินจำกัดความเร็ว"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "At du kan øke farten til 100 km/t mens du er i motgående felt",
+     "en": "That you can speed up to 100 km/h while you are in the oncoming lane",
+     "th": "ว่าคุณเร่งความเร็วถึง 100 กม./ชม. ได้ขณะอยู่ในช่องสวนทาง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "At den du skal kjøre forbi først har blinket til høyre for deg",
+     "en": "That the driver you are about to overtake has first signalled right for you",
+     "th": "ว่าคนที่คุณจะแซงเปิดไฟเลี้ยว (blinklys) ขวาให้คุณก่อนแล้ว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "At føreren foran har gitt deg lov med håndtegn",
+     "en": "That the driver ahead has given you permission with a hand signal",
+     "th": "ว่าผู้ขับคันหน้าให้สัญญาณมือยินยอมให้คุณแซง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Fartsgrensen gjelder også under forbikjøring. Du må kunne se nok av vegen til å komme tilbake i eget felt før møtende kommer. Er du i tvil, la være.",
+   "en": "The speed limit also applies during overtaking. You must see enough of the road to be back in your own lane before oncoming traffic arrives. If in doubt, do not.",
+   "th": "จำกัดความเร็วใช้กับการแซง (forbikjøring) ด้วย คุณต้องมองเห็นถนนมากพอที่จะกลับเข้าช่องของตนก่อนรถสวนทางมาถึง ถ้าสงสัยอย่าแซง"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet); Trafikkreglene, tema forbikjøring (paragraf ikke verifisert)",
+  "bildebrief": "Rett veg med lastebil foran og fri sikt framover"
+ },
+ {
+  "id": "VQ-02-28",
+  "tema": "Forbikjøring",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal kjøre forbi en syklist på en veg uten sykkelfelt, og en bil kommer mot deg. Hva er riktig?",
+   "en": "You are about to overtake a cyclist on a road without a cycle lane, and a car approaches from the front. What is correct?",
+   "th": "คุณจะแซง (forbikjøring) นักปั่นจักรยานบนถนนที่ไม่มีช่องทางจักรยาน (sykkelfelt) และมีรถสวนมา ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Vente til du kan holde god sideavstand uten å komme i veien for møtende",
+     "en": "Wait until you can keep a good side distance without obstructing oncoming traffic",
+     "th": "รอจนสามารถเว้นระยะข้างได้ดีโดยไม่กีดขวางรถสวน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Passere tett inntil så du rekker det før den møtende bilen kommer",
+     "en": "Pass very close so that you make it before the oncoming car arrives",
+     "th": "แซงชิดมาก ๆ เพื่อให้ทันก่อนที่รถสวนมาจะมาถึง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Tute for å varsle og passere i uendret fart rett ved syklisten",
+     "en": "Sound the horn and pass at unchanged speed right next to the cyclist",
+     "th": "บีบแตรเตือนและแซงด้วยความเร็วเดิมชิดนักปั่น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre så langt ut mot kanten at syklisten må presse seg ut",
+     "en": "Drive so far towards the edge that the cyclist has to squeeze out",
+     "th": "ขับชิดขอบมากจนนักปั่นต้องหลบออกไปด้านนอก"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Syklister kan svinge uventet og trenger god plass. Du skal ha tilstrekkelig sideavstand også når det kommer møtende. Vent heller et par sekunder enn å presse forbi.",
+   "en": "Cyclists can swerve unexpectedly and need plenty of room. You must keep sufficient side distance even when traffic approaches. Better wait a few seconds than squeeze past.",
+   "th": "นักปั่นอาจเบี่ยงโดยไม่คาดคิดและต้องการพื้นที่มาก คุณต้องเว้นระยะข้างให้พอแม้มีรถสวนมา รอสองสามวินาทีดีกว่าฝืนแซง (forbikjøring)"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet); Trafikkreglene, tema forbikjøring av syklende (paragraf ikke verifisert)",
+  "bildebrief": "Syklist ved vegkanten, møtende bil i avstand"
+ },
+ {
+  "id": "VQ-02-29",
+  "tema": "Forbikjøring",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du ligger bak en bil og ser i speilet at bilen bak deg har satt på blinklys til venstre og ligger i motgående felt for å kjøre forbi. Hva gjelder for deg?",
+   "en": "You are behind a car and see in the mirror that the car behind you has signalled left and moved out into the opposite lane to overtake. What applies to you?",
+   "th": "คุณขับตามรถคันหนึ่งและเห็นในกระจกว่ารถข้างหลังเปิดไฟเลี้ยว (blinklys) ซ้ายและออกไปช่องสวนทางเพื่อแซง (forbikjøring) ข้อใดใช้กับคุณ"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du skal ikke starte forbikjøring selv",
+     "en": "You must not start overtaking yourself",
+     "th": "คุณห้ามเริ่มแซงเอง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan kjøre ut samtidig for å følge etter",
+     "en": "You may pull out at once to follow",
+     "th": "คุณออกไปพร้อมกันเพื่อตามไปได้"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan kjøre ut hvis du blinker kortere",
+     "en": "You may pull out if you signal for a shorter time",
+     "th": "คุณออกไปได้ถ้าเปิดไฟเลี้ยวสั้นกว่า"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan kjøre ut hvis bilen foran kjører under 40 km/t",
+     "en": "You may pull out if the car ahead drives below 40 km/h",
+     "th": "คุณออกไปได้ถ้ารถข้างหน้าขับต่ำกว่า 40 กม./ชม."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke begynne forbikjøring når bilen bak har begynt å kjøre forbi deg. Se alltid i speilet først. Vent til den er forbi, og vurder så situasjonen på nytt.",
+   "en": "You must not begin overtaking when the car behind has begun overtaking you. Always check the mirror first. Wait until it has passed and then assess the situation again.",
+   "th": "คุณห้ามเริ่มแซง (forbikjøring) เมื่อรถข้างหลังเริ่มแซงคุณแล้ว ตรวจกระจกก่อนเสมอ รอให้รถคันนั้นผ่านไปแล้วประเมินสถานการณ์ใหม่"
+  },
+  "kilde": "Trafikkreglene, tema forbikjøring (paragraf ikke verifisert)",
+  "bildebrief": "Tre biler på rekke, bakerste har begynt forbikjøring"
+ },
+ {
+  "id": "VQ-02-30",
+  "tema": "Forbikjøring",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Under en forbikjøring dukker det opp et møtende kjøretøy, og du rekker ikke å komme forbi. Hva gjør du helst?",
+   "en": "During an overtaking a vehicle appears from the front and you cannot complete the manoeuvre. What is best to do?",
+   "th": "ระหว่างแซง (forbikjøring) มีรถสวนทางปรากฏขึ้นและคุณแซงไม่ทัน ข้อใดควรทำที่สุด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Bremse og gå tilbake bak bilen du forbikjører hvis det er plass",
+     "en": "Brake and drop back behind the car you are overtaking if there is room",
+     "th": "เบรกและกลับไปอยู่หลังรถที่แซงถ้ามีที่ว่าง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Øke farten og presse inn foran den andre bilen uansett plass",
+     "en": "Speed up and force your way in ahead of the other car regardless of space",
+     "th": "เร่งความเร็วและแทรกเข้าไปข้างหน้ารถคันนั้นไม่ว่าจะมีที่ว่างหรือไม่"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Blinke med lysene og bli i motgående felt til du er forbi",
+     "en": "Flash your lights and continue in the oncoming lane until you are past",
+     "th": "กะพริบไฟและขับต่อในช่องสวนทางจนกว่าจะแซงพ้น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Stanse i motgående felt og vente til det møtende har passert",
+     "en": "Stop in the oncoming lane and wait until the oncoming vehicle has passed",
+     "th": "หยุดในช่องสวนทางและรอจนรถที่สวนมาผ่านไป"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Den tryggeste løsningen er å avbryte og falle tilbake bak kjøretøyet du forbikjørte, hvis det er plass. Ellers må du bremse og søke ut mot kanten for å unngå sammenstøt. Planlegg forbikjøringen så godt at du slipper dette.",
+   "en": "The safest solution is to abort and drop back behind the vehicle you were passing, if there is room. Otherwise you must brake and move toward the edge to avoid a collision. Plan the overtaking well so you avoid this.",
+   "th": "ทางที่ปลอดภัยที่สุดคือยกเลิกและกลับไปอยู่หลังรถที่แซง ถ้ามีที่ว่าง มิฉะนั้นต้องเบรกและหลบไปทางขอบทางเพื่อไม่ให้ชน ควรวางแผนการแซง (forbikjøring) ให้ดีจะได้ไม่เจอสถานการณ์นี้"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet); Trafikkreglene, tema forbikjøring (paragraf ikke verifisert)",
+  "bildebrief": "Bil i motgående felt ved forbikjøring, møtende lys i det fjerne"
+ },
+ {
+  "id": "VQ-02-31",
+  "tema": "Forbikjøring",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Når kan du gå tilbake til høyre felt etter en forbikjøring?",
+   "en": "When may you move back to the right lane after overtaking?",
+   "th": "คุณกลับเข้าช่องขวาหลังแซง (forbikjøring) ได้เมื่อใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Når du kan gjøre det uten å hindre kjøretøyet du har kjørt forbi",
+     "en": "When you can do so without hindering the vehicle you have passed",
+     "th": "เมื่อคุณทำได้โดยไม่ขวางรถที่คุณแซงผ่านไป"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Så snart du ser den forbikjørte bilen i innerspeilet ditt",
+     "en": "As soon as you see the overtaken car in your rear-view mirror",
+     "th": "ทันทีที่คุณเห็นรถที่ถูกแซงในกระจกมองหลัง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Når du har kjørt minst 500 meter foran den forbikjørte bilen",
+     "en": "When you are at least 500 metres ahead of the overtaken car",
+     "th": "เมื่อคุณขับนำหน้ารถที่ถูกแซงอย่างน้อย 500 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Når du har passert neste kryss, uansett hvem du hindrer",
+     "en": "After you have passed the next intersection, regardless of whom you hinder",
+     "th": "หลังผ่านทางแยกถัดไป ไม่ว่าจะขวางใครหรือไม่"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke svinge inn så tidlig at du tvinger den forbikjørte til å bremse. Se at du har god avstand, og gi tegn til høyre. Fullfør forbikjøringen rolig.",
+   "en": "You must not move in so early that you force the passed vehicle to brake. Make sure you have good distance and signal right. Finish the overtaking calmly.",
+   "th": "คุณต้องไม่เข้ามาเร็วจนบังคับให้รถที่ถูกแซง (forbikjøring) ต้องเบรก ตรวจว่าระยะห่างดีและเปิดไฟเลี้ยว (blinklys) ขวา แซงให้จบอย่างใจเย็น"
+  },
+  "kilde": "Trafikkreglene, tema forbikjøring (paragraf ikke verifisert)",
+  "bildebrief": "Bil som går inn til høyre foran en forbikjørt bil"
+ },
+ {
+  "id": "VQ-02-32",
+  "tema": "Kollektivfelt",
+  "category": "Traffic Signs",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører en vanlig personbil og kollektivfeltet til høyre er tomt mens ditt felt står i kø. Det er ingen tilleggsskilt. Hva gjelder?",
+   "en": "You drive an ordinary car and the bus lane on the right is empty while your lane is queuing. There is no supplementary sign. What applies?",
+   "th": "คุณขับรถยนต์ทั่วไปและช่องทางขนส่งสาธารณะ (kollektivfelt) ทางขวาว่างขณะที่ช่องของคุณรถติด ไม่มีป้ายเสริม (tilleggsskilt) ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du kan ikke kjøre i kollektivfeltet",
+     "en": "You may not drive in the bus lane",
+     "th": "คุณขับในช่องทางขนส่งสาธารณะไม่ได้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du kan kjøre der hvis feltet er tomt",
+     "en": "You may drive there if the lane is empty",
+     "th": "คุณขับได้ถ้าช่องว่าง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du kan kjøre der når det er mer enn to personer i bilen",
+     "en": "You may drive there with more than two people in the car",
+     "th": "คุณขับได้เมื่อมีคนในรถเกินสองคน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du kan kjøre der med 20 km/t",
+     "en": "You may drive there at 20 km/h",
+     "th": "คุณขับได้ด้วยความเร็ว 20 กม./ชม."
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Kollektivfeltet er reservert for kjøretøy som skiltet tillater. En vanlig personbil uten tilleggsskilt har ikke lov, selv om feltet er tomt. Dette sikrer at bussene kommer fram.",
+   "en": "The bus lane is reserved for the vehicles the sign allows. An ordinary car without a supplementary sign is not allowed, even if the lane is empty. This ensures the buses get through.",
+   "th": "ช่องทางขนส่งสาธารณะ (kollektivfelt) สงวนไว้สำหรับยานพาหนะที่ป้ายอนุญาต รถยนต์ทั่วไปที่ไม่มีป้ายเสริม (tilleggsskilt) ไม่ได้รับอนุญาตแม้ช่องจะว่าง เพื่อให้รถบัสผ่านได้"
+  },
+  "kilde": "Skiltforskriften, tema kollektivfelt (paragraf ikke verifisert)",
+  "bildebrief": "Kø i vanlig felt og tomt kollektivfelt med buss ved siden"
+ },
+ {
+  "id": "VQ-02-33",
+  "tema": "Kollektivfelt",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører i vanlig felt og skal krysse et kollektivfelt for å svinge inn til en avkjørsel til høyre. Bil 1 er en buss i kollektivfeltet. Hva gjelder?",
+   "en": "You are in an ordinary lane and need to cross a bus lane to turn into a driveway on the right. Car 1 is a bus in the bus lane. What applies?",
+   "th": "คุณอยู่ในช่องทั่วไปและต้องข้ามช่องทางขนส่งสาธารณะ (kollektivfelt) เพื่อเลี้ยวเข้าทางเข้าด้านขวา รถคันที่ 1 เป็นรถบัสในช่องนั้น ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du har vikeplikt for bussen når du krysser feltet",
+     "en": "You must give way to the bus when you cross the lane",
+     "th": "คุณต้องให้ทาง (vikeplikt) รถบัสเมื่อข้ามช่อง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bussen har vikeplikt for deg siden du har satt på blinklys",
+     "en": "The bus must give way to you since you have put on your indicator",
+     "th": "รถบัสต้องให้ทางคุณเพราะคุณเปิดไฟเลี้ยว (blinklys) แล้ว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Dere veksler på å kjøre, så du og bussen tar annenhver gang",
+     "en": "You take turns, so you and the bus go every other time",
+     "th": "ผลัดกันไป คุณกับรถบัสสลับกันไปทีละคัน"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Den som kjører raskest har forkjørsrett i dette tilfellet",
+     "en": "The one driving fastest has right of way in this case",
+     "th": "ผู้ที่ขับเร็วที่สุดมีสิทธิ์ไปก่อน (forkjørsrett) ในกรณีนี้"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Å krysse et felt er som å skifte felt, og da har du vikeplikt for dem som kjører i feltet. Dette gjelder også buss i kollektivfeltet. Vent til du kan krysse uten å hindre bussen.",
+   "en": "Crossing a lane is like changing lanes, and then you must give way to those in the lane. This also applies to a bus in a bus lane. Wait until you can cross without hindering the bus.",
+   "th": "การข้ามช่องทางเหมือนการเปลี่ยนช่อง (skifte av kjørefelt) ซึ่งคุณต้องให้ทาง (vikeplikt) แก่รถในช่องนั้น รวมถึงรถบัสในช่องทางขนส่งสาธารณะ (kollektivfelt) รอจนข้ามได้โดยไม่ขวางรถบัส"
+  },
+  "kilde": "Trafikkreglene, tema vikeplikt ved kryssing av kjørefelt (paragraf ikke verifisert)",
+  "bildebrief": "Kollektivfelt med buss ved siden av vanlig felt, avkjørsel til høyre"
+ },
+ {
+  "id": "VQ-02-34",
+  "tema": "Kollektivfelt",
+  "category": "Traffic Signs",
+  "difficulty": "hard",
+  "question": {
+   "no": "Kollektivfeltet har et tilleggsskilt som viser «07–09». Klokken er 11. Hva gjelder?",
+   "en": "The bus lane has a supplementary sign showing '07-09'. It is 11 o'clock. What applies?",
+   "th": "ช่องทางขนส่งสาธารณะ (kollektivfelt) มีป้ายเสริม (tilleggsskilt) แสดง '07–09' ตอนนี้เวลา 11 โมง ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Begrensningen gjelder ikke nå, så alle kan bruke feltet",
+     "en": "The restriction does not apply now, so everyone may use the lane",
+     "th": "ข้อจำกัดไม่ได้ใช้ตอนนี้ ทุกคนใช้ช่องได้"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Feltet er forbeholdt buss hele døgnet, uansett klokkeslett",
+     "en": "The lane is reserved for buses around the clock, whatever the time",
+     "th": "ช่องทางนี้สงวนไว้สำหรับรถบัสตลอด 24 ชั่วโมงไม่ว่าเวลาใด"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Feltet er stengt for all trafikk til klokken 13 i dag",
+     "en": "The lane is closed to all traffic until 13:00 today",
+     "th": "ช่องทางนี้ปิดสำหรับทุกคันจนถึงเวลา 13.00 น. วันนี้"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bare buss og drosje kan bruke feltet nå, ikke andre biler",
+     "en": "Only buses and taxis can use the lane now, not other cars",
+     "th": "เฉพาะรถบัสและแท็กซี่เท่านั้นที่ใช้ช่องทางนี้ได้ตอนนี้ รถอื่นไม่ได้"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Tidsangivelser på et tilleggsskilt begrenser skiltets virkning til de tidene som er oppgitt. Utenfor tiden gjelder ikke begrensningen. Les alltid tilleggsskiltene.",
+   "en": "Times on a supplementary sign limit the sign's effect to the times given. Outside those times the restriction does not apply. Always read the supplementary signs.",
+   "th": "เวลาที่ระบุบนป้ายเสริม (tilleggsskilt) จำกัดผลของป้ายไว้เฉพาะช่วงเวลานั้น นอกเวลานั้นข้อจำกัดไม่ใช้ อ่านป้ายเสริมเสมอ"
+  },
+  "kilde": "Skiltforskriften, tema tilleggsskilt og kollektivfelt (paragraf ikke verifisert)",
+  "bildebrief": "Skilt for kollektivfelt med tilleggsskilt med klokkeslett"
+ },
+ {
+  "id": "VQ-02-35",
+  "tema": "Kollektivfelt",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører i et tettbygd strøk og en rutebuss står ved en holdeplass med venstre blinklys, klar for å kjøre ut. Hva må du gjøre?",
+   "en": "You are driving in a built-up area and a service bus at a stop has its left indicator on, ready to pull out. What must you do?",
+   "th": "คุณขับในเขตชุมชน (tettbygd strøk) และรถประจำทาง (rutebuss) ที่ป้ายจอดเปิดไฟเลี้ยว (blinklys) ซ้ายพร้อมจะออกตัว คุณต้องทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Gi bussen mulighet til å kjøre ut",
+     "en": "Give the bus the chance to pull out",
+     "th": "ให้โอกาสรถบัสออกตัว"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Øke farten og passere foran bussen",
+     "en": "Speed up and pass in front of the bus",
+     "th": "เร่งความเร็วและผ่านหน้ารถบัส"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Blinke til høyre og følge etter",
+     "en": "Signal right and follow",
+     "th": "เปิดไฟเลี้ยวขวาและตามไป"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Holde farten siden du har forkjørsrett",
+     "en": "Keep your speed since you have priority",
+     "th": "รักษาความเร็วไว้เพราะคุณมีสิทธิ์ไปก่อน (forkjørsrett)"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "I tettbygd strøk skal du gi en rutebuss anledning til å kjøre ut fra holdeplassen når den viser tegn. Det gjør at kollektivtrafikken flyter bedre. Vær forsiktig og brems i god tid.",
+   "en": "In a built-up area you must give a service bus the chance to pull out from a stop when it signals. This helps public transport flow. Be careful and brake in good time.",
+   "th": "ในเขตชุมชน (tettbygd strøk) คุณต้องให้โอกาสรถประจำทาง (rutebuss) ออกจากป้ายเมื่อเขาให้สัญญาณ ซึ่งช่วยให้การขนส่งสาธารณะลื่นไหล ควรระวังและเบรกล่วงหน้า"
+  },
+  "kilde": "Trafikkreglene, tema rutebuss ved holdeplass (paragraf ikke verifisert)",
+  "bildebrief": "Rutebuss ved holdeplass med blinklys, bil bak i samme felt"
+ },
+ {
+  "id": "VQ-02-36",
+  "tema": "Kjøring i kø",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du har grønt lys, men trafikken foran står i kø slik at du ikke kommer helt gjennom krysset. Hva er riktig?",
+   "en": "You have a green light, but traffic ahead is queuing so you cannot get fully through the junction. What is correct?",
+   "th": "คุณได้ไฟเขียว แต่รถข้างหน้าติดจนคุณข้ามทางแยก (kryss) ไปไม่หมด ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Vente før krysset slik at du ikke blokkerer det",
+     "en": "Wait before the junction so you do not block it",
+     "th": "รอก่อนถึงทางแยกเพื่อไม่ให้ขวางทาง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Kjøre inn i krysset og vente der til køen foran går videre",
+     "en": "Drive into the junction and wait there until the queue ahead moves on",
+     "th": "ขับเข้าไปในทางแยกและรอจนแถวข้างหน้าเคลื่อนต่อไป"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre inn bare så lenge du fortsatt har grønt lys hele veien",
+     "en": "Drive in only as long as you still have a green light all the way",
+     "th": "ขับเข้าไปได้ตราบเท่าที่ยังเป็นไฟเขียวตลอดทาง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre inn og slå på varselblink så de andre ser deg",
+     "en": "Drive in and switch on the hazard lights so the others see you",
+     "th": "ขับเข้าไปและเปิดไฟฉุกเฉิน (varselblink) เพื่อให้คนอื่นเห็นคุณ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke kjøre inn i et kryss hvis du risikerer å bli stående og blokkere trafikk på tvers. Vent til det er plass på den andre siden. Grønt lys gir ikke rett til å sperre krysset.",
+   "en": "You must not enter a junction if you risk getting stuck and blocking cross traffic. Wait until there is room on the other side. A green light does not give a right to block the junction.",
+   "th": "คุณห้ามขับเข้าทางแยก (kryss) ถ้าเสี่ยงจะติดค้างและขวางรถที่ตัดผ่าน รอจนมีที่ว่างฝั่งตรงข้าม ไฟเขียวไม่ได้ให้สิทธิ์ขวางทางแยก"
+  },
+  "kilde": "Trafikkreglene, tema kjøring i kryss og kø (paragraf ikke verifisert)",
+  "bildebrief": "Lyskryss med kø foran på den andre siden"
+ },
+ {
+  "id": "VQ-02-37",
+  "tema": "Kjøring i kø",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "To felt i samme retning står i kø, og et utrykningskjøretøy med blålys kommer bakfra. Hva gjør bil 1 i venstre felt og bil 2 i høyre felt?",
+   "en": "Two lanes in the same direction are queuing and an emergency vehicle with blue lights approaches from behind. What do car 1 in the left lane and car 2 in the right lane do?",
+   "th": "สองช่องทางในทิศเดียวกันรถติด รถฉุกเฉิน (utrykningskjøretøy) ที่เปิดไฟสีน้ำเงินมาจากด้านหลัง รถคันที่ 1 ในช่องซ้ายและรถคันที่ 2 ในช่องขวาควรทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Bil 1 kjører mot venstre og bil 2 mot høyre så det blir plass i midten",
+     "en": "Car 1 moves left and car 2 moves right so there is room in the middle",
+     "th": "คันที่ 1 ขยับซ้ายและคันที่ 2 ขยับขวาเพื่อเปิดทางตรงกลาง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Begge kjører mot høyre så utrykningen kan passere på venstre side",
+     "en": "Both move to the right so the emergency vehicle can pass on the left",
+     "th": "ทั้งสองคันชิดขวาเพื่อให้รถฉุกเฉินแซง (forbikjøring) ผ่านทางซ้าย"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Begge blir stående i sine egne felt og tuter til utrykningen er forbi",
+     "en": "Both stay in their own lanes and sound the horn until the emergency vehicle is past",
+     "th": "ทั้งสองคันอยู่ในช่องของตนและบีบแตรจนกว่ารถฉุกเฉินจะผ่านไป"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Begge kjører inn i krysset foran for å gi utrykningen mer plass",
+     "en": "Both drive into the junction ahead to give the emergency vehicle more room",
+     "th": "ทั้งสองคันขับเข้าทางแยก (kryss) ข้างหน้าเพื่อให้รถฉุกเฉินมีที่ว่างมากขึ้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når bilene i hvert felt trekker mot kanten på sin side, åpnes en redningsgate i midten. Utrykningskjøretøyet kan da komme raskt fram. Bli stående i feltet til utrykningen er forbi.",
+   "en": "When the cars in each lane move towards the edge on their own side, a clear gap opens in the middle. The emergency vehicle can then get through quickly. Stay in your lane until the emergency vehicle has passed.",
+   "th": "เมื่อรถในแต่ละช่องขยับไปทางขอบด้านของตน จะเกิดช่องว่างตรงกลางเป็นทางสำหรับรถฉุกเฉิน (redningsgate) รถฉุกเฉินจึงผ่านไปได้เร็ว ให้อยู่ในช่องของตนจนกว่ารถฉุกเฉินจะผ่านไป"
+  },
+  "kilde": "Trafikkreglene, tema plikt til å gi plass for utrykningskjøretøy (paragraf ikke verifisert)",
+  "bildebrief": "Vegkø i to felt sett bakfra, blålys, åpning i midten"
+ },
+ {
+  "id": "VQ-02-38",
+  "tema": "Kjøring i kø",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du står i kø og den neste bilen foran deg flytter seg bare et par meter om gangen. Rett foran deg ligger et gangfelt. Hva er riktig?",
+   "en": "You are in a queue and the car ahead moves only a couple of metres at a time. Just ahead there is a pedestrian crossing. What is correct?",
+   "th": "คุณอยู่ในแถวรถติดและรถข้างหน้าขยับครั้งละไม่กี่เมตร ข้างหน้ามีทางม้าลาย (gangfelt) ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Ikke kjøre inn på gangfeltet hvis du må bli stående der",
+     "en": "Do not drive onto the crossing if you must stop on it",
+     "th": "อย่าขับขึ้นทางม้าลายถ้าต้องหยุดอยู่บนนั้น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bli stående på gangfeltet så lenge køen uansett står stille",
+     "en": "Remain on the crossing as long as the queue is standing still anyway",
+     "th": "จอดค้างบนทางม้าลายได้ตราบเท่าที่แถวยังหยุดนิ่งอยู่แล้ว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Kjøre inn når ingen fotgjengere er å se på gangfeltet akkurat nå",
+     "en": "Drive on when no pedestrians can be seen on the crossing right now",
+     "th": "ขับเข้าไปเมื่อไม่เห็นคนเดินเท้าบนทางม้าลายในตอนนี้"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Kjøre inn så langt du kan for å gi bilene bak deg mer plass",
+     "en": "Drive in as far as you can to give the cars behind you more room",
+     "th": "ขับเข้าไปให้ไกลที่สุดเพื่อให้รถข้างหลังมีที่ว่างมากขึ้น"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Du skal ikke stanse eller bli stående på et gangfelt, også i kø. Gående må kunne krysse uten å gå mellom bilene. Vent før gangfeltet til det er plass foran.",
+   "en": "You must not stop or stand on a pedestrian crossing, even in a queue. Pedestrians must be able to cross without walking between cars. Wait before the crossing until there is room ahead.",
+   "th": "คุณห้ามหยุดหรือจอดบนทางม้าลาย (gangfelt) แม้ในรถติด คนเดินเท้าต้องข้ามได้โดยไม่ต้องเดินระหว่างรถ รอก่อนถึงทางม้าลายจนมีที่ว่างข้างหน้า"
+  },
+  "kilde": "Trafikkreglene, tema stans og parkering i gangfelt (paragraf ikke verifisert)",
+  "bildebrief": "Kø som står over et gangfelt, gående ved siden"
+ },
+ {
+  "id": "VQ-02-39",
+  "tema": "Kjøring i kø",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kommer i høy fart mot slutten på en kø på motorveg. Hva er riktig bruk av varselblink?",
+   "en": "You approach the end of a queue on a motorway at high speed. What is the correct use of hazard lights?",
+   "th": "คุณขับเข้าหาปลายแถวรถติดบนทางด่วน (motorveg) ด้วยความเร็วสูง การใช้ไฟฉุกเฉิน (varselblink) ที่ถูกต้องคืออะไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Bruke varselblink for å varsle bakenforliggende om kø og redusert fart",
+     "en": "Use hazard lights to warn those behind about the queue and reduced speed",
+     "th": "ใช้ไฟฉุกเฉินเตือนรถข้างหลังถึงรถติดและความเร็วที่ลดลง"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Aldri bruke varselblink, for det er ikke tillatt på motorveg",
+     "en": "Never use the hazard lights, because it is not allowed on a motorway",
+     "th": "ห้ามใช้ไฟฉุกเฉินเด็ดขาด เพราะไม่อนุญาตบนทางด่วน"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Bruke varselblink for å vise at du har forkjørsrett foran køen",
+     "en": "Use the hazard lights to show that you have right of way ahead of the queue",
+     "th": "ใช้ไฟฉุกเฉินเพื่อแสดงว่าคุณมีสิทธิ์ไปก่อน (forkjørsrett) หน้าแถวรถ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Ha varselblink på hele tiden når du kjører i høy fart på motorveg",
+     "en": "Keep the hazard lights on all the time when driving at high speed on a motorway",
+     "th": "เปิดไฟฉุกเฉินตลอดเวลาเมื่อขับด้วยความเร็วสูงบนทางด่วน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Varselblink kan brukes for å advare andre om fare, for eksempel en kø der de bak deg ikke venter at noen står stille. Skru den av når faren er over. Kjør sakte og bremse tidlig.",
+   "en": "Hazard lights can be used to warn others about danger, for example a queue where those behind do not expect anyone to be stopped. Switch them off when the danger is over. Drive slowly and brake early.",
+   "th": "ไฟฉุกเฉิน (varselblink) ใช้เตือนผู้อื่นถึงอันตรายได้ เช่น รถติดที่คนข้างหลังไม่คาดว่าจะมีรถหยุด ปิดเมื่ออันตรายผ่านไป ขับช้าและเบรกแต่เนิ่น ๆ"
+  },
+  "kilde": "Trafikkreglene, tema bruk av varselblink (paragraf ikke verifisert)",
+  "bildebrief": "Motorveg med kø og bil med varselblink"
+ },
+ {
+  "id": "VQ-02-40",
+  "tema": "Kjøring i kø",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører forbi en stillestående kø på en veg med flere felt. Hva må du være ekstra klar for?",
+   "en": "You drive past a stationary queue on a road with several lanes. What must you be extra ready for?",
+   "th": "คุณขับผ่านแถวรถติดที่หยุดนิ่งบนถนนหลายช่องทาง คุณต้องเตรียมพร้อมเรื่องใดเป็นพิเศษ"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "At gående kommer ut mellom bilene",
+     "en": "That pedestrians come out between the cars",
+     "th": "ว่าคนเดินเท้าจะออกมาจากระหว่างรถ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "At bilene i køen holder samme fart som deg",
+     "en": "That the cars in the queue keep your speed",
+     "th": "ว่ารถที่ติดจะมีความเร็วเท่าคุณ"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "At trafikklyset foran køen alltid står på grønt",
+     "en": "That the traffic light ahead of the queue is always green",
+     "th": "ว่าไฟจราจรหน้าแถวรถจะเป็นไฟเขียวตลอดเวลา"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "At alle i køen har slått på varselblink",
+     "en": "That everyone in the queue has switched on their hazard lights",
+     "th": "ว่าทุกคันในแถวเปิดไฟฉุกเฉิน (varselblink) ไว้"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Stillestående biler skjuler gående og sykler som kan komme ut fra siden. Senk farten og vær klar til å bremse. Du må ta høyde for at du ser dem sent.",
+   "en": "Stationary cars hide pedestrians and cyclists who can step out from the side. Slow down and be ready to brake. You must allow for seeing them late.",
+   "th": "รถที่หยุดนิ่งบังคนเดินเท้าและนักปั่นที่อาจออกมาจากด้านข้าง ชะลอและพร้อมเบรก ต้องคำนึงว่าคุณจะเห็นพวกเขาช้า"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet)",
+  "bildebrief": "Stillestående kø i høyre felt, bil kjører forbi i venstre felt"
+ },
+ {
+  "id": "VQ-02-41",
+  "tema": "Omkjøring, snuing og bakking",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du skal snu på en veg ved å bruke en innkjørsel. Hva gjelder?",
+   "en": "You will turn round on a road by using a driveway. What applies?",
+   "th": "คุณจะกลับรถ (snu) บนถนนโดยใช้ทางเข้าบ้าน (innkjørsel) ข้อใดถูกต้อง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du har vikeplikt for all annen trafikk",
+     "en": "You must give way to all other traffic",
+     "th": "คุณต้องให้ทาง (vikeplikt) รถทุกคัน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du har vikeplikt bare for møtende trafikk",
+     "en": "You must give way only to oncoming traffic",
+     "th": "คุณให้ทางเฉพาะรถสวนทาง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du har forkjørsrett når du blinker",
+     "en": "You have priority when you signal",
+     "th": "คุณมีสิทธิ์ไปก่อน (forkjørsrett) เมื่อเปิดไฟเลี้ยว (blinklys)"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Du har vikeplikt bare for trafikk bakfra",
+     "en": "You must give way only to traffic from behind",
+     "th": "คุณให้ทางเฉพาะรถจากด้านหลัง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Den som snur eller rygger har vikeplikt for all annen trafikk, både forfra og bakfra. Vent til vegen er helt ledig i begge retninger. Trafikken regner ikke med at du dukker opp.",
+   "en": "Anyone turning round or reversing must give way to all other traffic, both from the front and from behind. Wait until the road is completely clear in both directions. Other traffic does not expect you.",
+   "th": "ผู้ที่กลับรถ (snu) หรือถอยหลัง (rygge) ต้องให้ทาง (vikeplikt) รถทุกคัน ทั้งจากด้านหน้าและด้านหลัง รอจนถนนว่างทั้งสองทิศ รถอื่นไม่คาดว่าคุณจะโผล่มา"
+  },
+  "kilde": "Trafikkreglene, tema snuing og rygging (paragraf ikke verifisert)",
+  "bildebrief": "Bil som snur i innkjørsel, trafikk i begge retninger"
+ },
+ {
+  "id": "VQ-02-42",
+  "tema": "Omkjøring, snuing og bakking",
+  "category": "Right of Way",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du rygger ut fra en parkeringsplass langs en gate. Bil 1 stanser og blinker for å slippe deg ut. Hva gjelder fortsatt?",
+   "en": "You are reversing out of a parking space along a street. Car 1 stops and flashes to let you out. What still applies?",
+   "th": "คุณถอยออกจากที่จอดรถริมถนน รถคันที่ 1 หยุดและกะพริบไฟให้คุณออก ข้อใดยังใช้อยู่"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Du har fortsatt vikeplikt for all annen trafikk",
+     "en": "You still have to give way to all other traffic",
+     "th": "คุณยังต้องให้ทาง (vikeplikt) รถทุกคัน"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Du har forkjørsrett fordi bil 1 har stanset og blinket til deg",
+     "en": "You have right of way because car 1 has stopped and flashed you out",
+     "th": "คุณมีสิทธิ์ไปก่อน (forkjørsrett) เพราะรถคันที่ 1 หยุดและกะพริบไฟให้คุณแล้ว"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Du har vikeplikt bare for bil 1 som har stanset og blinket",
+     "en": "You must give way only to car 1, which has stopped and flashed",
+     "th": "คุณต้องให้ทางเฉพาะรถคันที่ 1 ที่หยุดและกะพริบไฟ"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Vikeplikten gjelder ikke for gående og syklister rundt bilen",
+     "en": "The duty to give way does not apply to pedestrians and cyclists around the car",
+     "th": "หน้าที่ให้ทางไม่ใช้กับคนเดินเท้าและนักปั่นรอบรถ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Når én bil stanser, kan andre fortsatt komme forbi, for eksempel en syklist eller en bil i nabofeltet. Du må se deg godt for og ha vikeplikt for all trafikk. Gående og syklister rundt bilen må også tas hensyn til.",
+   "en": "When one car stops, others can still come past, for example a cyclist or a car in the next lane. You must look carefully and give way to all traffic. Pedestrians and cyclists around the car must also be considered.",
+   "th": "เมื่อรถคันหนึ่งหยุด คันอื่นอาจยังผ่านมา เช่น นักปั่นหรือรถในช่องถัดไป คุณต้องมองให้ดีและให้ทางทุกคัน และต้องระวังคนเดินเท้าและนักปั่นรอบรถ"
+  },
+  "kilde": "Trafikkreglene, tema snuing og rygging (paragraf ikke verifisert)",
+  "bildebrief": "Bil som rygger fra parallellparkering, annen bil som slipper den ut"
+ },
+ {
+  "id": "VQ-02-43",
+  "tema": "Omkjøring, snuing og bakking",
+  "category": "Traffic Rules",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du har kjørt forbi avkjøringen din på en motorveg. Hva gjør du?",
+   "en": "You have passed your exit on a motorway. What do you do?",
+   "th": "คุณขับเลยทางออกบนทางด่วน (motorveg) คุณทำอย่างไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Kjører videre til neste avkjøring og snur der",
+     "en": "Drive on to the next exit and turn round there",
+     "th": "ขับต่อไปทางออกถัดไปแล้วกลับรถ (snu) ที่นั่น"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bakker langs skulderen til avkjøringen",
+     "en": "Reverse along the shoulder to the exit",
+     "th": "ถอยหลัง (rygge) ตามไหล่ทางกลับไปทางออก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Snur der det er midtrabatt med åpning",
+     "en": "Turn round where the central reserve has a gap",
+     "th": "กลับรถที่เกาะกลาง (midtøy) ที่มีช่องเปิด"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Stanser og venter på at trafikken blir roligere",
+     "en": "Stops and waits for the traffic to calm down",
+     "th": "หยุดรอจนกว่ารถจะบางลง"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Det er forbudt å snu og rygge på motorveg. Kjør til neste avkjøring og snu der på vanlig veg. Å stoppe på motorvegen er også farlig og i hovedsak forbudt.",
+   "en": "It is forbidden to turn round and reverse on a motorway. Drive to the next exit and turn there on an ordinary road. Stopping on the motorway is also dangerous and mostly forbidden.",
+   "th": "ห้ามกลับรถ (snu) และถอยหลัง (rygge) บนทางด่วน (motorveg) ขับไปทางออกถัดไปแล้วกลับรถบนถนนทั่วไป การหยุดบนทางด่วนก็อันตรายและส่วนใหญ่ถูกห้าม"
+  },
+  "kilde": "Trafikkreglene, tema motorveg (paragraf ikke verifisert)",
+  "bildebrief": "Motorveg med avkjøring som er passert, bil på skulder"
+ },
+ {
+  "id": "VQ-02-44",
+  "tema": "Omkjøring, snuing og bakking",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hvilken plass er det uforsvarlig å snu bilen på?",
+   "en": "Which place is unsafe for turning the car round?",
+   "th": "สถานที่ใดไม่ปลอดภัยสำหรับการกลับรถ (snu)"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "I en bakketopp der du ikke ser trafikken langt nok",
+     "en": "On a crest where you cannot see traffic far enough",
+     "th": "บนยอดเนินที่มองเห็นรถไม่ไกลพอ"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "På en bred, rett veg uten annen trafikk og med god sikt",
+     "en": "On a wide, straight road with no other traffic and good visibility",
+     "th": "บนถนนตรงที่กว้างไม่มีรถอื่นและทัศนวิสัยดี"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "På en stor, åpen parkeringsplass uten andre biler",
+     "en": "On a large open car park with no other cars",
+     "th": "ในลานจอดรถกว้างที่ไม่มีรถคันอื่น"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "I et rolig boligstrøk med god oversikt og lite trafikk",
+     "en": "In a quiet residential area with a good view and little traffic",
+     "th": "ในย่านที่อยู่อาศัยเงียบ ๆ ที่มองเห็นได้ดีและรถน้อย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Snuing må bare skje der du har god oversikt og ikke hindrer eller setter andre i fare. I bakketopp og kurver ser du og andre hverandre sent. Velg et sted med fri sikt.",
+   "en": "Turning round must only happen where you have good overview and do not hinder or endanger others. On crests and bends you and others see each other late. Choose a place with clear visibility.",
+   "th": "การกลับรถ (snu) ทำได้เฉพาะที่ที่คุณมองเห็นดีและไม่ขวางหรือทำให้ผู้อื่นเสี่ยง บนยอดเนินและทางโค้งคุณกับคนอื่นเห็นกันช้า เลือกที่ที่ทัศนวิสัยโล่ง"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet); Trafikkreglene, tema snuing (paragraf ikke verifisert)",
+  "bildebrief": "Bakketopp med dårlig sikt og bil som vurderer å snu"
+ },
+ {
+  "id": "VQ-02-45",
+  "tema": "Avstand til kjøretøyet foran",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva skjer med bremselengden når du dobler farten, for eksempel fra 40 til 80 km/t?",
+   "en": "What happens to the braking distance when you double your speed, for example from 40 to 80 km/h?",
+   "th": "ระยะเบรก (bremselengde) เปลี่ยนไปอย่างไรเมื่อคุณเพิ่มความเร็วเป็นสองเท่า เช่นจาก 40 เป็น 80 กม./ชม."
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Den blir omtrent fire ganger så lang",
+     "en": "It becomes about four times as long",
+     "th": "ยาวขึ้นประมาณสี่เท่า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Den blir omtrent dobbelt så lang som før",
+     "en": "It becomes about twice as long as before",
+     "th": "ยาวขึ้นประมาณสองเท่าจากเดิม"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Den blir omtrent tre ganger så lang",
+     "en": "It becomes about three times as long",
+     "th": "ยาวขึ้นประมาณสามเท่า"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Den forblir omtrent den samme som før",
+     "en": "It stays about the same as before",
+     "th": "ยังคงเท่าเดิมประมาณเดียวกัน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Bremselengden øker med kvadratet av farten. Dobler du farten, blir bremselengden omtrent fire ganger så lang. Derfor må du ha mye større avstand ved høy fart.",
+   "en": "The braking distance increases with the square of the speed. If you double the speed, the braking distance becomes about four times as long. So you need much more distance at high speed.",
+   "th": "ระยะเบรก (bremselengde) เพิ่มตามกำลังสองของความเร็ว เมื่อเพิ่มความเร็วเป็นสองเท่า ระยะเบรกยาวขึ้นประมาณสี่เท่า จึงต้องเว้นระยะห่างมากขึ้นมากเมื่อขับเร็ว"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet); Trafikkopplæringen (læreplan klasse B), tema stopplengde (ingen enkelt paragraf)",
+  "bildebrief": "Diagram med to biler og bremselengde ved 40 og 80 km/t"
+ },
+ {
+  "id": "VQ-02-46",
+  "tema": "Avstand til kjøretøyet foran",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører 90 km/t. Omtrent hvor langt kjører bilen i løpet av ett sekund, før du i det hele tatt begynner å bremse?",
+   "en": "You drive at 90 km/h. About how far does the car travel in one second, before you even start to brake?",
+   "th": "คุณขับ 90 กม./ชม. รถวิ่งไปประมาณกี่เมตรในหนึ่งวินาทีก่อนที่คุณจะเริ่มเบรก"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Cirka 25 meter",
+     "en": "About 25 metres",
+     "th": "ประมาณ 25 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Omtrent 9 meter",
+     "en": "About 9 metres",
+     "th": "ประมาณ 9 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Omtrent 15 meter",
+     "en": "About 15 metres",
+     "th": "ประมาณ 15 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Omtrent 50 meter",
+     "en": "About 50 metres",
+     "th": "ประมาณ 50 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "90 km/t er 25 meter i sekundet. Reaksjonstiden regnes ofte som minst ett sekund, så du har rullet omtrent 25 meter før bremsene virker. Det kommer i tillegg til selve bremselengden.",
+   "en": "90 km/h is 25 metres per second. Reaction time is often counted as at least one second, so you have travelled about 25 metres before the brakes work. That comes in addition to the braking distance.",
+   "th": "90 กม./ชม. เท่ากับ 25 เมตรต่อวินาที เวลาตอบสนองมักนับอย่างน้อยหนึ่งวินาที รถจึงวิ่งไปประมาณ 25 เมตรก่อนเบรกทำงาน ระยะนี้บวกเพิ่มจากระยะเบรก (bremselengde) จริง"
+  },
+  "kilde": "Trafikkopplæringen (læreplan klasse B), tema reaksjonsstrekning (ingen enkelt paragraf)",
+  "bildebrief": "Bil med fartsmåler på 90 og tidslinje for reaksjon"
+ },
+ {
+  "id": "VQ-02-47",
+  "tema": "Avstand til kjøretøyet foran",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Du kjører 70 km/t på tørr veg. Omtrent hvor stor avstand til bilen foran gir tresekundersregelen?",
+   "en": "You drive at 70 km/h on a dry road. About what distance to the car ahead does the three-second rule give?",
+   "th": "คุณขับ 70 กม./ชม. บนถนนแห้ง กฎสามวินาที (tresekundersregelen) ให้ระยะห่างจากรถข้างหน้าประมาณเท่าใด"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Omtrent 60 meter",
+     "en": "About 60 metres",
+     "th": "ประมาณ 60 เมตร"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Omtrent 20 meter",
+     "en": "About 20 metres",
+     "th": "ประมาณ 20 เมตร"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Omtrent 35 meter",
+     "en": "About 35 metres",
+     "th": "ประมาณ 35 เมตร"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Omtrent 120 meter",
+     "en": "About 120 metres",
+     "th": "ประมาณ 120 เมตร"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "70 km/t er omtrent 19 meter i sekundet. Tre sekunder blir da omtrent 58 meter, altså omtrent 60 meter. Treseksundersregelen er en tommelfingerregel og gir minimum på tørr veg.",
+   "en": "70 km/h is about 19 metres per second. Three seconds is then about 58 metres, roughly 60. The three-second rule is a rule of thumb and gives a minimum on a dry road.",
+   "th": "70 กม./ชม. เท่ากับประมาณ 19 เมตรต่อวินาที สามวินาทีจึงประมาณ 58 เมตร หรือราว 60 เมตร กฎสามวินาที (tresekundersregelen) เป็นกฎคร่าว ๆ และเป็นระยะขั้นต่ำบนถนนแห้ง"
+  },
+  "kilde": "Trafikkopplæringen (læreplan klasse B), tema avstand til kjøretøyet foran (ingen enkelt paragraf)",
+  "bildebrief": "To biler på rekke på en veg med tidtaker ved stolpe"
+ },
+ {
+  "id": "VQ-02-48",
+  "tema": "Avstand til kjøretøyet foran",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva skjer med reaksjonsstrekningen når du dobler farten?",
+   "en": "What happens to the reaction distance when you double your speed?",
+   "th": "ระยะตอบสนอง (reaksjonsstrekning) เปลี่ยนไปอย่างไรเมื่อคุณเพิ่มความเร็วเป็นสองเท่า"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Den blir dobbelt så lang",
+     "en": "It doubles",
+     "th": "เป็นสองเท่า"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Den blir fire ganger så lang",
+     "en": "It becomes four times as long",
+     "th": "เป็นสี่เท่า"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Den blir halvparten så lang",
+     "en": "It is halved",
+     "th": "เหลือครึ่งหนึ่ง"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Den endrer seg ikke",
+     "en": "It does not change",
+     "th": "ไม่เปลี่ยน"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Reaksjonsstrekningen er farten ganger reaksjonstiden. Dobler du farten, rekker du dobbelt så langt på samme tid. Bremselengden øker derimot mye mer.",
+   "en": "The reaction distance is speed times reaction time. If you double the speed you travel twice as far in the same time. The braking distance, however, grows much more.",
+   "th": "ระยะตอบสนอง (reaksjonsstrekning) เท่ากับความเร็วคูณเวลาตอบสนอง เมื่อความเร็วเป็นสองเท่าคุณวิ่งไปไกลเป็นสองเท่าในเวลาเท่าเดิม ส่วนระยะเบรก (bremselengde) เพิ่มมากกว่านั้นมาก"
+  },
+  "kilde": "Trafikkopplæringen (læreplan klasse B), tema stopplengde (ingen enkelt paragraf)",
+  "bildebrief": "Diagram med reaksjonsstrekning ved to ulike hastigheter"
+ },
+ {
+  "id": "VQ-02-49",
+  "tema": "Avstand til kjøretøyet foran",
+  "category": "Road Conditions",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva er riktig om stopplengden på snø og is sammenlignet med tørr asfalt?",
+   "en": "What is correct about the stopping distance on snow and ice compared with dry asphalt?",
+   "th": "ข้อใดถูกต้องเกี่ยวกับระยะหยุด (stopplengde) บนหิมะและน้ำแข็งเมื่อเทียบกับถนนแอสฟัลต์แห้ง"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Den kan bli mange ganger lengre, så du må øke avstanden mye",
+     "en": "It can become many times longer, so you must greatly increase distance",
+     "th": "อาจยาวขึ้นหลายเท่า จึงต้องเพิ่มระยะห่างมาก"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Den blir bare omtrent ti prosent lengre enn på tørr asfalt",
+     "en": "It becomes only about ten percent longer than on dry asphalt",
+     "th": "ยาวขึ้นเพียงประมาณสิบเปอร์เซ็นต์เมื่อเทียบกับแอสฟัลต์แห้ง"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Den er lik som på tørr asfalt hvis du har vinterdekk",
+     "en": "It is the same as on dry asphalt if you have winter tyres",
+     "th": "เท่ากับบนแอสฟัลต์แห้งถ้าคุณใช้ยางหน้าหนาว"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Den er den samme hvis bilen har ABS-bremser på alle hjul",
+     "en": "It is the same if the car has ABS brakes on all wheels",
+     "th": "เท่ากันถ้ารถมีเบรก ABS ครบทุกล้อ"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Friksjonen er mye lavere på snø og is, så bilen trenger mye lengre tid og strekning for å stanse. Gode dekk og ABS hjelper, men fjerner ikke forskjellen. Øk avstanden betydelig.",
+   "en": "Friction is much lower on snow and ice, so the car needs much more time and distance to stop. Good tyres and ABS help but do not remove the difference. Increase the distance considerably.",
+   "th": "แรงเสียดทานบนหิมะและน้ำแข็งต่ำกว่ามาก รถจึงต้องใช้เวลาและระยะหยุด (stopplengde) มากกว่ามาก ยางดีและ ABS ช่วยได้แต่ไม่ได้ทำให้ความต่างหมดไป ควรเพิ่มระยะห่างมาก"
+  },
+  "kilde": "Vegtrafikkloven § 3 (aktsomhet); Trafikkopplæringen (læreplan klasse B), tema føreforhold (ingen enkelt paragraf)",
+  "bildebrief": "To biler på snødekt veg, avstandsmarkering"
+ },
+ {
+  "id": "VQ-02-50",
+  "tema": "Avstand til kjøretøyet foran",
+  "category": "Safety",
+  "difficulty": "hard",
+  "question": {
+   "no": "Hva består stopplengden av?",
+   "en": "What does the stopping distance consist of?",
+   "th": "ระยะหยุดรถ (stopplengde) ประกอบด้วยอะไร"
+  },
+  "options": [
+   {
+    "id": "A",
+    "text": {
+     "no": "Reaksjonsstrekningen pluss bremselengden",
+     "en": "The reaction distance plus the braking distance",
+     "th": "ระยะตอบสนอง (reaksjonsstrekning) บวกระยะเบรก (bremselengde)"
+    }
+   },
+   {
+    "id": "B",
+    "text": {
+     "no": "Bare bremselengden fra du trykker på pedalen",
+     "en": "Only the braking distance from when you press the pedal",
+     "th": "เฉพาะระยะเบรกนับจากเหยียบเบรก"
+    }
+   },
+   {
+    "id": "C",
+    "text": {
+     "no": "Reaksjonsstrekningen ganger bremselengden",
+     "en": "The reaction distance multiplied by the braking distance",
+     "th": "ระยะตอบสนองคูณระยะเบรก"
+    }
+   },
+   {
+    "id": "D",
+    "text": {
+     "no": "Bare strekningen du rekker før du ser faren",
+     "en": "Only the distance you travel before you see the danger",
+     "th": "เฉพาะระยะที่วิ่งไปก่อนเห็นอันตราย"
+    }
+   }
+  ],
+  "correctOptionId": "A",
+  "explanation": {
+   "no": "Stopplengden er det du kjører mens du oppdager faren og reagerer, pluss det du kjører mens bilen bremser ned. Begge deler må med i vurderingen av avstand til bilen foran. Avstanden din bør alltid være lengre enn stopplengden.",
+   "en": "The stopping distance is what you travel while you notice the danger and react, plus what you travel while the car brakes. Both parts must be included when judging distance to the car ahead. Your distance should always be longer than the stopping distance.",
+   "th": "ระยะหยุด (stopplengde) คือระยะที่วิ่งขณะที่คุณสังเกตเห็นอันตรายและตอบสนอง บวกระยะที่วิ่งขณะรถเบรก ต้องนับทั้งสองส่วนเมื่อประเมินระยะห่างจากรถข้างหน้า ระยะห่างของคุณควรยาวกว่าระยะหยุดเสมอ"
+  },
+  "kilde": "Trafikkopplæringen (læreplan klasse B), tema stopplengde (ingen enkelt paragraf)",
+  "bildebrief": "Skisse av bil med reaksjonsstrekning og bremselengde i to farger"
+ }
+]
