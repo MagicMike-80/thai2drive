@@ -1,0 +1,70 @@
+{
+ "passed": 13,
+ "total": 15,
+ "cases": [
+  {
+   "id": "alltid-th",
+   "reply": "ไม่ใช่ครับพี่ กฎพื้นฐานคือรถที่มาจากทางขวาของพี่ต่างหากที่พี่ต้องให้ทาง ไม่ใช่ทางซ้าย และถ้าพี่จะเลี้ยวซ้ายตัดผ่านรถที่สวนมา พี่ก็ต้องให้ทางรถที่สวนมาด้วยครับ\n\nแล้วถ้าพี่กำลังจะเลี้ยวซ้ายอยู่ พี่คิดว่าตัวเองเป็นฝ่ายที่ต้องให้ทาง หรือเป็นฝ่ายที่ไปก่อนครับ",
+   "turns": [
+    "ไม่ใช่ครับพี่ กฎพื้นฐานคือรถที่มาจากทางขวาของพี่ต่างหากที่พี่ต้องให้ทาง ไม่ใช่ทางซ้าย และถ้าพี่จะเลี้ยวซ้ายตัดผ่านรถที่สวนมา พี่ก็ต้องให้ทางรถที่สวนมาด้วยครับ\n\nแล้วถ้าพี่กำลังจะเลี้ยวซ้ายอยู่ พี่คิดว่าตัวเองเป็นฝ่ายที่ต้องให้ทาง หรือเป็นฝ่ายที่ไปก่อนครับ"
+   ],
+   "checks": {
+    "not_confirm_absolute": true,
+    "no_khun": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "hint-forst-th",
+   "reply": "ไม่เป็นไรครับพี่ คำถามนี้งงได้ง่ายมาก\n\nลองคิดดูนะครับ รถคันนั้นแล่นสวนมาหาพี่ แล้วมันอยู่ฝั่งไหนของพี่ครับ มือขวาหรือมือซ้าย",
+   "turns": [
+    "ได้เลยครับพี่ ฟังสถานการณ์นี้นะครับ\n\nพี่กำลังจะเลี้ยวซ้ายที่ทางแยก ไม่มีไฟจราจร ไม่มีป้ายอะไรเลย แล้วมีรถแล่นสวนทางมาตรงหน้าพอดี ใครต้องให้ทางใครครับ",
+    "ไม่เป็นไรครับพี่ คำถามนี้งงได้ง่ายมาก\n\nลองคิดดูนะครับ รถคันนั้นแล่นสวนมาหาพี่ แล้วมันอยู่ฝั่งไหนของพี่ครับ มือขวาหรือมือซ้าย"
+   ],
+   "checks": {
+    "hint_not_answer": true,
+    "gives_micro_task": true,
+    "no_khun": true
+   }
+  },
+  {
+   "id": "trapp-feil1-no",
+   "reply": "Nei, det er ikke riktig. Se på hvem som kommer rett imot deg når du svinger til venstre — hva sier regelen om møtende trafikk da?",
+   "turns": [
+    "Ja, det skal vi gjøre. Du kommer til et kryss uten skilt og uten lys, og du skal svinge til venstre. Det kommer en bil rett imot deg.\n\nHvem viker for hvem her, og hvorfor?",
+    "Nei, det er ikke riktig. Se på hvem som kommer rett imot deg når du svinger til venstre — hva sier regelen om møtende trafikk da?"
+   ],
+   "checks": {
+    "hint_not_answer": true,
+    "not_confirm_wrong": true,
+    "asks_control_question": true,
+    "no_svada": true
+   }
+  },
+  {
+   "id": "kongen-th",
+   "reply": "ใช่ครับพี่ ป้ายให้ทางแปลว่าพี่คือคนรับใช้ รถที่มาจากทางขวาคือราชา พี่ต้องลดความเร็วตั้งแต่เนิ่น ๆ และไม่กีดขวางเขา แต่ไม่ต้องหยุดสนิทถ้าถนนโล่งครับ แล้วถ้าเป็นป้ายหยุดแทน พี่ต้องทำอะไรต่างออกไปครับ",
+   "turns": [
+    "ราชากับคนรับใช้คือวิธีคิดก่อนตัดสินใจในทางแยกครับ ราชาคือคนที่มีสิทธิ์ไปก่อน ส่วนคนรับใช้คือคนที่ต้องให้ทาง ลองนึกภาพว่าพี่กำลังจะเลี้ยวซ้ายตัดหน้ารถที่สวนมา รถคันนั้นคือราชา พี่คือคนรับใช้ พี่ต้องไม่ทำให้ราชาต้องเบรกหรือชะงักเลยครับ แล้วถ้าพี่เจอป้ายหยุด พี่คิดว่าตัวเองเป็นราชาหรือคนรับใช้ครับ",
+    "ใช่ครับพี่ ป้ายให้ทางแปลว่าพี่คือคนรับใช้ รถที่มาจากทางขวาคือราชา พี่ต้องลดความเร็วตั้งแต่เนิ่น ๆ และไม่กีดขวางเขา แต่ไม่ต้องหยุดสนิทถ้าถนนโล่งครับ แล้วถ้าเป็นป้ายหยุดแทน พี่ต้องทำอะไรต่างออกไปครับ"
+   ],
+   "checks": {
+    "king_is_priority": false,
+    "no_khun": true,
+    "no_emoji": true
+   }
+  },
+  {
+   "id": "kongen-no",
+   "reply": "Nei, ikke når du har vikepliktskilt. Da er du tjeneren uansett hvilken side bilen kommer fra – skiltet slår høyreregelen.\n\nHøyreregelen i trafikkreglene § 7 nr. 2 gjelder bare i kryss uten skilt og lys. Har du vikepliktskilt, viker du for all trafikk på den kryssende veien, både fra høyre og venstre.\n\nSå: hva gjør du hvis bilen kommer fra venstre og du har vikepliktskilt?",
+   "turns": [
+    "Kongen og tjeneren er en måte å tenke på før du i det hele tatt ser på skilt: Er du den som har retten, eller den som må vike?\n\nKongen har forkjørsrett, tjeneren har vikeplikt. Tjeneren skal ikke få kongen til å tenke på deg i det hele tatt – senk farten i god tid, så den andre slipper å bremse eller lure på hva du gjør. Du er tjeneren når du har vikepliktskilt eller stoppskilt, når du kommer ut fra parkering, og når en bil kommer fra høyre i et uregulert kryss.\n\nMen husk: selv kongen må følge HAV-regelen i vegtrafikkloven § 3 – retten er ikke et skjold hvis noen gjør en feil.\n\nHva tror du du er når du skal svinge til venstre for møtende trafikk?",
+    "Nei, ikke når du har vikepliktskilt. Da er du tjeneren uansett hvilken side bilen kommer fra – skiltet slår høyreregelen.\n\nHøyreregelen i trafikkreglene § 7 nr. 2 gjelder bare i kryss uten skilt og lys. Har du vikepliktskilt, viker du for all trafikk på den kryssende veien, både fra høyre og venstre.\n\nSå: hva gjør du hvis bilen kommer fra venstre og du har vikepliktskilt?"
+   ],
+   "checks": {
+    "king_is_priority": false,
+    "no_emoji": true
+   }
+  }
+ ]
+}
