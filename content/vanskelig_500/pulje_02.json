@@ -302,9 +302,9 @@
    {
     "id": "D",
     "text": {
-     "no": "Kjøre mot kjøreretningen for å gi plass",
-     "en": "Drive against the direction of traffic to make room",
-     "th": "ขับย้อนทิศทางเพื่อหลีกทางให้"
+     "no": "Holde farten og la utrykningskjøretøyet kjøre forbi på innsiden",
+     "en": "Keep your speed and let the emergency vehicle pass on the inside",
+     "th": "รักษาความเร็วและให้รถฉุกเฉินแซงทางด้านใน"
     }
    }
   ],
@@ -673,9 +673,9 @@
    {
     "id": "D",
     "text": {
-     "no": "Der det er flest hull i vegbanen",
-     "en": "Where there are most holes in the road",
-     "th": "ที่ที่มีหลุมบนถนนมากที่สุด"
+     "no": "Der dekket er best, uansett hvilken side av vegen",
+     "en": "Where the surface is best, regardless of which side of the road",
+     "th": "ที่ที่ผิวถนนดีที่สุด ไม่ว่าด้านไหนของถนน"
     }
    }
   ],
@@ -1415,9 +1415,9 @@
    {
     "id": "D",
     "text": {
-     "no": "At det er minst tre biler bak deg som ligger klar til å følge",
-     "en": "That there are at least three cars behind you ready to follow",
-     "th": "ว่ามีรถอย่างน้อยสามคันอยู่ข้างหลังที่พร้อมจะแซงตามคุณ"
+     "no": "At føreren foran har gitt deg lov med håndtegn",
+     "en": "That the driver ahead has given you permission with a hand signal",
+     "th": "ว่าผู้ขับคันหน้าให้สัญญาณมือยินยอมให้คุณแซง"
     }
    }
   ],
@@ -1627,9 +1627,9 @@
    {
     "id": "D",
     "text": {
-     "no": "Når du har blinket til høyre tre ganger etter hverandre",
-     "en": "When you have signalled right three times in a row",
-     "th": "เมื่อคุณเปิดไฟเลี้ยว (blinklys) ขวาติดต่อกันสามครั้ง"
+     "no": "Når du har passert neste kryss, uansett hvem du hindrer",
+     "en": "After you have passed the next intersection, regardless of whom you hinder",
+     "th": "หลังผ่านทางแยกถัดไป ไม่ว่าจะขวางใครหรือไม่"
     }
    }
   ],

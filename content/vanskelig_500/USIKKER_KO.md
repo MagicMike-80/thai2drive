@@ -15,3 +15,8 @@ Generelt: 313 av 500 `kilde`-felt er merket «paragraf ikke verifisert». Skiltn
 | 08 | 08, 09, 31, 35, 41 | mønsterdybde, varsling elgpåkjørsel, råd ved tunnelbrann, avstand på snø |
 | 09 | 04, 05, 11, 12, 17, 18, 22, 26, 50 | buss fra holdeplass, moped på gang-/sykkelveg, parkere høyre side, elsparkesykkel |
 | 10 | 14, 20 | moped på motorveg, nærlys i tunnel |
+
+## Oppdatering 2026-12-06 – revisjon etter Michaels kriterium (ett soleklart svar)
+Revisjon av alle 500 flagget 9 spørsmål (se revisjon_1.md–revisjon_5.md).
+- RETTET i filen (6, useriøse feilalternativer byttet): VQ-02-06, 02-13, 02-27, 02-31, 05-27, 05-28. Ikke oppdatert i databasen ennå: kjør `python tools/oppdater_vanskelig_500.py` (tørrkjøring) og så `--utfor`.
+- GJENSTÅR (3, trenger Michaels/lovtekst-avklaring): VQ-01-49 (tre-biler-kryss gir sirkel, må tegnes/forenkles), VQ-08-36 (vending i tunnel – unntak?), VQ-10-16 (krav om høyre felt på motorveg eller hovedregel?).
